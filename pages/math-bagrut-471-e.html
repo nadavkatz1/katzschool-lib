@@ -142,6 +142,9 @@ body {
 .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 .16em; line-height: 1.05; }
 .frac .fn { padding: 0 .3em; }
 .frac .fd { padding: 0 .3em; border-top: 1.4px solid currentColor; }
+.rad { display: inline-flex; align-items: flex-start; vertical-align: middle; margin: 0 .06em; }
+.rad .rad-s::before { content: "√"; font-size: 1.04em; line-height: 1; }
+.rad .rad-b { border-top: 1.7px solid currentColor; padding: 0 .18em .02em; margin-left: -.04em; line-height: 1.25; }
 
 /* --- 35371: כותרת אשכול ופסקת "דפי טיוטה" (לפי מראה השאלון האמיתי) --- */
 .bg-cluster { text-align: right; font-weight: 400; font-size: 1rem; text-decoration: underline;
@@ -360,7 +363,7 @@ body {
           השונות היא <span class="math"><span class="frac"><span class="fn">500</span><span class="fd">5</span></span> = 100</span>, ומכאן <span class="math">Sx = 10</span> שעות.<br>
           <b>ב.</b> סטיות <span class="math">y</span> מן הממוצע <span class="math">400</span> הן <span class="math">-60 , -40 , -25 , 60 , 65</span>,<br>
           וריבועיהן <span class="math">3,600 + 1,600 + 625 + 3,600 + 4,225 = 13,650</span>.<br>
-          השונות היא <span class="math"><span class="frac"><span class="fn">13,650</span><span class="fd">5</span></span> = 2,730</span>, ומכאן <span class="math">Sy = <span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span>,730 ≈ 52.25</span> מאות קוט"ש.<br>
+          השונות היא <span class="math"><span class="frac"><span class="fn">13,650</span><span class="fd">5</span></span> = 2,730</span>, ומכאן <span class="math">Sy = <span class="rad"><span class="rad-s"></span><span class="rad-b">2,730</span></span> ≈ 52.25</span> מאות קוט"ש.<br>
           עכשיו סכום מכפלות הסטיות:<br>
           <span class="math">(-12)·(-60) + (-9)·(-40) + (-1)·(-25) + 7·60 + 15·65 = 720 + 360 + 25 + 420 + 975 = 2,500</span>,<br>
           ולכן ממוצע מכפלות הסטיות הוא <span class="math"><span class="frac"><span class="fn">2,500</span><span class="fd">5</span></span> = 500</span>.<br>
@@ -875,7 +878,7 @@ body {
     <tr><td>1</td><td>ג</td><td><span class="math">σ = 6</span> דקות</td></tr>
     <tr><td>1</td><td>ד</td><td>אינו צודק: בקו <span class="math">18</span> <span class="math">|z| = 0.5</span> ובקו <span class="math">24</span> <span class="math">|z| = 1</span></td></tr>
     <tr><td>2</td><td>א</td><td>ממוצע <span class="math">45</span> שעות; סטיית תקן <span class="math">10</span> שעות</td></tr>
-    <tr><td>2</td><td>ב</td><td><span class="math">Sy = <span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span>,730 ≈ 52.25</span> ; <span class="math">r ≈ 0.957</span></td></tr>
+    <tr><td>2</td><td>ב</td><td><span class="math">Sy = <span class="rad"><span class="rad-s"></span><span class="rad-b">2,730</span></span> ≈ 52.25</span> ; <span class="math">r ≈ 0.957</span></td></tr>
     <tr><td>2</td><td>ג</td><td><span class="math">b ≈ 5</span> ; <span class="math">y = 5x + 175</span></td></tr>
     <tr><td>2</td><td>ד</td><td>החישוב נכון (<span class="math">625</span>), אך <span class="math">90</span> מחוץ לתחום הנתונים, שהוא <span class="math">33</span> עד <span class="math">60</span> שעות</td></tr>
     <tr><td>2</td><td>ה(1)</td><td>בחווה הראשונה (<span class="math">0.957</span> קרוב יותר ל־<span class="math">1</span> מאשר <span class="math">0.4</span>)</td></tr>

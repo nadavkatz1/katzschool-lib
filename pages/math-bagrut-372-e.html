@@ -142,6 +142,9 @@ body {
 .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 .16em; line-height: 1.05; }
 .frac .fn { padding: 0 .3em; }
 .frac .fd { padding: 0 .3em; border-top: 1.4px solid currentColor; }
+.rad { display: inline-flex; align-items: flex-start; vertical-align: middle; margin: 0 .06em; }
+.rad .rad-s::before { content: "√"; font-size: 1.04em; line-height: 1; }
+.rad .rad-b { border-top: 1.7px solid currentColor; padding: 0 .18em .02em; margin-left: -.04em; line-height: 1.25; }
 
 /* --- 35371: כותרת אשכול ופסקת "דפי טיוטה" (לפי מראה השאלון האמיתי) --- */
 .bg-cluster { text-align: right; font-weight: 400; font-size: 1rem; text-decoration: underline;
@@ -320,16 +323,16 @@ body {
           <b>ב.</b> אמצע <span class="math">AC</span>: <span class="math">(<span class="frac"><span class="fn">-2 + 6</span><span class="fd">2</span></span> , <span class="frac"><span class="fn">-1 + 7</span><span class="fd">2</span></span>) = (2 , 3)</span>.<br>
           אמצע <span class="math">BD</span>: <span class="math">(<span class="frac"><span class="fn">4 + 0</span><span class="fd">2</span></span> , <span class="frac"><span class="fn">1 + 5</span><span class="fd">2</span></span>) = (2 , 3)</span>.<br>
           לשני האלכסונים אותה נקודת אמצע, ולכן הם חוצים זה את זה.<br>
-          <b>ג.</b> <span class="math">AB = √((4 - (-2))² + (1 - (-1))²) = √(36 + 4) = √40</span>.<br>
-          <span class="math">BC = √((6 - 4)² + (7 - 1)²) = √(4 + 36) = √40</span>.<br>
+          <b>ג.</b> <span class="math">AB = <span class="rad"><span class="rad-s"></span><span class="rad-b">(4 - (-2))² + (1 - (-1))²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">36 + 4</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">40</span></span></span>.<br>
+          <span class="math">BC = <span class="rad"><span class="rad-s"></span><span class="rad-b">(6 - 4)² + (7 - 1)²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">4 + 36</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">40</span></span></span>.<br>
           <b>ד.</b> <span class="math">ABCD</span> הוא <b>מעוין</b>.<br>
           נימוק: <span class="math">ABCD</span> מקבילית, ובסעיף ג ראינו ששתי צלעות סמוכות שלה שוות באורכן
-          (<span class="math">AB = BC = √40</span>). מקבילית שבה שתי צלעות סמוכות שוות היא מעוין.<br>
+          (<span class="math">AB = BC = <span class="rad"><span class="rad-s"></span><span class="rad-b">40</span></span></span>). מקבילית שבה שתי צלעות סמוכות שוות היא מעוין.<br>
           <b>ה.</b> אורכי האלכסונים:<br>
-          <span class="math">AC = √((6 - (-2))² + (7 - (-1))²) = √(64 + 64) = √128</span>.<br>
-          <span class="math">BD = √((0 - 4)² + (5 - 1)²) = √(16 + 16) = √32</span>.<br>
+          <span class="math">AC = <span class="rad"><span class="rad-s"></span><span class="rad-b">(6 - (-2))² + (7 - (-1))²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">64 + 64</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">128</span></span></span>.<br>
+          <span class="math">BD = <span class="rad"><span class="rad-s"></span><span class="rad-b">(0 - 4)² + (5 - 1)²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">16 + 16</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">32</span></span></span>.<br>
           במעוין האלכסונים מאונכים זה לזה, ולכן<br>
-          <span class="math">S = <span class="frac"><span class="fn">AC &middot; BD</span><span class="fd">2</span></span> = <span class="frac"><span class="fn">√128 &middot; √32</span><span class="fd">2</span></span> = <span class="frac"><span class="fn">√4,096</span><span class="fd">2</span></span> = <span class="frac"><span class="fn">64</span><span class="fd">2</span></span> = 32</span>.
+          <span class="math">S = <span class="frac"><span class="fn">AC &middot; BD</span><span class="fd">2</span></span> = <span class="frac"><span class="fn"><span class="rad"><span class="rad-s"></span><span class="rad-b">128</span></span> &middot; <span class="rad"><span class="rad-s"></span><span class="rad-b">32</span></span></span><span class="fd">2</span></span> = <span class="frac"><span class="fn"><span class="rad"><span class="rad-s"></span><span class="rad-b">4,096</span></span></span><span class="fd">2</span></span> = <span class="frac"><span class="fn">64</span><span class="fd">2</span></span> = 32</span>.
         </div>
       </div>
     </div>
@@ -417,7 +420,7 @@ body {
           <b>(2)</b> <span class="math">T(7) = -0.5 &middot; 7² + 7 &middot; 7 + 10 = -24.5 + 49 + 10 = 34.5</span> מעלות.<br>
           <b>ג.</b> <span class="math">-0.5t² + 7t + 10 = 30</span>, כלומר <span class="math">-0.5t² + 7t - 20 = 0</span>. נחלק את שני האגפים ב-<span class="math">(-0.5)</span>: <span class="math">t² - 14t + 40 = 0</span>.<br>
           נציב בנוסחת השורשים את המקדמים של המשוואה הזאת, <span class="math">a = 1</span> , <span class="math">b = -14</span> , <span class="math">c = 40</span>:<br>
-          <span class="math">t = <span class="frac"><span class="fn">14 &plusmn; √((-14)² - 4 &middot; 1 &middot; 40)</span><span class="fd">2 &middot; 1</span></span> = <span class="frac"><span class="fn">14 &plusmn; √(196 - 160)</span><span class="fd">2</span></span> = <span class="frac"><span class="fn">14 &plusmn; √36</span><span class="fd">2</span></span> = <span class="frac"><span class="fn">14 &plusmn; 6</span><span class="fd">2</span></span></span>.<br>
+          <span class="math">t = <span class="frac"><span class="fn">14 &plusmn; <span class="rad"><span class="rad-s"></span><span class="rad-b">(-14)² - 4 &middot; 1 &middot; 40</span></span></span><span class="fd">2 &middot; 1</span></span> = <span class="frac"><span class="fn">14 &plusmn; <span class="rad"><span class="rad-s"></span><span class="rad-b">196 - 160</span></span></span><span class="fd">2</span></span> = <span class="frac"><span class="fn">14 &plusmn; <span class="rad"><span class="rad-s"></span><span class="rad-b">36</span></span></span><span class="fd">2</span></span> = <span class="frac"><span class="fn">14 &plusmn; 6</span><span class="fd">2</span></span></span>.<br>
           <span class="math">t = <span class="frac"><span class="fn">14 + 6</span><span class="fd">2</span></span> = 10</span> או <span class="math">t = <span class="frac"><span class="fn">14 - 6</span><span class="fd">2</span></span> = 4</span>.<br>
           הטמפרטורה בחממה הייתה <span class="math">30</span> מעלות כעבור <span class="math">4</span> שעות מן הזריחה, ושוב כעבור <span class="math">10</span> שעות מן הזריחה.<br>
           <b>ד.</b> <span class="math">-0.5t² + 7t + 10 = 10</span>, כלומר <span class="math">-0.5t² + 7t = 0</span>.<br>
@@ -556,7 +559,7 @@ body {
     <tr><td>1</td><td>ד</td><td><span class="math">(3 , 0)</span>: <span class="math">120</span> , <span class="math">(12 , 0)</span>: <span class="math">480</span> , <span class="math">(6 , 8)</span>: <span class="math">600</span> , <span class="math">(3 , 10)</span>: <span class="math">570</span></td></tr>
     <tr><td>2</td><td>א</td><td><span class="math">D(0 , 5)</span></td></tr>
     <tr><td>2</td><td>ב</td><td>לשני האלכסונים אותו אמצע: <span class="math">(2 , 3)</span></td></tr>
-    <tr><td>2</td><td>ג</td><td><span class="math">AB = BC = √40</span></td></tr>
+    <tr><td>2</td><td>ג</td><td><span class="math">AB = BC = <span class="rad"><span class="rad-s"></span><span class="rad-b">40</span></span></span></td></tr>
     <tr><td>2</td><td>ד</td><td>מעוין</td></tr>
     <tr><td>2</td><td>ה</td><td><span class="math">32</span></td></tr>
     <tr><td>3</td><td>א(1)</td><td><span class="math">&sigma; = 4</span> ס"מ</td></tr>

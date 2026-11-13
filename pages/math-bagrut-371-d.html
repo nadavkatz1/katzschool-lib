@@ -142,6 +142,9 @@ body {
 .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 .16em; line-height: 1.05; }
 .frac .fn { padding: 0 .3em; }
 .frac .fd { padding: 0 .3em; border-top: 1.4px solid currentColor; }
+.rad { display: inline-flex; align-items: flex-start; vertical-align: middle; margin: 0 .06em; }
+.rad .rad-s::before { content: "√"; font-size: 1.04em; line-height: 1; }
+.rad .rad-b { border-top: 1.7px solid currentColor; padding: 0 .18em .02em; margin-left: -.04em; line-height: 1.25; }
 
 /* --- 35371: כותרת אשכול ופסקת "דפי טיוטה" (לפי מראה השאלון האמיתי) --- */
 .bg-cluster { text-align: right; font-weight: 400; font-size: 1rem; text-decoration: underline;
@@ -460,7 +463,7 @@ body {
           <b>ד.</b> <span class="math">G</span> היא אמצע <span class="math">AB</span>, ולכן<br>
           <span class="math">GB = <span class="frac"><span class="fn">AB</span><span class="fd">2</span></span> ≈ <span class="frac"><span class="fn">109.625</span><span class="fd">2</span></span> ≈ 54.813</span> מטרים.<br>
           במשולש ישר-הזווית <span class="math">GBC</span> הניצבים הם <span class="math">GB ≈ 54.813</span> ו-<span class="math">BC ≈ 48.808</span>, ולפי משפט פיתגורס:<br>
-          <span class="math">GC = <span class="rad"><span class="rad-s"></span><span class="rad-b">54.813² + 48.808²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">3,004.4 + 2,382.3</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span>,386.7 ≈ 73.39</span> מטרים.<br>
+          <span class="math">GC = <span class="rad"><span class="rad-s"></span><span class="rad-b">54.813² + 48.808²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">3,004.4 + 2,382.3</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">5,386.7</span></span> ≈ 73.39</span> מטרים.<br>
           <b>ה.</b> מסעיף ב, <span class="math">AB ≈ 109.625</span> מטרים, כלומר <span class="math">10,962.5</span> ס"מ.
           בקנה מידה <span class="math">1 : 2,000</span> כל מרחק במפה קטן פי <span class="math">2,000</span> מן המרחק במציאות:<br>
           <span class="math"><span class="frac"><span class="fn">10,962.5</span><span class="fd">2,000</span></span> ≈ 5.48</span> ס"מ.
