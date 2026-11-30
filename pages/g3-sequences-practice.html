@@ -1152,6 +1152,22 @@
   html[data-view="sheet"] .example-head .ex-q,
   html[data-view="sheet"] .example-head .rd-q{color:#000;}
 
+  /* ===== SVG text: a label with no letters reads left to right =====
+     dir="ltr" on <svg> does nothing in Chrome (dir is mapped only on HTML elements), so every <text>
+     inherits direction:rtl from the page. A label with no strong character, such as "612 : 29", "5 − 3",
+     "-2" or "(2, 0)", then takes the page direction and is painted "29 : 612", "3 − 5", "2-", "(0 ,2)".
+     unicode-bidi:plaintext sets each label's base direction from its own first strong character
+     (UAX#9 P2-P3): a label with no letter at all becomes ltr; a label whose first letter is Hebrew or
+     Arabic stays rtl, exactly as before. Latin runs are already ltr isolates (core/scripts/bidi.js wraps
+     them), and P2 skips isolates, so a Hebrew label keeps its base direction. The computed direction of
+     the <text> does not change, so text-anchor and the position of every label stay where they were.
+     Only in an rtl context (:dir(rtl)): a lab drawn inside dir="ltr" (g6-scale, g6-circle-perimeter,
+     summer-math-g6-g7-ch6) already paints digits ltr, and there plaintext would turn a label such as
+     "8 × 5 ס"מ" rtl and reverse its expression. Measured by tools/check-svg-bidi.js; --compare lists
+     every label containing Hebrew whose paint order changed. A <text class="math"> is left alone: the
+     author already declared it ltr maths (.math in zz-overrides-pre.css is direction:ltr + isolate). */
+  svg text:dir(rtl):not(.math){unicode-bidi:plaintext;}
+
   /* ===== מיקוד וקריאות (אב טיפוס, 20.10.2026) =====
      נדב, 15.10.2026: האות קטנה, הערבית מעל לכול; ראש הדף עמוס בהקדמות; הדפים
      צריכים להיות ממוקדים ונקיים, בלי לוותר על העיצוב שלנו. השכבה הזאת באה אחרי
@@ -1466,7 +1482,7 @@
     <text x="551" y="196">4×4</text>
   </g>
   <!-- rule (RTL Hebrew) -->
-  <text x="360" y="230" font-family="Heebo" font-weight="800" font-size="18" fill="#0A1B2E" text-anchor="middle">הסרטוט ה-n בנוי מ-n×n ריבועים · השביעי: 7×7 = 49</text>
+  <text x="360" y="230" font-family="Heebo" font-weight="800" font-size="18" fill="#0A1B2E" text-anchor="middle">הסרטוט ה-n בנוי מ-n×n ריבועים · השביעי: <tspan direction="ltr" unicode-bidi="isolate">7×7 = 49</tspan></text>
 </svg>
     </div>
   </section>

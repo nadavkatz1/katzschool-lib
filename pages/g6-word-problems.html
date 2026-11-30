@@ -1095,6 +1095,22 @@
   html[data-view="sheet"] .example-head .ex-q,
   html[data-view="sheet"] .example-head .rd-q{color:#000;}
 
+  /* ===== SVG text: a label with no letters reads left to right =====
+     dir="ltr" on <svg> does nothing in Chrome (dir is mapped only on HTML elements), so every <text>
+     inherits direction:rtl from the page. A label with no strong character, such as "612 : 29", "5 − 3",
+     "-2" or "(2, 0)", then takes the page direction and is painted "29 : 612", "3 − 5", "2-", "(0 ,2)".
+     unicode-bidi:plaintext sets each label's base direction from its own first strong character
+     (UAX#9 P2-P3): a label with no letter at all becomes ltr; a label whose first letter is Hebrew or
+     Arabic stays rtl, exactly as before. Latin runs are already ltr isolates (core/scripts/bidi.js wraps
+     them), and P2 skips isolates, so a Hebrew label keeps its base direction. The computed direction of
+     the <text> does not change, so text-anchor and the position of every label stay where they were.
+     Only in an rtl context (:dir(rtl)): a lab drawn inside dir="ltr" (g6-scale, g6-circle-perimeter,
+     summer-math-g6-g7-ch6) already paints digits ltr, and there plaintext would turn a label such as
+     "8 × 5 ס"מ" rtl and reverse its expression. Measured by tools/check-svg-bidi.js; --compare lists
+     every label containing Hebrew whose paint order changed. A <text class="math"> is left alone: the
+     author already declared it ltr maths (.math in zz-overrides-pre.css is direction:ltr + isolate). */
+  svg text:dir(rtl):not(.math){unicode-bidi:plaintext;}
+
   /* ===== מיקוד וקריאות (אב טיפוס, 20.10.2026) =====
      נדב, 15.10.2026: האות קטנה, הערבית מעל לכול; ראש הדף עמוס בהקדמות; הדפים
      צריכים להיות ממוקדים ונקיים, בלי לוותר על העיצוב שלנו. השכבה הזאת באה אחרי
@@ -1457,7 +1473,7 @@
 
         <rect x="24" y="196" width="676" height="82" rx="14" fill="rgba(201,150,46,.07)" stroke="#C9962E" stroke-width="2"/>
         <text x="362" y="224" font-family="Heebo" font-weight="800" font-size="15" fill="#8a5e12" text-anchor="middle">ואחרי כל תשובה: בודקים באומדן אם היא מתקבלת על הדעת</text>
-        <text x="362" y="252" font-family="Inter" font-weight="800" font-size="16" fill="#5d6c83" text-anchor="middle">6,400 : 190 ≈ 33.7    ·    האומדן: 6,400 : 200 = 32</text>
+        <text x="362" y="252" font-family="Inter" font-weight="800" font-size="16" fill="#5d6c83" text-anchor="middle"><tspan direction="ltr" unicode-bidi="isolate">6,400 : 190 ≈ 33.7</tspan>    ·    האומדן: <tspan direction="ltr" unicode-bidi="isolate">6,400 : 200 = 32</tspan></text>
         <text x="362" y="272" font-family="Heebo" font-size="12" fill="#5d6c83" text-anchor="middle">התשובה קצת גדולה מ-32, בדיוק כפי שהאומדן חזה</text>
       </svg>
     </div>
@@ -1732,7 +1748,7 @@
         desc:"כאן החלוקה נוגעת רק לחלק מהנתונים, ולכן היא נעשית <b>ראשונה</b> - וזה בדיוק סדר הפעולות הרגיל.",
         note:"בביטוי <span dir=\"ltr\">500 + 180 : 3</span> אין צורך בסוגריים כלל: החילוק קודם ממילא." },
       { name:"a : (b : c)",
-        art:"<svg viewBox=\"0 0 240 200\" role=\"img\" aria-label=\"חלוקה בתוצאה של חלוקה\"><text x=\"120\" y=\"38\" text-anchor=\"middle\" font-family=\"Heebo\" font-weight=\"700\" font-size=\"12\" fill=\"#0A1B2E\">480 תלמידים, 16 כיתות, 4 כיתות בשכבה</text><text x=\"120\" y=\"80\" text-anchor=\"middle\" font-family=\"Inter\" font-weight=\"800\" font-size=\"20\" fill=\"#5d6c83\">16 : 4 = 4 שכבות</text><text x=\"120\" y=\"120\" text-anchor=\"middle\" font-family=\"Inter\" font-weight=\"800\" font-size=\"20\" fill=\"#2B73FF\">480 : 4 = 120</text><rect x=\"46\" y=\"138\" width=\"148\" height=\"34\" rx=\"10\" fill=\"rgba(21,115,70,.10)\" stroke=\"#157346\" stroke-width=\"2\"/><text x=\"120\" y=\"161\" text-anchor=\"middle\" font-family=\"Heebo\" font-weight=\"800\" font-size=\"14\" fill=\"#157346\">120 תלמידים בשכבה</text></svg>",
+        art:"<svg viewBox=\"0 0 240 200\" role=\"img\" aria-label=\"חלוקה בתוצאה של חלוקה\"><text x=\"120\" y=\"38\" text-anchor=\"middle\" font-family=\"Heebo\" font-weight=\"700\" font-size=\"12\" fill=\"#0A1B2E\">480 תלמידים, 16 כיתות, 4 כיתות בשכבה</text><text x=\"120\" y=\"80\" text-anchor=\"middle\" font-family=\"Inter\" font-weight=\"800\" font-size=\"20\" fill=\"#5d6c83\"><tspan direction=\"ltr\" unicode-bidi=\"isolate\">16 : 4 = 4</tspan> שכבות</text><text x=\"120\" y=\"120\" text-anchor=\"middle\" font-family=\"Inter\" font-weight=\"800\" font-size=\"20\" fill=\"#2B73FF\">480 : 4 = 120</text><rect x=\"46\" y=\"138\" width=\"148\" height=\"34\" rx=\"10\" fill=\"rgba(21,115,70,.10)\" stroke=\"#157346\" stroke-width=\"2\"/><text x=\"120\" y=\"161\" text-anchor=\"middle\" font-family=\"Heebo\" font-weight=\"800\" font-size=\"14\" fill=\"#157346\">120 תלמידים בשכבה</text></svg>",
         verdict:"חלוקה בתוך חלוקה", tone:"is-gold",
         desc:"לפעמים המחלק עצמו אינו נתון, וצריך לחשב אותו קודם. כאן מספר השכבות מתקבל מחלוקה.",
         note:"הסוגריים חיוניים: <span dir=\"ltr\">480 : (16 : 4)</span> הוא 120, ואילו <span dir=\"ltr\">480 : 16 : 4</span> הוא 7.5." },

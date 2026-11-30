@@ -1107,6 +1107,22 @@
   html[data-view="sheet"] .example-head .ex-q,
   html[data-view="sheet"] .example-head .rd-q{color:#000;}
 
+  /* ===== SVG text: a label with no letters reads left to right =====
+     dir="ltr" on <svg> does nothing in Chrome (dir is mapped only on HTML elements), so every <text>
+     inherits direction:rtl from the page. A label with no strong character, such as "612 : 29", "5 − 3",
+     "-2" or "(2, 0)", then takes the page direction and is painted "29 : 612", "3 − 5", "2-", "(0 ,2)".
+     unicode-bidi:plaintext sets each label's base direction from its own first strong character
+     (UAX#9 P2-P3): a label with no letter at all becomes ltr; a label whose first letter is Hebrew or
+     Arabic stays rtl, exactly as before. Latin runs are already ltr isolates (core/scripts/bidi.js wraps
+     them), and P2 skips isolates, so a Hebrew label keeps its base direction. The computed direction of
+     the <text> does not change, so text-anchor and the position of every label stay where they were.
+     Only in an rtl context (:dir(rtl)): a lab drawn inside dir="ltr" (g6-scale, g6-circle-perimeter,
+     summer-math-g6-g7-ch6) already paints digits ltr, and there plaintext would turn a label such as
+     "8 × 5 ס"מ" rtl and reverse its expression. Measured by tools/check-svg-bidi.js; --compare lists
+     every label containing Hebrew whose paint order changed. A <text class="math"> is left alone: the
+     author already declared it ltr maths (.math in zz-overrides-pre.css is direction:ltr + isolate). */
+  svg text:dir(rtl):not(.math){unicode-bidi:plaintext;}
+
   /* ===== מיקוד וקריאות (אב טיפוס, 20.10.2026) =====
      נדב, 15.10.2026: האות קטנה, הערבית מעל לכול; ראש הדף עמוס בהקדמות; הדפים
      צריכים להיות ממוקדים ונקיים, בלי לוותר על העיצוב שלנו. השכבה הזאת באה אחרי
@@ -1370,7 +1386,7 @@
           <rect class="dphook-keep" x="14" y="20" width="228" height="120" rx="6" fill="var(--grad-blue-solid)" opacity="0" stroke="none"/>
           <text x="128" y="86" text-anchor="middle" font-family="Inter" font-weight="800" font-size="17" fill="#1f3fb0">32×20 = 640</text>
           <text x="248" y="158" text-anchor="middle" font-family="Inter" font-weight="800" font-size="12" fill="#E4572E">−32</text>
-          <text x="128" y="12" text-anchor="middle" font-family="Heebo" font-weight="700" font-size="12" fill="#5d6c83">מורידים רצועה אחת של 32×1</text>
+          <text x="128" y="12" text-anchor="middle" font-family="Heebo" font-weight="700" font-size="12" fill="#5d6c83">מורידים רצועה אחת של <tspan direction="ltr" unicode-bidi="isolate">32×1</tspan></text>
         </svg>
         <div class="dphook-eq"><span class="dphook-a">640</span><span class="dphook-minus">− 32</span><span class="dphook-b">= 608</span></div>
       </div>

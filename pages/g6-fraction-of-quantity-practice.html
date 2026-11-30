@@ -1132,6 +1132,22 @@
   html[data-view="sheet"] .example-head .ex-q,
   html[data-view="sheet"] .example-head .rd-q{color:#000;}
 
+  /* ===== SVG text: a label with no letters reads left to right =====
+     dir="ltr" on <svg> does nothing in Chrome (dir is mapped only on HTML elements), so every <text>
+     inherits direction:rtl from the page. A label with no strong character, such as "612 : 29", "5 − 3",
+     "-2" or "(2, 0)", then takes the page direction and is painted "29 : 612", "3 − 5", "2-", "(0 ,2)".
+     unicode-bidi:plaintext sets each label's base direction from its own first strong character
+     (UAX#9 P2-P3): a label with no letter at all becomes ltr; a label whose first letter is Hebrew or
+     Arabic stays rtl, exactly as before. Latin runs are already ltr isolates (core/scripts/bidi.js wraps
+     them), and P2 skips isolates, so a Hebrew label keeps its base direction. The computed direction of
+     the <text> does not change, so text-anchor and the position of every label stay where they were.
+     Only in an rtl context (:dir(rtl)): a lab drawn inside dir="ltr" (g6-scale, g6-circle-perimeter,
+     summer-math-g6-g7-ch6) already paints digits ltr, and there plaintext would turn a label such as
+     "8 × 5 ס"מ" rtl and reverse its expression. Measured by tools/check-svg-bidi.js; --compare lists
+     every label containing Hebrew whose paint order changed. A <text class="math"> is left alone: the
+     author already declared it ltr maths (.math in zz-overrides-pre.css is direction:ltr + isolate). */
+  svg text:dir(rtl):not(.math){unicode-bidi:plaintext;}
+
   /* ===== מיקוד וקריאות (אב טיפוס, 20.10.2026) =====
      נדב, 15.10.2026: האות קטנה, הערבית מעל לכול; ראש הדף עמוס בהקדמות; הדפים
      צריכים להיות ממוקדים ונקיים, בלי לוותר על העיצוב שלנו. השכבה הזאת באה אחרי
@@ -1436,11 +1452,11 @@
   <path d="M60 146 L60 156 L290 156 L290 146" fill="none" stroke="#1f57d6" stroke-width="2"/>
   <text x="175" y="180" font-family="Heebo" font-weight="700" font-size="16" fill="#1f57d6" text-anchor="middle">קדימה · שני חמישיות = 12</text>
   <!-- forward formula -->
-  <text x="360" y="222" font-family="Inter" font-weight="800" font-size="18" fill="#1f57d6" text-anchor="middle">קדימה אל החלק: 30 : 5 = 6, ואז 6 × 2 = 12</text>
+  <text x="360" y="222" font-family="Inter" font-weight="800" font-size="18" fill="#1f57d6" text-anchor="middle">קדימה אל החלק: <tspan direction="ltr" unicode-bidi="isolate">30 : 5 = 6</tspan>, ואז <tspan direction="ltr" unicode-bidi="isolate">6 × 2 = 12</tspan></text>
   <!-- divider -->
   <line x1="80" y1="244" x2="640" y2="244" stroke="#e2e7f0" stroke-width="1.5"/>
   <!-- backward formula -->
-  <text x="360" y="272" font-family="Inter" font-weight="800" font-size="18" fill="#a2761f" text-anchor="middle">אחורה אל השלם: 6 הם חמישית → 6 × 5 = 30</text>
+  <text x="360" y="272" font-family="Inter" font-weight="800" font-size="18" fill="#a2761f" text-anchor="middle">אחורה אל השלם: 6 הם חמישית → <tspan direction="ltr" unicode-bidi="isolate">6 × 5 = 30</tspan></text>
   <text x="360" y="300" font-family="Heebo" font-weight="700" font-size="15" fill="#5b6472" text-anchor="middle">אותו כלי - שני כיוונים: יודעים את השלם אז מוצאים חלק, או יודעים חלק אז חוזרים אל השלם</text>
 </svg>
     </div>
