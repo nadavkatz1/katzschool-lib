@@ -1,6 +1,6 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-10-12T18:14:14.737Z",
+ "generated": "2026-11-30T14:36:56.601Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
  "total": 2110,
@@ -1350,12 +1350,12 @@
   },
   {
    "slug": "g6-percent-discount",
-   "title": "הנחה, עליית מחיר ומציאת השלם",
+   "title": "הנחה, עליית מחיר ואיזה אחוז",
    "subject": "math",
    "grade": "6",
    "gradeTrack": "g6",
    "kind": "lesson",
-   "topic": "הנחה, עליית מחיר ומציאת השלם",
+   "topic": "הנחה, עליית מחיר ואיזה אחוז",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-percent-discount.html"
@@ -8936,12 +8936,12 @@
   },
   {
    "slug": "g6-percent-discount-practice",
-   "title": "תרגול הנחה, עליית מחיר ומציאת השלם",
+   "title": "תרגול הנחה, עליית מחיר ואיזה אחוז",
    "subject": "math",
    "grade": "6",
    "gradeTrack": "g6",
    "kind": "practice",
-   "topic": "הנחה, עליית מחיר ומציאת השלם",
+   "topic": "הנחה, עליית מחיר ואיזה אחוז",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-percent-discount-practice.html"
@@ -12856,7 +12856,7 @@
   },
   {
    "slug": "g5-frequency-practice",
-   "title": "תרגול שכיחות, שכיח ושכיחות יחסית",
+   "title": "תרגול שכיחות ושכיחות יחסית",
    "subject": "math",
    "grade": "5",
    "gradeTrack": "g5",
@@ -16159,7 +16159,7 @@
   },
   {
    "slug": "math-g6-exam-tnufa",
-   "title": "מבחן תנופה במתמטיקה - בחינה ארצית",
+   "title": "מבחן לדוגמה בסגנון תנופה במתמטיקה",
    "subject": "math",
    "grade": "6",
    "gradeTrack": "g6",

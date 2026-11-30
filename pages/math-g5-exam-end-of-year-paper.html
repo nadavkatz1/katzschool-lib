@@ -143,6 +143,13 @@ body {
 .frac .fn { padding: 0 .3em; }
 .frac .fd { padding: 0 .3em; border-top: 1.4px solid currentColor; }
 
+/* ---- roots ----
+   A root is drawn: the sign, then the radicand under a bar (span.rad > span.rad-s + span.rad-b).
+   Same three lines as core/styles/zz-overrides-pre.css. */
+.rad { display: inline-flex; align-items: flex-start; vertical-align: middle; margin: 0 .06em; }
+.rad .rad-s::before { content: "√"; font-size: 1.04em; line-height: 1; }
+.rad .rad-b { border-top: 1.7px solid currentColor; padding: 0 .18em .02em; margin-left: -.04em; line-height: 1.25; }
+
 /* --- 35371: כותרת אשכול ופסקת "דפי טיוטה" (לפי מראה השאלון האמיתי) --- */
 .bg-cluster { text-align: right; font-weight: 400; font-size: 1rem; text-decoration: underline;
               text-underline-offset: 3px; margin: 26px 0 14px; }
@@ -587,16 +594,16 @@ body {
     <div class="bg-q">
       <div class="bg-qhead"><span class="bg-qnum">24.</span><span class="bg-points">(2.5 נקודות)</span></div>
       <div class="bg-qbody">
-        בטבלת שכיחויות הערך "5 ספרים" הופיע 8 פעמים - יותר מכל ערך אחר. מהו השכיח?
+        בסקר של 25 ילדים, 7 בחרו כדורגל. מהי השכיחות היחסית של כדורגל?
         <ul class="bg-mc" data-correct="2">
-          <li><button type="button"><span class="bg-let">(1)</span><span><span class="math">8</span></span></button></li>
-          <li><button type="button"><span class="bg-let">(2)</span><span><span class="math">25</span></span></button></li>
-          <li><button type="button"><span class="bg-let">(3)</span><span>5 ספרים</span></button></li>
-          <li><button type="button"><span class="bg-let">(4)</span><span>3 ספרים</span></button></li>
+          <li><button type="button"><span class="bg-let">(1)</span><span><span class="math">7</span></span></button></li>
+          <li><button type="button"><span class="bg-let">(2)</span><span><span class="math"><span class="frac"><span class="fn">25</span><span class="fd">7</span></span></span></span></button></li>
+          <li><button type="button"><span class="bg-let">(3)</span><span><span class="math"><span class="frac"><span class="fn">7</span><span class="fd">25</span></span></span></span></button></li>
+          <li><button type="button"><span class="bg-let">(4)</span><span><span class="math"><span class="frac"><span class="fn">7</span><span class="fd">18</span></span></span></span></button></li>
         </ul>
         <button class="bg-reveal">הצג פתרון</button>
         <div class="bg-solution"><span class="bg-sol-label">פתרון</span>
-          <b>התשובה הנכונה: (3).</b> השכיח הוא הערך הנפוץ ביותר - 5 ספרים - ולא השכיחות (8). (מאגר, כיתה ה §701)
+          <b>התשובה הנכונה: (3).</b> שכיחות יחסית = שכיחות : סך הכול. 7 מתוך 25 בחרו כדורגל, ולכן השכיחות היחסית היא <span class="math"><span class="frac"><span class="fn">7</span><span class="fd">25</span></span></span>, ולא הספירה 7 עצמה.
         </div>
       </div>
     </div>
@@ -680,15 +687,15 @@ body {
     <div class="bg-q">
       <div class="bg-qhead"><span class="bg-qnum">5.</span><span style="font-weight:700">ממוצע ושכיחות (חקר נתונים)</span><span class="bg-points">(8 נקודות)</span></div>
       <div class="bg-qbody">
-        (א) מהו הממוצע של <b><span class="math">4, 8, 6</span></b>? (ב) הממוצע של שני מספרים הוא <span class="math">10</span> ואחד מהם <span class="math">7</span>. מהו השני? (ג) בטבלת שכיחויות של <span class="math">25</span> תלמידים (3 ספרים→4, 4 ספרים→5, 5 ספרים→8, 6 ספרים→5, 7 ספרים→3): מהו השכיח, ומהי השכיחות היחסית שלו?
+        (א) מהו הממוצע של <b><span class="math">4, 8, 6</span></b>? (ב) הממוצע של שני מספרים הוא <span class="math">10</span> ואחד מהם <span class="math">7</span>. מהו השני? (ג) בטבלת שכיחויות של <span class="math">25</span> תלמידים (3 ספרים→4, 4 ספרים→5, 5 ספרים→8, 6 ספרים→5, 7 ספרים→3): כמה תלמידים קראו פחות מ-5 ספרים, ומהי השכיחות היחסית של הערך 5 ספרים?
         <div class="bg-lines"><div></div><div></div><div></div></div>
         <button class="bg-reveal">הצג פתרון מלא</button>
         <div class="bg-solution"><span class="bg-sol-label">פתרון</span>
           
             (א) סכום <span class="math">4 + 8 + 6 = 18</span>, מחלקים במספר האיברים 3: <span class="math">18 : 3 = 6</span>. הממוצע 6 נמצא בין הקטן (4) לגדול (8) - הגיוני.<br>
             (ב) חשיבה הפוכה: הסכום = ממוצע × מספר איברים = <span class="math">10 × 2 = 20</span>. מורידים את הידוע: <span class="math">20 - 7 = 13</span>. בדיקה: הממוצע של 7 ו-13 הוא <span class="math">20 : 2 = 10</span>.<br>
-            (ג) השכיח הוא הערך עם השכיחות הגדולה ביותר: השכיחות 8 היא הגדולה, והיא שייכת לערך <b>5 ספרים</b>. סך הכול <span class="math">4 + 5 + 8 + 5 + 3 = 25</span>, אז השכיחות היחסית = השכיחות חלקי סך הכול = <span class="math"><span class="frac"><span class="fn">8</span><span class="fd">25</span></span></span>.
-            <div class="eo-final">(א) <span class="math">6</span> · (ב) <span class="math">13</span> · (ג) השכיח 5 ספרים, שכיחות יחסית <span class="math"><span class="frac"><span class="fn">8</span><span class="fd">25</span></span></span>.</div>
+            (ג) "פחות מ-5 ספרים" הם 3 ספרים ו-4 ספרים בלבד, בלי הערך 5 עצמו: <span class="math">4 + 5 = 9</span> תלמידים. השכיחות של הערך 5 ספרים היא 8, וסך הכול <span class="math">4 + 5 + 8 + 5 + 3 = 25</span>, אז השכיחות היחסית = השכיחות חלקי סך הכול = <span class="math"><span class="frac"><span class="fn">8</span><span class="fd">25</span></span></span>.
+            <div class="eo-final">(א) <span class="math">6</span> · (ב) <span class="math">13</span> · (ג) <span class="math">9</span> תלמידים, ושכיחות יחסית <span class="math"><span class="frac"><span class="fn">8</span><span class="fd">25</span></span></span>.</div>
           
         </div>
       </div>
@@ -728,13 +735,13 @@ body {
       <tr><td>21</td><td><span class="math">72</span></td></tr>
       <tr><td>22</td><td>(1) זוג אחד</td></tr>
       <tr><td>23</td><td><span class="math">6</span></td></tr>
-      <tr><td>24</td><td>(3) 5 ספרים</td></tr>
+      <tr><td>24</td><td>(3) <span class="math"><span class="frac"><span class="fn">7</span><span class="fd">25</span></span></span></td></tr>
       <tr><td colspan="2">פרק ב</td></tr>
       <tr><td>1</td><td>(א) <span class="math"><span class="frac"><span class="fn">7</span><span class="fd">6</span></span> = 1 <span class="frac"><span class="fn">1</span><span class="fd">6</span></span></span> · (ב) צריך להשלים <span class="math"><span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span>.</td></tr>
       <tr><td>2</td><td>(א) <span class="math">6.21</span> · (ב) נשאר <span class="math">10.01</span> שקלים.</td></tr>
       <tr><td>3</td><td>(א) <span class="math">24</span> ושארית <span class="math">5</span> · (ב) <span class="math">24</span> עפרונות בכל קופסה.</td></tr>
       <tr><td>4</td><td>(א) <span class="math">12</span> סמ״ר · (ב) <span class="math">24</span> סמ״ר · (ג) <span class="math">72</span> מ״ר.</td></tr>
-      <tr><td>5</td><td>(א) <span class="math">6</span> · (ב) <span class="math">13</span> · (ג) השכיח 5 ספרים, שכיחות יחסית <span class="math"><span class="frac"><span class="fn">8</span><span class="fd">25</span></span></span>.</td></tr>
+      <tr><td>5</td><td>(א) <span class="math">6</span> · (ב) <span class="math">13</span> · (ג) <span class="math">9</span> תלמידים, ושכיחות יחסית <span class="math"><span class="frac"><span class="fn">8</span><span class="fd">25</span></span></span>.</td></tr>
     </table></div></div>
 
 
@@ -2242,9 +2249,21 @@ body {
      visit יוצא מיד מכל איבר שכבר נושא data-bidi או data-bidi-run, stamp
      יוצא מיד כשהכיוון שכבר נכתב זהה למבוקש, וצומת טקסט שאין בו רצף נגדי
      אינו משתנה. לכן המעבר השני אינו מחולל שינוי, והלולאה נסגרת. */
+  /* 10.11.2026: הלולאה לא נסגרה. נמדד בכרום על דף ללא מגע: בדף מתמטיקה (g7-algebraic-expressions)
+     660 שינויים בשתי שניות, tspan בתוך tspan בתוך tspan בתוויות ה-SVG, ובדף ערבית
+     (arabic-g9-verbs-vocabulary) 1,430 שינויים בשתי שניות בתאי המילון .gl-w. בכל מעבר הסריקה
+     עטפה שוב את מה שעטפה, והמשקיף שלח אותה שוב: המעבד עבד 100% מן הזמן, בגלילה 2 פריימים בשנייה.
+     עכשיו המשקיף אינו מקשיב בזמן שהסריקה כותבת, ושינויים שהסריקה עצמה עשתה נזרקים. שינוי שכתב
+     סקריפט אחר (קלף משחק, הסבר אחרי "בדיקה", טיפ של הקמע) עדיין נסרק, פעם אחת. */
+  var OBS_OPTS = { childList: true, subtree: true, characterData: true }, obs = null;
+  function quiet(fn){
+    if (obs) obs.disconnect();
+    try { fn(); } finally { if (obs){ obs.takeRecords(); obs.observe(document.body, OBS_OPTS); } }
+  }
+
   if (window.MutationObserver){
     var pendingRoots = [], queued = false;
-    var obs = new MutationObserver(function(recs){
+    obs = new MutationObserver(function(recs){
       for (var i = 0; i < recs.length; i++){
         var root = paragraphRoot(recs[i].target);
         if (root) pendingRoots.push(root);
@@ -2255,18 +2274,20 @@ body {
           queued = false;
           var list = pendingRoots; pendingRoots = [];
           var seen = [];
-          for (var k = 0; k < list.length; k++){
-            var el = list[k], skip = false;
-            for (var m = 0; m < seen.length; m++){
-              if (seen[m] === el || seen[m].contains(el)){ skip = true; break; }
+          quiet(function(){
+            for (var k = 0; k < list.length; k++){
+              var el = list[k], skip = false;
+              for (var m = 0; m < seen.length; m++){
+                if (seen[m] === el || seen[m].contains(el)){ skip = true; break; }
+              }
+              if (!skip){ seen.push(el); sweep(el); }
             }
-            if (!skip){ seen.push(el); sweep(el); }
-          }
+          });
         };
         if (window.requestAnimationFrame) window.requestAnimationFrame(go); else setTimeout(go, 0);
       }
     });
-    obs.observe(document.body, { childList: true, subtree: true, characterData: true });
+    obs.observe(document.body, OBS_OPTS);
   }
 
   /* סריקה מיידית, למי שכותב טקסט חדש ויודע שהוא נראה עכשיו: בועת הקמע
@@ -2278,12 +2299,12 @@ body {
   window.katzBidiNow = function(node){
     if (!node) return;
     var r = paragraphRoot(node);
-    if (r) sweep(r);
+    if (r) quiet(function(){ sweep(r); });
   };
 
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
-  window.addEventListener('beforeprint', function(){ sweep(document.body); });
+  window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
 })();
 </script>
 

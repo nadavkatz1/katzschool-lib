@@ -143,6 +143,13 @@ body {
 .frac .fn { padding: 0 .3em; }
 .frac .fd { padding: 0 .3em; border-top: 1.4px solid currentColor; }
 
+/* ---- roots ----
+   A root is drawn: the sign, then the radicand under a bar (span.rad > span.rad-s + span.rad-b).
+   Same three lines as core/styles/zz-overrides-pre.css. */
+.rad { display: inline-flex; align-items: flex-start; vertical-align: middle; margin: 0 .06em; }
+.rad .rad-s::before { content: "√"; font-size: 1.04em; line-height: 1; }
+.rad .rad-b { border-top: 1.7px solid currentColor; padding: 0 .18em .02em; margin-left: -.04em; line-height: 1.25; }
+
 /* --- 35371: כותרת אשכול ופסקת "דפי טיוטה" (לפי מראה השאלון האמיתי) --- */
 .bg-cluster { text-align: right; font-weight: 400; font-size: 1rem; text-decoration: underline;
               text-underline-offset: 3px; margin: 26px 0 14px; }
@@ -1998,9 +2005,21 @@ body {
      visit יוצא מיד מכל איבר שכבר נושא data-bidi או data-bidi-run, stamp
      יוצא מיד כשהכיוון שכבר נכתב זהה למבוקש, וצומת טקסט שאין בו רצף נגדי
      אינו משתנה. לכן המעבר השני אינו מחולל שינוי, והלולאה נסגרת. */
+  /* 10.11.2026: הלולאה לא נסגרה. נמדד בכרום על דף ללא מגע: בדף מתמטיקה (g7-algebraic-expressions)
+     660 שינויים בשתי שניות, tspan בתוך tspan בתוך tspan בתוויות ה-SVG, ובדף ערבית
+     (arabic-g9-verbs-vocabulary) 1,430 שינויים בשתי שניות בתאי המילון .gl-w. בכל מעבר הסריקה
+     עטפה שוב את מה שעטפה, והמשקיף שלח אותה שוב: המעבד עבד 100% מן הזמן, בגלילה 2 פריימים בשנייה.
+     עכשיו המשקיף אינו מקשיב בזמן שהסריקה כותבת, ושינויים שהסריקה עצמה עשתה נזרקים. שינוי שכתב
+     סקריפט אחר (קלף משחק, הסבר אחרי "בדיקה", טיפ של הקמע) עדיין נסרק, פעם אחת. */
+  var OBS_OPTS = { childList: true, subtree: true, characterData: true }, obs = null;
+  function quiet(fn){
+    if (obs) obs.disconnect();
+    try { fn(); } finally { if (obs){ obs.takeRecords(); obs.observe(document.body, OBS_OPTS); } }
+  }
+
   if (window.MutationObserver){
     var pendingRoots = [], queued = false;
-    var obs = new MutationObserver(function(recs){
+    obs = new MutationObserver(function(recs){
       for (var i = 0; i < recs.length; i++){
         var root = paragraphRoot(recs[i].target);
         if (root) pendingRoots.push(root);
@@ -2011,18 +2030,20 @@ body {
           queued = false;
           var list = pendingRoots; pendingRoots = [];
           var seen = [];
-          for (var k = 0; k < list.length; k++){
-            var el = list[k], skip = false;
-            for (var m = 0; m < seen.length; m++){
-              if (seen[m] === el || seen[m].contains(el)){ skip = true; break; }
+          quiet(function(){
+            for (var k = 0; k < list.length; k++){
+              var el = list[k], skip = false;
+              for (var m = 0; m < seen.length; m++){
+                if (seen[m] === el || seen[m].contains(el)){ skip = true; break; }
+              }
+              if (!skip){ seen.push(el); sweep(el); }
             }
-            if (!skip){ seen.push(el); sweep(el); }
-          }
+          });
         };
         if (window.requestAnimationFrame) window.requestAnimationFrame(go); else setTimeout(go, 0);
       }
     });
-    obs.observe(document.body, { childList: true, subtree: true, characterData: true });
+    obs.observe(document.body, OBS_OPTS);
   }
 
   /* סריקה מיידית, למי שכותב טקסט חדש ויודע שהוא נראה עכשיו: בועת הקמע
@@ -2034,12 +2055,12 @@ body {
   window.katzBidiNow = function(node){
     if (!node) return;
     var r = paragraphRoot(node);
-    if (r) sweep(r);
+    if (r) quiet(function(){ sweep(r); });
   };
 
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
-  window.addEventListener('beforeprint', function(){ sweep(document.body); });
+  window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
 })();
 </script>
 

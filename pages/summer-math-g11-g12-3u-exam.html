@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="he" dir="rtl" data-kind="exam" data-subject="math">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,7 +22,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&family=Secular+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
 <style>
   :root{
     --bg:#F7F7F7;
@@ -53,8 +52,8 @@
     --grad-blue:linear-gradient(135deg,#2B73FF 0%,#18C8FF 100%);
     --grad-gold:linear-gradient(135deg,#F1C25C 0%,#C9962E 100%);
     --grad-navy:linear-gradient(150deg,#0D2340 0%,#06172F 100%);
-    --disp:'Secular One', 'Heebo', sans-serif;
-    --body:'Heebo','Inter',system-ui,-apple-system,sans-serif;
+    --disp:'Secular One', 'Heebo', 'Katz Arabic', sans-serif;
+    --body:'Heebo','Katz Arabic','Inter',system-ui,-apple-system,sans-serif;
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth; font-size:18px;}
@@ -68,6 +67,18 @@
   }
   .math{font-family:'Inter','Heebo',sans-serif; direction:ltr; unicode-bidi:isolate; font-weight:600; white-space:normal; overflow-wrap:normal;}
   .wrap{max-width:1000px; margin:0 auto; padding:0 24px;}
+  /* ===== ערבית: גופן נסח אמיתי, וגדול מן העברית שסביבו =====
+     ב-Heebo אין אותיות ערביות, ולכן עד עכשיו כל מכשיר צייר את הערבית בגופן
+     מערכת אחר (Geeza Pro ב-macOS), באותו גודל כמו העברית. גוף האות הערבית בגופן
+     כזה הוא 0.31em מול 0.58em של העברית, כלומר כמחצית ממנה לעין.
+     'Katz Arabic' הוא Noto Naskh Arabic, רק לטווח האותיות הערביות, ובגודל 135%.
+     הוא יושב ב-var(--body) וב-var(--disp) אחרי הגופן העברי, ולכן כל אות ערבית
+     בכל רכיב מקבלת אותו, בלי לגעת בסימון של אף דף (research.md, סעיף 2).
+     הקובץ נטען רק בדף שיש בו אות ערבית. */
+  @font-face{font-family:'Katz Arabic'; font-style:normal; font-weight:400 700; font-display:swap;
+    src:url(https://fonts.gstatic.com/s/notonaskharabic/v44/RrQKbpV-9Dd1b1OAGA6M9PkyDuVBeN2DHV2mLXgzTrc.woff2) format('woff2');
+    unicode-range:U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+    size-adjust:135%;}
 
   /* progress bar */
   #progress{position:fixed; inset:0 0 auto 0; height:4px; z-index:60; background:transparent;}
@@ -720,7 +731,6 @@
   .print-only{display:none;}
 
   @media (max-width:780px){
-    html{font-size:17px;}
     .grapher-body{grid-template-columns:1fr;}
     .controls{border-inline-start:none; border-top:1px solid var(--line);}
     .concepts, .compare{grid-template-columns:1fr;}
@@ -1193,6 +1203,207 @@
   html[data-view="sheet"] .example-head .exw,
   html[data-view="sheet"] .example-head .ex-q,
   html[data-view="sheet"] .example-head .rd-q{color:#000;}
+
+  /* ===== מיקוד וקריאות (אב טיפוס, 20.10.2026) =====
+     נדב, 15.10.2026: האות קטנה, הערבית מעל לכול; ראש הדף עמוס בהקדמות; הדפים
+     צריכים להיות ממוקדים ונקיים, בלי לוותר על העיצוב שלנו. השכבה הזאת באה אחרי
+     topics/{topic}/visual.css, ולכן היא גוברת על גדלים שכל נושא העתיק לעצמו.
+     המספרים: .work/redesign/SPEC.md. הבסיס למספרים: research.md ו-measure.md. */
+
+  /* --- ראש הדף: תווית סוג, כותרת, משפט אחד --- */
+  .hero{padding:40px 0 4px;}
+  .hero .eyebrow{font-size:1rem; letter-spacing:.02em; text-transform:none;}
+  .hero .eyebrow:empty{display:none;}
+  .kicker-link{color:inherit; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px;}
+  h1{font-size:clamp(2.1rem, 4.6vw + .6rem, 3.4rem); line-height:1.08; letter-spacing:-1px; margin:.25em 0 .25em;}
+  .lede{font-size:1.28rem; max-width:40ch; line-height:1.7;}
+
+  /* --- מקטעים --- */
+  section{padding:36px 0;}
+  h2{font-size:clamp(1.7rem, 3vw, 2.2rem); margin:0 0 .6em;}
+  .section-eyebrow{display:none;}
+  .instr{margin:0 0 18px; font-size:1.1rem; color:var(--ink-soft); font-weight:500;}
+
+  /* --- כרטיסים --- */
+  .card h3{font-size:1.32rem;}
+  .card p{font-size:1.16rem; line-height:1.85;}
+  .mini .s{font-size:1.05rem;}
+
+  /* --- דוגמה פתורה: צעד ממוספר, חישוב בשורה משלו, התשובה מסומנת --- */
+  .example-head .tag{font-size:1rem;}
+  .example-head .formula[dir="rtl"]{direction:rtl; unicode-bidi:isolate;}
+  .steps li{font-size:1.16rem;}
+  .steps .step-math{display:block; direction:ltr; unicode-bidi:isolate; font-family:'Inter','Heebo',sans-serif; font-weight:600;
+    font-size:1.2rem; color:var(--ink); margin:.2em 0 .1em; line-height:1.6;}
+  html[dir="rtl"] .steps .step-math{text-align:right;}
+  .result{font-size:1.16rem;}
+  .res-lbl{display:inline-block; font-family:var(--disp); font-weight:400; font-size:.92rem; line-height:1.5; color:#fff;
+    background:var(--good); border-radius:999px; padding:1px 12px; margin-inline-end:8px; vertical-align:.08em;}
+
+  /* --- תרגול: השאלה גדולה מן ההוראה, האפשרויות כמעט כמו השאלה --- */
+  .pcard .pq-text{font-size:1.26rem; line-height:1.85;}
+  .opt{font-size:1.2rem;}
+  .fb{font-size:1.14rem; line-height:1.85;}
+  .hint-btn{font-size:1rem;}
+  .hint-box{font-family:var(--body); font-size:1.1rem;}
+  .hint-label{font-size:.9rem;}
+  .sol-wrap{display:none; margin-top:10px;}
+  .sol-wrap.show{display:block;}
+  .sol-btn{font-family:var(--disp); font-size:1rem; color:var(--navy); background:#eef3fb; border:1px solid var(--line-strong);
+    border-radius:12px; padding:9px 17px; cursor:pointer;}
+  .sol-btn:hover{background:#e3ebf7;}
+  .fb.sol{background:#f4f8ff; color:var(--ink); border-color:#c9dafc;}
+  .open-field{font-size:1.08rem;}
+  .open-model .om-h{font-size:.92rem;}
+  .open-model .om-b{font-size:1.08rem;}
+  .open-model .om-x{font-size:1rem;}
+  .open-model .om-c li{font-size:1.04rem;}
+  .ps-extag{font-size:.86rem !important;}
+
+  /* --- תזכורת מקופלת בדף תרגול: שורה אחת עד שפותחים אותה --- */
+  .reminder{margin:28px 0 0; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow-soft); padding:0 22px;}
+  .reminder > summary{font-family:var(--disp); font-size:1.15rem; color:var(--navy); cursor:pointer; padding:16px 2px;
+    list-style-position:inside;}
+  .reminder[open] > summary{border-bottom:1px solid var(--line);}
+  .reminder > section{padding:24px 0;}
+
+  /* --- סיכום ומפתח הפתרונות: קודם התשובה, אחריה ההסבר --- */
+  .summary li{font-size:1.16rem;}
+  .answer-key ol{font-size:1.12rem; line-height:1.8;}
+  .answer-key li{margin:.55em 0;}
+  .answer-key .ak-a{font-weight:700; color:var(--ink);}
+  .answer-key .ak-x{display:block; color:var(--ink-soft); font-size:1.02rem;}
+  .glossary .gl-table{font-size:1.1rem;}
+
+  /* --- המעבדה --- */
+  .grapher{margin-top:0;}
+  .grapher-head .hint{font-size:1rem;}
+
+  /* --- משחק: שום טקסט מתחת ל-16px --- */
+  .gm-ring-lbl, .gm-tier span, .gm-grp, .gm-hintline, .gm-nl-scale{font-size:.9rem;}
+  .gm-tag{font-size:.86rem;}
+  .gm-mode-desc{font-size:.98rem;}
+  .gm-back, .gm-bin, .gm-tile{font-size:1rem;}
+  .gm-card{font-size:1.06rem;}
+
+  /* --- כותרת עליונה ומסקוט --- */
+  .level-pill{font-size:.92rem;}
+  .mascot-bubble{font-family:var(--body); font-size:1.02rem;}
+  .mascot-photo{width:92px; height:104px; border-radius:16px;}
+
+  /* --- ערבית: גובה שורה לניקוד --- */
+  html[data-subject="arabic"] main{line-height:1.9;}
+  html[data-subject="arabic"] .card p, html[data-subject="arabic"] .steps li{line-height:2;}
+
+  .nowrap{white-space:nowrap;}
+
+  /* --- דיאגרמה רחבה בטלפון נגללת הצידה במקום להתכווץ (core/scripts/legible-svg.js) --- */
+  .diagram-card.pan{overflow-x:auto; -webkit-overflow-scrolling:touch;}
+
+  @media (max-width:640px){
+    .wrap{padding:0 16px;}
+    header.topbar{position:static;}
+    /* שורה אחת למותג, ושורה מתחתיה לכיתה ולרמה. בלי זה הסיסמה נשברה לשלוש שורות. */
+    .topbar-in{padding:10px 16px; flex-wrap:wrap; row-gap:8px;}
+    .logo{width:40px; height:40px;}
+    .brand-name{font-size:1.05rem;} .brand-name small{white-space:nowrap;}
+    .badge-group{flex:1 1 100%; justify-content:flex-start; margin-inline-start:0;}
+    .badge{font-size:.92rem; padding:6px 13px;}
+    /* פס הפעולות: שורה אחת בפינה, במקום עמודה של ארבעה כפתורים שכיסתה את הטקסט */
+    #actionRail{flex-direction:row; inset:auto auto 10px 10px; gap:8px;}
+    .rail-btn, .rail-btn:hover, .rail-btn:focus-visible{height:38px; width:38px;}
+    .rail-btn .ri{flex-basis:38px; width:38px; height:38px;}
+    .rail-btn .ri svg{width:18px; height:18px;}
+    .hero{padding:24px 0 0;}
+    section{padding:28px 0;}
+    .level-pill{font-size:.9rem;}
+    .mascot-bubble{font-size:.92rem;}
+    .mascot-photo{width:62px; height:70px; border-radius:12px;}
+    .card{padding:20px;}
+    .example-head{flex-direction:column; align-items:flex-start; gap:10px; padding:16px 18px;}
+    .steps{padding:10px 18px 18px;}
+    .pcard{padding:18px 16px;}
+    .glossary .gl-table td{font-size:1.02rem;}
+    .reminder{padding:0 16px;}
+  }
+
+  /* --- דף עבודה והדפסה: המעבדה, התזכורת והפתרון שנפתח אינם עולים לנייר --- */
+  html[data-view="sheet"] #lab, html[data-view="sheet"] .reminder,
+  html[data-view="sheet"] .sol-wrap{display:none !important;}
+
+  /* ===== שקט ומהירות (10.11.2026) =====
+     נדב, 10.11.2026: הדפים נתקעים ונטענים לאט, והוא חושד באנימציות. נמדד בכרום:
+     חמש אנימציות אינסופיות רצות בכל דף גם כשאיש לא נוגע בו (שני כתמי רקע מטושטשים
+     ב-blur(64px), ברק על הכותרת, ריחוף של הדמות ושל הלוגו), והכותרת הדביקה מטשטשת
+     את הרקע בכל פריים של גלילה. כאן הן נעצרות: אותו מראה, בלי עבודה מתמשכת.
+     הדמות עדיין נכנסת בתנועה, והכרטיסים עדיין מגיבים למעבר עכבר. */
+
+  /* כתמי הרקע: אותם צבעים ואותו מקום קבוע, בלי טשטוש ובלי תנועה. הם נשארים fixed: אלמנט קבוע אינו
+     מרחיב את הדף, וכשהם היו absolute דף מימין לשמאל נעשה רחב מן המסך והטלפון הקטין את התצוגה. */
+  body::before, body::after{filter:none; animation:none; opacity:.42;}
+  body::before{width:520px; height:520px; top:-200px; left:-190px; background:radial-gradient(circle, rgba(43,115,255,.26), transparent 62%);}
+  body::after{width:480px; height:480px; bottom:-180px; right:-170px; background:radial-gradient(circle, rgba(241,194,92,.26), transparent 62%);}
+
+  /* ברק הכותרת: הצבע נשאר, התנועה לא */
+  h1 .accent{animation:none; background-position:0% 50%;}
+
+  /* זכוכית: רקע כמעט אטום במקום טשטוש של מה שמאחור */
+  header.topbar{backdrop-filter:none; -webkit-backdrop-filter:none; background:rgba(247,247,247,.97);}
+  .grapher-head, .badge{backdrop-filter:none; -webkit-backdrop-filter:none;}
+
+  /* ריחוף אינסופי: הדמות מרחפת פעמיים כשהיא נכנסת, הלוגו והחץ עומדים */
+  .mascot-char{animation-iteration-count:2;}
+  .m-eyes{animation:none;}
+  footer .logo{animation:none; will-change:auto;}
+  .next-link svg{animation:none;}
+  .mascot-restore.show{animation:none;}
+
+  /* פס ההתקדמות זז ב-transform ולא משנה רוחב (בלי חישוב פריסה בכל גלילה) */
+  #progress>span{width:100%; transform-origin:right center; transform:scaleX(0); transition:none; box-shadow:none;}
+  html[dir="ltr"] #progress>span{transform-origin:left center;}
+
+  /* כניסה של מקטע: קצרה, פעם אחת */
+  .reveal{transform:translateY(10px); transition:opacity .35s ease, transform .35s ease;}
+
+  /* ===== טלפון: פחות דברים שצפים מעל הטקסט, פחות גלילה ===== */
+  @media (max-width:760px){
+    /* הכותרת של הדף אינה דביקה בטלפון: פס האתר כבר למעלה, ושני פסים אכלו שביעית מן המסך */
+    header.topbar{position:relative;}
+    /* כפתורי הפעולה עברו משורה צפה מעל הטקסט לשורה אחת בסוף הדף */
+    #actionRail{position:static; inset:auto; transform:none; flex-direction:row; flex-wrap:wrap; justify-content:center; gap:10px; margin:8px auto 22px; max-width:var(--maxw, 1100px);}
+    .rail-btn, .rail-btn:hover, .rail-btn:focus-visible{width:auto; height:42px; padding-inline-end:14px;}
+    .rail-btn .rl{opacity:1; max-width:none; padding:0;}
+    section{padding:26px 0;}
+  }
+  @media print{ #actionRail{display:none !important;} }
+
+  /* ===== טלפון: שורות להחלקה במקום ערימה (10.11.2026) =====
+     נמדד ב-375px: כרטיסי המושגים תפסו 3.1 מסכים, הדוגמאות הפתורות 2.4, ובחירת המשחק 0.9.
+     כל הכרטיסים נשארים בדף, באותו סדר; בטלפון הם עומדים זה ליד זה ומחליקים לצד, וקצה הכרטיס
+     הבא מציץ כדי שיהיה ברור שיש עוד. בהדפסה ובתצוגת דף עבודה הכול חוזר לערימה המלאה. */
+  @media screen and (max-width:760px){
+    html:not([data-view="sheet"]) .concepts,
+    html:not([data-view="sheet"]) .compare,
+    html:not([data-view="sheet"]) .worked{
+      display:flex; grid-template-columns:none; gap:12px; overflow-x:auto; overscroll-behavior-x:contain;
+      scroll-snap-type:x mandatory; scroll-padding-inline:16px; margin-inline:-16px; padding:4px 16px 12px; scrollbar-width:none;}
+    html:not([data-view="sheet"]) .concepts::-webkit-scrollbar,
+    html:not([data-view="sheet"]) .compare::-webkit-scrollbar,
+    html:not([data-view="sheet"]) .worked::-webkit-scrollbar{display:none;}
+    html:not([data-view="sheet"]) .concepts > .card,
+    html:not([data-view="sheet"]) .compare > .mini,
+    html:not([data-view="sheet"]) .worked > .example{flex:0 0 86%; scroll-snap-align:center; margin:0;}
+    html:not([data-view="sheet"]) .concepts > .card:hover,
+    html:not([data-view="sheet"]) .worked > .example:hover{transform:none;}
+    html:not([data-view="sheet"]) #concepts h2::after,
+    html:not([data-view="sheet"]) #examples h2::after{content:"החליקו הצידה לכרטיס הבא"; display:block; margin-top:4px;
+      font-family:var(--body); font-size:.86rem; font-weight:500; letter-spacing:0; color:var(--ink-faint);}
+    html[dir="ltr"]:not([data-view="sheet"]) #concepts h2::after,
+    html[dir="ltr"]:not([data-view="sheet"]) #examples h2::after{content:"Swipe for the next card";}
+    /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
+    .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+  }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1233,35 +1444,11 @@
 
 <main class="wrap">
 
-  <!-- HERO -->
+  <!-- HERO: תווית סוג, כותרת, ומשפט אחד לכל היותר. שום מקטע אחר אינו יושב כאן. -->
   <section class="hero" id="top">
-    <span class="eyebrow">הדף האחרון · מבדק ולא מבחן</span>
+    <span class="eyebrow">חוברת קיץ</span>
     <h1>לא ציון. <span class="accent">מפה של מה לחזור עליו</span></h1>
     <p class="lede">זהו הדף החמישי והאחרון בחוברת, והוא בנוי אחרת מן השאר: אין בו לימוד, אין בו מעבדה שמלמדת נושא חדש, ואין בו הסבר שקודם לשאלה. יש בו <b>24 שאלות סגורות בשלושה מקטעים</b>, מקטע לכל פרק, ועוד <b>חמש משימות פתוחות</b> שמתוכן שלוש דורשות כלים משני פרקים שונים באותה שאלה. בכל הסבר כתוב לאיזה פרק השאלה שייכת, וזה מה שהופך את הדף הזה למפה. <b>אין כאן ניקוד ואין ציון סופי</b>, ואיש אינו רואה מה עניתם.<br>המעבדה שלמעלה היא מיון מהיר בן שלוש שאלות, אחת לכל פרק, לפני שמתחילים.<br><a class="booklet-back" href="summer-math-g11-g12-3u.html">חזרה לשער החוברת</a></p>
-
-    <div class="grapher reveal">
-      <div class="grapher-head">
-        <span class="title">מיון מהיר</span>
-        <span class="hint">שלוש שאלות, אחת לכל פרק. הן אינן מן המבדק, והן רק אומרות מאיפה להתחיל</span>
-      </div>
-      <div class="grapher-body">
-        <div class="canvas-pane">
-          <div class="rm-wrap">
-            <div class="rm-head" id="rmHead"></div>
-            <div class="rm-card" id="rmCard"></div>
-            <div class="rm-map" id="rmMap"></div>
-          </div>
-        </div>
-        <div class="controls">
-          <div class="readout">
-            <div class="rm-eq" id="rmEq"></div>
-            <div class="rm-step" id="rmStep"></div>
-            <div class="rm-flag" id="rmFlag"></div>
-          </div>
-          <button class="reset-btn" id="rmReset">איפוס</button>
-        </div>
-      </div>
-    </div>
   </section>
 
   <!-- HOOK -->
@@ -1289,7 +1476,6 @@
 
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
-    <div class="section-eyebrow">מבנה הדף</div>
     <h2>שלושה מקטעים, ועוד מקטע פתוח</h2>
     <p class="body">שלושת המקטעים הסגורים מסודרים בסדר הפרקים, ובכל אחד מהם שמונה שאלות שמתחילות מן הבסיסי ומגיעות אל המורכב. שום שאלה כאן אינה חוזרת על שאלה מפרק, וגם לא באותם מספרים בניסוח אחר: כל פריט נכתב מחדש כדי שהמבדק ימדוד ידיעה ולא זיכרון. <b>המקטע הפתוח בנוי אחרת:</b> הוא אינו משויך לפרק אחד, ושלוש מחמש המשימות שבו דורשות בבת אחת כלים משני פרקים, למשל משוואה ריבועית מפרק 2 יחד עם היקף וטריגונומטריה מפרק 1. זה מה שכיתה יב׳ עושה כל הזמן, ולכן זה מה שהמבדק בודק בסופו.</p>
 
@@ -1310,114 +1496,15 @@
     </div>
   </section>
 
-  <!-- CONCEPTS -->
-  <section class="reveal" id="concepts">
-    <div class="section-eyebrow">לפני שמתחילים</div>
-    <h2>שש הנחיות</h2>
-    <p class="body">הדף הזה אינו מלמד, ולכן שש הכרטיסיות כאן אינן תזכורת בחומר אלא הוראות שימוש. קראו אותן פעם אחת, וזה מספיק.</p>
-    <div class="concepts" style="margin-top:22px;">
-      <div class="card glass-hover reveal">
-        <span class="step">1</span>
-        <h3>אין זמן מוגבל</h3>
-        <p>אף שעון אינו רץ, ואפשר לעצור באמצע ולחזור. מומלץ בכל זאת לפתור מקטע שלם ברצף, כדי שהספירה בסוף באמת תעיד על הפרק ולא על עייפות.</p>
-      </div>
-      <div class="card glass-hover reveal">
-        <span class="step">2</span>
-        <h3>ספרו טעויות לפי מקטע</h3>
-        <p>בכל הסבר כתוב לאיזה פרק השאלה שייכת. רשמו לעצמכם כמה טעויות נפלו בכל מקטע בנפרד. שתיים במקטע אחד הן סימן, ושלוש הן החלטה: זה הפרק שנפתח שוב.</p>
-      </div>
-      <div class="card glass-hover reveal">
-        <span class="step">3</span>
-        <h3>מחשבון מותר</h3>
-        <p>יש מחשבון מדעי בדף עצמו, והוא כולל את שלושת היחסים הטריגונומטריים ואת הפעולות ההפוכות להם. שאלות שדורשות עיגול אומרות זאת במפורש, וכל היתר יוצאות מספרים מדויקים.</p>
-      </div>
-      <div class="card glass-hover reveal">
-        <span class="step">4</span>
-        <h3>הרמז אינו התשובה</h3>
-        <p>לכל שאלה סגורה יש רמז שנפתח בלחיצה. הוא מכוון לצעד הראשון ואינו מגלה את התוצאה. שימוש ברמז אינו נספר לשום מקום, ואינו הופך את התשובה לפחות נכונה.</p>
-      </div>
-      <div class="card glass-hover reveal">
-        <span class="step">5</span>
-        <h3>המשימות הפתוחות שוות את הזמן</h3>
-        <p>חמש המשימות שבסוף אינן נספרות במונה, והן החלק שמלמד הכי הרבה. בכל אחת יש תשובה לדוגמה ואמות מידה לבדיקה עצמית, ובשלוש מהן צריך לחבר בין שני פרקים.</p>
-      </div>
-      <div class="card glass-hover reveal">
-        <span class="step">6</span>
-        <h3>מה לעשות אחרי</h3>
-        <p>פתחו את הפרק שקיבל הכי הרבה טעויות, ובתוכו את הסט שבו נפלתם. אין טעם לפתור את כל החוברת מחדש: המבדק נועד בדיוק כדי שלא תצטרכו.</p>
-      </div>
-    </div>
-
-    <div class="compare reveal">
-      <div class="mini">
-        <div class="cm-ex grade">
-          <div class="cm-ex-big">68</div>
-          <div class="cm-ex-sub">ציון</div>
-        </div>
-        <div class="t">מה שמבחן ציון מחזיר</div>
-        <div class="s">מספר יחיד שדחס לתוכו שלושה נושאים. הוא אומר משהו על אתמול, ולא אומר דבר על מה לעשות מחר.</div>
-      </div>
-      <div class="mini">
-        <div class="cm-ex check">
-          <div class="cm-ex-line ok"><span class="dot ok"></span>חזרה על 371</div>
-          <div class="cm-ex-line no"><span class="dot no"></span>בעיות מילוליות וצמיחה</div>
-          <div class="cm-ex-line ok"><span class="dot ok"></span>סטטיסטיקה והסתברות</div>
-        </div>
-        <div class="t">מה שמבדק מחזיר</div>
-        <div class="s">רשימה קצרה של פרקים, ולצד כל אחד סימן. זו כבר הוראת פעולה, ואפשר לפתוח מיד את הדף הנכון.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WORKED EXAMPLES -->
-  <section class="reveal" id="examples">
-    <div class="section-eyebrow">שלוש שאלות שכולם שואלים</div>
-    <h2>איך משתמשים בדף הזה</h2>
-    <p class="body">לא דוגמאות במתמטיקה. שלוש תשובות קצרות שכדאי לקרוא לפני שמתחילים, ואחריהן אפשר לגשת ישר למקטע א.</p>
-    <div class="worked" style="margin-top:18px;">
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula">כמה טעויות הן &quot;יותר מדי&quot; במקטע אחד?</span></div>
-        <ol class="steps">
-          <li>בכל מקטע שמונה שאלות, ולכן טעות אחת היא רעש רגיל ואינה אומרת דבר.</li>
-          <li><b>שתי טעויות</b> באותו מקטע כבר אינן מקריות, ושוות מבט חוזר בפרק המתאים.</li>
-          <li><b>שלוש טעויות ומעלה</b> באותו מקטע פירושן שהפרק לא יושב, ושכדאי לפתוח אותו במלואו ולא רק לרפרף.</li>
-          <li>אם הטעויות פזורות אחת בכל מקטע, אין פרק חלש. יש יום פחות מוצלח, וזה בסדר גמור.</li>
-          <li class="result">הספירה היא לפי מקטע ולא לפי סך הכול. סכום הטעויות הכולל הוא בדיוק המספר שהדף הזה מסרב לתת לכם.</li>
-        </ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula">למה יש כאן שאלות שמערבבות שני פרקים?</span></div>
-        <ol class="steps">
-          <li>בשאלון בגרות אף שאלה אינה מוכרזת מראש כשאלת גאומטריה או כשאלת הסתברות. הנושא מזוהה מן הטקסט, וזה חלק מן העבודה.</li>
-          <li>שאלה אחת בהחלט יכולה לדרוש משוואה ריבועית מפרק 2 כדי למצוא ממדים, ואחר כך טריגונומטריה מפרק 1 כדי למצוא זווית באותה צורה.</li>
-          <li>לכן שלוש מחמש המשימות הפתוחות כאן בנויות כך בכוונה, והן מסומנות בהסבר שלהן.</li>
-          <li>מי שמכיר כל פרק לחוד ומתקשה רק בחיבור, יודע עכשיו במה בדיוק להתאמן.</li>
-          <li class="result">החיבור בין פרקים הוא מיומנות בפני עצמה, והוא נבדק בנפרד.</li>
-        </ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula">סיימתי. מה עכשיו?</span></div>
-        <ol class="steps">
-          <li>ספרו טעויות בכל מקטע בנפרד, ורשמו שלושה מספרים.</li>
-          <li>פתחו את הפרק עם המספר הגדול ביותר, ובתוכו את הסט שבו נפלתן רוב הטעויות.</li>
-          <li>אם שני מקטעים יצאו שווים, התחילו מן המוקדם מביניהם: הפרקים בנויים זה על זה, ופרק 1 נושא את שני האחרים.</li>
-          <li>אם כל השלושה נקיים, החוברת עשתה את שלה. אפשר לסגור אותה עד ספטמבר.</li>
-          <li class="result">התוצר של הדף הזה הוא רשימה קצרה, ולפעמים רשימה ריקה. שתיהן תשובות טובות.</li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
   <!-- PRACTICE -->
   <section class="reveal" id="practice">
     <div class="practice-head">
       <div>
-        <div class="section-eyebrow">המבדק עצמו</div>
         <h2 style="margin:0;">24 שאלות בשלושה מקטעים</h2>
       </div>
       <div class="score">ניקוד: <span class="s-num"><span id="scoreNum">0</span> / <span id="scoreTot">0</span></span></div>
     </div>
-    <p class="body" style="margin-bottom:20px;">מקטע א חוזר על הכלים של פרק 1, מקטע ב על בעיות מילוליות ועל צמיחה, ומקטע ג על סטטיסטיקה ועל הסתברות. בכל הסבר כתוב לאיזה פרק השאלה שייכת. אחריהם <b>חמש משימות פתוחות</b>, ושלוש מהן דורשות שני פרקים בבת אחת.</p>
+    <p class="instr">מקטע א חוזר על הכלים של פרק 1, מקטע ב על בעיות מילוליות ועל צמיחה, ומקטע ג על סטטיסטיקה ועל הסתברות. בכל הסבר כתוב לאיזה פרק השאלה שייכת. אחריהם <b>חמש משימות פתוחות</b>, ושלוש מהן דורשות שני פרקים בבת אחת.</p>
     <div id="quiz"></div>
   </section>
 
@@ -1429,9 +1516,7 @@
     <div class="gm">
       <header class="gm-top">
         <div class="gm-titles">
-          <div class="section-eyebrow">לוח המשחק</div>
           <h2 class="gm-h2">דרכים לתרגל את הדף הזה</h2>
-          <p class="gm-sub">המשחק בנוי מהשאלות ומאוצר המילים של הדף עצמו, ועוקב אחרי מה שכבר יושב לכם ומה שעוד לא. שאלה עולה דרגה כשעונים עליה נכון, ויורדת בטעות. ההתקדמות נשמרת במכשיר הזה בלבד.</p>
         </div>
         <div class="gm-mastery" id="gmMasteryWrap">
           <svg class="gm-ring" viewBox="0 0 72 72" aria-hidden="true">
@@ -1492,6 +1577,134 @@
       <summary>מפתח פתרונות (תרגול)</summary>
       <ol id="akey"></ol>
     </details>
+  </section>
+
+  <!-- REVIEW: מקופל, נפתח בלחיצה -->
+  <details class="reminder" id="review">
+    <summary>חזרה על החומר</summary>
+  <!-- CONCEPTS -->
+  <section class="reveal" id="concepts">
+    <h2>שש הנחיות</h2>
+    <p class="body">הדף הזה אינו מלמד, ולכן שש הכרטיסיות כאן אינן תזכורת בחומר אלא הוראות שימוש. קראו אותן פעם אחת, וזה מספיק.</p>
+    <div class="concepts">
+      <div class="card glass-hover reveal">
+        <span class="step">1</span>
+        <h3>אין זמן מוגבל</h3>
+        <p>אף שעון אינו רץ, ואפשר לעצור באמצע ולחזור. מומלץ בכל זאת לפתור מקטע שלם ברצף, כדי שהספירה בסוף באמת תעיד על הפרק ולא על עייפות.</p>
+      </div>
+      <div class="card glass-hover reveal">
+        <span class="step">2</span>
+        <h3>ספרו טעויות לפי מקטע</h3>
+        <p>בכל הסבר כתוב לאיזה פרק השאלה שייכת. רשמו לעצמכם כמה טעויות נפלו בכל מקטע בנפרד. שתיים במקטע אחד הן סימן, ושלוש הן החלטה: זה הפרק שנפתח שוב.</p>
+      </div>
+      <div class="card glass-hover reveal">
+        <span class="step">3</span>
+        <h3>מחשבון מותר</h3>
+        <p>יש מחשבון מדעי בדף עצמו, והוא כולל את שלושת היחסים הטריגונומטריים ואת הפעולות ההפוכות להם. שאלות שדורשות עיגול אומרות זאת במפורש, וכל היתר יוצאות מספרים מדויקים.</p>
+      </div>
+      <div class="card glass-hover reveal">
+        <span class="step">4</span>
+        <h3>הרמז אינו התשובה</h3>
+        <p>לכל שאלה סגורה יש רמז שנפתח בלחיצה. הוא מכוון לצעד הראשון ואינו מגלה את התוצאה. שימוש ברמז אינו נספר לשום מקום, ואינו הופך את התשובה לפחות נכונה.</p>
+      </div>
+      <div class="card glass-hover reveal">
+        <span class="step">5</span>
+        <h3>המשימות הפתוחות שוות את הזמן</h3>
+        <p>חמש המשימות שבסוף אינן נספרות במונה, והן החלק שמלמד הכי הרבה. בכל אחת יש תשובה לדוגמה ואמות מידה לבדיקה עצמית, ובשלוש מהן צריך לחבר בין שני פרקים.</p>
+      </div>
+      <div class="card glass-hover reveal">
+        <span class="step">6</span>
+        <h3>מה לעשות אחרי</h3>
+        <p>פתחו את הפרק שקיבל הכי הרבה טעויות, ובתוכו את הסט שבו נפלתם. אין טעם לפתור את כל החוברת מחדש: המבדק נועד בדיוק כדי שלא תצטרכו.</p>
+      </div>
+    </div>
+
+    <div class="compare reveal">
+      <div class="mini">
+        <div class="cm-ex grade">
+          <div class="cm-ex-big">68</div>
+          <div class="cm-ex-sub">ציון</div>
+        </div>
+        <div class="t">מה שמבחן ציון מחזיר</div>
+        <div class="s">מספר יחיד שדחס לתוכו שלושה נושאים. הוא אומר משהו על אתמול, ולא אומר דבר על מה לעשות מחר.</div>
+      </div>
+      <div class="mini">
+        <div class="cm-ex check">
+          <div class="cm-ex-line ok"><span class="dot ok"></span>חזרה על 371</div>
+          <div class="cm-ex-line no"><span class="dot no"></span>בעיות מילוליות וצמיחה</div>
+          <div class="cm-ex-line ok"><span class="dot ok"></span>סטטיסטיקה והסתברות</div>
+        </div>
+        <div class="t">מה שמבדק מחזיר</div>
+        <div class="s">רשימה קצרה של פרקים, ולצד כל אחד סימן. זו כבר הוראת פעולה, ואפשר לפתוח מיד את הדף הנכון.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKED EXAMPLES -->
+  <section class="reveal" id="examples">
+    <h2>איך משתמשים בדף הזה</h2>
+    <p class="body">לא דוגמאות במתמטיקה. שלוש תשובות קצרות שכדאי לקרוא לפני שמתחילים, ואחריהן אפשר לגשת ישר למקטע א.</p>
+    <div class="worked">
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">כמה טעויות הן &quot;יותר מדי&quot; במקטע אחד?</span></div>
+        <ol class="steps">
+          <li>בכל מקטע שמונה שאלות, ולכן טעות אחת היא רעש רגיל ואינה אומרת דבר.</li>
+          <li><b>שתי טעויות</b> באותו מקטע כבר אינן מקריות, ושוות מבט חוזר בפרק המתאים.</li>
+          <li><b>שלוש טעויות ומעלה</b> באותו מקטע פירושן שהפרק לא יושב, ושכדאי לפתוח אותו במלואו ולא רק לרפרף.</li>
+          <li>אם הטעויות פזורות אחת בכל מקטע, אין פרק חלש. יש יום פחות מוצלח, וזה בסדר גמור.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> הספירה היא לפי מקטע ולא לפי סך הכול. סכום הטעויות הכולל הוא בדיוק המספר שהדף הזה מסרב לתת לכם.</li>
+        </ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">למה יש כאן שאלות שמערבבות שני פרקים?</span></div>
+        <ol class="steps">
+          <li>בשאלון בגרות אף שאלה אינה מוכרזת מראש כשאלת גאומטריה או כשאלת הסתברות. הנושא מזוהה מן הטקסט, וזה חלק מן העבודה.</li>
+          <li>שאלה אחת בהחלט יכולה לדרוש משוואה ריבועית מפרק 2 כדי למצוא ממדים, ואחר כך טריגונומטריה מפרק 1 כדי למצוא זווית באותה צורה.</li>
+          <li>לכן שלוש מחמש המשימות הפתוחות כאן בנויות כך בכוונה, והן מסומנות בהסבר שלהן.</li>
+          <li>מי שמכיר כל פרק לחוד ומתקשה רק בחיבור, יודע עכשיו במה בדיוק להתאמן.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> החיבור בין פרקים הוא מיומנות בפני עצמה, והוא נבדק בנפרד.</li>
+        </ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl">סיימתי. מה עכשיו?</span></div>
+        <ol class="steps">
+          <li>ספרו טעויות בכל מקטע בנפרד, ורשמו שלושה מספרים.</li>
+          <li>פתחו את הפרק עם המספר הגדול ביותר, ובתוכו את הסט שבו נפלתן רוב הטעויות.</li>
+          <li>אם שני מקטעים יצאו שווים, התחילו מן המוקדם מביניהם: הפרקים בנויים זה על זה, ופרק 1 נושא את שני האחרים.</li>
+          <li>אם כל השלושה נקיים, החוברת עשתה את שלה. אפשר לסגור אותה עד ספטמבר.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> התוצר של הדף הזה הוא רשימה קצרה, ולפעמים רשימה ריקה. שתיהן תשובות טובות.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  </details>
+
+  <!-- LAB: המעבדה. מקטע משלה, אחרי התוכן שהיא מאפשרת לחקור. -->
+  <section class="reveal" id="lab">
+    <div class="grapher">
+      <div class="grapher-head">
+        <span class="title">מיון מהיר</span>
+        <span class="hint">שלוש שאלות, אחת לכל פרק. הן אינן מן המבדק, והן רק אומרות מאיפה להתחיל</span>
+      </div>
+      <div class="grapher-body">
+        <div class="canvas-pane">
+          <div class="rm-wrap">
+            <div class="rm-head" id="rmHead"></div>
+            <div class="rm-card" id="rmCard"></div>
+            <div class="rm-map" id="rmMap"></div>
+          </div>
+        </div>
+        <div class="controls">
+          <div class="readout">
+            <div class="rm-eq" id="rmEq"></div>
+            <div class="rm-step" id="rmStep"></div>
+            <div class="rm-flag" id="rmFlag"></div>
+          </div>
+          <button class="reset-btn" id="rmReset">איפוס</button>
+        </div>
+      </div>
+    </div>
   </section>
 
 </main>
@@ -1586,9 +1799,9 @@
 
 <!-- Guide mascot -->
 <div id="mascot" aria-live="polite">
-  <div class="mascot-bubble" id="mascotBubble">
+  <div class="mascot-bubble" id="mascotBubble" style="display:none">
     <button class="mascot-close" id="mascotClose" aria-label="הסתר">&times;</button>
-    <p id="mascotTip">הגעתם לדף האחרון. אין כאן ציון ואין כאן שעון, ויש כאן שאלה אחת: מה עוד כדאי לחזור עליו לפני ספטמבר.</p>
+    <p id="mascotTip"></p>
   </div>
   <div class="mascot-char" id="mascotChar" role="img" aria-label="המורה למתמטיקה" title="נדב כץ">
     <img class="mascot-photo" src="https://nadavkatz1.github.io/katzschool-lib/assets/8ce1ec0892b24be7.webp">
@@ -1631,6 +1844,7 @@
 <div id="toast" role="status" aria-live="polite"></div>
 
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
 <script>
 (function(){
   "use strict";
@@ -2020,6 +2234,15 @@
       hintWrap.appendChild(hintBtn); hintWrap.appendChild(hintBox);
     }
     function offerHint(){ if(hints[idx]){ hintWrap.classList.add('show'); } }
+    // הפתרון: אחרי טעות ראשונה התלמיד יכול לבקש לראות את התשובה ואת ההסבר.
+    // עד עכשיו ההסבר הופיע רק אחרי תשובה נכונה, ותלמיד שלא ידע הגיע אליו רק
+    // בפסילת אפשרויות. שאלה שנפתרה כך אינה נספרת בניקוד.
+    var solWrap = document.createElement('div'); solWrap.className='sol-wrap';
+    var solBtn = document.createElement('button'); solBtn.type='button'; solBtn.className='sol-btn'; solBtn.textContent='הצגת הפתרון';
+    solWrap.appendChild(solBtn);
+    var reveal = null;
+    solBtn.addEventListener('click', function(){ if(reveal){ reveal(); } solWrap.classList.remove('show'); });
+    function offerSolution(){ solWrap.classList.add('show'); }
     if(q.type==='mc'){
       var opts = document.createElement('div'); opts.className='opts';
       var marks=['א','ב','ג','ד']; var chosen={v:-1};
@@ -2037,9 +2260,15 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
+      reveal = function(){
+        if(done.v) return; done.v=true; btn.disabled=true;
+        var oe=opts.querySelectorAll('.opt'); oe.forEach(function(o){ o.classList.remove('sel','no'); });
+        oe[q.correct].classList.add('ok');
+        showFb(fb,true,'<b><bdi dir="rtl">'+'התשובה: '+marks[q.correct]+'.</bdi></b> '+q.explain); fb.classList.add('sol');
+      };
     } else if(q.type==='open'){
       // משימה פתוחה: "כתבו דוגמה משלכם", "מצאו יותר מתשובה אחת", "נמקו".
       // זהו הסוג ששולט בדפי הקיץ הרשמיים של משרד החינוך ליסודי, ועד עכשיו
@@ -2089,11 +2318,16 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); }
+        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
       });
+      reveal = function(){
+        if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
+        showFb(fb,true,'<b><bdi dir="rtl">'+'התשובה: '+'</bdi><span class="math">'+q.answer+'</span></b> '+q.explain); fb.classList.add('sol');
+      };
     }
     card.appendChild(fb);
     card.appendChild(hintWrap);
+    if(q.type!=='open'){ card.appendChild(solWrap); }
     return card;
   }
 
@@ -2118,7 +2352,16 @@
   nav.appendChild(prevBtn); nav.appendChild(nextBtn); quiz.appendChild(nav);
 
   var akeyEl=document.getElementById('akey');
-  if(akeyEl){ sets.forEach(function(st){ st.qs.forEach(function(q){ var li=document.createElement('li'); li.innerHTML=q.explain; akeyEl.appendChild(li); }); }); }
+  // מפתח הפתרונות מראה קודם את התשובה עצמה, ורק אחריה את ההסבר. עד עכשיו הוא
+  // הציג רק את ההסבר, וב-49% מן השאלות הרב-ברירה אי אפשר היה לדעת ממנו מהי
+  // האפשרות הנכונה (.work/redesign/measure.md, סעיף 4).
+  if(akeyEl){ var akMarks=['א','ב','ג','ד']; sets.forEach(function(st){ st.qs.forEach(function(q){
+    var li=document.createElement('li'), ans='';
+    if(q.type==='mc'){ ans='<bdi class="mk" dir="rtl">'+akMarks[q.correct]+'.</bdi> '+q.options[q.correct]; }
+    else if(q.type==='open'){ ans=q.model||''; }
+    else { ans='<span class="math">'+q.answer+'</span>'; }
+    li.innerHTML='<span class="ak-a" dir="'+(document.documentElement.dir||'rtl')+'">'+ans+'</span>'+(q.explain?'<span class="ak-x">'+q.explain+'</span>':'');
+    akeyEl.appendChild(li); }); }); }
 
   var cur = 0;
   function render(){
@@ -3313,19 +3556,44 @@
   })();
 
   /* ===== Scroll progress + reveal ===== */
-  var pbar = document.querySelector('#progress>span');
-  function onScroll(){
-    var st = window.scrollY || document.documentElement.scrollTop;
-    var docH = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    pbar.style.width = (docH>0 ? (st/docH*100) : 0) + '%';
-  }
+  // פס ההתקדמות: עדכון אחד לכל פריים, ב-transform (10.11.2026). קודם כל אירוע גלילה שינה רוחב וקרא את גובה הדף.
+  var pbar = document.querySelector('#progress>span'), pending = false, docH = 0;
+  function measure(){ docH = document.documentElement.scrollHeight - document.documentElement.clientHeight; }
+  function paint(){ pending = false; var st = window.scrollY || document.documentElement.scrollTop;
+    if (pbar) pbar.style.transform = 'scaleX(' + (docH>0 ? Math.min(1, st/docH) : 0) + ')'; }
+  function onScroll(){ if(!pending){ pending = true; requestAnimationFrame(paint); } }
+  measure(); window.addEventListener('resize', measure, {passive:true}); window.addEventListener('load', measure);
   window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
 
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); } else { e.target.classList.remove('in'); } });
+    // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
   }, {threshold:0.12}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
+})();
+</script>
+<script>
+/* ===== דיאגרמה קריאה בטלפון =====
+   דיאגרמה היא SVG עם viewBox, והיא נמתחת לרוחב הכרטיס. בטלפון viewBox ברוחב 720
+   נכנס לכרטיס של כ-290 פיקסלים, ותווית שנכתבה בגודל 19 מצוירת ב-7.6 פיקסלים
+   (measure.md, סעיף 2.3: חציון 7px ב-702 דפים). כאן הדיאגרמה אינה קטנה מ-85%
+   מגודלה המקורי, והכרטיס נגלל הצידה כשהיא רחבה ממנו. */
+(function(){
+  var MIN = 0.85;
+  function fit(){
+    var narrow = window.matchMedia('(max-width:640px)').matches;
+    document.querySelectorAll('.diagram-card > svg[viewBox], .diagram-card > * > svg[viewBox]').forEach(function(svg){
+      var vb = (svg.getAttribute('viewBox')||'').split(/[\s,]+/).map(Number);
+      var w = vb[2] || 0;
+      var card = svg.closest('.diagram-card');
+      if(!narrow || !w){ svg.style.minWidth=''; card.classList.remove('pan'); return; }
+      var need = Math.round(w*MIN);
+      if(need > card.clientWidth){ svg.style.minWidth = need+'px'; card.classList.add('pan'); }
+      else { svg.style.minWidth=''; card.classList.remove('pan'); }
+    });
+  }
+  fit(); window.addEventListener('resize', fit, {passive:true});
 })();
 </script>
 <script>
@@ -3359,12 +3627,18 @@
     var best=null, br=-1;
     for(var k in ratios){ if(ratios[k]>br){ br=ratios[k]; best=k; } }
     if(best && br>0) setTip(best);
-  }, {threshold:[0,0.2,0.4,0.6,0.8,1]});
+  }, {threshold:[0,0.5,1]});
   Object.keys(tips).forEach(function(id){ var el=document.getElementById(id); if(el) obs.observe(el); });
   var restoreBtn=document.getElementById('mascotRestore');
-  charEl.addEventListener('click', function(){ bubble.style.display = (bubble.style.display==='none' ? 'block' : 'none'); });
+  // הבועה סגורה עד שהתלמיד לוחץ על הדמות. בטלפון היא כיסתה 8% מן המסך ונפתחה
+  // מעצמה עם משפט פתיחה. עכשיו היא נפתחת בלחיצה, עם הטיפ של המקטע שעל המסך.
+  charEl.addEventListener('click', function(){
+    var open = bubble.style.display==='none';
+    bubble.style.display = open ? 'block' : 'none';
+    if(open && !current){ var best=null, br=-1; for(var k in ratios){ if(ratios[k]>br){ br=ratios[k]; best=k; } } setTip(best && tips[best] ? best : Object.keys(tips)[0]); }
+  });
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); mascot.classList.add('hide'); if(restoreBtn){ restoreBtn.classList.add('show'); } });
-  if(restoreBtn){ restoreBtn.addEventListener('click', function(){ mascot.classList.remove('hide'); restoreBtn.classList.remove('show'); bubble.style.display='block'; }); }
+  if(restoreBtn){ restoreBtn.addEventListener('click', function(){ mascot.classList.remove('hide'); restoreBtn.classList.remove('show'); }); }
   mascot.classList.add('hide');
   setTimeout(function(){ mascot.classList.remove('hide'); }, 950);
 })();
@@ -4949,9 +5223,21 @@
      visit יוצא מיד מכל איבר שכבר נושא data-bidi או data-bidi-run, stamp
      יוצא מיד כשהכיוון שכבר נכתב זהה למבוקש, וצומת טקסט שאין בו רצף נגדי
      אינו משתנה. לכן המעבר השני אינו מחולל שינוי, והלולאה נסגרת. */
+  /* 10.11.2026: הלולאה לא נסגרה. נמדד בכרום על דף ללא מגע: בדף מתמטיקה (g7-algebraic-expressions)
+     660 שינויים בשתי שניות, tspan בתוך tspan בתוך tspan בתוויות ה-SVG, ובדף ערבית
+     (arabic-g9-verbs-vocabulary) 1,430 שינויים בשתי שניות בתאי המילון .gl-w. בכל מעבר הסריקה
+     עטפה שוב את מה שעטפה, והמשקיף שלח אותה שוב: המעבד עבד 100% מן הזמן, בגלילה 2 פריימים בשנייה.
+     עכשיו המשקיף אינו מקשיב בזמן שהסריקה כותבת, ושינויים שהסריקה עצמה עשתה נזרקים. שינוי שכתב
+     סקריפט אחר (קלף משחק, הסבר אחרי "בדיקה", טיפ של הקמע) עדיין נסרק, פעם אחת. */
+  var OBS_OPTS = { childList: true, subtree: true, characterData: true }, obs = null;
+  function quiet(fn){
+    if (obs) obs.disconnect();
+    try { fn(); } finally { if (obs){ obs.takeRecords(); obs.observe(document.body, OBS_OPTS); } }
+  }
+
   if (window.MutationObserver){
     var pendingRoots = [], queued = false;
-    var obs = new MutationObserver(function(recs){
+    obs = new MutationObserver(function(recs){
       for (var i = 0; i < recs.length; i++){
         var root = paragraphRoot(recs[i].target);
         if (root) pendingRoots.push(root);
@@ -4962,18 +5248,20 @@
           queued = false;
           var list = pendingRoots; pendingRoots = [];
           var seen = [];
-          for (var k = 0; k < list.length; k++){
-            var el = list[k], skip = false;
-            for (var m = 0; m < seen.length; m++){
-              if (seen[m] === el || seen[m].contains(el)){ skip = true; break; }
+          quiet(function(){
+            for (var k = 0; k < list.length; k++){
+              var el = list[k], skip = false;
+              for (var m = 0; m < seen.length; m++){
+                if (seen[m] === el || seen[m].contains(el)){ skip = true; break; }
+              }
+              if (!skip){ seen.push(el); sweep(el); }
             }
-            if (!skip){ seen.push(el); sweep(el); }
-          }
+          });
         };
         if (window.requestAnimationFrame) window.requestAnimationFrame(go); else setTimeout(go, 0);
       }
     });
-    obs.observe(document.body, { childList: true, subtree: true, characterData: true });
+    obs.observe(document.body, OBS_OPTS);
   }
 
   /* סריקה מיידית, למי שכותב טקסט חדש ויודע שהוא נראה עכשיו: בועת הקמע
@@ -4985,12 +5273,12 @@
   window.katzBidiNow = function(node){
     if (!node) return;
     var r = paragraphRoot(node);
-    if (r) sweep(r);
+    if (r) quiet(function(){ sweep(r); });
   };
 
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
-  window.addEventListener('beforeprint', function(){ sweep(document.body); });
+  window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){
