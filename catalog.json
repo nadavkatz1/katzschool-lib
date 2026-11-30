@@ -1,11 +1,11 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-11-30T14:36:56.601Z",
+ "generated": "2026-11-30T15:52:41.387Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2110,
- "free": 1520,
- "paid": 590,
+ "total": 2134,
+ "free": 1539,
+ "paid": 595,
  "items": [
   {
    "slug": "english-g11-relative-whole-clause",
@@ -197,6 +197,29 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g9-quadratic-inequalities.html"
+  },
+  {
+   "slug": "g6-what-percent",
+   "title": "איזה אחוז? חישוב האחוז",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "lesson",
+   "topic": "איזה אחוז? חישוב האחוז",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-what-percent.html"
+  },
+  {
+   "slug": "g6-what-part",
+   "title": "איזה חלק זה? חישוב החלק",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "lesson",
+   "topic": "איזה חלק זה? חישוב החלק",
+   "access": "paid",
+   "track": "math"
   },
   {
    "slug": "g11-5u-induction",
@@ -745,6 +768,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g7-alphabet.html"
   },
   {
+   "slug": "g6-reasonable-answer",
+   "title": "האם התשובה הגיונית? נתון סמוי ונתון מיותר",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "lesson",
+   "topic": "האם התשובה הגיונית? נתון סמוי ונתון מיותר",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-reasonable-answer.html"
+  },
+  {
    "slug": "hebrew-g5-havanat-hanikra",
    "title": "הבנת הנקרא: בין השורות ובין הטקסטים",
    "subject": "hebrew",
@@ -1008,6 +1043,17 @@
    "gradeTrack": "g8",
    "kind": "lesson",
    "topic": "היקף מעגל ושטח עיגול",
+   "access": "paid",
+   "track": "math"
+  },
+  {
+   "slug": "g5-composite-perimeter",
+   "title": "היקף של צורה מורכבת",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "lesson",
+   "topic": "היקף של צורה מורכבת",
    "access": "paid",
    "track": "math"
   },
@@ -1934,6 +1980,18 @@
    "track": "math"
   },
   {
+   "slug": "g6-commutative-associative",
+   "title": "חוק החילוף וחוק הקיבוץ: חשבון בעל פה",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "lesson",
+   "topic": "חוק החילוף וחוק הקיבוץ: חשבון בעל פה",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-commutative-associative.html"
+  },
+  {
    "slug": "g3-distributive-law",
    "title": "חוק הפילוג בכפל",
    "subject": "math",
@@ -2061,6 +2119,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g1-whole-tens.html"
+  },
+  {
+   "slug": "g5-mixed-numbers-add-sub",
+   "title": "חיבור וחיסור מספרים מעורבים",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "lesson",
+   "topic": "חיבור וחיסור מספרים מעורבים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-mixed-numbers-add-sub.html"
   },
   {
    "slug": "g1-add-sub-10",
@@ -2225,6 +2295,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-decimal-divide-repeating.html"
+  },
+  {
+   "slug": "g6-decimal-divide-10-100-1000",
+   "title": "חילוק שבר עשרוני ב-10, ב-100 וב-1,000",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "lesson",
+   "topic": "חילוק שבר עשרוני ב-10, ב-100 וב-1,000",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-decimal-divide-10-100-1000.html"
   },
   {
    "slug": "g6-divide-fractions",
@@ -2645,6 +2727,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g3-number-line.html"
   },
   {
+   "slug": "g5-perpendicular-parallel",
+   "title": "ישרים מאונכים וישרים מקבילים",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "lesson",
+   "topic": "ישרים מאונכים וישרים מקבילים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-perpendicular-parallel.html"
+  },
+  {
    "slug": "g9-trapezoid",
    "title": "ישרים מקבילים והטרפז",
    "subject": "math",
@@ -2760,6 +2854,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g7-like-terms-distribution.html"
+  },
+  {
+   "slug": "g4-mult-vertical",
+   "title": "כפל במאונך בגורם דו-ספרתי",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "lesson",
+   "topic": "כפל במאונך בגורם דו-ספרתי",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-mult-vertical.html"
   },
   {
    "slug": "g4-mult-multidigit",
@@ -3556,6 +3662,17 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-systems.html"
   },
   {
+   "slug": "g5-regular-polygon",
+   "title": "מצולע משוכלל",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "lesson",
+   "topic": "מצולע משוכלל",
+   "access": "paid",
+   "track": "math"
+  },
+  {
    "slug": "g2-polygons",
    "title": "מצולעים ומשולשים",
    "subject": "math",
@@ -4066,6 +4183,18 @@
    "topic": "ניתוח תחבירי מלא: הנשוא לסוגיו, ההצרכה והחלק הכולל",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "g6-cylinder-volume",
+   "title": "נפח הגליל",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "lesson",
+   "topic": "נפח הגליל",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-cylinder-volume.html"
   },
   {
    "slug": "g10-4u-special-points-lines",
@@ -5478,6 +5607,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g3-nets.html"
+  },
+  {
+   "slug": "g4-zero-one",
+   "title": "תכונות ה-0 וה-1, ולמה אי אפשר לחלק ב-0",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "lesson",
+   "topic": "תכונות ה-0 וה-1, ולמה אי אפשר לחלק ב-0",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-zero-one.html"
   },
   {
    "slug": "g2-add-sub-properties",
@@ -7718,6 +7859,29 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g9-quadratic-inequalities-practice.html"
   },
   {
+   "slug": "g6-what-percent-practice",
+   "title": "תרגול איזה אחוז? חישוב האחוז",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "practice",
+   "topic": "איזה אחוז? חישוב האחוז",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-what-percent-practice.html"
+  },
+  {
+   "slug": "g6-what-part-practice",
+   "title": "תרגול איזה חלק זה: חישוב החלק",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "practice",
+   "topic": "איזה חלק זה? חישוב החלק",
+   "access": "paid",
+   "track": "math"
+  },
+  {
    "slug": "g11-5u-induction-practice",
    "title": "תרגול אינדוקציה מתמטית: בסיס, הנחה וצעד",
    "subject": "math",
@@ -8283,6 +8447,18 @@
    "track": "arabic"
   },
   {
+   "slug": "g6-reasonable-answer-practice",
+   "title": "תרגול האם התשובה הגיונית?",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "practice",
+   "topic": "האם התשובה הגיונית? נתון סמוי ונתון מיותר",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-reasonable-answer-practice.html"
+  },
+  {
    "slug": "arabic-g12-spoken-exam-practice",
    "title": "תרגול הבחינה בעל פה (018387)",
    "subject": "arabic",
@@ -8593,6 +8769,17 @@
    "gradeTrack": "g8",
    "kind": "practice",
    "topic": "היקף מעגל ושטח עיגול",
+   "access": "paid",
+   "track": "math"
+  },
+  {
+   "slug": "g5-composite-perimeter-practice",
+   "title": "תרגול היקף של צורה מורכבת",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "practice",
+   "topic": "היקף של צורה מורכבת",
    "access": "paid",
    "track": "math"
   },
@@ -9530,6 +9717,18 @@
    "track": "math"
   },
   {
+   "slug": "g6-commutative-associative-practice",
+   "title": "תרגול חוק החילוף וחוק הקיבוץ",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "practice",
+   "topic": "חוק החילוף וחוק הקיבוץ: חשבון בעל פה",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-commutative-associative-practice.html"
+  },
+  {
    "slug": "g3-distributive-law-practice",
    "title": "תרגול חוק הפילוג בכפל",
    "subject": "math",
@@ -9657,6 +9856,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g1-whole-tens-practice.html"
+  },
+  {
+   "slug": "g5-mixed-numbers-add-sub-practice",
+   "title": "תרגול חיבור וחיסור מספרים מעורבים",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "practice",
+   "topic": "חיבור וחיסור מספרים מעורבים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-mixed-numbers-add-sub-practice.html"
   },
   {
    "slug": "g1-add-sub-10-practice",
@@ -9821,6 +10032,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-decimal-divide-repeating-practice.html"
+  },
+  {
+   "slug": "g6-decimal-divide-10-100-1000-practice",
+   "title": "תרגול חילוק שבר עשרוני ב-10, ב-100 וב-1,000",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "practice",
+   "topic": "חילוק שבר עשרוני ב-10, ב-100 וב-1,000",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-decimal-divide-10-100-1000-practice.html"
   },
   {
    "slug": "g6-divide-fractions-practice",
@@ -10252,6 +10475,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g3-number-line-practice.html"
   },
   {
+   "slug": "g5-perpendicular-parallel-practice",
+   "title": "תרגול ישרים מאונכים ומקבילים",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "practice",
+   "topic": "ישרים מאונכים וישרים מקבילים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-perpendicular-parallel-practice.html"
+  },
+  {
    "slug": "g9-trapezoid-practice",
    "title": "תרגול הטרפז",
    "subject": "math",
@@ -10367,6 +10602,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g7-like-terms-distribution-practice.html"
+  },
+  {
+   "slug": "g4-mult-vertical-practice",
+   "title": "תרגול כפל במאונך בגורם דו-ספרתי",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "practice",
+   "topic": "כפל במאונך בגורם דו-ספרתי",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-mult-vertical-practice.html"
   },
   {
    "slug": "g4-mult-multidigit-practice",
@@ -11653,6 +11900,18 @@
    "topic": "ניתוח תחבירי מלא: הנשוא לסוגיו, ההצרכה והחלק הכולל",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "g6-cylinder-volume-practice",
+   "title": "תרגול נפח הגליל",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "practice",
+   "topic": "נפח הגליל",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-cylinder-volume-practice.html"
   },
   {
    "slug": "g10-4u-special-points-lines-practice",
@@ -13089,6 +13348,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g3-nets-practice.html"
+  },
+  {
+   "slug": "g4-zero-one-practice",
+   "title": "תרגול תכונות ה-0 וה-1",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "practice",
+   "topic": "תכונות ה-0 וה-1, ולמה אי אפשר לחלק ב-0",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-zero-one-practice.html"
   },
   {
    "slug": "g2-add-sub-properties-practice",
@@ -16309,6 +16580,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-exam-topic-quadratics.html"
+  },
+  {
+   "slug": "math-gaps-diagnosis",
+   "title": "בדיקת פערים במתמטיקה מהיסודי",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-gaps-diagnosis.html"
   },
   {
    "slug": "arabic-g11-reading-strategies",
