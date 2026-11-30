@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-11-30T15:52:41.387Z",
+ "generated": "2026-11-30T16:37:19.298Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2134,
- "free": 1539,
+ "total": 2135,
+ "free": 1540,
  "paid": 595,
  "items": [
   {
@@ -14902,6 +14902,18 @@
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g12-summary-modules-efg.html"
+  },
+  {
+   "slug": "hebrew-bagrut-11281-eve-checklist",
+   "title": "ערב הבגרות בלשון: רשימת בדיקה לשאלון 11281",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-bagrut-11281-eve-checklist.html"
   },
   {
    "slug": "hebrew-g11-summary-11281",
