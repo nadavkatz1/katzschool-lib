@@ -1,6 +1,6 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-11-30T19:37:03.539Z",
+ "generated": "2026-11-30T20:40:32.308Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
  "total": 2135,
@@ -2193,12 +2193,12 @@
   },
   {
    "slug": "g5-fraction-add-sub",
-   "title": "חיבור וחיסור שברים (מכנים זרים)",
+   "title": "חיבור וחיסור שברים (מכנים שונים)",
    "subject": "math",
    "grade": "5",
    "gradeTrack": "g5",
    "kind": "lesson",
-   "topic": "חיבור וחיסור שברים (מכנים זרים)",
+   "topic": "חיבור וחיסור שברים (מכנים שונים)",
    "access": "paid",
    "track": "math"
   },
@@ -9930,12 +9930,12 @@
   },
   {
    "slug": "g5-fraction-add-sub-practice",
-   "title": "תרגול חיבור וחיסור שברים (מכנים זרים)",
+   "title": "תרגול חיבור וחיסור שברים (מכנים שונים)",
    "subject": "math",
    "grade": "5",
    "gradeTrack": "g5",
    "kind": "practice",
-   "topic": "חיבור וחיסור שברים (מכנים זרים)",
+   "topic": "חיבור וחיסור שברים (מכנים שונים)",
    "access": "paid",
    "track": "math"
   },
