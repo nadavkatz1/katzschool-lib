@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-11-30T20:40:32.308Z",
+ "generated": "2026-12-01T00:36:44.147Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2135,
- "free": 1540,
+ "total": 2147,
+ "free": 1552,
  "paid": 595,
  "items": [
   {
@@ -555,6 +555,54 @@
    "access": "free",
    "track": "arabic",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g11-weak-verbs.html"
+  },
+  {
+   "slug": "f2-lashon-tzurot-verbs-shlemim",
+   "title": "גזרת השלמים והמרובעים · השורש והבניין",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "גזרת השלמים והמרובעים · השורש והבניין",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tzurot-verbs-shlemim.html"
+  },
+  {
+   "slug": "f2-lashon-tzurot-verbs-pe-nun",
+   "title": "גזרת חפ״ן · מוצאים את השורש",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "גזרת חפ״ן · מוצאים את השורש",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tzurot-verbs-pe-nun.html"
+  },
+  {
+   "slug": "f2-lashon-tzurot-verbs-ayin-vav-yod",
+   "title": "גזרת נחי ע״ו/י · מוצאים את השורש",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "גזרת נחי ע״ו/י · מוצאים את השורש",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tzurot-verbs-ayin-vav-yod.html"
+  },
+  {
+   "slug": "f2-lashon-tzurot-verbs-pe-yod-vav",
+   "title": "גזרת פ״י/ו · מוצאים את השורש",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "גזרת פ״י/ו · מוצאים את השורש",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tzurot-verbs-pe-yod-vav.html"
   },
   {
    "slug": "g3-gematria",
@@ -1360,6 +1408,18 @@
    "track": "arabic"
   },
   {
+   "slug": "f2-math-g7-variable-and-expressions",
+   "title": "המשתנה וביטויים אלגבריים · המשתנה וכתיבה של ביטוי",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "המשתנה וביטויים אלגבריים · המשתנה וכתיבה של ביטוי",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-variable-and-expressions.html"
+  },
+  {
    "slug": "g7-algebraic-expressions",
    "title": "המשתנה והביטוי האלגברי",
    "subject": "math",
@@ -1630,6 +1690,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g9-punctuation.html"
   },
   {
+   "slug": "f2-lashon-tahbir-clauses",
+   "title": "הפסוקיות · פסוקית ותפקידה",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "הפסוקיות · פסוקית ותפקידה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-clauses.html"
+  },
+  {
    "slug": "hebrew-g11-clauses",
    "title": "הפסוקיות ותפקידיהן",
    "subject": "hebrew",
@@ -1863,6 +1935,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g7-phonology-vowels.html"
+  },
+  {
+   "slug": "f2-lashon-tahbir-syntactic-roles",
+   "title": "התפקידים התחביריים · הגרעין: נושא ונשוא",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "התפקידים התחביריים · הגרעין: נושא ונשוא",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-syntactic-roles.html"
   },
   {
    "slug": "g12-4u-vectors-space",
@@ -2376,6 +2460,30 @@
    "topic": "חלקי הדיבור - שם עצם, שם תואר ופועל",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "f2-lashon-tahbir-parts-of-speech",
+   "title": "חלקי הדיבור וצורות הבינוני · ארבעה חלקי דיבור",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "חלקי הדיבור וצורות הבינוני · ארבעה חלקי דיבור",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-parts-of-speech.html"
+  },
+  {
+   "slug": "f2-lashon-tzurot-parts-of-speech",
+   "title": "חלקי הדיבור וצורות הבינוני · ארבעה חלקי דיבור מאותו שורש",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "חלקי הדיבור וצורות הבינוני · ארבעה חלקי דיבור מאותו שורש",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tzurot-parts-of-speech.html"
   },
   {
    "slug": "g6-platonic-solids",
@@ -4323,6 +4431,18 @@
    "track": "math"
   },
   {
+   "slug": "f2-lashon-tahbir-sentence-types",
+   "title": "סוגי המשפטים · שלושה סוגי משפטים",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "סוגי המשפטים · שלושה סוגי משפטים",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-sentence-types.html"
+  },
+  {
    "slug": "hebrew-g10-predicate-types",
    "title": "סוגי הנשוא: פועלי ושמני",
    "subject": "hebrew",
@@ -4767,6 +4887,18 @@
    "access": "free",
    "track": "arabic",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g12-journalistic-verbs.html"
+  },
+  {
+   "slug": "f2-lashon-tzurot-verbs-gutturals",
+   "title": "פעלים בעיצורים גרוניים · מוצאים את השורש ואת הבניין",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "פעלים בעיצורים גרוניים · מוצאים את השורש ואת הבניין",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tzurot-verbs-gutturals.html"
   },
   {
    "slug": "hebrew-g8-dictionary-grammar",
@@ -5490,6 +5622,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g4-shem-hatoar.html"
+  },
+  {
+   "slug": "f2-lashon-tzurot-nouns-root-mishkal",
+   "title": "שמות לפי שורש ומשקל · השורש של שם",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "שמות לפי שורש ומשקל · השורש של שם",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tzurot-nouns-root-mishkal.html"
   },
   {
    "slug": "hebrew-g3-shmot-hanikud",
