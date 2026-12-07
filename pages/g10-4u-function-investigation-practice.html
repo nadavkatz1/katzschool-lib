@@ -1456,7 +1456,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">איפה הפונקציה עולה, ואיפה היא יורדת?</span> חשבו על מסלול של רכבת הרים: יש קטעים שבהם הקרון מטפס, קטעים שבהם הוא צולל, ורגעים של פסגה או של תחתית שבהם הכיוון מתהפך. בדיוק ברגעים האלה שיפוע המשיק מתאפס, כלומר <span class="math">f'(x) = 0</span>. שלבי החקירה כאן בקצרה, ומשם לתרגול המדורג. זכרו: קודם <b>גוזרים ומאפסים את f'</b>, ורק במקומות האלה יכול להיות קיצון - את סוגו קובעים לפי <b>שינוי הסימן</b> של הנגזרת.</p>
+      <p><span class="big">איפה הפונקציה עולה, ואיפה היא יורדת?</span> חשבו על מסלול של רכבת הרים: יש קטעים שבהם הקרון מטפס, קטעים שבהם הוא צולל, ורגעים של פסגה או של תחתית שבהם הכיוון מתהפך. בדיוק ברגעים האלה שיפוע המשיק מתאפס, כלומר <span class="math">f'(x) = 0</span>. שלבי החקירה כאן בקצרה, ומשם לתרגול המדורג. זכרו: קודם <b>גוזרים ומאפסים את f'</b>. בתוך התחום רק במקומות האלה יכול להיות קיצון, ובתחום מוגבל בודקים גם את קצותיו. את סוג הקיצון קובעים לפי <b>שינוי הסימן</b> של הנגזרת.</p>
     </div>
     <div class="fi-scene" id="fiScene" aria-hidden="true">
       <svg class="fi-svg" viewBox="0 0 640 340" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
@@ -1549,7 +1549,7 @@
       <div class="card glass-hover reveal">
         <span class="step">3</span>
         <h3>נקודות חשודות לקיצון</h3>
-        <p>קיצון יכול להיות רק במקום שבו <span class="math">f'(x) = 0</span>. פותרים את המשוואה הזו: בדוגמה <span class="math">3x² - 12x + 9 = 3(x - 1)(x - 3) = 0</span>, ולכן <span class="math">x = 1</span> ו-<span class="math">x = 3</span> חשודות.</p>
+        <p>בתוך תחום ההגדרה, נקודה חשודה לקיצון היא נקודה שבה <span class="math">f'(x) = 0</span>. כשתחום ההגדרה מוגבל, בודקים גם את קצות התחום, כי גם בהם יכול להיות קיצון. פותרים את המשוואה <span class="math">f'(x) = 0</span>: בדוגמה <span class="math">3x² - 12x + 9 = 3(x - 1)(x - 3) = 0</span>, ולכן <span class="math">x = 1</span> ו-<span class="math">x = 3</span> חשודות.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
@@ -1712,7 +1712,7 @@
       <ul>
         <li><span class="tick">1</span><span><b>הנגזרת:</b> <span class="math" style="color:#9fd0ff">f'(x)</span> היא שיפוע המשיק; חיובית ← עלייה, שלילית ← ירידה.</span></li>
         <li><span class="tick">2</span><span><b>חוק החזקה:</b> <span class="math" style="color:#9fd0ff">(xⁿ)' = n·xⁿ⁻¹</span>, איבר-איבר.</span></li>
-        <li><span class="tick">3</span><span><b>קיצון:</b> רק היכן ש-<span class="math" style="color:#9fd0ff">f'(x) = 0</span> - נקודה חשודה.</span></li>
+        <li><span class="tick">3</span><span><b>קיצון:</b> בתוך התחום, היכן ש-<span class="math" style="color:#9fd0ff">f'(x) = 0</span> - נקודה חשודה. בתחום מוגבל בודקים גם את קצותיו.</span></li>
         <li><span class="tick">4</span><span><b>סוג הקיצון:</b> <span class="math" style="color:#ffd98a">+</span>→<span class="math" style="color:#ffd98a">-</span> מקסימום, <span class="math" style="color:#ffd98a">-</span>→<span class="math" style="color:#ffd98a">+</span> מינימום (בדיקת סימן).</span></li>
         <li><span class="tick">5</span><span><b>סקיצה:</b> חיתוכים + קיצון + תחומי עלייה/ירידה נותנים את הגרף.</span></li>
       </ul>
@@ -3644,7 +3644,7 @@
   var tips={
     top:'זהו באיזה שלב של החקירה אתם לפני שאתם מחשבים.',
     hook:'כמו רכבת הרים: יש עלייה, ירידה, ובפסגה או בתחתית הכיוון מתהפך - שם f\u0027=0.',
-    anatomy:'טיפ: קודם גוזרים, ואז מאפסים את f\u0027; רק במקומות האלה יכול להיות קיצון.',
+    anatomy:'טיפ: קודם גוזרים, ואז מאפסים את f\u0027. בתוך התחום רק במקומות האלה יכול להיות קיצון, ובתחום מוגבל בודקים גם את קצותיו.',
     concepts:'זכרו: ב-4 יח״ל קובעים סוג קיצון לפי שינוי סימן של f\u0027 בלבד - מושג הנגזרת השנייה כלל אינו נלמד ב-4 יח״ל.',
     examples:'בכל חקירה השיטה זהה: גוזרים, מאפסים, בודקים שינוי סימן, קובעים עלייה/ירידה.',
     practice:'ארבעה סטים, מהקל אל הקשה. כל התשובות נקיות. בחרו, בדקו, והתקדמו לסט הבא.',

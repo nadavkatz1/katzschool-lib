@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-01T00:36:44.147Z",
+ "generated": "2026-12-07T20:53:45.422Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2147,
- "free": 1552,
+ "total": 2151,
+ "free": 1556,
  "paid": 595,
  "items": [
   {
@@ -268,6 +268,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-definite-integral-area.html"
+  },
+  {
+   "slug": "f2-math-g7-data-and-frequency",
+   "title": "איסוף, ייצוג וקריאת מידע, שכיחות · משתנה ונתונים",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "איסוף, ייצוג וקריאת מידע, שכיחות · משתנה ונתונים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-data-and-frequency.html"
   },
   {
    "slug": "g4-diagonals",
@@ -1571,6 +1583,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g9-probability.html"
+  },
+  {
+   "slug": "f2-math-g7-probability",
+   "title": "הסתברות בהקשר של שכיחות יחסית · הסתברות: עד כמה סביר שתוצאה תתקבל",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "הסתברות בהקשר של שכיחות יחסית · הסתברות: עד כמה סביר שתוצאה תתקבל",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-probability.html"
   },
   {
    "slug": "g10-4u-conditional-probability",
@@ -5333,6 +5357,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-fractions-numberline.html"
   },
   {
+   "slug": "f2-math-g7-equal-expressions",
+   "title": "שוויון בין ביטויים אלגבריים · כמה ביטויים לאותו מצב",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "שוויון בין ביטויים אלגבריים · כמה ביטויים לאותו מצב",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-equal-expressions.html"
+  },
+  {
    "slug": "g11-5u-area-between-graphs",
    "title": "שטח בין גרפים",
    "subject": "math",
@@ -5529,6 +5565,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-frequency.html"
+  },
+  {
+   "slug": "f2-math-g7-relative-frequency",
+   "title": "שכיחות יחסית · שכיחות יחסית בשבר ובמספר עשרוני",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "שכיחות יחסית · שכיחות יחסית בשבר ובמספר עשרוני",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-relative-frequency.html"
   },
   {
    "slug": "arabic-g9-negation-future",
