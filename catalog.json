@@ -1,11 +1,11 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-07T20:53:45.422Z",
+ "generated": "2026-12-08T03:46:51.310Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2151,
- "free": 1556,
- "paid": 595,
+ "total": 2160,
+ "free": 1572,
+ "paid": 588,
  "items": [
   {
    "slug": "english-g11-relative-whole-clause",
@@ -863,6 +863,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g4-havanat-hanikra.html"
   },
   {
+   "slug": "hebrew-g11-useful-text",
+   "title": "הבנת הנקרא: טקסט שימושי",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "הבנת הנקרא: טקסט שימושי",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-useful-text.html"
+  },
+  {
    "slug": "hebrew-g6-havanat-hanikra",
    "title": "הבנת הנקרא: כוונות ועמדות",
    "subject": "hebrew",
@@ -930,8 +942,9 @@
    "gradeTrack": "g11",
    "kind": "lesson",
    "topic": "הגזרות: זיהוי מלא",
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-gzarot.html"
   },
   {
    "slug": "hebrew-g7-phonology-dagesh",
@@ -1498,8 +1511,9 @@
    "gradeTrack": "g11",
    "kind": "lesson",
    "topic": "הסביל: מטרת השימוש והעלמת עושה הפעולה",
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-active-passive.html"
   },
   {
    "slug": "g12-4u-geometric-sequence",
@@ -1856,6 +1870,18 @@
    "track": "hebrew"
   },
   {
+   "slug": "hebrew-g11-adapted-11241",
+   "title": "השאלון המותאם 11241: מה שונה",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "השאלון המותאם 11241: מה שונה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-adapted-11241.html"
+  },
+  {
    "slug": "g5-decimal-meaning",
    "title": "השבר העשרוני: עשיריות, מאיות, אלפיות",
    "subject": "math",
@@ -2167,8 +2193,9 @@
    "gradeTrack": "g11",
    "kind": "lesson",
    "topic": "חזרה מסכמת במערכת הצורות",
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-morphology-review.html"
   },
   {
    "slug": "hebrew-g11-syntax-review",
@@ -2739,8 +2766,9 @@
    "gradeTrack": "g11",
    "kind": "lesson",
    "topic": "טקסטים בלתי רציפים ובלתי מילוליים",
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-nonverbal-texts.html"
   },
   {
    "slug": "g11-3u-trigonometry-right-triangle",
@@ -4313,8 +4341,9 @@
    "gradeTrack": "g11",
    "kind": "lesson",
    "topic": "ניתוח תחבירי מלא: הנשוא לסוגיו, ההצרכה והחלק הכולל",
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-sentence-parts.html"
   },
   {
    "slug": "g6-cylinder-volume",
@@ -4795,6 +4824,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-5u-accumulation-function.html"
   },
   {
+   "slug": "hebrew-g11-punctuation",
+   "title": "פיסוק לפי הנחיות",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "פיסוק לפי הנחיות",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-punctuation.html"
+  },
+  {
    "slug": "hebrew-g11-question-cracking",
    "title": "פיצוח שאלה וניסוח תשובה",
    "subject": "hebrew",
@@ -4825,8 +4866,9 @@
    "gradeTrack": "g11",
    "kind": "lesson",
    "topic": "פסוקיות התיאור: שמונת הסוגים",
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-adverbial-clauses.html"
   },
   {
    "slug": "hebrew-g11-subject-predicate-clauses",
@@ -5060,8 +5102,9 @@
    "gradeTrack": "g11",
    "kind": "lesson",
    "topic": "ציון התלקיט: סמל 11283 ושאלון 11282",
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-portfolio-grade.html"
   },
   {
    "slug": "hebrew-g8-construct",
@@ -5613,6 +5656,18 @@
    "track": "hebrew"
   },
   {
+   "slug": "hebrew-g11-number-name-scope",
+   "title": "שם המספר: סודר, סתמי ותאריכים",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "שם המספר: סודר, סתמי ותאריכים",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-number-name-scope.html"
+  },
+  {
    "slug": "hebrew-g10-number-name",
    "title": "שם המספר: תקינות",
    "subject": "hebrew",
@@ -6119,18 +6174,6 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g5-comparative.html"
   },
   {
-   "slug": "english-g10-continuous-repeated",
-   "title": "Continuous for repeated actions",
-   "subject": "english",
-   "grade": "10",
-   "gradeTrack": "g10",
-   "kind": "lesson",
-   "topic": "Continuous for repeated actions",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-continuous-repeated.html"
-  },
-  {
    "slug": "english-g10-emphatic-do",
    "title": "Emphatic do: I DO have a reason",
    "subject": "english",
@@ -6166,18 +6209,6 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g9-first-conditional.html"
   },
   {
-   "slug": "english-g10-future-progressive",
-   "title": "Future Continuous",
-   "subject": "english",
-   "grade": "10",
-   "gradeTrack": "g10",
-   "kind": "lesson",
-   "topic": "Future Continuous",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-future-progressive.html"
-  },
-  {
    "slug": "english-g11-future-in-the-past",
    "title": "Future in the past: was going to",
    "subject": "english",
@@ -6199,6 +6230,18 @@
    "topic": "Future Perfect",
    "access": "paid",
    "track": "english"
+  },
+  {
+   "slug": "english-g10-future-progressive",
+   "title": "Future Progressive",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": "Future Progressive",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-future-progressive.html"
   },
   {
    "slug": "english-g5-will",
@@ -6609,42 +6652,6 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g8-passive-present-simple.html"
   },
   {
-   "slug": "english-g7-past-continuous-affirmative",
-   "title": "Past Continuous: Affirmative",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Past Continuous: Affirmative",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-past-continuous-affirmative.html"
-  },
-  {
-   "slug": "english-g7-past-continuous-negative",
-   "title": "Past Continuous: Negative",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Past Continuous: Negative",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-past-continuous-negative.html"
-  },
-  {
-   "slug": "english-g8-past-continuous-questions",
-   "title": "Past Continuous: Questions",
-   "subject": "english",
-   "grade": "8",
-   "gradeTrack": "g8",
-   "kind": "lesson",
-   "topic": "Past Continuous: Questions",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g8-past-continuous-questions.html"
-  },
-  {
    "slug": "english-g5-was-were",
    "title": "Past of \"be\": was / were",
    "subject": "english",
@@ -6669,15 +6676,51 @@
   },
   {
    "slug": "english-g11-past-perfect-continuous",
-   "title": "Past perfect continuous",
+   "title": "Past perfect progressive",
    "subject": "english",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "lesson",
-   "topic": "Past perfect continuous",
+   "topic": "Past perfect progressive",
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g11-past-perfect-continuous.html"
+  },
+  {
+   "slug": "english-g7-past-continuous-affirmative",
+   "title": "Past Progressive: Affirmative",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Past Progressive: Affirmative",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-past-continuous-affirmative.html"
+  },
+  {
+   "slug": "english-g7-past-continuous-negative",
+   "title": "Past Progressive: Negative",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Past Progressive: Negative",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-past-continuous-negative.html"
+  },
+  {
+   "slug": "english-g8-past-continuous-questions",
+   "title": "Past Progressive: Questions",
+   "subject": "english",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "Past Progressive: Questions",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g8-past-continuous-questions.html"
   },
   {
    "slug": "english-g7-past-simple-be-affirmative",
@@ -6727,12 +6770,12 @@
   },
   {
    "slug": "english-g8-past-simple-vs-continuous",
-   "title": "Past Simple vs Past Continuous",
+   "title": "Past Simple vs Past Progressive",
    "subject": "english",
    "grade": "8",
    "gradeTrack": "g8",
    "kind": "lesson",
-   "topic": "Past Simple vs Past Continuous",
+   "topic": "Past Simple vs Past Progressive",
    "access": "paid",
    "track": "english"
   },
@@ -6923,99 +6966,6 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g4-prepositions.html"
   },
   {
-   "slug": "english-g4-present-continuous",
-   "title": "Present Continuous",
-   "subject": "english",
-   "grade": "4",
-   "gradeTrack": "g4",
-   "kind": "lesson",
-   "topic": "Present Continuous",
-   "access": "paid",
-   "track": "english"
-  },
-  {
-   "slug": "english-g7-present-continuous-affirmative",
-   "title": "Present Continuous: Affirmative",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Present Continuous: Affirmative",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-affirmative.html"
-  },
-  {
-   "slug": "english-g7-present-continuous-mixed",
-   "title": "Present Continuous: Mixed Practice",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Present Continuous: Mixed Practice",
-   "access": "paid",
-   "track": "english"
-  },
-  {
-   "slug": "english-g7-present-continuous-negative",
-   "title": "Present Continuous: Negative",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Present Continuous: Negative",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-negative.html"
-  },
-  {
-   "slug": "english-g5-present-continuous",
-   "title": "Present Continuous: not, questions, these days",
-   "subject": "english",
-   "grade": "5",
-   "gradeTrack": "g5",
-   "kind": "lesson",
-   "topic": "Present Continuous: not, questions, these days",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g5-present-continuous.html"
-  },
-  {
-   "slug": "english-g7-present-continuous-review",
-   "title": "Present Continuous: Review",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Present Continuous: Review",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-review.html"
-  },
-  {
-   "slug": "english-g7-present-continuous-wh-questions",
-   "title": "Present Continuous: Wh- Questions",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Present Continuous: Wh- Questions",
-   "access": "paid",
-   "track": "english"
-  },
-  {
-   "slug": "english-g7-present-continuous-yesno-questions",
-   "title": "Present Continuous: Yes/No Questions",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "lesson",
-   "topic": "Present Continuous: Yes/No Questions",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-yesno-questions.html"
-  },
-  {
    "slug": "english-g9-present-perfect",
    "title": "Present Perfect",
    "subject": "english",
@@ -7029,14 +6979,107 @@
   },
   {
    "slug": "english-g11-present-perfect-progressive",
-   "title": "Present Perfect Continuous",
+   "title": "Present Perfect Progressive",
    "subject": "english",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "lesson",
-   "topic": "Present Perfect Continuous",
+   "topic": "Present Perfect Progressive",
    "access": "paid",
    "track": "english"
+  },
+  {
+   "slug": "english-g4-present-continuous",
+   "title": "Present Progressive",
+   "subject": "english",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "lesson",
+   "topic": "Present Progressive",
+   "access": "paid",
+   "track": "english"
+  },
+  {
+   "slug": "english-g7-present-continuous-affirmative",
+   "title": "Present Progressive: Affirmative",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Present Progressive: Affirmative",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-affirmative.html"
+  },
+  {
+   "slug": "english-g7-present-continuous-mixed",
+   "title": "Present Progressive: Mixed Practice",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Present Progressive: Mixed Practice",
+   "access": "paid",
+   "track": "english"
+  },
+  {
+   "slug": "english-g7-present-continuous-negative",
+   "title": "Present Progressive: Negative",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Present Progressive: Negative",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-negative.html"
+  },
+  {
+   "slug": "english-g5-present-continuous",
+   "title": "Present Progressive: not, questions, these days",
+   "subject": "english",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "lesson",
+   "topic": "Present Progressive: not, questions, these days",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g5-present-continuous.html"
+  },
+  {
+   "slug": "english-g7-present-continuous-review",
+   "title": "Present Progressive: Review",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Present Progressive: Review",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-review.html"
+  },
+  {
+   "slug": "english-g7-present-continuous-wh-questions",
+   "title": "Present Progressive: Wh- Questions",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Present Progressive: Wh- Questions",
+   "access": "paid",
+   "track": "english"
+  },
+  {
+   "slug": "english-g7-present-continuous-yesno-questions",
+   "title": "Present Progressive: Yes/No Questions",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "Present Progressive: Yes/No Questions",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-continuous-yesno-questions.html"
   },
   {
    "slug": "english-g4-present-simple",
@@ -7064,12 +7107,12 @@
   },
   {
    "slug": "english-g7-present-simple-vs-continuous",
-   "title": "Present Simple vs Present Continuous",
+   "title": "Present Simple vs Present Progressive",
    "subject": "english",
    "grade": "7",
    "gradeTrack": "g7",
    "kind": "lesson",
-   "topic": "Present Simple vs Present Continuous",
+   "topic": "Present Simple vs Present Progressive",
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-simple-vs-continuous.html"
@@ -7155,6 +7198,18 @@
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-present-simple-yesno-questions.html"
+  },
+  {
+   "slug": "english-g10-continuous-repeated",
+   "title": "Progressive for repeated actions",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": "Progressive for repeated actions",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-continuous-repeated.html"
   },
   {
    "slug": "english-g4-pronouns",
@@ -7380,12 +7435,12 @@
   },
   {
    "slug": "english-g11-passive-present-continuous",
-   "title": "The present continuous passive",
+   "title": "The present progressive passive",
    "subject": "english",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "lesson",
-   "topic": "The present continuous passive",
+   "topic": "The present progressive passive",
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g11-passive-present-continuous.html"
@@ -8721,6 +8776,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g4-havanat-hanikra-practice.html"
   },
   {
+   "slug": "hebrew-g11-useful-text-practice",
+   "title": "תרגול מדורג - טקסט שימושי",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "practice",
+   "topic": "הבנת הנקרא: טקסט שימושי",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-useful-text-practice.html"
+  },
+  {
    "slug": "hebrew-g6-havanat-hanikra-practice",
    "title": "תרגול הבנת הנקרא: כוונות ועמדות",
    "subject": "hebrew",
@@ -9686,6 +9753,18 @@
    "topic": "הרכבת משפט תקין",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "hebrew-g11-adapted-11241-practice",
+   "title": "תרגול מדורג - השאלון המותאם 11241",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "practice",
+   "topic": "השאלון המותאם 11241: מה שונה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-adapted-11241-practice.html"
   },
   {
    "slug": "g5-decimal-meaning-practice",
@@ -12558,6 +12637,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-5u-accumulation-function-practice.html"
   },
   {
+   "slug": "hebrew-g11-punctuation-practice",
+   "title": "תרגול: פיסוק לפי הנחיות",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "practice",
+   "topic": "פיסוק לפי הנחיות",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-punctuation-practice.html"
+  },
+  {
    "slug": "hebrew-g11-question-cracking-practice",
    "title": "תרגול מדורג - פיצוח שאלה וניסוח תשובה",
    "subject": "hebrew",
@@ -13354,6 +13445,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g7-numbers-gender-practice.html"
   },
   {
+   "slug": "hebrew-g11-number-name-scope-practice",
+   "title": "תרגול שם המספר: סודר, סתמי ותאריכים",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "practice",
+   "topic": "שם המספר: סודר, סתמי ותאריכים",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-number-name-scope-practice.html"
+  },
+  {
    "slug": "hebrew-g10-number-name-practice",
    "title": "תרגול שם המספר: תקינות",
    "subject": "hebrew",
@@ -13903,18 +14006,6 @@
    "track": "english"
   },
   {
-   "slug": "english-g10-practice-continuous-repeated",
-   "title": "Practice: temporary habits and complaints",
-   "subject": "english",
-   "grade": "10",
-   "gradeTrack": "g10",
-   "kind": "practice",
-   "topic": "Continuous for repeated actions",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-practice-continuous-repeated.html"
-  },
-  {
    "slug": "english-g4-practice-days-weather",
    "title": "Days & Weather: Practice",
    "subject": "english",
@@ -13974,18 +14065,6 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g7-practice-future.html"
   },
   {
-   "slug": "english-g10-practice-future-progressive",
-   "title": "Practice: Future Continuous",
-   "subject": "english",
-   "grade": "10",
-   "gradeTrack": "g10",
-   "kind": "practice",
-   "topic": "Future Continuous",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-practice-future-progressive.html"
-  },
-  {
    "slug": "english-g11-practice-future-in-the-past",
    "title": "Practice: was going to",
    "subject": "english",
@@ -14008,6 +14087,18 @@
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g11-practice-future-perfect.html"
+  },
+  {
+   "slug": "english-g10-practice-future-progressive",
+   "title": "Practice: Future Progressive",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "practice",
+   "topic": "Future Progressive",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-practice-future-progressive.html"
   },
   {
    "slug": "english-g5-practice-will",
@@ -14220,18 +14311,6 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g8-practice-passive.html"
   },
   {
-   "slug": "english-g8-practice-past-continuous",
-   "title": "Practice: Past Continuous",
-   "subject": "english",
-   "grade": "8",
-   "gradeTrack": "g8",
-   "kind": "practice",
-   "topic": "Past Continuous",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g8-practice-past-continuous.html"
-  },
-  {
    "slug": "english-g5-practice-was-were",
    "title": "Past of \"be\": was / were - Practice",
    "subject": "english",
@@ -14256,14 +14335,26 @@
   },
   {
    "slug": "english-g11-practice-past-perfect-continuous",
-   "title": "Practice: past perfect continuous",
+   "title": "Practice: past perfect progressive",
    "subject": "english",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "practice",
-   "topic": "Past perfect continuous",
+   "topic": "Past perfect progressive",
    "access": "paid",
    "track": "english"
+  },
+  {
+   "slug": "english-g8-practice-past-continuous",
+   "title": "Practice: Past Progressive",
+   "subject": "english",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "practice",
+   "topic": "Past Progressive",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g8-practice-past-continuous.html"
   },
   {
    "slug": "english-g7-practice-past-simple",
@@ -14406,41 +14497,6 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g4-practice-prepositions.html"
   },
   {
-   "slug": "english-g4-practice-present-continuous",
-   "title": "Present Continuous: Practice",
-   "subject": "english",
-   "grade": "4",
-   "gradeTrack": "g4",
-   "kind": "practice",
-   "topic": "Present Continuous",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g4-practice-present-continuous.html"
-  },
-  {
-   "slug": "english-g7-practice-present-continuous",
-   "title": "Practice: Present Continuous",
-   "subject": "english",
-   "grade": "7",
-   "gradeTrack": "g7",
-   "kind": "practice",
-   "topic": "Present Continuous",
-   "access": "paid",
-   "track": "english"
-  },
-  {
-   "slug": "english-g5-practice-present-continuous",
-   "title": "Present Continuous: not & questions - Practice",
-   "subject": "english",
-   "grade": "5",
-   "gradeTrack": "g5",
-   "kind": "practice",
-   "topic": "Present Continuous: not, questions, these days",
-   "access": "free",
-   "track": "english",
-   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g5-practice-present-continuous.html"
-  },
-  {
    "slug": "english-g9-practice-present-perfect",
    "title": "Practice: Present Perfect",
    "subject": "english",
@@ -14454,15 +14510,50 @@
   },
   {
    "slug": "english-g11-practice-present-perfect-progressive",
-   "title": "Practice: Present Perfect Continuous",
+   "title": "Practice: Present Perfect Progressive",
    "subject": "english",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "practice",
-   "topic": "Present Perfect Continuous",
+   "topic": "Present Perfect Progressive",
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g11-practice-present-perfect-progressive.html"
+  },
+  {
+   "slug": "english-g4-practice-present-continuous",
+   "title": "Present Progressive: Practice",
+   "subject": "english",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "practice",
+   "topic": "Present Progressive",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g4-practice-present-continuous.html"
+  },
+  {
+   "slug": "english-g7-practice-present-continuous",
+   "title": "Practice: Present Progressive",
+   "subject": "english",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "practice",
+   "topic": "Present Progressive",
+   "access": "paid",
+   "track": "english"
+  },
+  {
+   "slug": "english-g5-practice-present-continuous",
+   "title": "Present Progressive: not & questions - Practice",
+   "subject": "english",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "practice",
+   "topic": "Present Progressive: not, questions, these days",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g5-practice-present-continuous.html"
   },
   {
    "slug": "english-g4-practice-present-simple",
@@ -14508,6 +14599,18 @@
    "topic": "Present Simple: general truths",
    "access": "paid",
    "track": "english"
+  },
+  {
+   "slug": "english-g10-practice-continuous-repeated",
+   "title": "Practice: temporary habits and complaints",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "practice",
+   "topic": "Progressive for repeated actions",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-practice-continuous-repeated.html"
   },
   {
    "slug": "english-g4-practice-pronouns",
@@ -14751,7 +14854,7 @@
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "practice",
-   "topic": "The present continuous passive",
+   "topic": "The present progressive passive",
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g11-practice-passive-present-continuous.html"
@@ -17592,7 +17695,7 @@
   },
   {
    "slug": "summer-english-g4-g5-ch2",
-   "title": "פרק 2: Present simple and present continuous",
+   "title": "פרק 2: Present simple and present progressive",
    "subject": "english",
    "grade": "5",
    "gradeTrack": "g5",
@@ -17662,7 +17765,7 @@
   },
   {
    "slug": "summer-english-g5-g6-ch2",
-   "title": "Chapter 2: Present simple, present continuous and past simple",
+   "title": "Chapter 2: Present simple, present progressive and past simple",
    "subject": "english",
    "grade": "6",
    "gradeTrack": "g6",
@@ -20284,6 +20387,18 @@
    "topic": "11281",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "hebrew-bagrut-11282",
+   "title": "בגרות לתרגול בסגנון שאלון 11282 - עברית: הבנה, הבעה ולשון",
+   "subject": "hebrew",
+   "grade": null,
+   "gradeTrack": "11282",
+   "kind": "bagrut",
+   "topic": "11282",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-bagrut-11282.html"
   },
   {
    "slug": "arabic-bagrut-18371",

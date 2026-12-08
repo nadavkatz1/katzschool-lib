@@ -1406,7 +1406,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">איך יודעים ששני משולשים דומים?</span> מספיק להראות ששתי זוויות במשולש אחד שוות לשתי זוויות במשולש השני - משפט <b>ז.ז</b>. ברגע שיש דמיון, כל הצלעות המתאימות עומדות באותו יחס <span class="math">k</span>, ההיקפים ביחס <span class="math">k</span> והשטחים ביחס <span class="math">k²</span>. הכלי החזק ביותר לזה הוא <b>ישר מקביל לצלע</b> (משפט תאלס): הוא חותך משולש קטן דומה למקורי, ומכאן נגזרות כל הפרופורציות.</p>
+      <p><span class="big">איך יודעים ששני משולשים דומים?</span> מספיק להראות ששתי זוויות במשולש אחד שוות לשתי זוויות במשולש השני - משפט <b>ז.ז</b>. ברגע שיש דמיון, כל הצלעות המתאימות עומדות באותו יחס <span class="math">k</span>, ההיקפים ביחס <span class="math">k</span> והשטחים ביחס <span class="math">k²</span>. מבנה נפוץ שבו מופיע דמיון הוא <b>ישר מקביל לצלע</b>: הוא חותך משולש קטן הדומה למקורי לפי <b>ז.ז</b>, ומיחס הדמיון מחשבים את הצלעות.</p>
     </div>
     <div class="sm-scene" id="smScene" aria-hidden="true">
       <svg class="sm-svg" viewBox="0 0 640 340" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
@@ -1470,8 +1470,8 @@
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
-        <h3>ישר מקביל לצלע (תאלס)</h3>
-        <p>ישר המקביל לצלע אחת של משולש וחותך את שתי הצלעות האחרות יוצר משולש קטן <b>דומה</b> למקורי (לפי ז.ז - זוויות מתאימות שוות בין מקבילים). זהו הכלי המרכזי להוכחת דמיון ולחישוב קטעים פרופורציונליים.</p>
+        <h3>ישר מקביל לצלע יוצר משולש דומה</h3>
+        <p>ישר המקביל לצלע אחת של משולש וחותך את שתי הצלעות האחרות יוצר משולש קטן <b>דומה</b> למקורי (לפי ז.ז - זוויות מתאימות שוות בין מקבילים). זהו מבנה נפוץ בהוכחות דמיון: מוצאים את יחס הדמיון <span class="math">k</span> ומחשבים ממנו צלעות מתאימות.</p>
       </div>
     </div>
 
@@ -1538,7 +1538,7 @@
       </div>
       <div class="grapher-body">
         <div class="canvas-pane">
-          <canvas id="graph" aria-label="שני משולשים דומים אינטראקטיביים ביחס דמיון k, עם ישר מקביל לצלע (תאלס)"></canvas>
+          <canvas id="graph" aria-label="שני משולשים דומים אינטראקטיביים ביחס דמיון k, עם ישר מקביל לצלע שיוצר משולש דומה"></canvas>
         </div>
         <div class="controls">
           <div class="readout">
@@ -1593,7 +1593,7 @@
           <li><b>המבנה:</b> במשולש <span class="math">ABC</span> מעבירים ישר <span class="math">DE ∥ BC</span> החותך את <span class="math">AB</span> ב-<span class="math">D</span> ואת <span class="math">AC</span> ב-<span class="math">E</span>.</li>
           <li><b>הוכחת הדמיון:</b> הזווית <span class="math">A</span> משותפת, והזווית <span class="math">∠ADE = ∠ABC</span> (זוויות מתאימות בין המקבילים <span class="math">DE ∥ BC</span>). לפי <span class="math">ז.ז</span> מתקיים <span class="math">△ADE ∼ △ABC</span>.</li>
           <li><b>חישוב:</b> אם <span class="math">AD = 3</span>, <span class="math">AB = 5</span> ו-<span class="math">BC = 10</span>, אז <span class="math">k = <span class="frac"><span class="fn">AD</span><span class="fd">AB</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span>, ולכן <span class="math">DE = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span> · 10 = 6</span>.</li>
-          <li class="result"><span class="res-lbl">התשובה</span> הישר המקביל יצר משולש דומה, וממנו <span class="math">DE = 6</span> - קטע פרופורציונלי לצלע <span class="math">BC</span>.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> הישר המקביל יצר משולש דומה, וממנו <span class="math">DE = 6</span> - הצלע המתאימה לצלע <span class="math">BC</span>.</li>
         </ol>
       </div>
     </div>
@@ -1607,7 +1607,7 @@
       </div>
       <div class="score">ניקוד: <span class="s-num"><span id="scoreNum">0</span> / <span id="scoreTot">0</span></span></div>
     </div>
-    <p class="instr">תרגול מקיף בשלוש רמות: יסוד (חישוב יחס וצלע מתאימה ישירות), יישום (היקף, שטח וקטעים פרופורציונליים), ורמת בגרות (שאלה רב-שלבית עם נימוק והוכחת דמיון). פתרו סט, ועברו לסט הבא עם החצים. בשאלות עם הקלדה אפשר לפתוח מקלדת מתמטית, ובכל שלב את המחשבון של נדב כץ - כולל לשונית "פותר הדמיון".</p>
+    <p class="instr">תרגול מקיף בשלוש רמות: יסוד (חישוב יחס וצלע מתאימה ישירות), יישום (היקף, שטח וצלעות מתאימות), ורמת בגרות (שאלה רב-שלבית עם נימוק והוכחת דמיון). פתרו סט, ועברו לסט הבא עם החצים. בשאלות עם הקלדה אפשר לפתוח מקלדת מתמטית, ובכל שלב את המחשבון של נדב כץ - כולל לשונית "פותר הדמיון".</p>
     <div id="quiz"></div>
   </section>
 
@@ -1672,7 +1672,7 @@
         <li><span class="tick">2</span><span><b>יחס דמיון:</b> כל שתי צלעות מתאימות ביחס קבוע <span class="math" style="color:#ffd98a">k</span>; צלע מתאימה = צלע <span class="math" style="color:#9fd0ff">· k</span>.</span></li>
         <li><span class="tick">3</span><span><b>היקפים:</b> יחס ההיקפים שווה ליחס הדמיון <span class="math" style="color:#9fd0ff">k</span>.</span></li>
         <li><span class="tick">4</span><span><b>שטחים:</b> יחס השטחים הוא <span class="math" style="color:#ffd98a">k²</span> (למשל <span class="math" style="color:#9fd0ff">k = 2 → 4</span>).</span></li>
-        <li><span class="tick">5</span><span><b>תאלס:</b> ישר מקביל לצלע יוצר משולש דומה - כלי להוכחה ולקטעים פרופורציונליים.</span></li>
+        <li><span class="tick">5</span><span><b>ישר מקביל לצלע:</b> יוצר משולש דומה לפי ז.ז - ממנו מוצאים את k ומחשבים צלעות מתאימות.</span></li>
       </ul>
     </div>
 
@@ -1846,7 +1846,7 @@
       });
   }
 
-  /* ===== Interactive similar triangles: ratio k, side ×k, perimeter k, area k², Thales line ===== */
+  /* ===== Interactive similar triangles: ratio k, side ×k, perimeter k, area k², parallel line (AA) ===== */
   var canvas = document.getElementById('graph');
   var ctx = canvas.getContext('2d');
   var kS = document.getElementById('kSlider'), sideS = document.getElementById('sideSlider');
@@ -1914,7 +1914,7 @@
     var sA = [sBx + baseW*0.32, sCy - baseH];
     tri([sB, sC, sA], 'rgba(43,115,255,0.15)', '#2B73FF', 3.5);
 
-    /* Thales parallel line inside the small triangle: DE ∥ BC at 45% up from base */
+    /* parallel line (similar triangle by AA) inside the small triangle: DE ∥ BC at 45% up from base */
     var t = 0.55; // fraction from apex A toward base
     function lerp(p, q, f){ return [p[0]+(q[0]-p[0])*f, p[1]+(q[1]-p[1])*f]; }
     var D = lerp(sA, sB, t), E = lerp(sA, sC, t);
@@ -2117,9 +2117,9 @@
     { title:'יישום - היקף, שטח וקטעים', qs:[
       {type:'num', text:'משולשים דומים ביחס דמיון <span class="math">k = 2</span>. שטח הקטן הוא <span class="math">15</span> - מהו שטח הגדול?', answer:60, explain:'יחס השטחים <span class="math">k² = 4</span>, ולכן <span class="math">15 · 4 = 60</span>.'},
       {type:'num', text:'משולשים דומים ביחס דמיון <span class="math">k = 3</span>. היקף הקטן הוא <span class="math">14</span> - מהו היקף הגדול?', answer:42, explain:'יחס ההיקפים שווה ל-<span class="math">k = 3</span>, ולכן <span class="math">14 · 3 = 42</span>.'},
-      {type:'num', text:'במשולש <span class="math">ABC</span> מעבירים <span class="math">DE ∥ BC</span> כך ש-<span class="math">△ADE ∼ △ABC</span> ביחס <span class="math"><span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span>. אם <span class="math">BC = 10</span>, מהו <span class="math">DE</span>?', answer:6, explain:'<span class="math">DE = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span> · 10 = 6</span>. הישר המקביל יוצר משולש דומה (תאלס).'},
+      {type:'num', text:'במשולש <span class="math">ABC</span> מעבירים <span class="math">DE ∥ BC</span> כך ש-<span class="math">△ADE ∼ △ABC</span> ביחס <span class="math"><span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span>. אם <span class="math">BC = 10</span>, מהו <span class="math">DE</span>?', answer:6, explain:'<span class="math">DE = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span> · 10 = 6</span>. הישר המקביל יוצר משולש דומה לפי ז.ז, ולכן <span class="math">DE</span> היא הצלע המתאימה ל-<span class="math">BC</span>.'},
       {type:'num', text:'משולשים דומים ביחס דמיון <span class="math">k = 2.5</span>. לצלע <span class="math">4</span> בקטן - מהי הצלע המתאימה בגדול?', answer:10, explain:'<span class="math">4 · 2.5 = 10</span> (צלע מתאימה = צלע · k).'},
-      {type:'mc', text:'ישר מקביל לצלע במשולש חותך את שתי הצלעות האחרות. המשולש הקטן שנוצר הוא:', options:['חופף למקורי','דומה למקורי','בעל אותו שטח','ישר-זווית תמיד'], correct:1, explain:'לפי משפט תאלס וזוויות מתאימות בין מקבילים (ז.ז) - המשולש הקטן דומה למקורי.'},
+      {type:'mc', text:'ישר מקביל לצלע במשולש חותך את שתי הצלעות האחרות. המשולש הקטן שנוצר הוא:', options:['חופף למקורי','דומה למקורי','בעל אותו שטח','ישר-זווית תמיד'], correct:1, explain:'הזווית בקדקוד משותפת, וזוויות מתאימות בין מקבילים שוות; לפי ז.ז המשולש הקטן דומה למקורי.'},
       {type:'num', text:'שני משולשים דומים; שטח הגדול <span class="math">100</span> ושטח הקטן <span class="math">25</span>. מהו יחס הדמיון <span class="math">k</span>?', answer:2, explain:'יחס השטחים <span class="math"><span class="frac"><span class="fn">100</span><span class="fd">25</span></span> = 4 = k²</span>, ולכן <span class="math">k = 2</span>.'}
     ]},
     { title:'רמת בגרות - הוכחה ושאלה רב-שלבית', qs:[
