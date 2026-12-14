@@ -1443,7 +1443,7 @@
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>הטבלה הסטנדרטית</h3>
-        <p>הטבלה מחזירה לכל <span class="math">z</span> את <b>האחוז שמתחתיו</b> (השטח משמאל). למשל <span class="math">z = 1</span> נותן כ-<span class="math">84%</span>, ו-<span class="math">z = 2</span> נותן כ-<span class="math">97.5%</span>.</p>
+        <p>הטבלה מחזירה לכל <span class="math">z</span> את <b>האחוז שמתחתיו</b> (השטח משמאל). למשל <span class="math">z = 1</span> נותן כ-<span class="math">84%</span>, ו-<span class="math">z = 2</span> נותן כ-<span class="math">97.73%</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
@@ -1463,7 +1463,7 @@
       <div class="card glass-hover reveal">
         <span class="step">6</span>
         <h3>מהחלק היחסי לערך</h3>
-        <p>הכיוון ההפוך: מהחלק היחסי מוצאים את <span class="math">z</span> בטבלה, ואז <span class="pill gold">x = μ + z·σ</span>. הציון שמתחתיו כ-<span class="math">97.5%</span> נותן <span class="math">z = 2</span>, ולכן <span class="math">x = 70 + 2·8 = 86</span>.</p>
+        <p>הכיוון ההפוך: מהחלק היחסי מוצאים את <span class="math">z</span> בטבלה, ואז <span class="pill gold">x = μ + z·σ</span>. הציון שמתחתיו <span class="math">97.5%</span>: בטבלה <span class="math">0.9750</span> מופיע ב-<span class="math">z = 1.96</span>, ולכן <span class="math">x = 70 + 1.96·8 = 85.68</span>.</p>
       </div>
     </div>
 
@@ -1575,12 +1575,12 @@
         </ol>
       </div>
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl">מהו הציון שמתחתיו כ-97.5% מהתלמידים?</span></div>
+        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl">מהו הציון שמתחתיו 97.5% מהתלמידים?</span></div>
         <ol class="steps">
-          <li><b>מהחלק היחסי ל-z:</b> חלק יחסי של כ-<span class="math">97.5%</span> מתאים ל-<span class="math">z = 2</span> בטבלה הסטנדרטית.</li>
-          <li><b>מ-z לערך:</b> <span class="math">x = μ + z·σ = 70 + 2·8</span>.</li>
-          <li><b>מחשבים:</b> <span class="math">x = 70 + 16 = 86</span>.</li>
-          <li class="result"><span class="res-lbl">התשובה</span> הציון שמתחתיו כ-<span class="math">97.5%</span> מהתלמידים הוא <span class="math">86</span> - שתי סטיות תקן מעל הממוצע.</li>
+          <li><b>מהחלק היחסי ל-z:</b> מחפשים בתוך הטבלה את <span class="math">0.9750</span>. הוא נמצא בשורה <span class="math">1.9</span> ובעמודה <span class="math">0.06</span>, כלומר <span class="math">z = 1.96</span>.</li>
+          <li><b>מ-z לערך:</b> <span class="math">x = μ + z·σ = 70 + 1.96·8</span>.</li>
+          <li><b>מחשבים:</b> <span class="math">x = 70 + 15.68 = 85.68</span>.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> הציון שמתחתיו <span class="math">97.5%</span> מהתלמידים הוא <span class="math">85.68</span>. שימו לב: זה לא <span class="math">z = 2</span>, כי מתחת ל-<span class="math">z = 2</span> יש <span class="math">97.73%</span>.</li>
         </ol>
       </div>
     </div>
@@ -2169,7 +2169,7 @@
     { title:'רמת בגרות - שאלה רב-שלבית ומעבר לערך', qs:[
       {type:'num', text:'משקל תפוחים מתפלג נורמלית עם <span class="math">\u03BC = 150</span> גרם ו-<span class="math">\u03C3 = 20</span> גרם. (א) מהו ציון התקן <span class="math">z</span> של תפוח במשקל <span class="math">170</span> גרם?', answer:1, explain:'<span class="math">z = (170 \u2212 150)/20 = <span class="frac"><span class="fn">20</span><span class="fd">20</span></span> = 1</span>.'},
       {type:'num', text:'לאותה התפלגות (<span class="math">\u03BC = 150, \u03C3 = 20</span>): (ב) כמה אחוז (בערך) מהתפוחים שוקלים פחות מ-<span class="math">170</span> גרם?', answer:84, explain:'<span class="math">z = 1</span>, ומהטבלה כ-<span class="math">84%</span> מתחתיו.'},
-      {type:'num', text:'לאותה התפלגות: (ג) מהו המשקל שמתחתיו כ-<span class="math">97.5%</span> מהתפוחים? (בגרמים)', answer:190, explain:'חלק יחסי של <span class="math">97.5%</span> נותן <span class="math">z = 2</span>, ולכן <span class="math">x = 150 + 2\u00B720 = 190</span>.'},
+      {type:'num', text:'לאותה התפלגות: (ג) מהו המשקל שמתחתיו <span class="math">97.5%</span> מהתפוחים? (בגרמים)', answer:189.2, explain:'בטבלה <span class="math">0.9750</span> מופיע ב-<span class="math">z = 1.96</span>, ולכן <span class="math">x = 150 + 1.96\u00B720 = 150 + 39.2 = 189.2</span> גרם.'},
       {type:'mc', text:'לאותה התפלגות: (ד) כמה אחוז מהתפוחים שוקלים בין <span class="math">130</span> ל-<span class="math">170</span> גרם?', options:['<span class="math">95%</span>','<span class="math">99.7%</span>','<span class="math">50%</span>','<span class="math">68%</span>'], correct:3, explain:'<span class="math">130</span> ו-<span class="math">170</span> מתאימים ל-<span class="math">z = \u22121</span> ו-<span class="math">z = 1</span>; ביניהם כ-<span class="math">68%</span>.'},
       {type:'num', text:'לאותה התפלגות: (ה) מהו המשקל שציון התקן שלו הוא <span class="math">z = \u22121</span>? (בגרמים)', answer:130, explain:'<span class="math">x = \u03BC + z\u00B7\u03C3 = 150 + (\u22121)\u00B720 = 130</span> גרם.'},
       {type:'mc', text:'לאותה התפלגות: (ו) תפוח שוקל <span class="math">150</span> גרם בדיוק. מהו החלק היחסי שלו (בערך)?', options:['<span class="math">16%</span>','<span class="math">50%</span>','<span class="math">84%</span>','<span class="math">100%</span>'], correct:1, explain:'<span class="math">150</span> הוא הממוצע, <span class="math">z = 0</span>, ולכן החלק היחסי הוא כ-<span class="math">50%</span>.'}
@@ -2204,7 +2204,7 @@
     12:'<span class="math">z = 0</span> פירושו <span class="math">x = \u03BC</span>.',
     13:'<span class="math">z = (170 \u2212 150)/20</span>.',
     14:'<span class="math">z = 1</span> נותן כ-84% מתחתיו.',
-    15:'חלק יחסי של <span class="math">97.5%</span> הוא <span class="math">z = 2</span>; חשבו <span class="math">x = \u03BC + z\u00B7\u03C3</span>.',
+    15:'חפשו בתוך הטבלה את <span class="math">0.9750</span> ומצאו את <span class="math">z</span> שלו; חשבו <span class="math">x = \u03BC + z\u00B7\u03C3</span>.',
     16:'<span class="math">130</span> ו-<span class="math">170</span> הם <span class="math">z = \u00B11</span>.',
     17:'<span class="math">x = \u03BC + z\u00B7\u03C3</span> עם <span class="math">z = \u22121</span>.',
     18:'משקל הממוצע נותן <span class="math">z = 0</span>.'

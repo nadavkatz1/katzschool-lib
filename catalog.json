@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-14T15:44:58.031Z",
+ "generated": "2026-12-14T19:28:40.248Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2167,
- "free": 1586,
+ "total": 2180,
+ "free": 1599,
  "paid": 581,
  "items": [
   {
@@ -1586,6 +1586,18 @@
    "topic": "הסתברות",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "g8-probability",
+   "title": "הסתברות",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "הסתברות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-probability.html"
   },
   {
    "slug": "g9-probability",
@@ -8837,6 +8849,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g3-havanat-hanikra-practice.html"
   },
   {
+   "slug": "hebrew-g11-reading-comprehension-practice",
+   "title": "תרגול מדורג - הבנת הנקרא: שני מאמרים וטבלה",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "practice",
+   "topic": "הבנת הנקרא: שני מאמרים וטבלה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-reading-comprehension-practice.html"
+  },
+  {
    "slug": "hebrew-g7-oral-presentation-practice",
    "title": "תרגול מאפייני הפרזנטציה - זיהוי, סידור, פתיחה ומשלב",
    "subject": "hebrew",
@@ -9499,6 +9523,18 @@
    "topic": "הסתברות",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "g8-probability-practice",
+   "title": "תרגול הסתברות",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "practice",
+   "topic": "הסתברות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-probability-practice.html"
   },
   {
    "slug": "g9-probability-practice",
@@ -15213,6 +15249,30 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-bagrut-11281-eve-checklist.html"
   },
   {
+   "slug": "hebrew-g11-marathon-summary-morphology",
+   "title": "סיכום מערכת הצורות לבגרות",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-marathon-summary-morphology.html"
+  },
+  {
+   "slug": "hebrew-g11-marathon-summary-syntax",
+   "title": "סיכום תחביר לבגרות",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-marathon-summary-syntax.html"
+  },
+  {
    "slug": "hebrew-g11-summary-11281",
    "title": "סיכום מקיף לבגרות בעברית",
    "subject": "hebrew",
@@ -15319,6 +15379,90 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-3u-summary-371.html"
+  },
+  {
+   "slug": "math-g11-4u-summary-circle-geometry",
+   "title": "סיכום: המעגל לשאלון 35471",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-4u-summary-circle-geometry.html"
+  },
+  {
+   "slug": "math-g11-4u-summary-integral-area",
+   "title": "סיכום: פונקציה קדומה, אינטגרל ושטח",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-4u-summary-integral-area.html"
+  },
+  {
+   "slug": "math-g11-4u-summary-normal-regression",
+   "title": "סיכום: התפלגות נורמלית, מתאם ורגרסיה",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-4u-summary-normal-regression.html"
+  },
+  {
+   "slug": "math-g11-4u-summary-plane-geometry",
+   "title": "סיכום: דמיון, קווים מיוחדים ומשפט הסינוסים",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-4u-summary-plane-geometry.html"
+  },
+  {
+   "slug": "math-g11-4u-summary-probability-statistics",
+   "title": "סיכום: הסתברות בשני שלבים, טבלה, עץ והתניה",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-4u-summary-probability-statistics.html"
+  },
+  {
+   "slug": "math-g11-4u-summary-rational-functions",
+   "title": "סיכום: חקירת פונקציה רציונלית לשאלון 35471",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-4u-summary-rational-functions.html"
+  },
+  {
+   "slug": "math-g11-4u-summary-root-functions",
+   "title": "סיכום: פונקציית שורש, חקירה ונגזרת",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g11-4u-summary-root-functions.html"
   },
   {
    "slug": "math-g12-3u-summary-372",
@@ -17272,6 +17416,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g10-reading-language-change.html"
+  },
+  {
+   "slug": "hebrew-g11-reading-comprehension",
+   "title": "הבנת הנקרא: איך עונים על כל שאלה",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "reading",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-reading-comprehension.html"
   },
   {
    "slug": "hebrew-g11-reading-privacy",
