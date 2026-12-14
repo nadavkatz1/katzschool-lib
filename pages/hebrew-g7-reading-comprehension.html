@@ -1011,8 +1011,12 @@
 
   /* interactive reading lab */
   .read-stage{min-height:348px; display:flex; flex-direction:column; gap:14px; justify-content:center; padding:18px;}
-  .read-passage{font-family:var(--body),sans-serif; font-weight:600; font-size:clamp(1.15rem,2.6vw,1.5rem); line-height:2.05; text-align:right; color:var(--ink);}
-  .read-passage .w{padding:1px 4px; border-radius:8px; transition:background .25s, color .25s, box-shadow .25s;}
+  /* P0 LENGTH FIX (14.12.2026): a passage is now 160 words in paragraphs, so the type is smaller */
+  .read-passage{font-family:var(--body),sans-serif; font-weight:500; font-size:clamp(1.02rem,2.2vw,1.16rem); line-height:1.95; text-align:right; color:var(--ink); direction:rtl;}
+  .read-passage .rp-title{font-family:var(--disp),sans-serif; font-weight:800; font-size:1.25rem; text-align:center; margin:0;}
+  .read-passage .rp-kind{font-family:var(--disp),sans-serif; font-size:.84rem; color:var(--ink-soft); text-align:center; margin:2px 0 10px;}
+  .read-passage .rp{margin:0 0 10px;}
+  .read-passage .w{padding:1px 2px; border-radius:8px; transition:background .25s, color .25s, box-shadow .25s;}
   .read-passage .w.hl-locate{background:rgba(124,58,237,.15); color:var(--blue-deep); box-shadow:inset 0 -3px 0 var(--blue);}
   .read-passage .w.hl-clue{background:rgba(201,150,46,.18); color:var(--gold-strong); box-shadow:inset 0 -3px 0 var(--gold-strong);}
   .read-answer{min-height:44px; font-family:var(--disp),sans-serif; font-size:1.06rem; color:var(--ink-soft); text-align:right; padding:10px 14px; border-radius:12px; background:var(--surface-2,rgba(0,0,0,.03)); border:1px dashed var(--line); opacity:0; transform:translateY(6px); transition:opacity .35s ease, transform .35s ease;}
@@ -1500,7 +1504,7 @@
   <!-- WORKED EXAMPLES -->
   <section class="reveal" id="examples">
     <h2>דוגמאות פתורות</h2>
-    <p class="body">שלוש דוגמאות מסוגי השאלות שבמאגר, צעד אחר צעד. בכל אחת נשאל תחילה: האם התשובה גלויה בטקסט, או שצריך להסיק אותה?</p>
+    <p class="body">שלוש דוגמאות מסוגי השאלות שבמבחנים, צעד אחר צעד. בכל אחת נשאל תחילה: האם התשובה גלויה בטקסט, או שצריך להסיק אותה?</p>
     <div class="worked">
       <div class="example glass-hover reveal">
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">רוני הגיעה לבית הספר בשמונה בבוקר עם תיק כבד מלא ספרים.</span></div>
@@ -1540,7 +1544,7 @@
       </div>
       <div class="score">ניקוד: <span class="s-num"><span id="scoreNum">0</span> / <span id="scoreTot">0</span></span></div>
     </div>
-    <p class="instr">תרגול מדורג בשלוש רמות - מאיתור מידע גלוי, דרך הבחנה בין גלוי לנרמז, ועד הסקת מסקנה, זיהוי רעיון וכותרת. כל השאלות בנויות מסוגי השאלות שבמאגר הלשון. קראו את הקטע, בחרו תשובה, בדקו, והתקדמו לסט הבא.</p>
+    <p class="instr">תרגול מדורג בשלוש רמות - מאיתור מידע גלוי, דרך הבחנה בין גלוי לנרמז, ועד הסקת מסקנה, זיהוי רעיון וכותרת. כל השאלות בנויות מסוגי השאלות שבמבחני הלשון. קראו את הקטע, בחרו תשובה, בדקו, והתקדמו לסט הבא.</p>
     <div id="quiz"></div>
   </section>
 
@@ -1710,6 +1714,15 @@
   }
 
   /* ===== Interactive reading lab: locate explicit details vs infer (hebrew) ===== */
+  // P0 LENGTH FIX (14.12.2026): the three "passages" were single sentences of 9-11 words. They are
+  // now three original texts of 161-164 words each, one per text type the audit asked for: an
+  // information text ("ספינת המדבר"), a story ("הכיסא שליד החלון") and an argument, a letter to
+  // the school paper ("תחזירו לנו את ההפסקה"), in the 150-250 word range the 14.12 text audit set.
+  // The grade-7 summative test holds one or two texts of 1000-2000 words in all, as a maximum
+  // (מקורות-קבועים/עברית/hativat-beynaim-tashpaz.txt:212-237). Each text has two
+  // locate questions (purple: the answer is written) and two infer questions (gold: the clues that
+  // lead to an answer which is not written). The camel facts are the standard textbook facts (hump
+  // of fat, double row of eyelashes, closable nostrils, wide padded feet, "ship of the desert").
   (function(){
     var passageEl = document.getElementById('passageEl');
     if(!passageEl) return;
@@ -1717,32 +1730,82 @@
     var qEl = document.getElementById('rQ'), hintEl = document.getElementById('rHint');
     var qbtns = document.getElementById('rQbtns'), bNew = document.getElementById('rNew');
 
-    // Each passage: an array of words, plus questions.
-    // A "locate" question points to explicit word indices; an "infer" question
-    // reveals a reasoned conclusion drawn from the text (nothing highlighted as the answer).
+    // Each passage: a title, an optional kind line, paragraphs of segments [text, id?], and questions.
+    // A "locate" question lights the segments where the answer is written (purple);
+    // an "infer" question lights the clues (gold) and shows a conclusion that is not written.
     var passages = [
       {
-        words: ['בבוקר','שישי','נסעה','דנה','לחוף','הים','עם','שתי','חברותיה','.'],
-        questions: [
-          {label:'מתי נסעה דנה? (מתי)', type:'locate', hl:[0,1], answer:'בבוקר שישי'},
-          {label:'עם כמה חברות נסעה? (כמה)', type:'locate', hl:[7,8], answer:'עם שתי חברות'},
-          {label:'מה אפשר להסיק? (נרמז)', type:'infer', answer:'דנה יצאה לבילוי או לחופשה בים - הטקסט מרמז על יום פנאי, אף שהמילה "חופשה" אינה כתובה.'}
+        title:'ספינת המדבר', kind:'טקסט מידע',
+        paras:[
+          [['הגמל חי במדבריות שבהם המים מעטים והחום כבד, וגופו מותאם לתנאים האלה בכמה דרכים.'],
+           ['רבים חושבים שבדבשת שעל גבו אגורים מים, אבל זו טעות:'],
+           ['הדבשת מלאה שומן.','a1'],
+           ['כשאין לגמל מזון, גופו מפרק את השומן ומפיק ממנו אנרגיה.','a2'],
+           ['כשהוא מוצא מים, הוא מסוגל לשתות כמות גדולה מאוד בזמן קצר, ולכן הוא יכול ללכת ימים רבים בין באר לבאר.','a3']],
+          [['גם מבנה הגוף של הגמל מגן עליו מפני המדבר.'],
+           ['יש לו ריסים ארוכים בשתי שורות, השומרים על העיניים מפני גרגרי חול,','a4'],
+           ['ובזמן סופת חול הוא יכול לסגור את נחיריו.','a5'],
+           ['כפות רגליו רחבות ורכות, ולכן הן אינן שוקעות בחול, כמו נעלי שלג שאינן שוקעות בשלג.','a6']],
+          [['בזכות התכונות האלה שימש הגמל במשך מאות שנים את שיירות הסוחרים שחצו את המדבר.'],
+           ['הוא נשא על גבו משאות כבדים של תבלינים, בדים ומלח, והוביל אותם ממקום למקום.'],
+           ['מפני שחצה את מרחבי החול כמו שאונייה חוצה את הים, כינו אותו בני האדם "ספינת המדבר".','a9'],
+           ['גם היום, כשמכוניות ומטוסים מגיעים לכל מקום, יש במדבר אנשים שסומכים על הגמל יותר מאשר על כל מכונה.']]
+        ],
+        questions:[
+          {label:'מה יש בדבשת? (מה)', type:'locate', hl:['a1'], answer:'שומן - ולא מים, כפי שרבים חושבים.'},
+          {label:'מה עושה הגמל בסופת חול? (מה)', type:'locate', hl:['a5'], answer:'הוא סוגר את נחיריו.'},
+          {label:'מדוע כינו אותו "ספינת המדבר"? (סיבה)', type:'locate', hl:['a9'], answer:'מפני שחצה את מרחבי החול כמו שאונייה חוצה את הים. הסיבה כתובה אחרי "מפני ש".'},
+          {label:'מה יקרה לדבשת של גמל שלא אכל זמן רב? (נרמז)', type:'infer', hl:['a1','a2'], answer:'הדבשת תקטן: הגוף מפרק את השומן שבה כדי להפיק אנרגיה. הדבר אינו כתוב, אבל נובע משני המשפטים המסומנים.'}
         ]
       },
       {
-        words: ['יובל','נכנס','רטוב','כולו',',','סגר','את','המטרייה','ותלה','את','מעילו','.'],
-        questions: [
-          {label:'מה תלה יובל? (מה)', type:'locate', hl:[10], answer:'את מעילו'},
-          {label:'מה סגר יובל? (מה)', type:'locate', hl:[7], answer:'את המטרייה'},
-          {label:'מה אפשר להסיק על מזג האוויר? (נרמז)', type:'infer', answer:'ירד גשם בחוץ - המילה "גשם" אינה כתובה, אך "רטוב" ו"מטרייה" מובילים למסקנה הזאת.'}
+        title:'הכיסא שליד החלון', kind:'סיפור',
+        paras:[
+          [['אלון עבר לבית הספר החדש באמצע השנה.','b1'],
+           ['ביום הראשון עמד בפתח הכיתה עם תיק חדש ונוקשה וחיפש מקום פנוי.'],
+           ['כל הכיסאות נראו תפוסים, והשיחות סביבו נמשכו כאילו איש לא נכנס.','b3'],
+           ['רק בשורה האחרונה, ליד החלון,','b4'],
+           ['ישבה ילדה לבדה וציירה ציפורים בשולי המחברת.','b5']],
+          [['"הכיסא הזה פנוי?" שאל אלון בשקט.','b6'],
+           ['הילדה הרימה את עיניה, הזיזה את הקלמר שלה ואמרה: "עכשיו כן." שמה היה מאיה.']],
+          [['בשיעור הראשון כמעט לא דיברו. אלון הקשיב למורה, אבל מדי פעם הציץ בציורים של מאיה, והיא שמה לב ולא הסתירה אותם.']],
+          [['בהפסקה הגדולה ראה אלון שמאיה מחפשת משהו בתיק שוב ושוב, ופניה מאדימות.'],
+           ['"שכחתי את הכריך בבית," אמרה לבסוף וניסתה לחייך. אלון לא אמר דבר.'],
+           ['הוא הוציא את הכריך שלו, חצה אותו לשניים והושיט לה חצי.'],
+           ['הם אכלו יחד על המדרגות, ומאיה סיפרה לו איזה מורה מחמיר ובאיזה מקום בחצר יש צל גם בצהריים.']],
+          [['למחרת, כשנכנס אלון לכיתה, הוא כבר לא חיפש מקום.'],
+           ['בשורה האחרונה, ליד החלון, חיכה לו כיסא פנוי, ועליו פתק קטן ובו ציור של ציפור ומתחתיו מילה אחת: "שמור."','b9']]
+        ],
+        questions:[
+          {label:'מתי עבר אלון לבית הספר? (מתי)', type:'locate', hl:['b1'], answer:'באמצע השנה.'},
+          {label:'איפה ישבה מאיה? (איפה)', type:'locate', hl:['b4'], answer:'בשורה האחרונה, ליד החלון.'},
+          {label:'איך הרגיש אלון ביום הראשון? (נרמז)', type:'infer', hl:['b3','b6'], answer:'בודד ונבוך. המילים "בודד" ו"נבוך" אינן כתובות, אבל "כאילו איש לא נכנס" ו"שאל בשקט" מובילים למסקנה הזאת.'},
+          {label:'מי השאיר את הפתק, ומה הוא אומר? (נרמז)', type:'infer', hl:['b5','b9'], answer:'מאיה: היא זו שמציירת ציפורים, והציפור שעל הפתק היא החתימה שלה. הפתק אומר שמאיה רוצה את אלון לידה - ביניהם נוצרה חברות.'}
         ]
       },
       {
-        words: ['בשעה','שמונה','פתחה','המנהלת','את','שערי','בית','הספר','בחיוך','גדול','.'],
-        questions: [
-          {label:'באיזו שעה נפתחו השערים? (מתי)', type:'locate', hl:[0,1], answer:'בשעה שמונה'},
-          {label:'מי פתחה את השערים? (מי)', type:'locate', hl:[3], answer:'המנהלת'},
-          {label:'מה אפשר להסיק על המנהלת? (נרמז)', type:'infer', answer:'המנהלת קיבלה את התלמידים במאור פנים - "בחיוך גדול" מרמז על יחס חם, אף שהדבר לא נאמר במפורש.'}
+        title:'תחזירו לנו את ההפסקה', kind:'מכתב למערכת עיתון בית הספר',
+        paras:[
+          [['לפני חודש החליטה הנהלת בית הספר לקצר את ההפסקה הגדולה מעשרים דקות לרבע שעה,','c1'],
+           ['כדי שיום הלימודים יסתיים מוקדם יותר.'],
+           ['לדעתי זו החלטה שגויה, ויש להחזיר את ההפסקה לאורכה הקודם.']],
+          [['ראשית, אחרי שלושה שיעורים רצופים אנחנו זקוקים לזמן לזוז, לנשום אוויר ולאכול בנחת.','c4'],
+           ['ברבע שעה בקושי מספיקים לעמוד בתור לברזייה ולבלוע את הכריך, ובשיעור הרביעי רבים מאיתנו כבר מתקשים להתרכז.']],
+          [['שנית, ההפסקה הגדולה היא הזמן היחיד ביום שבו תלמידים מכיתות שונות נפגשים.'],
+           ['בה נוצרות חברויות, בה מתארגנים משחקי כדורגל, ובה תלמידים חדשים מוצאים את מקומם.'],
+           ['מי שנשאר כל היום רק עם בני כיתתו מכיר חלק קטן מאוד מבית הספר שלו.']],
+          [['נכון, יש הטוענים שהפסקה ארוכה גורמת לרעש ולמריבות בחצר.','c6'],
+           ['אבל קיצור ההפסקה לא פתר את הבעיה, רק הפך אותה לדחוסה יותר.','c7'],
+           ['הפתרון הוא להוסיף לחצר פעילויות מאורגנות, כמו פינת משחקי קופסה או טורניר שבועי, ולא לקחת מאיתנו את הזמן.']],
+          [['אני מציע שמועצת התלמידים תערוך סקר בכל השכבות ותציג את תוצאותיו להנהלה.','c8'],
+           ['אני משוכנע שהתוצאות ידברו בעד עצמן.','c9']],
+          [['נועם, תלמיד כיתה ז׳']]
+        ],
+        questions:[
+          {label:'כמה זמן נמשכה ההפסקה לפני הקיצור? (כמה)', type:'locate', hl:['c1'], answer:'עשרים דקות.'},
+          {label:'מהו הנימוק הראשון של נועם? (מה)', type:'locate', hl:['c4'], answer:'אחרי שלושה שיעורים רצופים צריך זמן לזוז, לנשום אוויר ולאכול בנחת.'},
+          {label:'איך נועם מתייחס לטענה שמנגד? (נרמז)', type:'infer', hl:['c6','c7'], answer:'הוא מודה שיש בעיה של רעש ומריבות, אבל דוחה את הפתרון של קיצור ההפסקה ומציע פתרון אחר.'},
+          {label:'למה נועם מציע לערוך סקר? (נרמז)', type:'infer', hl:['c8','c9'], answer:'הוא בטוח שרוב התלמידים מסכימים איתו, ורוצה להראות להנהלה שזו לא רק דעתו. זה נרמז במשפט "התוצאות ידברו בעד עצמן".'}
         ]
       }
     ];
@@ -1751,15 +1814,29 @@
     function render(){
       var p = passages[pi];
       var q = active >= 0 ? p.questions[active] : null;
+      var cls = q ? (q.type === 'locate' ? 'hl-locate' : 'hl-clue') : '';
 
       passageEl.innerHTML = '';
-      p.words.forEach(function(w, i){
-        var sp = document.createElement('span');
-        sp.className = 'w';
-        sp.textContent = w;
-        if(q && q.type === 'locate' && q.hl.indexOf(i) >= 0) sp.classList.add('hl-locate');
-        passageEl.appendChild(sp);
-        passageEl.appendChild(document.createTextNode(' '));
+      var h = document.createElement('div');
+      h.className = 'rp-title';
+      h.textContent = p.title;
+      passageEl.appendChild(h);
+      var k = document.createElement('div');
+      k.className = 'rp-kind';
+      k.textContent = p.kind;
+      passageEl.appendChild(k);
+      p.paras.forEach(function(para){
+        var el = document.createElement('p');
+        el.className = 'rp';
+        para.forEach(function(seg){
+          var sp = document.createElement('span');
+          sp.className = 'w';
+          sp.textContent = seg[0];
+          if(q && seg[1] && q.hl.indexOf(seg[1]) >= 0) sp.classList.add(cls);
+          el.appendChild(sp);
+          el.appendChild(document.createTextNode(' '));
+        });
+        passageEl.appendChild(el);
       });
 
       // question buttons
@@ -1779,13 +1856,13 @@
           ansEl.innerHTML = '<span class="tag t-locate">מאתרים</span>' + q.answer;
         } else {
           qEl.textContent = 'נרמז - מסיקים מבין השורות';
-          hintEl.textContent = 'התשובה אינה כתובה - היא מסקנה מן הפרטים.';
+          hintEl.textContent = 'התשובה אינה כתובה. הרמזים שמובילים אליה מודגשים בזהב.';
           ansEl.innerHTML = '<span class="tag t-clue">מסיקים</span>' + q.answer;
         }
         ansEl.classList.add('show');
       } else {
         qEl.textContent = 'איפה מסתתרת התשובה?';
-        hintEl.textContent = 'לחצו על שאלה למטה';
+        hintEl.textContent = 'קִראו את הקטע, ואז לחצו על שאלה למטה';
         ansEl.classList.remove('show');
         ansEl.innerHTML = '';
       }
@@ -1810,7 +1887,7 @@
       {type:'mc', text:'באיזו שאלה התשובה נרמזת (ולא כתובה במפורש)?', options:['כמה ילדים היו בכיתה?','מה אפשר להסיק על מצב רוחו של הילד?','מתי התחיל השיעור?','איפה עמד המורה?'], correct:1, explain:'"מה אפשר להסיק" מבקשת מסקנה שאינה כתובה - מידע נרמז. השאר מבקשות פרטים גלויים.'},
       {type:'mc', text:'קִראו: "רותם פיהקה, עצמה עיניים והניחה ראש על השולחן." מה אפשר להסיק?', options:['רותם רעבה','רותם עייפה','רותם כועסת','רותם שמחה'], correct:1, explain:'פיהוק, עצימת עיניים והנחת ראש מרמזים על עייפות - הסקה מן הפרטים.'},
       {type:'mc', text:'קִראו: "המדפים היו ריקים והמוכר תלה שלט: מכירת חיסול." מה אפשר להסיק על החנות?', options:['החנות נפתחה היום','החנות מוכרת רק ספרים','החנות הגדולה בעיר','החנות עומדת להיסגר'], correct:3, explain:'מדפים ריקים ושלט "מכירת חיסול" מרמזים שהחנות נסגרת - מידע נרמז.'},
-      {type:'mc', text:'קִראו: "נעם חגר את החגורה, כרבל וקטבה, והמטוס החל להאיץ על המסלול." היכן נמצא נעם?', options:['במטוס','ברכבת','באוטובוס','באונייה'], correct:0, explain:'חגורה, האצה על מסלול והמילה "המטוס" מרמזים שנעם במטוס - הסקה מן ההקשר.'},
+      {type:'mc', text:'קִראו: "נעם הידק את חגורת הבטיחות, הדייל עבר בין המושבים, ומבעד לחלון הקטן נראו עננים הרחק למטה." היכן נמצא נעם?', options:['במטוס', 'ברכבת', 'באוטובוס', 'באונייה'], correct:0, explain:'חגורת בטיחות, דייל ועננים שנראים הרחק למטה מרמזים שנעם במטוס - הסקה מן ההקשר.'},
       {type:'mc', text:'קִראו: "השמיים התכסו בעננים כהים, והציפורים חזרו במהירות לקיניהן." מה אפשר להסיק?', options:['נפל שלג רב','זרחה השמש','עומדת לרדת סערה','היה יום חג'], correct:2, explain:'עננים כהים וציפורים החוזרות לקן מרמזים על סערה מתקרבת - מסקנה נרמזת.'}
     ]},
     { title:'סיבה, רעיון וכותרת (רמה מוגברת)', qs:[
@@ -1818,7 +1895,7 @@
       {type:'mc', text:'קִראו: "לילך לא הכינה שיעורים אתמול, ולכן קיבלה הערה מהמורה." מהי הסיבה שלילך קיבלה הערה?', options:['היא איחרה לשיעור','היא לא הכינה שיעורים','היא דיברה בכיתה','היא שכחה מחברת'], correct:1, explain:'"ולכן" מקשר בין הסיבה לתוצאה: הסיבה היא "לא הכינה שיעורים".'},
       {type:'mc', text:'קִראו קטע: "הנמלים חולקות עבודה: אחת מחפשת מזון, אחרת בונה את הקן, ושלישית שומרת על הביצים. יחד הן מקימות מושבה שלמה." מהו הרעיון המרכזי?', options:['צבע הנמלים','גודל הקן','חלוקת העבודה בין הנמלים','מספר הביצים'], correct:2, explain:'כל המשפטים עוסקים באופן שבו הנמלים חולקות תפקידים - זהו הרעיון המרכזי.'},
       {type:'mc', text:'לאותו קטע על הנמלים, איזו כותרת מתאימה ביותר?', options:['שיתוף פעולה במושבת הנמלים','הביצה של הנמלה','חרקים בטבע','הצבע החום'], correct:0, explain:'הכותרת צריכה לסכם את רעיון הקטע - שיתוף הפעולה. "חרקים בטבע" כללית מדי, והשאר פרטים צדדיים.'},
-      {type:'mc', text:'קִראו: "עם עלות המחיר של הדלק, רבים עברו לנסוע באופניים ובתחבורה ציבורית." מה אפשר להסיק?', options:['אנשים חיפשו דרכי נסיעה חסכוניות','הדלק הוזל','האופניים התייקרו','בוטלה התחבורה הציבורית'], correct:0, explain:'המעבר לאופניים ולתחבורה ציבורית בעקבות עליית מחיר הדלק מרמז על חיפוש חלופה חסכונית - הסקה.'},
+      {type:'mc', text:'קִראו: "אחרי שמחיר הדלק עלה, רבים עברו לנסוע באופניים ובתחבורה ציבורית." מה אפשר להסיק?', options:['אנשים חיפשו דרכי נסיעה חסכוניות', 'הדלק הוזל', 'האופניים התייקרו', 'בוטלה התחבורה הציבורית'], correct:0, explain:'המעבר לאופניים ולתחבורה ציבורית אחרי עליית מחיר הדלק מרמז על חיפוש חלופה חסכונית - הסקה.'},
       {type:'mc', text:'קִראו קטע: "שתייה מרובה של מים עוזרת לגוף. היא מסייעת לעיכול, שומרת על העור, ומונעת התייבשות." איזו כותרת מתאימה ביותר?', options:['סוגי מים בעולם','העור והשמש','חשיבות שתיית המים לגוף','מחלות נפוצות'], correct:2, explain:'כל הפסקה עוסקת בתועלת של שתיית מים לגוף - הכותרת המסכמת היא "חשיבות שתיית המים לגוף".'}
     ]}
   ];
@@ -1847,7 +1924,7 @@
     8:'איזו שאלה מבקשת מסקנה שאינה כתובה במפורש?',
     9:'פיהוק ועצימת עיניים - מה הם מרמזים?',
     10:'מדפים ריקים ושלט "מכירת חיסול" - לאן זה מוביל?',
-    11:'חגורה, מסלול, האצה - היכן מתרחשת הסצנה?',
+    11:'חגורה, דייל, עננים הרחק למטה - היכן מתרחשת הסצנה?',
     12:'עננים כהים וציפורים החוזרות לקן - מה עומד לקרות?',
     13:'חפשו את מילת הקישור "כי" - היא מציגה את הסיבה.',
     14:'מילת הקישור "ולכן" מקשרת סיבה לתוצאה.',
@@ -3020,7 +3097,7 @@
     anatomy:'טיפ: תמיד שאלו קודם - האם התשובה כתובה, או שצריך להסיק אותה?',
     concepts:'איתור = חוזרים לטקסט. פרשנות = מחברים פרטים ומסיקים.',
     examples:'בכל דוגמה מזהים תחילה את סוג השאלה: גלוי או נרמז.',
-    practice:'כל השאלות מסוגי המאגר. קראו בעיון, בחרו, ובדקו.',
+    practice:'כל השאלות מסוגי השאלות שבמבחנים. קראו בעיון, בחרו, ובדקו.',
     challenge:'איתור מידע גלוי והסקת הנרמז: את ההתקדמות שלכם בהם יזכור רק הדפדפן שבו שיחקתם.',
     summary:'סיימתם דף שלם בהבנת הנקרא. כל הכבוד!'
   };

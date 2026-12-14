@@ -1,11 +1,11 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-08T03:46:51.310Z",
+ "generated": "2026-12-14T15:44:58.031Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2160,
- "free": 1572,
- "paid": 588,
+ "total": 2167,
+ "free": 1586,
+ "paid": 581,
  "items": [
   {
    "slug": "english-g11-relative-whole-clause",
@@ -1116,8 +1116,9 @@
    "gradeTrack": "g8",
    "kind": "lesson",
    "topic": "היקף מעגל ושטח עיגול",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-circle.html"
   },
   {
    "slug": "g5-composite-perimeter",
@@ -1871,12 +1872,12 @@
   },
   {
    "slug": "hebrew-g11-adapted-11241",
-   "title": "השאלון המותאם 11241: מה שונה",
+   "title": "השאלון המותאם בעברית: מה שונה",
    "subject": "hebrew",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "lesson",
-   "topic": "השאלון המותאם 11241: מה שונה",
+   "topic": "השאלון המותאם בעברית: מה שונה",
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-adapted-11241.html"
@@ -5096,12 +5097,12 @@
   },
   {
    "slug": "hebrew-g11-portfolio-grade",
-   "title": "ציון התלקיט: סמל 11283 ושאלון 11282",
+   "title": "ציון התלקיט: הציון הבית-ספרי והשאלון החיצוני על 30%",
    "subject": "hebrew",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "lesson",
-   "topic": "ציון התלקיט: סמל 11283 ושאלון 11282",
+   "topic": "ציון התלקיט: הציון הבית-ספרי והשאלון החיצוני על 30%",
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-portfolio-grade.html"
@@ -9028,8 +9029,9 @@
    "gradeTrack": "g8",
    "kind": "practice",
    "topic": "היקף מעגל ושטח עיגול",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-circle-practice.html"
   },
   {
    "slug": "g5-composite-perimeter-practice",
@@ -9756,12 +9758,12 @@
   },
   {
    "slug": "hebrew-g11-adapted-11241-practice",
-   "title": "תרגול מדורג - השאלון המותאם 11241",
+   "title": "תרגול מדורג - הבגרות המותאמת בעברית",
    "subject": "hebrew",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "practice",
-   "topic": "השאלון המותאם 11241: מה שונה",
+   "topic": "השאלון המותאם בעברית: מה שונה",
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-adapted-11241-practice.html"
@@ -12897,12 +12899,12 @@
   },
   {
    "slug": "hebrew-g11-portfolio-grade-practice",
-   "title": "תרגול: ציון התלקיט, 11283 ושאלון 11282",
+   "title": "תרגול: ציון התלקיט והבחינה החיצונית על 30%",
    "subject": "hebrew",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "practice",
-   "topic": "ציון התלקיט: סמל 11283 ושאלון 11282",
+   "topic": "ציון התלקיט: הציון הבית-ספרי והשאלון החיצוני על 30%",
    "access": "paid",
    "track": "hebrew"
   },
@@ -15200,7 +15202,7 @@
   },
   {
    "slug": "hebrew-bagrut-11281-eve-checklist",
-   "title": "ערב הבגרות בלשון: רשימת בדיקה לשאלון 11281",
+   "title": "ערב הבגרות בעברית: רשימת בדיקה",
    "subject": "hebrew",
    "grade": "11",
    "gradeTrack": "g11",
@@ -15212,14 +15214,87 @@
   },
   {
    "slug": "hebrew-g11-summary-11281",
-   "title": "סיכום מקיף לשאלון 11281",
+   "title": "סיכום מקיף לבגרות בעברית",
    "subject": "hebrew",
    "grade": "11",
    "gradeTrack": "g11",
    "kind": "summary",
    "topic": null,
-   "access": "paid",
-   "track": "hebrew"
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-11281.html"
+  },
+  {
+   "slug": "hebrew-g11-summary-clauses-punct",
+   "title": "סיכום: פסוקיות, תמורה והסגר, איחוי ופיסוק",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-clauses-punct.html"
+  },
+  {
+   "slug": "hebrew-g11-summary-comprehension-writing",
+   "title": "סיכום הבנת הנקרא והסקירה",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-comprehension-writing.html"
+  },
+  {
+   "slug": "hebrew-g11-summary-nouns",
+   "title": "סיכום: השם ושם התואר במערכת הצורות",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-nouns.html"
+  },
+  {
+   "slug": "hebrew-g11-summary-numeral",
+   "title": "סיכום: שם המספר ואותיות השימוש",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-numeral.html"
+  },
+  {
+   "slug": "hebrew-g11-summary-syntax-sentences",
+   "title": "סיכום תחביר א: סוגי המשפט, חלקי המשפט וההמרות",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-syntax-sentences.html"
+  },
+  {
+   "slug": "hebrew-g11-summary-verbs",
+   "title": "סיכום: הפועל במערכת הצורות",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-verbs.html"
   },
   {
    "slug": "math-g1-summary-end-of-year",
@@ -15253,8 +15328,9 @@
    "gradeTrack": "g12-3u",
    "kind": "summary",
    "topic": null,
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g12-3u-summary-372.html"
   },
   {
    "slug": "math-g12-4u-summary-471",
@@ -15288,8 +15364,9 @@
    "gradeTrack": "g11-5u",
    "kind": "summary",
    "topic": null,
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g12-5u-summary-571.html"
   },
   {
    "slug": "math-g12-5u-summary-572",
@@ -15323,8 +15400,9 @@
    "gradeTrack": "g3",
    "kind": "summary",
    "topic": null,
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g3-summary-end-of-year.html"
   },
   {
    "slug": "math-g4-summary-end-of-year",
@@ -15358,8 +15436,9 @@
    "gradeTrack": "g6",
    "kind": "summary",
    "topic": null,
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-summary-end-of-year.html"
   },
   {
    "slug": "arabic-g10-exam-quarter-a",
@@ -20367,7 +20446,7 @@
   },
   {
    "slug": "hebrew-bagrut-11281",
-   "title": "בגרות לתרגול בסגנון שאלון 11281 - עברית: הבנה, הבעה ולשון",
+   "title": "מבחן לתרגול בסגנון הבגרות בעברית - הבנה, הבעה ולשון",
    "subject": "hebrew",
    "grade": null,
    "gradeTrack": "11281",
@@ -20379,7 +20458,7 @@
   },
   {
    "slug": "hebrew-bagrut-11281-b",
-   "title": "בגרות לתרגול בסגנון שאלון 11281, נוסח ב - עברית: הבנה, הבעה ולשון",
+   "title": "בגרות לתרגול בסגנון הבגרות בעברית, נוסח ב - עברית: הבנה, הבעה ולשון",
    "subject": "hebrew",
    "grade": null,
    "gradeTrack": "11281",
@@ -20390,7 +20469,7 @@
   },
   {
    "slug": "hebrew-bagrut-11282",
-   "title": "בגרות לתרגול בסגנון שאלון 11282 - עברית: הבנה, הבעה ולשון",
+   "title": "בגרות לתרגול בסגנון הבחינה החיצונית על 30% - עברית: הבנה, הבעה ולשון",
    "subject": "hebrew",
    "grade": null,
    "gradeTrack": "11282",
@@ -20422,6 +20501,18 @@
    "topic": "18371",
    "access": "paid",
    "track": "arabic"
+  },
+  {
+   "slug": "math-bagrut-35172",
+   "title": "בגרות לתרגול בסגנון שאלון 35172 - מתמטיקה 3 יחידות לימוד, שאלון ראשון, נוסח א׳",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-3u",
+   "kind": "bagrut",
+   "topic": "35172",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-bagrut-35172.html"
   },
   {
    "slug": "math-bagrut-371",
