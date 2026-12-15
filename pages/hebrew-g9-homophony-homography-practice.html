@@ -1482,7 +1482,7 @@
       <div class="card glass-hover reveal">
         <span class="step">1</span>
         <h3>הומונימיה</h3>
-        <p><span class="lxctx">הומונימיה</span> היא השם הכולל למילים שונות שנראות או נשמעות זהות, ובתוכה שתי תת-תופעות.</p>
+        <p><span class="lxctx">הומונימיה</span> היא השם הכולל למילים שונות, שמשמעויותיהן אינן קשורות זו לזו, ובכל זאת הן נראות או נשמעות זהות. כשהן זהות גם בכתיב וגם בהגייה, המילון רושם אותן כערכים נפרדים: <b>בַּר</b> = תבואה, וגם <b>בַּר</b> = לא מתורבת. ויש לה שני מקרים חלקיים: זהות בכתיב בלבד וזהות בהגייה בלבד.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">2</span>
@@ -1552,7 +1552,7 @@
         <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl">"___ נתונים חדשים, המסקנה השתנתה" (אבל / אולם)</span></div>
         <ol class="steps">
           <li><b>בודקים משמעות:</b> שתי המילים מציינות ניגוד.</li>
-          <li><b>בודקים משלב:</b> "אולם" גבוהה; "אבל" רגילה ומדוברת.</li>
+          <li><b>בודקים משלב:</b> "אולם" גבוהה; "אבל" תקנית ורגילה.</li>
           <li><b>בודקים נסיבות:</b> משפט מתוך כתיבה עיונית.</li>
           <li class="result"><span class="res-lbl">התשובה</span> הבחירה: <b>אולם</b>. זהו בידול משלבי-סגנוני.</li>
         </ol>
@@ -1584,7 +1584,7 @@
       <div class="grapher-body">
         <div class="ps-lab" dir="rtl">
           <p class="ps-instr">שתי משימות: זיהוי התופעה, ובשתי השורות האחרונות קביעת המשלב. השורה הראשונה פתורה כדוגמה.
-            <span class="he-inline">הומוגרף · הומופון · בידול משלבי · משלב גבוה מול מדובר.</span></p>
+            <span class="he-inline">הומוגרף · הומופון · בידול משלבי · משלב גבוה מול תקני.</span></p>
           <div class="ps-rows" id="psRows"></div>
           <div class="ps-foot">
             <button class="ps-btn ps-check" id="psCheck">בדיקה</button>
@@ -1653,7 +1653,7 @@
     <div class="summary">
       <h2>הנקודות שכדאי לזכור</h2>
       <ul>
-        <li><span class="tick">1</span><span><b>הומונימיה</b> היא השם הכולל.</span></li>
+        <li><span class="tick">1</span><span><b>הומונימיה</b> היא השם הכולל: מילים שונות שנראות או נשמעות זהות (בַּר = תבואה, בַּר = לא מתורבת), ובתוכה שני מקרים חלקיים.</span></li>
         <li><span class="tick">2</span><span><b>הומוגרפיה:</b> זהות בכתיב (ספר, דבר, מספר).</span></li>
         <li><span class="tick">3</span><span><b>הומופוניה:</b> זהות בהגייה (אִם / עִם, קרא / קרע).</span></li>
         <li><span class="tick">4</span><span><b>הסיבה:</b> אותיות שנהגו בעבר אחרת נהגות היום זהה.</span></li>
@@ -1783,8 +1783,8 @@
       { kind:'choose', pre:"קרא / קרע", opts:["בידול משלבי","הומופונים","הומוגרפים"], answer:"הומופונים", post:"" },
       { kind:'choose', pre:"אולם / אבל", opts:["הומוגרפים","הומופונים","בידול משלבי"], answer:"בידול משלבי", post:"" },
       { kind:'choose', pre:"סִפֵּר / סַפָּר", opts:["הומופונים","בידול משלבי","הומוגרפים"], answer:"הומוגרפים", post:"" },
-      { kind:'choose', pre:"\"הֵחֵל\"", opts:["משלב מדובר","משלב גבוה"], answer:"משלב גבוה", post:"" },
-      { kind:'choose', pre:"\"עכשיו\"", opts:["משלב גבוה","משלב מדובר"], answer:"משלב מדובר", post:"" }
+      { kind:'choose', pre:"\"הֵחֵל\"", opts:["משלב תקני","משלב גבוה"], answer:"משלב גבוה", post:"" },
+      { kind:'choose', pre:"\"עכשיו\"", opts:["משלב גבוה","משלב תקני"], answer:"משלב תקני", post:"" }
     ];
 
     var norm = function(s){ return String(s||'').trim().replace(/\s+/g,' ').replace(/[.?!]+$/,''); };
@@ -1873,7 +1873,7 @@
       {type:'mc', text:'מהו הפתרון העיקרי לקורא?', options:['תרגום','ניקוד מלא','הבנה לפי ההקשר','החלפת המילה'], correct:2, explain:'יש שני פתרונות: הבנה לפי ההקשר וניקוד חלקי. הראשון הוא העיקרי.', src:['תשס"ג, עמ\' 23']},
       {type:'mc', text:'מהו ניקוד חלקי?', options:['ניקוד כל הטקסט','ניקוד הכותרות בלבד','ניקוד השמות בלבד','ניקוד אות אחת או שתיים במקום שבו עלול לקום ספק'], correct:3, explain:'הוא נועד להסיר ספק נקודתי.', src:['תשס"ג, עמ\' 23']},
       {type:'mc', text:'היכן ההומונימיה משמשת כאמצעי רטורי?', options:['בכותרות, בסיסמאות ובשעשועי לשון','רק במילון','רק בדיבור יומיומי','רק בשירה'], correct:0, explain:'ההומונימיה משמשת אמצעי רטורי בכותרות, בסיסמאות ובשעשועי לשון.', src:['תשס"ג, עמ\' 23']},
-      {type:'mc', text:'איזו מילה שייכת למשלב הגבוה?', options:['עכשיו','כעת','אבל','התחיל'], correct:1, explain:'"כעת" גבוהה; עכשיו, אבל והתחיל שייכות למשלב הרגיל או המדובר.', src:['מאגר, משלבים']}
+      {type:'mc', text:'איזו מילה שייכת למשלב הגבוה?', options:['עכשיו','כעת','אבל','התחיל'], correct:1, explain:'"כעת" גבוהה; עכשיו, אבל והתחיל שייכות למשלב התקני הרגיל.', src:['מאגר, משלבים']}
     ]}
   ];
 
@@ -1914,7 +1914,7 @@
     21:'יש שני פתרונות, והראשון עיקרי.',
     22:'כמה אותיות מנקדים בניקוד חלקי?',
     23:'איפה משחקים בכוונה במילים דו-משמעיות?',
-    24:'שלוש מהאפשרויות רגילות או מדוברות; אחת גבוהה.'
+    24:'שלוש מהאפשרויות תקניות ורגילות; אחת גבוהה.'
   };
 
   // ===== מעקב סיום + חגיגות =====
@@ -3680,6 +3680,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3967,6 +3979,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4253,7 +4268,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

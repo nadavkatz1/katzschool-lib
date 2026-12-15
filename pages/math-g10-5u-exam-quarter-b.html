@@ -1688,7 +1688,7 @@
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>כללי גזירה</h3>
-        <p>גוזרים איבר-איבר וקבוע יוצא החוצה: <span class="math">(f + g)' = f' + g'</span> ו-<span class="math">(k·f)' = k·f'</span>. כך <span class="math">(x³ - 3x)' = 3x² - 3</span>. החוק עובד גם לחזקה שלילית ולשורש: <span class="math">(1/x)' = -1/x²</span> ו-<span class="math">(x·<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)' = (x<sup>1.5</sup>)' = 1.5<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span>.</p>
+        <p>גוזרים איבר-איבר וקבוע יוצא החוצה: <span class="math">(f + g)' = f' + g'</span> ו-<span class="math">(k·f)' = k·f'</span>. כך <span class="math">(x³ - 3x)' = 3x² - 3</span>. חוק החזקה הוא למעריך טבעי. לשורש יש נגזרת משלו, <span class="math">(<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)' = 1/(2<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)</span>, ואת <span class="math">(1/x)' = -1/x²</span> מקבלים מכלל המנה.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
@@ -1747,12 +1747,12 @@
     <div class="exam-open" dir="rtl">
       <div class="eo-item">
         <div class="eo-head"><span class="eo-num">שאלה 1 · הנגזרת וכללי הגזירה</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">(א) נתונה <b><span class="math">f(x) = x³ - 3x</span></b>. מצאו את הנגזרת <span class="math">f'(x)</span> ואת שיפוע המשיק בנקודה <span class="math">x = 2</span>. (ב) נתונה <b><span class="math">f(x) = x²</span></b>. חשבו את מנת ההפרשים <span class="math">(f(2 + h) - f(2))/h</span>, פשטו, ומצאו את הגבול כאשר <span class="math">h → 0</span>. (ג) כתבו את <b><span class="math">f(x) = x·<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span></b> כחזקה וגזרו.</p>
+        <p class="eo-q">(א) נתונה <b><span class="math">f(x) = x³ - 3x</span></b>. מצאו את הנגזרת <span class="math">f'(x)</span> ואת שיפוע המשיק בנקודה <span class="math">x = 2</span>. (ב) נתונה <b><span class="math">f(x) = x²</span></b>. חשבו את מנת ההפרשים <span class="math">(f(2 + h) - f(2))/h</span>, פשטו, ומצאו את הגבול כאשר <span class="math">h → 0</span>. (ג) גזרו את <b><span class="math">f(x) = x·<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span></b> בעזרת כלל המכפלה, ופשטו.</p>
         <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
           <div class="eo-model">
             (א) גוזרים איבר-איבר לפי חוק החזקה: <span class="math">(x³)' = 3x²</span> ו-<span class="math">(-3x)' = -3</span>, ולכן <span class="math">f'(x) = 3x² - 3</span>. שיפוע המשיק בנקודה הוא הצבת <span class="math">x = 2</span> בנגזרת: <span class="math">f'(2) = 3·4 - 3 = 12 - 3 = 9</span>.<br>
             (ב) <span class="math">f(2 + h) = (2 + h)² = 4 + 4h + h²</span> ו-<span class="math">f(2) = 4</span>, ולכן <span class="math">(f(2 + h) - f(2))/h = (4h + h²)/h = 4 + h</span>. כאשר <span class="math">h → 0</span> הביטוי <span class="math">4 + h</span> שואף ל-<span class="math">4</span> - זהו בדיוק <span class="math">f'(2) = 4</span>, שיפוע המשיק ל-<span class="math">x²</span> ב-<span class="math">x = 2</span>.<br>
-            (ג) כותבים <span class="math">x·<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span> = x·x<sup>0.5</sup> = x<sup>1.5</sup></span>. לפי חוק החזקה <span class="math">(x<sup>1.5</sup>)' = 1.5·x<sup>0.5</sup></span>, וחוזרים לשורש: <span class="math">x<sup>0.5</sup> = <span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span>.
+            (ג) זו מכפלה של <span class="math">x</span> ושל <span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span>, ונגזרת השורש היא <span class="math">1/(2<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)</span>. לפי כלל המכפלה <span class="math">f'(x) = 1·<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span> + x·1/(2<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)</span>. מכיוון ש-<span class="math">x/<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span>, האיבר השני הוא <span class="math">0.5<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span>, ולכן <span class="math">f'(x) = <span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span> + 0.5<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span> = 1.5<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span>.
             <div class="eo-final">(א) <span class="math">f'(x) = 3x² - 3</span>, <span class="math">f'(2) = 9</span> · (ב) הגבול הוא <span class="math">4</span> (שיפוע המשיק) · (ג) <span class="math">(x·<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)' = 1.5<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span></span>.</div>
           </div>
         </details>
@@ -2226,7 +2226,7 @@
       {type:'mc', text:'מהי נוסחת משוואת המשיק לגרף <span class="math">f</span> בנקודה <span class="math">x₀</span>?', options:['<span class="math">y = f\u0027(x)·x</span>','<span class="math">y - f(x₀) = f(x₀)(x - x₀)</span>','<span class="math">y - x₀ = f\u0027(x₀)(x - f(x₀))</span>','<span class="math">y - f(x₀) = f\u0027(x₀)(x - x₀)</span>'], correct:3, explain:'המשיק הוא ישר דרך נקודת ההשקה <span class="math">(x₀, f(x₀))</span> עם שיפוע <span class="math">f\u0027(x₀)</span>.', src:['מאגר §1462']},
       {type:'num', text:'מבין כל המלבנים שהיקפם <span class="math">20</span>, השטח המרבי מתקבל בריבוע. מהו אורך צלע הריבוע?', answer:5, explain:'צלע <span class="math">x</span> וצלע <span class="math">10 - x</span>; <span class="math">A(x) = x(10 - x)</span>, <span class="math">A\u0027(x) = 10 - 2x = 0</span> ב-<span class="math">x = 5</span>.', src:['מאגר, דוגמה פתורה §1462']},
       {type:'num', text:'לאותו מלבן שהיקפו <span class="math">20</span>: מהו השטח המרבי?', answer:25, explain:'<span class="math">A(5) = 5·(10 - 5) = 5·5 = 25</span>.', src:['מאגר §1462']},
-      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = 1/x</span>? (<span class="math">1/x = x⁻¹</span>)', options:['<span class="math">1/x²</span>','<span class="math">-1/x²</span>','<span class="math">-1/x</span>','<span class="math">-2/x²</span>'], correct:1, explain:'<span class="math">(x⁻¹)\u0027 = -x⁻² = -1/x²</span>.', src:['מאגר §1456']},
+      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = 1/x</span>?', options:['<span class="math">1/x²</span>','<span class="math">-1/x²</span>','<span class="math">-1/x</span>','<span class="math">-2/x²</span>'], correct:1, explain:'לפי כלל המנה, עם מונה <span class="math">1</span> (נגזרתו <span class="math">0</span>) ומכנה <span class="math">x</span> (נגזרתו <span class="math">1</span>): <span class="math">(1/x)\u0027 = (0·x - 1·1)/x² = -1/x²</span>.', src:['מאגר §1456']},
       {type:'num', text:'נתונה <span class="math">f(x) = x + 1/x</span> שנגזרתה <span class="math">f\u0027(x) = 1 - 1/x²</span>, עם קיצון ב-<span class="math">x = 1</span>. מהו ערך המינימום <span class="math">f(1)</span>?', answer:2, explain:'<span class="math">f(1) = 1 + <span class="frac"><span class="fn">1</span><span class="fd">1</span></span> = 2</span>, מינימום בנקודה <span class="math">(1, 2)</span>.', src:['מאגר §1456']}
     ]},
     { title:'פרק א · מעגל היחידה - ערכים וסימנים', qs:[
@@ -2235,7 +2235,7 @@
       {type:'num', text:'מהו הערך של <span class="math">cos 180°</span>?', answer:-1, explain:'ב-<span class="math">180°</span> הנקודה היא <span class="math">(-1, 0)</span>, ולכן <span class="math">cos 180° = -1</span>.', src:['מאגר §1460']},
       {type:'mc', text:'ברביע השני של מעגל היחידה, מה נכון על הסימנים?', options:['<span class="math">sin θ &gt; 0</span> ו-<span class="math">cos θ &lt; 0</span>','<span class="math">sin θ &lt; 0</span> ו-<span class="math">cos θ &gt; 0</span>','שניהם חיוביים','שניהם שליליים'], correct:0, explain:'ברביע II הנקודה משמאל לציר <span class="math">y</span> ומעל ציר <span class="math">x</span>, לכן <span class="math">sin θ &gt; 0</span> ו-<span class="math">cos θ &lt; 0</span>.', src:['מאגר §1460']},
       {type:'num', text:'נתון <span class="math">cos θ = 0.6</span> וברביע I. לפי הזהות <span class="math">sin²θ + cos²θ = 1</span>, מהו <span class="math">sin θ</span>?', answer:0.8, explain:'<span class="math">sin²θ = 1 - 0.36 = 0.64</span>, ולכן <span class="math">sin θ = 0.8</span> (חיובי ברביע I).', src:['מאגר §1460']},
-      {type:'mc', text:'מהי הנקודה על מעגל היחידה בזווית <span class="math">60°</span>?', options:['<span class="math">(<span class="rad"><span class="rad-s"></span><span class="rad-b"><span class="frac"><span class="fn">3</span><span class="fd">2</span></span></span></span>, ½)</span>','<span class="math">(0, 1)</span>','<span class="math">(½, <span class="rad"><span class="rad-s"></span><span class="rad-b"><span class="frac"><span class="fn">3</span><span class="fd">2</span></span></span></span>)</span>','<span class="math">(1, 0)</span>'], correct:2, explain:'הנקודה היא <span class="math">(cos 60°, sin 60°) = (½, <span class="rad"><span class="rad-s"></span><span class="rad-b"><span class="frac"><span class="fn">3</span><span class="fd">2</span></span></span></span>)</span>.', src:['מאגר §1460']}
+      {type:'mc', text:'מהי הנקודה על מעגל היחידה בזווית <span class="math">60°</span>?', options:['<span class="math">(<span class="frac"><span class="fn"><span class="rad"><span class="rad-s"></span><span class="rad-b">3</span></span></span><span class="fd">2</span></span>, ½)</span>','<span class="math">(0, 1)</span>','<span class="math">(½, <span class="frac"><span class="fn"><span class="rad"><span class="rad-s"></span><span class="rad-b">3</span></span></span><span class="fd">2</span></span>)</span>','<span class="math">(1, 0)</span>'], correct:2, explain:'הנקודה היא <span class="math">(cos 60°, sin 60°) = (½, <span class="frac"><span class="fn"><span class="rad"><span class="rad-s"></span><span class="rad-b">3</span></span></span><span class="fd">2</span></span>)</span>.', src:['מאגר §1460']}
     ]},
     { title:'פרק א · רמת בגרות - משוואות טריגונומטריות ומשיק', qs:[
       {type:'num', text:'למשוואה <span class="math">sin x = ½</span> בתחום <span class="math">0°-360°</span>: מהו הפתרון הגדול (במעלות)?', answer:150, explain:'זווית הייחוס <span class="math">30°</span>, והפתרון השני ברביע II: <span class="math">x = 180° - 30° = 150°</span>.', src:['מאגר, דוגמה פתורה §1460']},
@@ -2271,7 +2271,7 @@
     8:'המשיק הוא ישר דרך נקודת ההשקה <span class="math">(x₀, f(x₀))</span> עם שיפוע <span class="math">f\u0027(x₀)</span>.',
     9:'צלע <span class="math">x</span>, צלע <span class="math">10 - x</span>. גזרו את <span class="math">x(10 - x)</span> ואפסו.',
     10:'הציבו <span class="math">x = 5</span> בתוך <span class="math">A(x) = x(10 - x)</span>.',
-    11:'זכרו <span class="math">1/x = x⁻¹</span>, וגזרו לפי חוק החזקה גם לחזקה שלילית.',
+    11:'כלל המנה: מונה <span class="math">1</span> שנגזרתו <span class="math">0</span>, ומכנה <span class="math">x</span> שנגזרתו <span class="math">1</span>.',
     12:'הציבו <span class="math">x = 1</span> ב-<span class="math">f(x) = x + 1/x</span>: <span class="math">1 + 1</span>.',
     13:'דמיינו את הנקודה של <span class="math">30°</span> - גובהה מעל ציר <span class="math">x</span> הוא <span class="math">½</span>.',
     14:'<span class="math">cos</span> הוא שיעור ה-<span class="math">x</span>; ב-<span class="math">90°</span> הוא <span class="math">0</span>.',
@@ -4320,6 +4320,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4607,6 +4619,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4893,7 +4908,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

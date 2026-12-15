@@ -1460,7 +1460,7 @@
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>שני מאורעות - וכמה נדרש השנה</h3>
-        <p>הכלל שנדרש בתשפ״ז הוא חיתוך של <b>שני</b> מאורעות בלתי תלויים: מכפילים את שתי ההסתברויות. שני עצים ברצף: <span class="math">½ · ½ = ¼</span>. חיתוך של שלושה מאורעות אינו נלמד ואינו נבחן השנה.</p>
+        <p>בתשפ״ז נדרש חיתוך של <b>שני</b> מאורעות, בלתי תלויים ותלויים. בבלתי תלויים מכפילים את שתי ההסתברויות, למשל שני עצים ברצף: <span class="math">½ · ½ = ¼</span>; בתלויים מעדכנים את ההסתברות השנייה (כרטיס 3). חיתוך של שלושה מאורעות אינו נלמד ואינו נבחן השנה.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
@@ -1585,7 +1585,7 @@
     <p class="body">שלוש דוגמאות מלאות, צעד אחר צעד, בסגנון בגרות של 3 יח״ל. שימו לב לשיטה החוזרת: לזהות אם המאורעות בלתי תלויים או תלויים, להכפיל לאורך המסלול, ולעבור למשלים כשמופיע "לפחות".</p>
     <div class="worked">
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">מטבע הוגן, 3 הטלות</span></div>
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">מטבע הוגן, 2 הטלות</span></div>
         <ol class="steps">
           <li><b>שני עצים:</b> ההטלות בלתי תלויות, לכן מכפילים: <span class="math">P(2 עצים) = ½ · ½ = ¼ = 0.25</span>.</li>
           <li><b>מעבר למשלים:</b> "לפחות עץ אחד" הוא ההפך של "אף עץ", כלומר "שני פלים". גם זה <span class="math">½ · ½ = ¼</span>.</li>
@@ -2169,7 +2169,7 @@
   var hints = {
     1:'שתי הטלות בלתי תלויות - מכפילים <span class="math">½ · ½</span>.',
     2:'שתי הטלות בלתי תלויות - מכפילים <span class="math">½</span> פעמיים.',
-    3:'"לפחות עץ אחד" = 1 פחות ההסתברות ל"אף עץ" (שלושה פלים).',
+    3:'"לפחות עץ אחד" = 1 פחות ההסתברות ל"אף עץ" (שני פלים).',
     4:'המשלים הוא פשוט <span class="math">1 − P(A)</span>.',
     5:'בלתי תלויים? מכפילים <span class="math">P(A)·P(B)</span>.',
     6:'השתמשו בנוסחת האיחוד <span class="math">P(A) + P(B) − P(A∩B)</span>.',
@@ -4211,6 +4211,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4498,6 +4510,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4784,7 +4799,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

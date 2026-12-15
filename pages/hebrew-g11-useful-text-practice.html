@@ -3764,6 +3764,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4051,6 +4063,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4337,7 +4352,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

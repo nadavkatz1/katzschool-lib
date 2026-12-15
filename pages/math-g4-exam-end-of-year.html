@@ -662,68 +662,6 @@
   footer .brand{justify-content:center; margin-bottom:12px;}
   footer .disc{max-width:54ch; margin:0 auto; font-weight:500;}
 
-  /* Math keyboard */
-  #mathkb{position:fixed; inset:auto 0 0 0; z-index:55; background:var(--grad-navy); border-top:2px solid var(--gold-strong); box-shadow:0 -10px 40px rgba(0,0,0,.3); transform:translateY(110%); transition:transform .28s cubic-bezier(.2,.8,.2,1); padding:14px 16px calc(14px + env(safe-area-inset-bottom));}
-  #mathkb.open{transform:translateY(0);}
-  .kb-inner{max-width:560px; margin:0 auto;}
-  .kb-title{display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; color:#fff;}
-  .kb-title span{font-family:var(--disp); font-size:1.02rem; color:var(--math-gold);}
-  .kb-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:9px;}
-  .kb-grid button{font-family:'Inter',sans-serif; font-size:1.2rem; font-weight:600; padding:14px 0; border-radius:12px; border:none; cursor:pointer; background:#16335a; color:#fff; transition:.12s; box-shadow:0 2px 0 rgba(0,0,0,.2);}
-  .kb-grid button:hover{background:#1d4174; transform:translateY(-1px);}
-  .kb-grid button:active{transform:translateY(1px);}
-  .kb-grid button.op{background:#234d86; color:#9fd0ff;}
-  .kb-grid button.fn{background:#2a2140; color:var(--math-gold); font-size:1.05rem;}
-  .kb-grid button.util{font-family:var(--disp); font-size:.98rem; background:#3a2d12; color:var(--math-gold);}
-  .kb-grid button.close{font-family:var(--disp); background:#7a1f1f; color:#ffdede;}
-
-  /* Calculator FAB + modal */
-  #calcFab{position:fixed; inset:auto auto 22px 22px; z-index:50; font-family:var(--disp); font-size:1.05rem; color:var(--navy); background:var(--grad-gold); border:none; padding:14px 22px; border-radius:999px; cursor:pointer; box-shadow:0 10px 26px rgba(201,150,46,.42); display:inline-flex; align-items:center; gap:10px; transition:.18s;}
-  #calcFab:hover{transform:translateY(-2px) scale(1.02); box-shadow:0 14px 32px rgba(201,150,46,.5);}
-  #calcFab svg{width:22px; height:22px;}
-  #calcOverlay{position:fixed; inset:0; z-index:70; background:rgba(6,16,30,.55); backdrop-filter:blur(4px); display:none; align-items:center; justify-content:center; padding:18px;}
-  #calcOverlay.open{display:flex; animation:fade .2s ease;}
-  @keyframes fade{from{opacity:0;}to{opacity:1;}}
-  .calc{width:100%; max-width:380px; background:#141821; border-radius:22px; box-shadow:0 30px 70px rgba(0,0,0,.5); overflow:hidden; border:1px solid #2a2f3a;}
-  .calc-top{display:flex; align-items:center; justify-content:space-between; padding:14px 18px; background:#0f1219; color:#fff;}
-  .calc-top .ttl{font-family:var(--disp); font-size:1.05rem; color:var(--math-gold);}
-  .calc-x{background:none; border:none; color:#9aa4b2; font-size:1.5rem; cursor:pointer; line-height:1; padding:0 4px;}
-  .calc-x:hover{color:#fff;}
-  .calc-tabs{display:flex; background:#0f1219; padding:0 12px 12px;}
-  .calc-tabs button{flex:1; font-family:var(--disp); font-size:.98rem; padding:10px; border:none; background:#1c212c; color:#9aa4b2; cursor:pointer; transition:.15s;}
-  .calc-tabs button:first-child{border-radius:10px 0 0 10px;}
-  .calc-tabs button:last-child{border-radius:0 10px 10px 0;}
-  .calc-tabs button.active{background:var(--grad-blue); color:#fff;}
-  .calc-pane{padding:12px;}
-  .calc-pane.hidden{display:none;}
-  .calc-disp{background:#0a0d13; border-radius:12px; padding:10px 14px; margin-bottom:10px; min-height:50px; display:flex; flex-direction:column; justify-content:space-between; text-align:left;}
-  .calc-disp .mode{font-family:'Inter',sans-serif; font-size:.78rem; color:var(--cyan); align-self:flex-start; letter-spacing:1px;}
-  .calc-disp .expr{font-family:'Inter',sans-serif; direction:ltr; color:#cfe0ff; font-size:1.05rem; min-height:1.4em; word-break:break-all;}
-  .calc-disp .res{font-family:'Inter',sans-serif; direction:ltr; color:#fff; font-size:1.7rem; font-weight:700;}
-  .calc-keys{display:flex; flex-direction:column; gap:6px;}
-  .calc-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:6px;}
-  .calc-keys button{font-family:'Inter',sans-serif; font-size:.98rem; font-weight:600; padding:9px 0; border-radius:10px; border:none; cursor:pointer; background:#222834; color:#fff; transition:.12s; box-shadow:0 2px 0 rgba(0,0,0,.25);}
-  .calc-keys button:hover{background:#2c3340; transform:translateY(-1px);}
-  .calc-keys button:active{transform:translateY(1px);}
-  .calc-keys button.fn{background:#2a2140; color:var(--math-gold); font-size:.84rem;}
-  .calc-keys button.op{background:#1f3a63; color:#9fd0ff;}
-  .calc-keys button.eq{background:var(--grad-blue); color:#fff;}
-  .calc-keys button.clr{background:#5e1f1f; color:#ffdede; font-family:var(--disp); font-size:.95rem;}
-  .calc-keys button.mode{background:#3a2d12; color:var(--math-gold); font-family:var(--disp); font-size:.9rem;}
-  .eqn-row{display:flex; align-items:center; gap:10px; margin-bottom:12px; color:#cfe0ff;}
-  .eqn-row label{font-family:'Inter',sans-serif; width:54px; font-size:1.05rem; direction:ltr; text-align:center;}
-  .eqn-row input{flex:1; font-family:'Inter',sans-serif; direction:ltr; font-size:1.1rem; padding:11px 13px; border-radius:11px; border:1px solid #2a2f3a; background:#0a0d13; color:#fff;}
-  .eqn-row input:focus{outline:none; border-color:var(--blue);}
-  .eqn-solve{width:100%; font-family:var(--disp); font-size:1.05rem; color:#fff; background:var(--grad-blue); border:none; padding:13px; border-radius:12px; cursor:pointer; margin-top:4px; transition:.15s;}
-  .eqn-solve:hover{transform:translateY(-1px);}
-  .eqn-out{margin-top:16px; background:#0a0d13; border-radius:12px; padding:16px; color:#cfe0ff; font-size:1.05rem; display:none;}
-  .eqn-out.show{display:block;}
-  .eqn-out .line{display:flex; justify-content:space-between; gap:10px; padding:5px 0; border-bottom:1px solid #1c212c;}
-  .eqn-out .line:last-child{border-bottom:none;}
-  .eqn-out .v{font-family:'Inter',sans-serif; direction:ltr; color:#fff; font-weight:700;}
-  .eqn-out .lbl{color:#9aa4b2;}
-  .eqn-note{font-family:var(--disp); color:var(--math-gold); margin-top:8px; font-size:.95rem; text-align:center;}
-
   /* Reveal */
   .reveal{opacity:0; transform:translateY(22px); transition:opacity .65s ease, transform .65s ease;}
   .reveal.in{opacity:1; transform:none;}
@@ -1503,7 +1441,7 @@
   <section class="hero" id="top">
     <span class="eyebrow">מבחן לדוגמה</span>
     <h1>מבחן מסכם - <span class="accent">כל השנה של כיתה ד׳</span></h1>
-    <p class="lede">זהו מבחן סוף שנה שמסכם את <b>כל</b> החומר במתמטיקה של כיתה ד׳ - חוצה נושאים, ולא נושא בודד. המבחן דוגם את כל הרוחב: מספרים עד מיליון וערך המקום, חיבור וחיסור עם פריטה מעבר לאפס, כפל רב-ספרתי וחוק הפילוג, סדר הפעולות והסוגריים, חילוק ארוך וחילוק עם שארית, סימני התחלקות וראשוניים, משמעות השבר והשוואת שברים, מספר מעורב וכפל שלם בשבר, שטח והיקף של מלבן, תיבה, ריבוע ומלבן ואלכסונים, יחידות אורך ומדידת זמן, וקריאת דיאגרמת עמודות. <b>מבחן מסכם שנתי · מתמטיקה · כיתה ד׳ · זמן 90 דקות · 100 נקודות · מבנה: פרק א רב-ברירה והקלדה (60 נק׳), פרק ב שאלות פתוחות (40 נק׳).</b> פרק א נבדק אוטומטית במחשב, ובפרק ב פותרים על דף ואז מגלים את הפתרון המלא.
+    <p class="lede">זהו מבחן סוף שנה שמסכם את <b>כל</b> החומר במתמטיקה של כיתה ד׳ - חוצה נושאים, ולא נושא בודד. המבחן דוגם את כל הרוחב: מספרים עד מיליון וערך המקום, חיבור וחיסור עם פריטה מעבר לאפס, כפל רב-ספרתי וחוק הפילוג, סדר הפעולות והסוגריים, חילוק ארוך וחילוק עם שארית, סימני התחלקות וראשוניים, משמעות השבר והשוואת שברים, מספר מעורב וכפל שלם בשבר, שטח והיקף של מלבן, תיבה, ריבוע ומלבן ואלכסונים, יחידות אורך ומדידת זמן, וקריאת דיאגרמת עמודות. <b>מבחן מסכם שנתי · מתמטיקה · כיתה ד׳ · זמן 90 דקות · 100 נקודות · מבנה: פרק א רב-ברירה (60 נק׳), פרק ב שאלות פתוחות (40 נק׳).</b> פרק א נבדק אוטומטית במחשב, ובפרק ב פותרים על דף ואז מגלים את הפתרון המלא.
     <div class="exam-meta">
       <span class="em-chip">מבחן מסכם שנתי</span>
       <span class="em-chip em-alt">כל חומר השנה</span>
@@ -1519,7 +1457,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">כל כיתה ד׳ במבחן אחד.</span> המבחן המסכם נוגע בהכול: נפצל כפל בעזרת חוק הפילוג (<span class="math">6 × 23 = 120 + 18 = 138</span>), נזכור שהכפל קודם לחיבור (<span class="math">7 + 3 × 5 = 22</span>), נחלק במאונך (<span class="math">1,536 : 3 = 512</span>), נחבר שברים עם מכנה שווה (<span class="math"><span class="frac"><span class="fn">1</span><span class="fd">5</span></span> + <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span>), נחשב שטח מלבן (<span class="math">8 × 5 = 40</span>) והיקף (<span class="math">2 × (8 + 5) = 26</span>), ונמיר יחידות (<span class="math">3 ק״מ = 3,000 מ׳</span>). מבחן מסכם דוגם את כל הרוחב.</p>
+      <p><span class="big">כל כיתה ד׳ במבחן אחד.</span> המבחן המסכם נוגע בהכול: נפצל כפל בעזרת חוק הפילוג (<span class="math">6 × 23 = 120 + 18 = 138</span>), נזכור שהכפל קודם לחיבור (<span class="math">7 + 3 × 5 = 22</span>), נחלק במאונך (<span class="math">2,484 : 4 = 621</span>), נחבר שברים עם מכנה שווה (<span class="math"><span class="frac"><span class="fn">1</span><span class="fd">5</span></span> + <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span>), נחשב שטח מלבן (<span class="math">8 × 5 = 40</span>) והיקף (<span class="math">2 × (8 + 5) = 26</span>), ונמיר יחידות (<span class="math">3 ק״מ = 3,000 מ׳</span>). מבחן מסכם דוגם את כל הרוחב.</p>
     </div>
     <div class="trhook" id="trhook" aria-hidden="true">
       <div class="trhook-stage" dir="ltr">
@@ -1544,7 +1482,7 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>הוראות המבחן ומבנהו</h2>
-    <p class="body">לפניכם מבחן מסכם שנתי במתמטיקה לכיתה ד׳, הדוגם את כל החומר של השנה - חוצה-נושאים ולא נושא בודד. <b>מבנה המבחן: מבחן מסכם שנתי · מתמטיקה · כיתה ד׳ · זמן 90 דקות · 100 נקודות · מבנה: פרק א רב-ברירה והקלדה (60 נק׳), פרק ב שאלות פתוחות (40 נק׳).</b> בפרק א 24 שאלות בארבעה סטים, מהקל אל הקשה (2.5 נק׳ לשאלה), הדוגמות נושאים שונים מכל שכבת כיתה ד׳ - חשבו, סמנו או הקלידו את התשובה, בדקו והמשיכו. בפרק ב חמש שאלות פתוחות חוצות-נושאים (8 נק׳ כל אחת, סך 40 נק׳) - פתרו צעד אחר צעד על דף, ואז לחצו כדי לגלות את הפתרון המלא. בכל שלב מותר להיעזר במחשבון של נדב כץ. לפניכם תזכורת קצרה מנושאי המבחן:</p>
+    <p class="body">לפניכם מבחן מסכם שנתי במתמטיקה לכיתה ד׳, הדוגם את כל החומר של השנה - חוצה-נושאים ולא נושא בודד. <b>מבנה המבחן: מבחן מסכם שנתי · מתמטיקה · כיתה ד׳ · זמן 90 דקות · 100 נקודות · מבנה: פרק א רב-ברירה (60 נק׳), פרק ב שאלות פתוחות (40 נק׳).</b> בפרק א 24 שאלות בארבעה סטים, מהקל אל הקשה (2.5 נק׳ לשאלה), הדוגמות נושאים שונים מכל שכבת כיתה ד׳ - חשבו, סמנו את התשובה, בדקו והמשיכו. בפרק ב חמש שאלות פתוחות חוצות-נושאים (8 נק׳ כל אחת, סך 40 נק׳) - פתרו צעד אחר צעד על דף, ואז לחצו כדי לגלות את הפתרון המלא. במבחן הזה פותרים בלי מחשבון. לפניכם תזכורת קצרה מנושאי המבחן:</p>
 
     <div class="diagram-card reveal">
       <div class="cap">מלבן 8 × 5: שטח 40 סמ״ר בפנים, היקף 26 ס״מ מסביב</div>
@@ -1584,7 +1522,7 @@
       </div>
       <div class="score">ניקוד: <span class="s-num"><span id="scoreNum">0</span> / <span id="scoreTot">0</span></span></div>
     </div>
-    <p class="instr">24 שאלות בארבעה סטים, מהקל אל הקשה, הדוגמות את כל רוחב החומר של כיתה ד׳ - מספר ופעולות, חילוק והתחלקות, שברים, וגאומטרייה, מדידה ונתונים (2.5 נק׳ לשאלה). בשאלות הקלדה אפשר לפתוח מקלדת מתמטית, ובכל שלב אפשר לפתוח את המחשבון של נדב כץ. בחרו או הקלידו תשובה, בדקו, והתקדמו לסט הבא.</p>
+    <p class="instr">24 שאלות בארבעה סטים, מהקל אל הקשה, הדוגמות את כל רוחב החומר של כיתה ד׳ - מספר ופעולות, חילוק והתחלקות, שברים, וגאומטרייה, מדידה ונתונים (2.5 נק׳ לשאלה). במבחן הזה פותרים בלי מחשבון. בחרו תשובה, בדקו, והתקדמו לסט הבא.</p>
     <div id="quiz"></div>
   </section>
 
@@ -1645,10 +1583,10 @@
     <div class="summary">
       <h2>נקודות לבדיקה עצמית</h2>
       <ul>
-        <li><span class="tick">1</span><span><b>מספר ופעולות:</b> הבית קובע את הערך (<span class="math" style="color:#9fd0ff">254,029</span> → 2 שמאלית = 200,000); כפל וחילוק קודמים (<span class="math" style="color:#9fd0ff">7 + 3 × 5 = 22</span>).</span></li>
-        <li><span class="tick">2</span><span><b>כפל וחילוק:</b> פילוג לפי ערך מקום (<span class="math" style="color:#9fd0ff">234 × 6 = 1,404</span>) ולגורמים (<span class="math" style="color:#9fd0ff">25 × 36 = 900</span>); <span class="math" style="color:#9fd0ff">1,536 : 3 = 512</span>.</span></li>
-        <li><span class="tick">3</span><span><b>שארית והתחלקות:</b> השארית תמיד קטנה מהמחלק (<span class="math" style="color:#9fd0ff">307 : 50 = 6</span> ושארית 7); סכום הספרות בודק : 3 ו- : 9.</span></li>
-        <li><span class="tick">4</span><span><b>שברים:</b> מכנה גדול → חלק קטן (שליש גדול מרבע); מכנה שווה - מחברים מונים; <span class="math" style="color:#9fd0ff"><span class="frac"><span class="fn">7</span><span class="fd">4</span></span> = 1 <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span>.</span></li>
+        <li><span class="tick">1</span><span><b>מספר ופעולות:</b> הבית קובע את הערך (<span class="math" style="color:#9fd0ff">418,205</span> → 4 = 400,000); כפל וחילוק קודמים (<span class="math" style="color:#9fd0ff">7 + 3 × 5 = 22</span>).</span></li>
+        <li><span class="tick">2</span><span><b>כפל וחילוק:</b> פילוג לפי ערך מקום (<span class="math" style="color:#9fd0ff">234 × 6 = 1,404</span>) ולגורמים (<span class="math" style="color:#9fd0ff">25 × 36 = 900</span>); <span class="math" style="color:#9fd0ff">2,484 : 4 = 621</span>.</span></li>
+        <li><span class="tick">3</span><span><b>שארית והתחלקות:</b> השארית תמיד קטנה מהמחלק (<span class="math" style="color:#9fd0ff">236 : 40 = 5</span> ושארית 36); סכום הספרות בודק : 3 ו- : 9.</span></li>
+        <li><span class="tick">4</span><span><b>שברים:</b> מכנה גדול → חלק קטן (שליש גדול מרבע); מכנה שווה - מחברים מונים; <span class="math" style="color:#9fd0ff"><span class="frac"><span class="fn">9</span><span class="fd">4</span></span> = 2 <span class="frac"><span class="fn">1</span><span class="fd">4</span></span></span>.</span></li>
         <li><span class="tick">5</span><span><b>גאומטרייה ומדידה:</b> שטח <span class="math" style="color:#9fd0ff">אורך × רוחב</span> בסמ״ר, היקף <span class="math" style="color:#9fd0ff">2 × (אורך + רוחב)</span> בס״מ, <span class="math" style="color:#9fd0ff">1 מ׳ = 100 ס״מ</span>, שבוע = 7 ימים.</span></li>
       </ul>
     </div>
@@ -1668,11 +1606,11 @@
           <tr><th>הנושא</th><th>הכלל</th><th>דוגמה</th></tr>
         </thead>
         <tbody>
-          <tr><td>ערך המקום</td><td>הבית קובע את ערך הספרה</td><td><span class="mx">254,029 → 200,000</span></td></tr>
+          <tr><td>ערך המקום</td><td>הבית קובע את ערך הספרה</td><td><span class="mx">418,205 → 400,000</span></td></tr>
           <tr><td>סדר הפעולות</td><td>קודם סוגריים, אז כפל וחילוק</td><td><span class="mx">7 + 3 × 5 = 22</span></td></tr>
           <tr><td>כפל ופילוג</td><td>מפרקים, כופלים חלק-חלק ומחברים</td><td><span class="mx">6 × 23 = 120 + 18 = 138</span></td></tr>
-          <tr><td>חילוק ארוך</td><td>מפלגים למקומות שלמים</td><td><span class="mx">1,536 : 3 = 512</span></td></tr>
-          <tr><td>חילוק עם שארית</td><td>השארית קטנה מהמחלק</td><td><span class="mx">307 : 50 = 6 (7)</span></td></tr>
+          <tr><td>חילוק ארוך</td><td>מפלגים למקומות שלמים</td><td><span class="mx">2,484 : 4 = 621</span></td></tr>
+          <tr><td>חילוק עם שארית</td><td>השארית קטנה מהמחלק</td><td><span class="mx">236 : 40 = 5</span> ושארית 36</td></tr>
           <tr><td>שברים</td><td>מכנה שווה - מחברים מונים</td><td><span class="mx"><span class="frac"><span class="fn">1</span><span class="fd">5</span></span> + <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span></td></tr>
           <tr><td>שטח והיקף</td><td><span class="mx">אורך × רוחב</span> · <span class="mx">2 × (אורך + רוחב)</span></td><td><span class="mx">8 × 5 = 40 · 26</span></td></tr>
           <tr><td>יחידות וזמן</td><td>גדולה→קטנה מכפילים</td><td><span class="mx">3 ק״מ = 3,000 מ׳ · 3 שבועות = 21</span></td></tr>
@@ -1697,22 +1635,22 @@
       <div class="card glass-hover reveal">
         <span class="step">1</span>
         <h3>מספרים עד מיליון וסדר הפעולות</h3>
-        <p>הבית קובע את הערך: ב-<span class="math">254,029</span> ה-2 השמאלית שווה <span class="math">200,000</span>. <b>סדר הפעולות</b>: קודם סוגריים, אחר כך כפל וחילוק: <span class="math">7 + 3 × 5 = 22</span>, אבל <span class="math">(7 + 3) × 5 = 50</span>.</p>
+        <p>הבית קובע את הערך: ב-<span class="math">418,205</span> ה-4 שווה <span class="math">400,000</span>. <b>סדר הפעולות</b>: קודם סוגריים, אחר כך כפל וחילוק: <span class="math">7 + 3 × 5 = 22</span>, אבל <span class="math">(7 + 3) × 5 = 50</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>כפל, פילוג ואומדן</h3>
-        <p>מפרקים לפי ערך מקום: <span class="math">234 × 6 = 1,200 + 180 + 24 = 1,404</span>. מספר <b>כמעט עגול</b> מפצלים לחיסור: <span class="math">32 × 19 = 640 - 32 = 608</span>. אומדן: <span class="math">19 × 6 ≈ 120</span>.</p>
+        <p>מפרקים לפי ערך מקום: <span class="math">234 × 6 = 1,200 + 180 + 24 = 1,404</span>. מספר <b>כמעט עגול</b> מפצלים לחיסור: <span class="math">41 × 29 = 1,230 - 41 = 1,189</span>. אומדן: <span class="math">49 × 3 ≈ 150</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
         <h3>חילוק, שארית והתחלקות</h3>
-        <p>מפלגים ומחלקים: <span class="math">1,536 : 3 = 500 + 10 + 2 = 512</span>. השארית תמיד <b>קטנה מהמחלק</b>: <span class="math">307 : 50 = 6</span> ושארית <span class="math">7</span>. סכום הספרות בודק התחלקות ב-3 וב-9.</p>
+        <p>מפלגים ומחלקים: <span class="math">2,484 : 4 = 600 + 20 + 1 = 621</span>. השארית תמיד <b>קטנה מהמחלק</b>: <span class="math">236 : 40 = 5</span> ושארית <span class="math">36</span>. סכום הספרות בודק התחלקות ב-3 וב-9.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
         <h3>שברים ומספר מעורב</h3>
-        <p>מכנה גדול → חלק קטן, ולכן <b>שליש גדול מרבע</b>. מכנה שווה - מחברים מונים: <span class="math"><span class="frac"><span class="fn">1</span><span class="fd">5</span></span> + <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span>. מונה גדול מהמכנה → מספר מעורב: <span class="math"><span class="frac"><span class="fn">7</span><span class="fd">4</span></span> = 1 <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span>.</p>
+        <p>מכנה גדול → חלק קטן, ולכן <b>שליש גדול מרבע</b>. מכנה שווה - מחברים מונים: <span class="math"><span class="frac"><span class="fn">1</span><span class="fd">5</span></span> + <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">5</span></span></span>. מונה גדול מהמכנה → מספר מעורב: <span class="math"><span class="frac"><span class="fn">9</span><span class="fd">4</span></span> = 2 <span class="frac"><span class="fn">1</span><span class="fd">4</span></span></span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">5</span>
@@ -1873,78 +1811,6 @@
   <p class="copyright">© כל הזכויות שמורות לנדב כץ. אין לשכפל, להעתיק, לצלם, להקליט, לתרגם, לאחסן במאגר מידע, לשדר או לקלוט בכל דרך או אמצעי אלקטרוני, אופטי, מכני או אחר, כל חלק שהוא מן החומר שבדף זה. הפצה או שימוש מסחרי כלשהו בחומר אסורים בהחלט ללא אישור מפורש בכתב מנדב כץ.</p>
 </footer>
 
-<!-- Math keyboard -->
-<div id="mathkb" aria-hidden="true">
-  <div class="kb-inner">
-    <div class="kb-handle" aria-hidden="true"></div>
-    <div class="kb-grid">
-      <button data-ins="7">7</button><button data-ins="8">8</button><button data-ins="9">9</button><button class="op" data-ins="(">(</button><button class="op" data-ins=")">)</button>
-      <button data-ins="4">4</button><button data-ins="5">5</button><button data-ins="6">6</button><button class="op" data-ins="÷">÷</button><button class="op" data-ins="×">×</button>
-      <button data-ins="1">1</button><button data-ins="2">2</button><button data-ins="3">3</button><button class="op" data-ins="-">−</button><button class="op" data-ins="+">+</button>
-      <button data-ins="0">0</button><button data-ins=".">.</button><button class="fn" data-ins="x">x</button><button class="fn" data-act="pow2">x²</button><button class="fn" data-act="root" aria-label="שורש"><span class="krt"><span class="krs">√</span><span class="krb"></span></span></button>
-      <button class="fn frac-btn" data-act="frac" aria-label="שבר"><span class="kfrac"><span class="kn">a</span><span class="kbar"></span><span class="kd">b</span></span></button><button class="fn" data-act="pow" aria-label="חזקה"><span class="kpow">x<span class="kpe"></span></span></button><button class="util" data-act="del">מחק</button><button class="util" data-act="clear">נקה</button><button class="close" data-act="close">סגור</button>
-    </div>
-  </div>
-</div>
-
-<!-- Calculator -->
-<button id="calcFab" aria-label="פתח מחשבון">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10.5" x2="8" y2="10.5"/><line x1="12" y1="10.5" x2="12" y2="10.5"/><line x1="16" y1="10.5" x2="16" y2="10.5"/><line x1="8" y1="14" x2="8" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="16" y1="14" x2="16" y2="18"/><line x1="8" y1="18" x2="12" y2="18"/></svg>
-  פתח מחשבון
-</button>
-
-<div id="calcPanel" aria-hidden="true">
-  <div class="calc-top" id="calcDrag">
-    <span class="grip" aria-hidden="true">⠿</span>
-    <img class="calc-logo" alt="נדב כץ"><span class="ttl">נדב כץ</span>
-    <button class="calc-x" data-act="closeCalc" aria-label="סגור">&times;</button>
-  </div>
-  <div class="calc-tabs">
-    <button id="tabCalc" class="active">מחשבון</button>
-    <button id="tabEqn">שטח והיקף</button>
-  </div>
-
-  <div class="calc-pane" id="paneCalc">
-    <div class="calc-disp">
-      <div class="disp-top"><button class="mode-chip" id="modeChip" data-act="toggleMode">DEG</button></div>
-      <div class="expr" id="calcExpr"></div>
-      <div class="res" id="calcRes">0</div>
-    </div>
-    <div class="calc-keys" id="calcKeys">
-      <div class="calc-toprow">
-        <button class="shift-key" data-act="shift">SHIFT</button><button class="alpha-key" data-act="alpha">ALPHA</button><button class="mode" data-act="mode">MODE</button>
-        <div class="calc-replay" role="group" aria-label="ניווט במחשבון">
-          <button class="rp rp-up" data-act="up" aria-label="למעלה">▲</button>
-          <button class="rp rp-left" data-act="left" aria-label="שמאלה">◀</button>
-          <span class="rp-mid" aria-hidden="true"></span>
-          <button class="rp rp-right" data-act="right" aria-label="ימינה">▶</button>
-          <button class="rp rp-down" data-act="down" aria-label="למטה">▼</button>
-        </div>
-      </div>
-      <div class="calc-grid">
-      <button class="fn" data-ins="∫(">∫dx</button><button class="fn" data-ins="d/dx(">d/dx</button><button class="fn" data-act="calc">CALC</button><button class="fn" data-ins="^(-1)">x⁻¹</button><button class="fn" data-ins="!">x!</button>
-      <button class="frac" data-act="frac" aria-label="שבר"><span class="kfrac"><span class="kbox"></span><span class="kbar"></span><span class="kbox"></span></span></button><button class="fn shf" data-act="root" aria-label="שורש"><small class="sh">∛</small><span class="krt"><span class="krs">√</span><span class="krb"></span></span></button><button class="fn shf" data-act="sq"><small class="sh">x³</small>x²</button><button class="fn" data-act="pow" aria-label="חזקה"><span class="kpow">x<span class="kpe"></span></span></button><button class="sd" data-act="sd">S⇔D</button>
-      <button class="fn shf" data-ins="sin(" data-shift-ins="asin("><small class="sh">sin⁻¹</small>sin</button><button class="fn shf" data-ins="cos(" data-shift-ins="acos("><small class="sh">cos⁻¹</small>cos</button><button class="fn shf" data-ins="tan(" data-shift-ins="atan("><small class="sh">tan⁻¹</small>tan</button><button class="fn shf" data-ins="log(" data-shift-ins="10^(□)"><small class="sh">10ˣ</small>log</button><button class="fn shf" data-ins="ln(" data-shift-ins="e^(□)"><small class="sh">eˣ</small>ln</button>
-      <button class="op" data-ins="(">(</button><button class="op alf" data-ins=")" data-alpha-ins="x"><small class="al">X</small>)</button><button class="fn" data-ins="π">π</button><button class="fn" data-ins="e">e</button><button data-act="ans">Ans</button>
-      <button data-ins="7">7</button><button data-ins="8">8</button><button data-ins="9">9</button><button class="clr" data-act="del">DEL</button><button class="clr" data-act="ac">AC</button>
-      <button data-ins="4">4</button><button data-ins="5">5</button><button data-ins="6">6</button><button class="op" data-ins="×">×</button><button class="op" data-ins="÷">÷</button>
-      <button data-ins="1">1</button><button data-ins="2">2</button><button data-ins="3">3</button><button class="op" data-ins="+">+</button><button class="op" data-ins="-">−</button>
-      <button class="op" data-act="neg">(-)</button><button data-ins="0">0</button><button data-ins=".">.</button><button class="op" data-ins="×10^(□)">×10ˣ</button><button class="eq" data-act="eq">=</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="calc-pane hidden" id="paneEqn">
-    <div class="eqn-note">מחשבון שטח והיקף של מלבן: <span class="math">שטח = אורך × רוחב</span> · <span class="math">היקף = 2 × (אורך + רוחב)</span></div>
-    <div style="margin-top:14px;">
-      <div class="eqn-row"><label>אורך</label><input type="text" inputmode="decimal" id="rectLen" placeholder="8"></div>
-      <div class="eqn-row"><label>רוחב</label><input type="text" inputmode="decimal" id="rectWid" placeholder="5"></div>
-      <button class="eqn-solve" id="rectSolve">חשב שטח והיקף</button>
-    </div>
-    <div class="eqn-out" id="rectOut"></div>
-  </div>
-</div>
-
 
 
 <!-- Guide mascot -->
@@ -1994,7 +1860,6 @@
 <div id="toast" role="status" aria-live="polite"></div>
 
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
 <script>
 (function(){
   "use strict";
@@ -2022,6 +1887,7 @@
       });
   }
 
+  // QA FIX (15.12.2026): warm-up row was graded Q7 itself (1,536 : 3); now 2,484 : 4
   /* ===== Warm-up worksheet (מבחן מסכם שנתי · מתמטיקה ד) - 6 items ===== */
   (function(){
     var host = document.getElementById('psRows');
@@ -2036,7 +1902,7 @@
     var ROWS = [
       { kind:'choose', pre:'בחרו את התוצאה של', expr:'7 + 3 x 5', opts:['22','50'], answer:'22', post:'הכפל קודם: 3 x 5 = 15', example:true },
       { kind:'choose', pre:'בחרו את התוצאה של', expr:'234 x 6', opts:['1404','1444'], answer:'1404', post:'1200 + 180 + 24' },
-      { kind:'choose', pre:'בחרו את התוצאה של', expr:'1536 / 3', opts:['502','512'], answer:'512', post:'500 + 10 + 2' },
+      { kind:'choose', pre:'בחרו את התוצאה של', expr:'2484 / 4', opts:['612','621'], answer:'621', post:'600 + 20 + 1' },
       { kind:'choose', pre:'בחרו את שטח המלבן (סמ"ר), אורך 8 רוחב 5', expr:'8 x 5', opts:['26','40'], answer:'40', post:'שטח = אורך x רוחב' },
       { kind:'choose', pre:'בחרו את הסכום של', expr:'1/5 + 2/5', opts:['3/5','3/10'], answer:'3/5', post:'מכנה שווה, מחברים מונים' },
       { kind:'choose', pre:'בחרו כמה ימים יש בשלושה שבועות', expr:'3 x 7', opts:['24','21'], answer:'21', post:'שבוע = 7 ימים' }
@@ -2097,161 +1963,38 @@
     resetBtn.addEventListener('click', build);
     build();
   })();
-  /* ===== Math keyboard ===== */
-  var kb = document.getElementById('mathkb');
-  var activeField = null;
-  function openKb(){ kb.classList.add('open'); kb.setAttribute('aria-hidden','false'); document.body.style.paddingBottom='300px'; }
-  function closeKb(){ kb.classList.remove('open'); kb.setAttribute('aria-hidden','true'); document.body.style.paddingBottom=''; }
-  function insertAtCaret(inp, text){
-    var s = (inp.selectionStart==null)?inp.value.length:inp.selectionStart;
-    var e = (inp.selectionEnd==null)?inp.value.length:inp.selectionEnd;
-    inp.value = inp.value.slice(0,s) + text + inp.value.slice(e);
-    var pos = s + text.length;
-    try{ inp.setSelectionRange(pos,pos); }catch(err){}
-    inp.focus();
-  }
-
-  /* ===== math input helpers (contenteditable answer fields) ===== */
-  function isCE(el){ return !!(el && el.getAttribute && el.getAttribute('contenteditable')==='true'); }
-  function mfUpdateEmpty(field){ if(isCE(field)){ var t=field.textContent.replace(/\u200B/g,'').trim(); field.dataset.empty = (t==='')?'1':'0'; } }
-  function placeCaretAfter(node){ try{ var sel=window.getSelection(); var r=document.createRange(); r.setStartAfter(node); r.collapse(true); sel.removeAllRanges(); sel.addRange(r); }catch(e){} }
-  function mfRange(field){
-    var sel=window.getSelection(); var r;
-    if(sel && sel.rangeCount>0 && field.contains(sel.anchorNode)){ r=sel.getRangeAt(0); r.deleteContents(); }
-    else { r=document.createRange(); r.selectNodeContents(field); r.collapse(false); }
-    return r;
-  }
-  function mfInsertText(field, text){
-    if(!isCE(field)){ insertAtCaret(field, text); return; }
-    var sel=window.getSelection();
-    if(!(sel && sel.rangeCount>0 && field.contains(sel.anchorNode))){ field.focus(); }
-    var r=mfRange(field); var tn=document.createTextNode(text); r.insertNode(tn); placeCaretAfter(tn); mfUpdateEmpty(field);
-  }
-  function mfClear(field){ if(isCE(field)){ field.innerHTML=''; field.dataset.empty='1'; field.focus(); } else { field.value=''; field.focus(); } }
-  function mfDel(field){
-    if(isCE(field)){ field.focus(); try{ document.execCommand('delete', false, null); }catch(e){} mfUpdateEmpty(field); }
-    else { var s=(field.selectionStart==null)?field.value.length:field.selectionStart; if(s>0){ field.value=field.value.slice(0,s-1)+field.value.slice(s); try{field.setSelectionRange(s-1,s-1);}catch(e){} } field.focus(); }
-  }
-  function serializeNodes(parent){
-    var s='', ch=parent.childNodes;
-    for(var i=0;i<ch.length;i++){ var node=ch[i];
-      if(node.nodeType===3){ s+=node.textContent; }
-      else if(node.nodeType===1){
-        var cl=node.classList;
-        if(cl && cl.contains('frac')){ var n=node.querySelector(':scope > .fn'), d=node.querySelector(':scope > .fd'); s+='('+(n?serializeNodes(n):'')+')/('+(d?serializeNodes(d):'')+')'; }
-        else if(cl && cl.contains('pw')){ var pb=node.querySelector(':scope > .pw-b'), pe=node.querySelector(':scope > .pw-e'); s+='('+(pb?serializeNodes(pb):'')+')^('+(pe?serializeNodes(pe):'')+')'; }
-        else if(cl && cl.contains('rt')){ var rb=node.querySelector(':scope > .rt-b'); s+=(node.getAttribute('data-idx')==='3'?'cbrt(':'sqrt(')+(rb?serializeNodes(rb):'')+')'; }
-        else { s+=serializeNodes(node); }
-      }
-    }
-    return s;
-  }
-  function readMathField(field){
-    var s = isCE(field) ? serializeNodes(field) : field.value;
-    s=s.replace(/\u200B/g,'').replace(/,/g,'.').replace(/\u00d7/g,'*').replace(/\u00f7/g,'/').replace(/\u2212/g,'-').trim();
-    if(s===''){ return NaN; }
-    if(/^[-+*/(). 0-9]+$/.test(s)){ try{ var v=Function('return ('+s+')')(); return (typeof v==='number' && isFinite(v))?v:NaN; }catch(e){ return NaN; } }
-    if(window.math && /\^|sqrt|cbrt/.test(s)){ try{ var mv=window.math.evaluate(s); return (typeof mv==='number' && isFinite(mv))?mv:NaN; }catch(e){} }
-    return parseAns(s);
-  }
-
-  /* ===== inline editable fraction (no popup): inserted straight into the answer field ===== */
-  function selectInto(slot, atEnd){
-    var r=document.createRange(); r.selectNodeContents(slot); r.collapse(!atEnd);
-    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); try{ slot.focus(); }catch(e){}
-  }
-  function mfInsertEditableFraction(field){
-    if(!isCE(field)) return;
-    var frac=document.createElement('span'); frac.className='frac mf-frac'; frac.setAttribute('contenteditable','false');
-    var fn=document.createElement('span'); fn.className='fn'; fn.setAttribute('contenteditable','true');
-    var fd=document.createElement('span'); fd.className='fd'; fd.setAttribute('contenteditable','true');
-    frac.appendChild(fn); frac.appendChild(fd);
-    field.focus(); var r=mfRange(field); r.insertNode(frac);
-    var zwsp=document.createTextNode('\u200B');
-    if(frac.nextSibling){ frac.parentNode.insertBefore(zwsp, frac.nextSibling); } else { frac.parentNode.appendChild(zwsp); }
-    fn.addEventListener('keydown', function(ev){ if(ev.key==='Tab'||ev.key==='Enter'||ev.key==='ArrowDown'){ ev.preventDefault(); selectInto(fd,false); } });
-    fd.addEventListener('keydown', function(ev){ if(ev.key==='Tab'||ev.key==='Enter'){ ev.preventDefault(); placeCaretAfter(zwsp); try{ field.focus(); }catch(e){} } });
-    setTimeout(function(){ selectInto(fn,false); }, 0);
-    mfUpdateEmpty(field);
-  }
-
-  function mfInsertEditablePower(field, expText){
-    if(!isCE(field)) return;
-    var pw=document.createElement('span'); pw.className='pw mf-pow'; pw.setAttribute('contenteditable','false');
-    var b=document.createElement('span'); b.className='pw-b'; b.setAttribute('contenteditable','true');
-    var e=document.createElement('span'); e.className='pw-e'; e.setAttribute('contenteditable','true');
-    if(expText){ e.textContent=expText; }
-    pw.appendChild(b); pw.appendChild(e);
-    field.focus(); var r=mfRange(field); r.insertNode(pw);
-    var zwsp=document.createTextNode('\u200B');
-    if(pw.nextSibling){ pw.parentNode.insertBefore(zwsp, pw.nextSibling); } else { pw.parentNode.appendChild(zwsp); }
-    b.addEventListener('keydown', function(ev){ if(ev.key==='Tab'||ev.key==='ArrowUp'){ ev.preventDefault(); selectInto(e,false); } });
-    e.addEventListener('keydown', function(ev){ if(ev.key==='Tab'||ev.key==='Enter'){ ev.preventDefault(); placeCaretAfter(zwsp); try{ field.focus(); }catch(err){} } else if(ev.key==='ArrowDown'){ ev.preventDefault(); selectInto(b,true); } });
-    setTimeout(function(){ selectInto(b,false); }, 0);
-    mfUpdateEmpty(field);
-  }
-
-  function mfInsertEditableRoot(field, cube){
-    if(!isCE(field)) return;
-    var rt=document.createElement('span'); rt.className='rt mf-root'; rt.setAttribute('contenteditable','false'); if(cube){ rt.setAttribute('data-idx','3'); }
-    var x=document.createElement('span'); x.className='rt-x'; x.setAttribute('contenteditable','false'); x.textContent=cube?'∛':'√';
-    var b=document.createElement('span'); b.className='rt-b'; b.setAttribute('contenteditable','true');
-    rt.appendChild(x); rt.appendChild(b);
-    field.focus(); var r=mfRange(field); r.insertNode(rt);
-    var zwsp=document.createTextNode('\u200B');
-    if(rt.nextSibling){ rt.parentNode.insertBefore(zwsp, rt.nextSibling); } else { rt.parentNode.appendChild(zwsp); }
-    b.addEventListener('keydown', function(ev){ if(ev.key==='Tab'||ev.key==='Enter'){ ev.preventDefault(); placeCaretAfter(zwsp); try{ field.focus(); }catch(err){} } });
-    setTimeout(function(){ selectInto(b,false); }, 0);
-    mfUpdateEmpty(field);
-  }
-
-  /* keep caret inside the field / fraction-slot when tapping keyboard buttons */
-  kb.addEventListener('mousedown', function(ev){ if(ev.target.closest('button')) ev.preventDefault(); });
-  kb.addEventListener('click', function(ev){
-    var b = ev.target.closest('button'); if(!b) return;
-    if(b.dataset.act==='close'){ closeKb(); return; }
-    if(b.dataset.act==='frac'){ if(activeField && isCE(activeField)){ mfInsertEditableFraction(activeField); } return; }
-    if(b.dataset.act==='pow'){ if(activeField && isCE(activeField)){ mfInsertEditablePower(activeField); } return; }
-    if(b.dataset.act==='pow2'){ if(activeField && isCE(activeField)){ mfInsertEditablePower(activeField,'2'); } return; }
-    if(b.dataset.act==='root'){ if(activeField && isCE(activeField)){ mfInsertEditableRoot(activeField,false); } return; }
-    if(!activeField) return;
-    if(b.dataset.act==='clear'){ mfClear(activeField); return; }
-    if(b.dataset.act==='del'){ mfDel(activeField); return; }
-    if(b.dataset.ins!=null){ if(isCE(activeField)){ mfInsertText(activeField, b.dataset.ins); } else { insertAtCaret(activeField, b.dataset.ins); } }
-  });
-
   /* ===== Practice quiz (paginated by sub-topic) ===== */
   var sets = [
     { title:'פרק א · מספר, פעולות ואומדן', qs:[
-      {type:'num', text:'כמה זה <span class="math">42 × 6</span>?', answer:252, explain:'מפרקים: <span class="math">40 × 6 = 240</span> ו-<span class="math">2 × 6 = 12</span>, ובסך הכול <span class="math">240 + 12 = 252</span>.', src:['מאגר, כיתה ד §542']},
-      {type:'num', text:'לפי סדר הפעולות, כמה זה <span class="math">9 + 4 × 5</span>?', answer:29, explain:'הכפל קודם: <span class="math">4 × 5 = 20</span>, ואז <span class="math">9 + 20 = 29</span>.', src:['מאגר, כיתה ד §557']},
+      {type:'mc', text:'כמה זה <span class="math">42 × 6</span>?', options:['<span class="math">242</span>','<span class="math">252</span>','<span class="math">48</span>','<span class="math">2,412</span>'], correct:1, explain:'מפרקים: <span class="math">40 × 6 = 240</span> ו-<span class="math">2 × 6 = 12</span>, ובסך הכול <span class="math">240 + 12 = 252</span>.', src:['מאגר, כיתה ד §542']},
+      {type:'mc', text:'לפי סדר הפעולות, כמה זה <span class="math">9 + 4 × 5</span>?', options:['<span class="math">65</span>','<span class="math">38</span>','<span class="math">20</span>','<span class="math">29</span>'], correct:3, explain:'הכפל קודם: <span class="math">4 × 5 = 20</span>, ואז <span class="math">9 + 20 = 29</span>.', src:['מאגר, כיתה ד §557']},
       {type:'mc', text:'במספר <span class="math">254,029</span>, מה שווה הספרה 2 השמאלית?', options:['<span class="math">20</span>','<span class="math">2,000</span>','<span class="math">200,000</span>','<span class="math">2</span>'], correct:2, explain:'ה-2 השמאלית יושבת בבית מאות-האלפים, ולכן ערכה <span class="math">200,000</span> (ה-2 הימנית שווה רק 20).', src:['מאגר, כיתה ד §598']},
-      {type:'num', text:'כמה זה <span class="math">400 - 6</span>?', answer:394, explain:'ביחידות אין ממה לחסר, אז לווים מעבר לאפסים והם הופכים ל-9: <span class="math">400 - 6 = 394</span>.', src:['מאגר, כיתה ד §600']},
-      {type:'num', text:'כמה זה <span class="math">32 × 19</span> בשיטת הפילוג לחיסור?', answer:608, explain:'<span class="math">19 = 20 - 1</span>, אז <span class="math">32 × 20 = 640</span> ומורידים רצועה אחת <span class="math">32 × 1 = 32</span>: <span class="math">640 - 32 = 608</span>.', src:['מאגר, כיתה ד §603']},
+      {type:'mc', text:'כמה זה <span class="math">400 - 6</span>?', options:['<span class="math">394</span>','<span class="math">406</span>','<span class="math">304</span>','<span class="math">494</span>'], correct:0, explain:'ביחידות אין ממה לחסר, אז לווים מעבר לאפסים והם הופכים ל-9: <span class="math">400 - 6 = 394</span>.', src:['מאגר, כיתה ד §600']},
+      {type:'mc', text:'כמה זה <span class="math">32 × 19</span> בשיטת הפילוג לחיסור?', options:['<span class="math">640</span>','<span class="math">608</span>','<span class="math">621</span>','<span class="math">51</span>'], correct:1, explain:'<span class="math">19 = 20 - 1</span>, אז <span class="math">32 × 20 = 640</span> ומורידים רצועה אחת <span class="math">32 × 1 = 32</span>: <span class="math">640 - 32 = 608</span>.', src:['מאגר, כיתה ד §603']},
       {type:'mc', text:'מהו האומדן הטוב ביותר למכפלה <span class="math">19 × 6</span>?', options:['בערך <span class="math">120</span>','בערך <span class="math">60</span>','בערך <span class="math">200</span>','בערך <span class="math">600</span>'], correct:0, explain:'מעגלים <span class="math">19 ≈ 20</span>, ולכן <span class="math">20 × 6 = 120</span> (התוצאה המדויקת 114).', src:['מאגר, כיתה ד §546']}
     ]},
     { title:'פרק א · חילוק, שארית והתחלקות', qs:[
-      {type:'num', text:'כמה זה <span class="math">1,536 : 3</span>?', answer:512, explain:'מפלגים: <span class="math">1,500 : 3 = 500</span>, <span class="math">30 : 3 = 10</span>, <span class="math">6 : 3 = 2</span>, ובסך הכול <span class="math">512</span>.', src:['מאגר, כיתה ד §603']},
+      {type:'mc', text:'כמה זה <span class="math">1,536 : 3</span>?', options:['<span class="math">502</span>','<span class="math">521</span>','<span class="math">4,608</span>','<span class="math">512</span>'], correct:3, explain:'מפלגים: <span class="math">1,500 : 3 = 500</span>, <span class="math">30 : 3 = 10</span>, <span class="math">6 : 3 = 2</span>, ובסך הכול <span class="math">512</span>.', src:['מאגר, כיתה ד §603']},
       {type:'mc', text:'איזה מהמספרים הוא ראשוני?', options:['<span class="math">9</span>','<span class="math">15</span>','<span class="math">21</span>','<span class="math">13</span>'], correct:3, explain:'<span class="math">13</span> מתחלק רק ב-1 ובעצמו. <span class="math">9 = 3×3</span>, <span class="math">15 = 3×5</span>, <span class="math">21 = 3×7</span> פריקים.', src:['מאגר, כיתה ד §643']},
-      {type:'num', text:'בחילוק <span class="math">307 : 50</span> מתקבלת מנה 6 ושארית. מהי השארית?', answer:7, explain:'<span class="math">6 × 50 = 300</span>, ו-<span class="math">307 - 300 = 7</span>. השארית 7 קטנה מהמחלק 50.', src:['מאגר, כיתה ד §551']},
+      {type:'mc', text:'בחילוק <span class="math">307 : 50</span> מתקבלת מנה 6 ושארית. מהי השארית?', options:['<span class="math">7</span>','<span class="math">6</span>','<span class="math">50</span>','<span class="math">17</span>'], correct:0, explain:'<span class="math">6 × 50 = 300</span>, ו-<span class="math">307 - 300 = 7</span>. השארית 7 קטנה מהמחלק 50.', src:['מאגר, כיתה ד §551']},
       {type:'mc', text:'ל-307 תלמידים יש אוטובוסים של 50 מקומות. כמה אוטובוסים צריך כדי שכולם ייסעו?', options:['<span class="math">6</span>','<span class="math">7</span>','<span class="math">8</span>','6 ושארית 7'], correct:1, explain:'<span class="math">307 : 50 = 6</span> ושארית 7; 6 אוטובוסים לוקחים רק 300, אז מעגלים מעלה לאוטובוס שביעי.', src:['מאגר, כיתה ד §551']},
-      {type:'num', text:'כדי לבדוק אם <span class="math">1,827</span> מתחלק ב-9 מחברים את ספרותיו. מהו הסכום?', answer:18, explain:'<span class="math">1 + 8 + 2 + 7 = 18</span>, ו-18 מתחלק ב-9, ולכן גם <span class="math">1,827</span> מתחלק ב-9.', src:['מאגר, כיתה ד §554']},
-      {type:'num', text:'מחלקים <span class="math">255</span> עפרונות שווה בשווה ל-5 כיתות. כמה עפרונות מקבלת כל כיתה?', answer:51, explain:'מפלגים: <span class="math">250 : 5 = 50</span> ו-<span class="math">5 : 5 = 1</span>, כלומר <span class="math">51</span>. בדיקה: <span class="math">51 × 5 = 255</span>.', src:['מאגר, כיתה ד §605']}
+      {type:'mc', text:'כדי לבדוק אם <span class="math">1,827</span> מתחלק ב-9 מחברים את ספרותיו. מהו הסכום?', options:['<span class="math">17</span>','<span class="math">27</span>','<span class="math">18</span>','<span class="math">9</span>'], correct:2, explain:'<span class="math">1 + 8 + 2 + 7 = 18</span>, ו-18 מתחלק ב-9, ולכן גם <span class="math">1,827</span> מתחלק ב-9.', src:['מאגר, כיתה ד §554']},
+      {type:'mc', text:'מחלקים <span class="math">255</span> עפרונות שווה בשווה ל-5 כיתות. כמה עפרונות מקבלת כל כיתה?', options:['<span class="math">50</span>','<span class="math">51</span>','<span class="math">15</span>','<span class="math">55</span>'], correct:1, explain:'מפלגים: <span class="math">250 : 5 = 50</span> ו-<span class="math">5 : 5 = 1</span>, כלומר <span class="math">51</span>. בדיקה: <span class="math">51 × 5 = 255</span>.', src:['מאגר, כיתה ד §605']}
     ]},
     { title:'פרק א · שברים ומספר מעורב', qs:[
       {type:'mc', text:'מה גדול יותר מאותה עוגה - שליש או רבע?', options:['רבע','הם שווים','אי אפשר לדעת','שליש'], correct:3, explain:'לרבע יש יותר חלקים באותו שלם, אז כל חלק קטן יותר - ולכן שליש גדול מרבע.', src:['מאגר, כיתה ד §533']},
-      {type:'num', text:'כמה זה שליש של <span class="math">21</span>?', answer:7, explain:'מחלקים לשלוש קבוצות שוות: <span class="math">21 : 3 = 7</span>.', src:['מאגר, כיתה ד §560']},
-      {type:'num', text:'כמה שביעיות הן <span class="math"><span class="frac"><span class="fn">2</span><span class="fd">7</span></span> + <span class="frac"><span class="fn">3</span><span class="fd">7</span></span></span>? (כתבו את מספר השביעיות)', answer:5, explain:'המכנה שווה, אז מחברים רק מונים: <span class="math">2 + 3 = 5</span> שביעיות.', src:['מאגר, כיתה ד §566']},
+      {type:'mc', text:'כמה זה שליש של <span class="math">21</span>?', options:['<span class="math">7</span>','<span class="math">3</span>','<span class="math">63</span>','<span class="math">18</span>'], correct:0, explain:'מחלקים לשלוש קבוצות שוות: <span class="math">21 : 3 = 7</span>.', src:['מאגר, כיתה ד §560']},
+      {type:'mc', text:'כמה שביעיות הן <span class="math"><span class="frac"><span class="fn">2</span><span class="fd">7</span></span> + <span class="frac"><span class="fn">3</span><span class="fd">7</span></span></span>? (בחרו את מספר השביעיות)', options:['<span class="math">6</span>','<span class="math">14</span>','<span class="math">4</span>','<span class="math">5</span>'], correct:3, explain:'המכנה שווה, אז מחברים רק מונים: <span class="math">2 + 3 = 5</span> שביעיות.', src:['מאגר, כיתה ד §566']},
       {type:'mc', text:'איך כותבים את השבר <span class="math"><span class="frac"><span class="fn">7</span><span class="fd">4</span></span></span> כמספר מעורב?', options:['שלם 2 ועוד רבע','שלם 1 ועוד רבע','שלם 1 ועוד שלושה רבעים','שלם 3 ועוד רבע'], correct:2, explain:'<span class="math"><span class="frac"><span class="fn">4</span><span class="fd">4</span></span> = 1</span> שלם, ונשארים <span class="math"><span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span>, ולכן <span class="math"><span class="frac"><span class="fn">7</span><span class="fd">4</span></span> = 1 <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span>.', src:['מאגר, כיתה ד §563']},
-      {type:'num', text:'כמה שלישים הם <span class="math">4 × <span class="frac"><span class="fn">2</span><span class="fd">3</span></span></span>? (כתבו את מספר השלישים)', answer:8, explain:'המכנה נשמר, והמונה מוכפל: <span class="math">4 × 2 = 8</span> שלישים, כלומר <span class="math"><span class="frac"><span class="fn">8</span><span class="fd">3</span></span></span>.', src:['מאגר, כיתה ד §569']},
+      {type:'mc', text:'כמה שלישים הם <span class="math">5 × <span class="frac"><span class="fn">2</span><span class="fd">3</span></span></span>? (בחרו את מספר השלישים)', options:['<span class="math">7</span>','<span class="math">15</span>','<span class="math">10</span>','<span class="math">6</span>'], correct:2, explain:'המכנה נשמר, והמונה מוכפל: <span class="math">5 × 2 = 10</span> שלישים, כלומר <span class="math"><span class="frac"><span class="fn">10</span><span class="fd">3</span></span></span>.', src:['מאגר, כיתה ד §569']},
       {type:'mc', text:'לדני שני שלישים מעוגה ולרותם שלושה רבעים מעוגה זהה. למי יש יותר?', options:['לרותם','לדני','שווה בדיוק','אי אפשר לדעת'], correct:0, explain:'לשני שלישים חסר שליש לשלם, ולשלושה רבעים חסר רק רבע - למי שחסר פחות יש יותר, ולכן לרותם.', src:['מאגר, כיתה ד §564']}
     ]},
     { title:'פרק א · גאומטרייה, מדידה וחקר נתונים', qs:[
-      {type:'num', text:'מהו שטח מלבן שאורכו <span class="math">8</span> ס״מ ורוחבו <span class="math">5</span> ס״מ (בסמ״ר)?', answer:40, explain:'שטח מלבן = אורך × רוחב = <span class="math">8 × 5 = 40</span> סמ״ר.', src:['מאגר, כיתה ד §613']},
-      {type:'num', text:'מהו ההיקף של אותו מלבן <span class="math">8 × 5</span> (בס״מ)?', answer:26, explain:'היקף = <span class="math">2 × (8 + 5) = 2 × 13 = 26</span> ס״מ. שטח נמדד בסמ״ר, היקף בס״מ.', src:['מאגר, כיתה ד §615']},
-      {type:'num', text:'כמה סנטימטרים יש ב-<span class="math">5</span> מ׳?', answer:500, explain:'<span class="math">1 מ׳ = 100 ס״מ</span>, ולכן <span class="math">5 × 100 = 500</span> ס״מ.', src:['מאגר, כיתה ד §615']},
+      {type:'mc', text:'מהו שטח מלבן שאורכו <span class="math">9</span> ס״מ ורוחבו <span class="math">3</span> ס״מ (בסמ״ר)?', options:['<span class="math">24</span>','<span class="math">27</span>','<span class="math">12</span>','<span class="math">36</span>'], correct:1, explain:'שטח מלבן = אורך × רוחב = <span class="math">9 × 3 = 27</span> סמ״ר.', src:['מאגר, כיתה ד §613']},
+      {type:'mc', text:'מהו ההיקף של אותו מלבן <span class="math">9 × 3</span> (בס״מ)?', options:['<span class="math">24</span>','<span class="math">27</span>','<span class="math">12</span>','<span class="math">21</span>'], correct:0, explain:'היקף = <span class="math">2 × (9 + 3) = 2 × 12 = 24</span> ס״מ. שטח נמדד בסמ״ר, היקף בס״מ.', src:['מאגר, כיתה ד §615']},
+      {type:'mc', text:'כמה סנטימטרים יש ב-<span class="math">5</span> מ׳?', options:['<span class="math">50</span>','<span class="math">5,000</span>','<span class="math">105</span>','<span class="math">500</span>'], correct:3, explain:'<span class="math">1 מ׳ = 100 ס״מ</span>, ולכן <span class="math">5 × 100 = 500</span> ס״מ.', src:['מאגר, כיתה ד §615']},
       {type:'mc', text:'כמה אלכסונים יש במחומש?', options:['<span class="math">2</span>','<span class="math">5</span>','<span class="math">9</span>','<span class="math">0</span>'], correct:1, explain:'מכל קדקוד יוצאים 2 אלכסונים, <span class="math">5 × 2 = 10</span> קצוות, וכל אלכסון נספר פעמיים: <span class="math">10 : 2 = 5</span>.', src:['מאגר, כיתה ד §575']},
-      {type:'num', text:'מהו הנפח של תיבה <span class="math">5 × 3 × 2</span> (ביח״ק)?', answer:30, explain:'שכבה אחת היא <span class="math">5 × 3 = 15</span> קוביות, ויש 2 שכבות: <span class="math">15 × 2 = 30</span> יח״ק.', src:['מאגר, כיתה ד §586']},
+      {type:'mc', text:'מהו הנפח של תיבה <span class="math">5 × 3 × 2</span> (ביח״ק)?', options:['<span class="math">10</span>','<span class="math">15</span>','<span class="math">30</span>','<span class="math">60</span>'], correct:2, explain:'שכבה אחת היא <span class="math">5 × 3 = 15</span> קוביות, ויש 2 שכבות: <span class="math">15 × 2 = 30</span> יח״ק.', src:['מאגר, כיתה ד §586']},
       {type:'mc', text:'בדיאגרמת עמודות: כדורגל 8, שחייה 4, ריצה 4. איזה חלק מכלל הנשאלים בחרו כדורגל?', options:['רבע','שליש','חצי','כולם'], correct:2, explain:'סך גובהי העמודות הוא <span class="math">8 + 4 + 4 = 16</span>, והכדורגל הוא <span class="math">8</span> מתוך <span class="math">16</span> - בדיוק חצי. (ייצוגי הנתונים בכיתה ד: דיאגרמות מוטות ועמודות)'}
     ]}
   ];
@@ -2277,7 +2020,7 @@
     5:'19 קרוב ל-20: חשבו <span class="math">32 × 20</span> ואז הורידו רצועה אחת של 32.',
     6:'עגלו את 19 ל-20 ואז הכפילו ב-6.',
     7:'פלגו ל-<span class="math">1,500 + 30 + 6</span> וחלקו כל חלק ב-3.',
-    8:'ראשוני מתחלק רק ב-1 ובעצמו; בדקו אם יש מחלק נוסף.',
+    8:'לראשוני יש בדיוק שני מחלקים שונים, 1 והוא עצמו; בדקו אם יש מחלק נוסף.',
     9:'<span class="math">6 × 50 = 300</span>; כמה נשאר עד 307?',
     10:'6 אוטובוסים לוקחים 300 - האם כולם נכנסים?',
     11:'חברו את הספרות: <span class="math">1 + 8 + 2 + 7</span>.',
@@ -2286,10 +2029,10 @@
     14:'חלקו את 21 לשלוש קבוצות שוות.',
     15:'המכנה נשאר 7; חברו רק את המונים.',
     16:'כמה שלמים יש ב-7 רבעים, ומה נשאר?',
-    17:'המכנה נשמר, והמונה מוכפל: <span class="math">4 × 2</span>.',
+    17:'המכנה נשמר, והמונה מוכפל: <span class="math">5 × 2</span>.',
     18:'למי חסר פחות כדי להשלים עוגה שלמה?',
-    19:'שטח = אורך × רוחב: הכפילו <span class="math">8 × 5</span>.',
-    20:'היקף = <span class="math">2 × (אורך + רוחב)</span>: קודם חברו 8 ו-5.',
+    19:'שטח = אורך × רוחב: הכפילו <span class="math">9 × 3</span>.',
+    20:'היקף = <span class="math">2 × (אורך + רוחב)</span>: קודם חברו 9 ו-3.',
     21:'כל מטר הוא 100 ס״מ - הכפילו ב-100.',
     22:'מכל קדקוד 2 אלכסונים; <span class="math">5 × 2</span> ואז חלקו ב-2.',
     23:'שכבה אחת <span class="math">5 × 3</span>, וכמה שכבות יש?',
@@ -3404,265 +3147,6 @@
     paintMastery();
     show('modes');
   })();
-
-  /* ===== Scientific calculator ===== */
-  var fab = document.getElementById('calcFab');
-  var panel = document.getElementById('calcPanel');
-  var calcExpr = document.getElementById('calcExpr'), calcRes = document.getElementById('calcRes'), modeChip = document.getElementById('modeChip');
-  var expr = '', pos = 0, ans = 0, angleMode = 'DEG', lastResult = null, showFrac = false, justEval = false;
-
-  fab.addEventListener('click', function(){ panel.classList.toggle('open'); panel.setAttribute('aria-hidden', panel.classList.contains('open')?'false':'true'); });
-  function closePanel(){ panel.classList.remove('open'); panel.setAttribute('aria-hidden','true'); }
-  panel.addEventListener('click', function(ev){ var b=ev.target.closest('button'); if(b && b.dataset.act==='closeCalc'){ closePanel(); } });
-  document.getElementById('tabCalc').addEventListener('click', function(){ this.classList.add('active'); document.getElementById('tabEqn').classList.remove('active'); document.getElementById('paneCalc').classList.remove('hidden'); document.getElementById('paneEqn').classList.add('hidden'); });
-  document.getElementById('tabEqn').addEventListener('click', function(){ this.classList.add('active'); document.getElementById('tabCalc').classList.remove('active'); document.getElementById('paneEqn').classList.remove('hidden'); document.getElementById('paneCalc').classList.add('hidden'); });
-
-  function fmtNum(v){ if(typeof v!=='number'){ return String(v); } if(!isFinite(v)){ return 'Math ERROR'; } var r=Math.round(v*1e10)/1e10; return (Object.is(r,-0)?0:r).toString(); }
-  function mathHtml(str){
-    var h = str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-    h = h.replace(/∛\(([^()]*)\)/g, '<span class="rad rad3"><span class="rad-i">3</span><span class="rad-s"></span><span class="rad-b">$1</span></span>');
-    h = h.replace(/√\(([^()]*)\)/g, '<span class="rad"><span class="rad-s"></span><span class="rad-b">$1</span></span>');
-    h = h.replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>');
-    h = h.replace(/\^(-?\d+(?:\.\d+)?)/g, '<sup>$1</sup>');
-    h = h.replace(/([□\u0002]|[\d.\u0001]+)\/([□\u0002]|[\d.\u0001]+)/g, '<span class="fr"><span class="n">$1</span><span class="d">$2</span></span>');
-    h = h.replace(/□/g, '<span class="ebox"></span>');
-    h = h.replace(/\u0002/g, '<span class="ebox focused"></span>');
-    h = h.replace(/\u0001/g, '<span class="calc-caret"></span>');
-    return h;
-  }
-  function renderExpr(){
-    if(pos>expr.length) pos=expr.length; if(pos<0) pos=0;
-    var work = (expr.charAt(pos)==='□') ? (expr.slice(0,pos)+'\u0002'+expr.slice(pos+1)) : (expr.slice(0,pos)+'\u0001'+expr.slice(pos));
-    calcExpr.innerHTML = mathHtml(work);
-  }
-  function baseScope(){
-    return { pi:Math.PI, e:Math.E, Ans:ans,
-      sind:function(x){return Math.sin(x*Math.PI/180);}, cosd:function(x){return Math.cos(x*Math.PI/180);}, tand:function(x){return Math.tan(x*Math.PI/180);},
-      asind:function(x){return Math.asin(x)*180/Math.PI;}, acosd:function(x){return Math.acos(x)*180/Math.PI;}, atand:function(x){return Math.atan(x)*180/Math.PI;},
-      sing:function(x){return Math.sin(x*Math.PI/200);}, cosg:function(x){return Math.cos(x*Math.PI/200);}, tang:function(x){return Math.tan(x*Math.PI/200);},
-      asing:function(x){return Math.asin(x)*200/Math.PI;}, acosg:function(x){return Math.acos(x)*200/Math.PI;}, atang:function(x){return Math.atan(x)*200/Math.PI;} };
-  }
-  function toEval(s){
-    s = s.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/√\(/g,'sqrt(').replace(/∛\(/g,'cbrt(').replace(/π/g,'pi');
-    s = s.replace(/log\(/g,'LOG10(').replace(/ln\(/g,'log(').replace(/LOG10\(/g,'log10(');
-    if(angleMode==='DEG'){ s = s.replace(/asin\(/g,'asind(').replace(/acos\(/g,'acosd(').replace(/atan\(/g,'atand(').replace(/sin\(/g,'sind(').replace(/cos\(/g,'cosd(').replace(/tan\(/g,'tand('); }
-    else if(angleMode==='GRA'){ s = s.replace(/asin\(/g,'asing(').replace(/acos\(/g,'acosg(').replace(/atan\(/g,'atang(').replace(/sin\(/g,'sing(').replace(/cos\(/g,'cosg(').replace(/tan\(/g,'tang('); }
-    return s;
-  }
-  function balance(s){ var o=(s.match(/\(/g)||[]).length, c=(s.match(/\)/g)||[]).length, d=o-c; return d>0 ? s + new Array(d+1).join(')') : s; }
-  function matchParen(s, open){ var depth=0; for(var i=open;i<s.length;i++){ if(s[i]==='(') depth++; else if(s[i]===')'){ depth--; if(depth===0) return i; } } return -1; }
-  function splitTop(s){ var res=[], depth=0, cur=''; for(var i=0;i<s.length;i++){ var ch=s[i]; if(ch==='(') depth++; if(ch===')') depth--; if(ch===',' && depth===0){ res.push(cur); cur=''; } else cur+=ch; } res.push(cur); return res; }
-  function fAt(f, xv, scope){ var sc=Object.assign({}, scope, {x:xv}); return window.math.evaluate(toEval(balance(f)), sc); }
-  function integrate(f, a, b, scope){ if(!isFinite(a)||!isFinite(b)) return NaN; var n=1000, h=(b-a)/n, sum=fAt(f,a,scope)+fAt(f,b,scope); for(var i=1;i<n;i++){ sum += (i%2?4:2)*fAt(f, a+i*h, scope); } return sum*h/3; }
-  function derivative(f, a, scope){ if(!isFinite(a)) return NaN; var h=1e-4*(Math.abs(a)+1); return (fAt(f,a-2*h,scope)-8*fAt(f,a-h,scope)+8*fAt(f,a+h,scope)-fAt(f,a+2*h,scope))/(12*h); }
-  function evalArg(a, scope){ if(a==null) return NaN; return window.math.evaluate(toEval(balance(a)), scope); }
-  function numToStr(v){ if(typeof v!=='number'||!isFinite(v)) return '(0/0)'; return '(' + v.toString() + ')'; }
-  function preprocess(s, scope){
-    var guard=0;
-    while(guard++ < 60){
-      var i1=s.indexOf('∫('), i2=s.indexOf('d/dx(');
-      if(i1<0 && i2<0) return s;
-      var idx, alen, isInt;
-      if(i2<0 || (i1>=0 && i1<i2)){ idx=i1; alen=2; isInt=true; } else { idx=i2; alen=5; isInt=false; }
-      var open=idx+alen-1;
-      var close=matchParen(s, open);
-      if(close<0){ s=s+')'; close=matchParen(s, open); if(close<0) return s; }
-      var inner=preprocess(s.substring(open+1, close), scope);
-      var args=splitTop(inner), val;
-      if(isInt){ val=integrate(args[0], evalArg(args[1],scope), evalArg(args[2],scope), scope); }
-      else { val=derivative(args[0], evalArg(args[1],scope), scope); }
-      s = s.substring(0,idx) + numToStr(val) + s.substring(close+1);
-    }
-    return s;
-  }
-  function evaluateExpr(xval){
-    if(!expr) return;
-    if(!window.math){ calcRes.textContent='נדרש חיבור לאינטרנט'; return; }
-    var scope=baseScope(); if(xval!=null) scope.x=xval;
-    try{
-      var s=preprocess(balance(expr), scope);
-      var v=window.math.evaluate(toEval(s), scope);
-      if(typeof v==='number'){ if(!isFinite(v)){ calcRes.textContent='Math ERROR'; lastResult=null; return; } lastResult=v; ans=v; showFrac=false; calcRes.innerHTML=fmtNum(v); justEval=true; }
-      else { lastResult=null; calcRes.textContent=window.math.format(v,{precision:10}); justEval=true; }
-    }catch(err){
-      var msg=String(err && err.message || '');
-      if(/undefined symbol x/i.test(msg)){ calcRes.textContent='לחצו CALC והזינו x'; }
-      else { calcRes.textContent='שגיאת תחביר'; }
-    }
-  }
-  function doCalc(){
-    if(!expr) return;
-    if(!window.math){ calcRes.textContent='נדרש חיבור לאינטרנט'; return; }
-    var s; try{ s=preprocess(balance(expr), baseScope()); }catch(e){ evaluateExpr(); return; }
-    if(/x/.test(s)){
-      var xv=prompt('X ='); if(xv===null) return;
-      var xval=parseFloat((xv||'').replace(',','.')); if(isNaN(xval)){ calcRes.textContent='שגיאת תחביר'; return; }
-      evaluateExpr(xval);
-    } else { evaluateExpr(); }
-  }
-  function toggleSD(){
-    if(lastResult===null || !window.math){ return; }
-    showFrac=!showFrac;
-    if(showFrac){ try{ var f=window.math.fraction(lastResult); if(f.d===1){ calcRes.innerHTML=(f.s<0?'-':'')+f.n; } else { calcRes.innerHTML=mathHtml((f.s<0?'-':'')+f.n+'/'+f.d); } } catch(e){ calcRes.innerHTML=fmtNum(lastResult); showFrac=false; } }
-    else { calcRes.innerHTML=fmtNum(lastResult); }
-  }
-  function ins(s){
-    if(s==null) return;
-    if(justEval){ justEval=false; if(/^[+×÷^!%-]/.test(s) && s.indexOf('□')<0){ expr='Ans'; pos=3; } else { expr=''; pos=0; } }
-    // if the caret sits on an empty box and we're inserting plain fillable content, fill that box
-    if(expr.charAt(pos)==='□' && s.indexOf('□')<0 && /^[0-9.πex]/.test(s)){
-      expr=expr.slice(0,pos)+s+expr.slice(pos+1); pos+=s.length; renderExpr(); return;
-    }
-    var start=pos; expr=expr.slice(0,pos)+s+expr.slice(pos);
-    var bi=s.indexOf('□'); pos=(bi>=0)?(start+bi):(start+s.length); renderExpr();
-  }
-  function operandBefore(){ return /[0-9.)πex!%]/.test(expr.charAt(pos-1)); }
-  function insPow(){ ins(operandBefore()?'^(□)':'□^(□)'); }
-  function insRoot(cube){ ins(cube?'∛(□)':'√(□)'); }
-  function insSq(p){ ins(operandBefore()?('^('+p+')'):('□^('+p+')')); }
-  function caretUp(){
-    var s=expr;
-    var j=s.indexOf('^(',pos);
-    if(j>=0 && !/[+\-×÷(),]/.test(s.slice(pos,j))){ pos=j+2; renderExpr(); return; }
-    var k=s.lastIndexOf('/',pos-1);
-    if(k>=0 && !/[+\-×÷(),]/.test(s.slice(k+1,pos))){ pos=k; renderExpr(); return; }
-  }
-  function caretDown(){
-    var s=expr;
-    var open=s.lastIndexOf('^(',pos-1);
-    if(open>=0){ var close=matchParen(s,open+1); if(close>=0 && pos>open+1 && pos<=close){ pos=(s.charAt(open-1)==='□')?(open-1):open; renderExpr(); return; } }
-    var j=s.indexOf('/',pos);
-    if(j>=0 && !/[+\-×÷(),]/.test(s.slice(pos,j))){ pos=j+1; renderExpr(); return; }
-  }
-  function matchOpenParen(s, close){ var depth=0; for(var i=close;i>=0;i--){ if(s[i]===')') depth++; else if(s[i]==='('){ depth--; if(depth===0) return i; } } return -1; }
-  function caretRight(){
-    if(pos>=expr.length){ return; }
-    if(expr.substr(pos,2)==='^('){ pos+=2; renderExpr(); return; }
-    if((expr.charAt(pos)==='√'||expr.charAt(pos)==='∛') && expr.charAt(pos+1)==='('){ pos+=2; renderExpr(); return; }
-    pos++; renderExpr();
-  }
-  function caretLeft(){
-    if(pos<=0){ return; }
-    if(pos>=2 && expr.substr(pos-2,2)==='^('){ pos-=2; renderExpr(); return; }
-    if(pos>=2 && (expr.charAt(pos-2)==='√'||expr.charAt(pos-2)==='∛') && expr.charAt(pos-1)==='('){ pos-=2; renderExpr(); return; }
-    pos--; renderExpr();
-  }
-  function delc(){
-    if(pos<=0){ return; }
-    var b=expr.charAt(pos-1);
-    if(b===')'){
-      var open=matchOpenParen(expr,pos-1);
-      if(open>=0){
-        var pre=expr.charAt(open-1);
-        if(pre==='^'||pre==='√'||pre==='∛'){
-          var inner=expr.slice(open+1,pos-1);
-          if(inner===''||inner==='□'){ var ds=open-1; expr=expr.slice(0,ds)+expr.slice(pos); pos=ds; renderExpr(); return; }
-          var ni=inner.slice(0,-1); if(ni===''){ ni='□'; }
-          expr=expr.slice(0,open+1)+ni+expr.slice(pos-1);
-          pos=(ni==='□')?(open+1):(open+1+ni.length); renderExpr(); return;
-        }
-      }
-    }
-    expr=expr.slice(0,pos-1)+expr.slice(pos); pos--; renderExpr();
-  }
-  var shiftActive=false, alphaActive=false;
-  function setShift(on){ shiftActive=on; var keys=document.getElementById('calcKeys'); var sb=keys.querySelector('.shift-key'); if(sb){ sb.classList.toggle('active',on); } keys.classList.toggle('shift',on); }
-  function setAlpha(on){ alphaActive=on; var keys=document.getElementById('calcKeys'); var ab=keys.querySelector('.alpha-key'); if(ab){ ab.classList.toggle('active',on); } keys.classList.toggle('alpha',on); }
-  if(modeChip){ modeChip.addEventListener('click', function(){ angleMode = angleMode==='DEG'?'RAD':(angleMode==='RAD'?'GRA':'DEG'); modeChip.textContent=angleMode; }); }
-  document.getElementById('calcKeys').addEventListener('click', function(ev){
-    var b=ev.target.closest('button'); if(!b) return;
-    var act=b.dataset.act;
-    if(act==='shift'){ setShift(!shiftActive); return; }
-    if(act==='alpha'){ setAlpha(!alphaActive); return; }
-    if(b.dataset.ins!=null || b.dataset.shiftIns!=null || b.dataset.alphaIns!=null){
-      var s=b.dataset.ins;
-      if(alphaActive && b.dataset.alphaIns!=null) s=b.dataset.alphaIns;
-      else if(shiftActive && b.dataset.shiftIns!=null) s=b.dataset.shiftIns;
-      ins(s);
-      if(shiftActive) setShift(false);
-      if(alphaActive) setAlpha(false);
-      return;
-    }
-    if(act==='frac'){ ins('□/□'); }
-    else if(act==='pow'){ insPow(); }
-    else if(act==='root'){ insRoot(shiftActive); }
-    else if(act==='sq'){ insSq(shiftActive?'3':'2'); }
-    else if(act==='up'){ caretUp(); }
-    else if(act==='down'){ caretDown(); }
-    else if(act==='ac'){ expr=''; pos=0; lastResult=null; showFrac=false; justEval=false; calcRes.textContent='0'; renderExpr(); }
-    else if(act==='del'){ delc(); }
-    else if(act==='neg'){ ins('-'); }
-    else if(act==='ans'){ ins('Ans'); }
-    else if(act==='left'){ caretLeft(); }
-    else if(act==='right'){ caretRight(); }
-    else if(act==='calc'){ doCalc(); }
-    else if(act==='eq'){ evaluateExpr(); }
-    else if(act==='sd'){ toggleSD(); }
-    else if(act==='mode'){ angleMode = angleMode==='DEG'?'RAD':(angleMode==='RAD'?'GRA':'DEG'); modeChip.textContent=angleMode; }
-    if(shiftActive && act!=='shift' && act!=='alpha'){ setShift(false); }
-    if(alphaActive && act!=='alpha' && act!=='shift'){ setAlpha(false); }
-  });
-  renderExpr();
-
-  (function(){ var cl=document.querySelector('.calc-logo'); var hl=document.querySelector('img.logo'); if(cl && hl){ cl.src=hl.getAttribute('src'); } })();
-
-  /* physical keyboard -> calculator (active only while the calculator panel is open) */
-  document.addEventListener('keydown', function(ev){
-    if(!panel.classList.contains('open')) return;
-    var t=ev.target;
-    if(t && (t.tagName==='INPUT' || t.tagName==='TEXTAREA' || (t.getAttribute && t.getAttribute('contenteditable')==='true'))) return;
-    if(ev.ctrlKey || ev.metaKey || ev.altKey) return;
-    var k=ev.key, handled=true;
-    if(/^[0-9]$/.test(k)){ ins(k); }
-    else if(k==='.' || k===','){ ins('.'); }
-    else if(k==='+'){ ins('+'); }
-    else if(k==='-'){ ins('-'); }
-    else if(k==='*'){ ins('×'); }
-    else if(k==='/'){ ins('□/□'); }
-    else if(k==='('){ ins('('); }
-    else if(k===')'){ ins(')'); }
-    else if(k==='^'){ insPow(); }
-    else if(k==='Enter' || k==='='){ evaluateExpr(); }
-    else if(k==='Backspace'){ delc(); }
-    else if(k==='Delete'){ if(pos<expr.length){ expr=expr.slice(0,pos)+expr.slice(pos+1); renderExpr(); } }
-    else if(k==='ArrowLeft'){ caretLeft(); }
-    else if(k==='ArrowRight'){ caretRight(); }
-    else if(k==='ArrowUp'){ caretUp(); }
-    else if(k==='ArrowDown'){ caretDown(); }
-    else if(k==='Escape'){ closePanel(); }
-    else if(k===' '){ /* swallow space (no page scroll) */ }
-    else { handled=false; }
-    if(handled){ ev.preventDefault(); }
-  });
-
-  function rectFmt(v){ if(!isFinite(v)){ return '-'; } var r=Math.round(v*1e6)/1e6; return (Object.is(r,-0)?0:r).toString(); }
-  document.getElementById('rectSolve').addEventListener('click', function(){
-    var out = document.getElementById('rectOut');
-    var a = parseFloat((document.getElementById('rectLen').value||'').replace(',','.'));
-    var b = parseFloat((document.getElementById('rectWid').value||'').replace(',','.'));
-    if(isNaN(a) || isNaN(b) || a <= 0 || b <= 0){ out.className='eqn-out show'; out.innerHTML='<div class="eqn-note">נא להקליד אורך ורוחב חיוביים.</div>'; return; }
-    var area = a * b, perim = 2 * (a + b);
-    var html = '';
-    html+='<div class="line"><span class="lbl">אורך</span><span class="v">'+rectFmt(a)+'</span></div>';
-    html+='<div class="line"><span class="lbl">רוחב</span><span class="v">'+rectFmt(b)+'</span></div>';
-    html+='<div class="line"><span class="lbl">שטח</span><span class="v">'+rectFmt(a)+' x '+rectFmt(b)+' = '+rectFmt(area)+'</span></div>';
-    html+='<div class="line"><span class="lbl">היקף</span><span class="v">2 x ('+rectFmt(a)+' + '+rectFmt(b)+') = '+rectFmt(perim)+'</span></div>';
-    out.className='eqn-out show'; out.innerHTML=html;
-  });
-
-  (function(){
-    var dragEl=document.getElementById('calcDrag'); var down=false, sx, sy, ox, oy;
-    function start(x,y){ down=true; var r=panel.getBoundingClientRect(); ox=r.left; oy=r.top; sx=x; sy=y; panel.style.right='auto'; panel.style.bottom='auto'; panel.style.left=ox+'px'; panel.style.top=oy+'px'; }
-    function move(x,y){ if(!down)return; var nx=ox+(x-sx), ny=oy+(y-sy); nx=Math.max(4,Math.min(window.innerWidth-60,nx)); ny=Math.max(4,Math.min(window.innerHeight-44,ny)); panel.style.left=nx+'px'; panel.style.top=ny+'px'; }
-    function end(){ down=false; }
-    dragEl.addEventListener('mousedown', function(e){ if(e.target.closest('.calc-x'))return; start(e.clientX,e.clientY); e.preventDefault(); });
-    window.addEventListener('mousemove', function(e){ move(e.clientX,e.clientY); });
-    window.addEventListener('mouseup', end);
-    dragEl.addEventListener('touchstart', function(e){ if(e.target.closest('.calc-x'))return; var t=e.touches[0]; start(t.clientX,t.clientY); }, {passive:true});
-    window.addEventListener('touchmove', function(e){ if(down){ var t=e.touches[0]; move(t.clientX,t.clientY); e.preventDefault(); } }, {passive:false});
-    window.addEventListener('touchend', end);
-  })();
-
   /* ===== Scroll progress + reveal ===== */
   // פס ההתקדמות: עדכון אחד לכל פריים, ב-transform (10.11.2026). קודם כל אירוע גלילה שינה רוחב וקרא את גובה הדף.
   var pbar = document.querySelector('#progress>span'), pending = false, docH = 0;
@@ -3718,7 +3202,7 @@
     anatomy:'קראו את מבנה המבחן: פרק א 60 נקודות, פרק ב 40 נקודות, סך הכול 100.',
     concepts:'תזכורת מהירה לפני המבחן: שש כרטיסיות שמסכמות את כל נושאי השנה.',
     examples:'פרק ב - חמש שאלות מנושאים שונים. פתרו צעד אחר צעד, ואז גלו את הפתרון המלא.',
-    practice:'פרק א - 24 שאלות בארבעה סטים, חוצות-נושאים. חשבו, סמנו או הקלידו, בדקו והתקדמו.',
+    practice:'פרק א - 24 שאלות בארבעה סטים, חוצות-נושאים. חשבו, סמנו, בדקו והתקדמו.',
     challenge:'כל נושאי כיתה ד׳ במבחן אחד: מה שהשגתם במשחק שמור רק במכשיר הזה, ושם הוא מחכה לכם.',
     summary:'סיימתם את המבחן המסכם. בדקו את עצמכם מול נקודות הסיכום.'
   };
@@ -4318,6 +3802,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4605,6 +4101,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4891,7 +4390,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

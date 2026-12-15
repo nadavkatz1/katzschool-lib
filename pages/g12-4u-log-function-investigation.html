@@ -1405,7 +1405,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">איפה בכלל מותר להציב?</span> ה-<span class="math">ln</span> מוגדר רק על מספרים חיוביים, ולכן בפונקציה לוגריתמית תחום ההגדרה נקבע מהתנאי <span class="math">הביטוי בתוך ה-ln > 0</span>. בקצה התחום, כשהביטוי שואף ל-<span class="math">0</span>, הערך צונח אל <span class="math">−∞</span> לאורך <b>אסימפטוטה אנכית</b>. ובתוך התחום, במקום שבו <span class="math">f'(x) = 0</span>, חבויה נקודת קיצון. בדף הזה נחקור את כל אלה על הדוגמה <span class="math">f(x) = x − ln x</span>.</p>
+      <p><span class="big">איפה בכלל מותר להציב?</span> ה-<span class="math">ln</span> מוגדר רק על מספרים חיוביים, ולכן בפונקציה לוגריתמית תחום ההגדרה נקבע מהתנאי <span class="math">הביטוי בתוך ה-ln > 0</span>. בקצה התחום, כשהביטוי שואף ל-<span class="math">0</span>, ה-<span class="math">ln</span> שלו שואף ל-<span class="math">−∞</span>, והגרף נצמד ל<b>אסימפטוטה אנכית</b>. אם ה-<span class="math">ln</span> מופיע עם סימן מינוס, הגרף עולה לאורכה אל <span class="math">+∞</span>. ובתוך התחום, במקום שבו <span class="math">f'(x) = 0</span>, חבויה נקודת קיצון. בדף הזה נחקור את כל אלה על הדוגמה <span class="math">f(x) = x − ln x</span>.</p>
     </div>
     <div class="lg-scene" id="lgScene" aria-hidden="true">
       <svg class="lg-svg" viewBox="0 0 640 340" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
@@ -1440,7 +1440,7 @@
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>אסימפטוטה אנכית</h3>
-        <p>בקצה התחום, כשהביטוי שבתוך ה-<span class="math">ln</span> שואף ל-<span class="math">0</span>, הפונקציה צונחת אל <span class="math">−∞</span> - שם <b>אסימפטוטה אנכית</b>. ל-<span class="math">f(x) = x − ln x</span> היא <span class="pill">x = 0</span>.</p>
+        <p>בקצה התחום, כשהביטוי שבתוך ה-<span class="math">ln</span> שואף ל-<span class="math">0</span>, ה-<span class="math">ln</span> שואף ל-<span class="math">−∞</span> - שם <b>אסימפטוטה אנכית</b>. ל-<span class="math">f(x) = x − ln x</span> היא <span class="pill">x = 0</span>. שימו לב לסימן: כאן ה-<span class="math">ln</span> מופיע עם מינוס, ולכן כאשר <span class="math">x</span> שואף ל-<span class="math">0</span> מימין, <span class="math">−ln x</span> שואף ל-<span class="math">+∞</span> והגרף <b>עולה</b> אל <span class="math">+∞</span> לאורך האסימפטוטה.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
@@ -1460,7 +1460,7 @@
       <div class="card glass-hover reveal">
         <span class="step">6</span>
         <h3>סקיצה</h3>
-        <p>מחברים הכול: תחום <span class="math">x > 0</span>, אסימפטוטה אנכית <span class="math">x = 0</span> שאליה הגרף צונח, ומינימום ב-<span class="math">(1, 1)</span> - ומציירים <b>סקיצה</b> שיורדת עד <span class="math">x = 1</span> ועולה אחריה.</p>
+        <p>מחברים הכול: תחום <span class="math">x > 0</span>, אסימפטוטה אנכית <span class="math">x = 0</span> שלאורכה הגרף יורד מ-<span class="math">+∞</span>, ומינימום ב-<span class="math">(1, 1)</span> - ומציירים <b>סקיצה</b> שיורדת עד <span class="math">x = 1</span> ועולה אחריה.</p>
       </div>
     </div>
 
@@ -1481,7 +1481,7 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>האנטומיה של חקירה לוגריתמית</h2>
-    <p class="body">בגרף אחד נפגשים כל מרכיבי החקירה: תחום ההגדרה (<span class="math">x > 0</span>), האסימפטוטה האנכית <span class="math">x = 0</span> שאליה הגרף צונח, ונקודת המינימום שבה <span class="math">f'(x) = 0</span>. הנה המפה על הדוגמה <span class="math">f(x) = x − ln x</span>, שנגזרתה <span class="math">f'(x) = 1 − 1/x</span> מתאפסת ב-<span class="math">x = 1</span>, ונקודת המינימום היא <span class="math">(1, 1)</span>:</p>
+    <p class="body">בגרף אחד נפגשים כל מרכיבי החקירה: תחום ההגדרה (<span class="math">x > 0</span>), האסימפטוטה האנכית <span class="math">x = 0</span> שלאורכה הגרף עולה אל <span class="math">+∞</span>, ונקודת המינימום שבה <span class="math">f'(x) = 0</span>. הנה המפה על הדוגמה <span class="math">f(x) = x − ln x</span>, שנגזרתה <span class="math">f'(x) = 1 − 1/x</span> מתאפסת ב-<span class="math">x = 1</span>, ונקודת המינימום היא <span class="math">(1, 1)</span>:</p>
 
     <div class="diagram-card reveal">
       <div class="cap"><span class="math">f(x) = x − ln x</span> - אסימפטוטה אנכית <span class="math">x = 0</span>, מינימום ב-<span class="math">(1, 1)</span></div>
@@ -2130,7 +2130,7 @@
   var sets = [
     { title:'יסוד - תחום, אסימפטוטה והצבה', qs:[
       {type:'num', text:'נתונה <span class="math">f(x) = x - ln x</span>. מהו הגבול התחתון של תחום ההגדרה (כלומר <span class="math">x</span> חייב להיות גדול מ-)?', answer:0, explain:'ה-<span class="math">ln</span> מוגדר רק על מספר חיובי, לכן <span class="math">x > 0</span>.', src:['מאגר']},
-      {type:'num', text:'לאותה <span class="math">f(x) = x - ln x</span>: באיזה <span class="math">x</span> נמצאת האסימפטוטה האנכית?', answer:0, explain:'בקצה התחום, כש-<span class="math">x</span> שואף ל-<span class="math">0</span>, הערך צונח ל-<span class="math">-∞</span>: אסימפטוטה אנכית <span class="math">x = 0</span>.', src:['מאגר']},
+      {type:'num', text:'לאותה <span class="math">f(x) = x - ln x</span>: באיזה <span class="math">x</span> נמצאת האסימפטוטה האנכית?', answer:0, explain:'בקצה התחום, כש-<span class="math">x</span> שואף ל-<span class="math">0</span> מימין, <span class="math">ln x</span> שואף ל-<span class="math">-∞</span> ולכן <span class="math">-ln x</span> שואף ל-<span class="math">+∞</span>: הגרף עולה אל <span class="math">+∞</span> לאורך האסימפטוטה האנכית <span class="math">x = 0</span>.', src:['מאגר']},
       {type:'num', text:'נתונה <span class="math">f(x) = ln(x - 2)</span>. מהו הגבול התחתון של תחום ההגדרה (<span class="math">x</span> גדול מ-)?', answer:2, explain:'דורשים <span class="math">x - 2 > 0</span> ⟵ <span class="math">x > 2</span>.', src:['מאגר']},
       {type:'num', text:'לאותה <span class="math">f(x) = ln(x - 2)</span>: באיזה <span class="math">x</span> האסימפטוטה האנכית?', answer:2, explain:'בקצה התחום, כש-<span class="math">x - 2</span> שואף ל-<span class="math">0</span>: אסימפטוטה אנכית <span class="math">x = 2</span>.', src:['מאגר']},
       {type:'num', text:'לאותה <span class="math">f(x) = x - ln x</span>: מהו <span class="math">f(1)</span>?', answer:1, explain:'<span class="math">f(1) = 1 - ln 1 = 1 - 0 = 1</span>.', src:['מאגר']},
@@ -4246,6 +4246,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4533,6 +4545,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4819,7 +4834,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

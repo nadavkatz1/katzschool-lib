@@ -349,10 +349,12 @@ body {
         בגן ציבורי מסמנים שתי ערוגות שצורתן משולשים: ערוגה גדולה (משולש <span class="math">ABC</span>)
         וערוגה קטנה (משולש <span class="math">DEF</span>), כמתואר בסרטוט.
         <div class="bg-figure">
-          <svg viewBox="0 0 380 195" width="415" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="שתי ערוגות משולשות: ערוגה גדולה ABC שצלעותיה 16, 12 ו-20 מטרים, וערוגה קטנה DEF שצלעותיה 12, 9 ו-15 מטרים">
+          <svg viewBox="0 0 380 195" width="415" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="שתי ערוגות משולשות: ערוגה גדולה ABC שצלעותיה 16, 12 ו-20 מטרים וזווית ישרה ב-A, וערוגה קטנה DEF שצלעותיה 12, 9 ו-15 מטרים וזווית ישרה ב-D; הזוויות B ו-E מסומנות כשוות">
             <text x="96" y="26" font-size="11" text-anchor="middle" fill="black">הערוגה הגדולה</text>
             <text x="282" y="26" font-size="11" text-anchor="middle" fill="black">הערוגה הקטנה</text>
             <polygon points="40,150 152,150 40,66" fill="#c9c9c9" stroke="black" stroke-width="1.6"/>
+            <polyline points="40,140 50,140 50,150" fill="none" stroke="black" stroke-width="1.1"/>
+            <path d="M138,150 A14,14 0 0,1 140.8,141.6" fill="none" stroke="black" stroke-width="1.1"/>
             <text x="32" y="165" font-size="12" text-anchor="end" fill="black">A</text>
             <text x="158" y="165" font-size="12" fill="black">B</text>
             <text x="32" y="61" font-size="12" text-anchor="end" fill="black">C</text>
@@ -360,6 +362,8 @@ body {
             <text x="34" y="112" font-size="10.5" text-anchor="end" fill="black">12 מ'</text>
             <text x="110" y="102" font-size="10.5" text-anchor="middle" fill="black">20 מ'</text>
             <polygon points="240,150 324,150 240,87" fill="#c9c9c9" stroke="black" stroke-width="1.6"/>
+            <polyline points="240,140 250,140 250,150" fill="none" stroke="black" stroke-width="1.1"/>
+            <path d="M310,150 A14,14 0 0,1 312.8,141.6" fill="none" stroke="black" stroke-width="1.1"/>
             <text x="232" y="165" font-size="12" text-anchor="end" fill="black">D</text>
             <text x="330" y="165" font-size="12" fill="black">E</text>
             <text x="232" y="82" font-size="12" text-anchor="end" fill="black">F</text>
@@ -371,47 +375,43 @@ body {
         נתון בערוגה הגדולה: <span class="math">16</span> מטרים = <span class="math">AB</span> ,
         <span class="math">12</span> מטרים = <span class="math">AC</span> , <span class="math">20</span> מטרים = <span class="math">BC</span>.<br>
         נתון בערוגה הקטנה: <span class="math">12</span> מטרים = <span class="math">DE</span> ,
-        <span class="math">9</span> מטרים = <span class="math">DF</span> , <span class="math">15</span> מטרים = <span class="math">EF</span>.
+        <span class="math">9</span> מטרים = <span class="math">DF</span> , <span class="math">15</span> מטרים = <span class="math">EF</span>.<br>
+        עוד נתון: <span class="math">∢A = ∢D = 90°</span> , <span class="math">∢B = ∢E</span> (ראו סרטוט).
         <div class="bg-sub"><span class="bg-sublet">א.</span><span>הסבירו מדוע המשולשים <span class="math">DEF</span> ו-<span class="math">ABC</span> דומים זה לזה.</span></div>
         <div class="bg-sub"><span class="bg-sublet">ב.</span><span>מצאו את יחס הדמיון בין המשולשים <span class="math">DEF</span> ו-<span class="math">ABC</span>.</span></div>
         <div class="bg-sub"><span class="bg-sublet">ג.</span><span>חשבו את ההיקף של כל אחת מן הערוגות, ובדקו כי היחס בין ההיקפים שווה ליחס הדמיון.</span></div>
         <div class="bg-sub"><span class="bg-sublet">ד.</span><span>
-          <div class="bg-sub"><span class="bg-sublet">(1)</span><span>הראו כי הערוגה הגדולה היא משולש ישר-זווית, וציינו איזו זווית בה ישרה.</span></div>
-          <div class="bg-sub"><span class="bg-sublet">(2)</span><span>חשבו את השטח של כל אחת מן הערוגות. שק של אדמת גן מספיק לכיסוי של <span class="math">160</span> מ"ר.
+          <div class="bg-sub"><span class="bg-sublet">(1)</span><span>חשבו את השטח של כל אחת מן הערוגות.</span></div>
+          <div class="bg-sub"><span class="bg-sublet">(2)</span><span>שק של אדמת גן מספיק לכיסוי של <span class="math">160</span> מ"ר.
             האם שק אחד יספיק לכיסוי שתי הערוגות יחד? נמקו את תשובתכם.</span></div>
         </span></div>
         <button class="bg-reveal">הצג פתרון מלא</button>
         <div class="bg-solution"><span class="bg-sol-label">פתרון</span>
-          <b>הדרך:</b> בשאלה הזאת אין אף זווית נתונה, ולכן הדמיון אינו יכול לנבוע מזוויות אלא מן הצלעות בלבד:
-          כאשר שלושת זוגות הצלעות המתאימות נמצאים באותו יחס, המשולשים דומים. היחס המשותף הזה הוא יחס הדמיון,
+          <b>הדרך:</b> בכל ערוגה נתונות שתי זוויות: זווית ישרה וזווית ששווה לזווית המתאימה בערוגה האחרת.
+          שתי זוויות שוות מספיקות כדי לקבוע שהמשולשים דומים (משפט דמיון זווית-זווית). אחר כך מוצאים את יחס הדמיון מן הצלעות המתאימות,
           וממנו נובעים מיד יחס ההיקפים, שהוא יחס הדמיון עצמו, ויחס השטחים, שהוא ריבוע יחס הדמיון.
-          כדי לחשב שטח בכלל דרוש גובה, ולכן בודקים תחילה במשפט פיתגורס ההפוך אם המשולש ישר-זווית -
-          ואם כן, שני הניצבים משמשים בסיס וגובה זה לזה.<br>
-          <b>א.</b> נבדוק את היחס בין שלושת זוגות הצלעות המתאימות:<br>
+          במשולש ישר-זווית שני הניצבים משמשים בסיס וגובה זה לזה, ולכן השטח מחושב ישירות.<br>
+          <b>א.</b> במשולשים <span class="math">DEF</span> ו-<span class="math">ABC</span>: <span class="math">∢D = ∢A = 90°</span> , <span class="math">∢E = ∢B</span> (נתון).<br>
+          שתי זוויות במשולש אחד שוות לשתי זוויות במשולש השני, ולכן המשולשים דומים זה לזה
+          (משפט דמיון זווית-זווית), וסדר הקודקודים המתאים הוא <span class="math">D↔A , E↔B , F↔C</span>.<br>
+          <b>ב.</b> יחס הדמיון הוא היחס בין צלעות מתאימות. נבדוק את שלושת הזוגות:<br>
           <span class="math"><span class="frac"><span class="fn">DE</span><span class="fd">AB</span></span> = <span class="frac"><span class="fn">12</span><span class="fd">16</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span> ,
           <span class="math"><span class="frac"><span class="fn">DF</span><span class="fd">AC</span></span> = <span class="frac"><span class="fn">9</span><span class="fd">12</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span> ,
           <span class="math"><span class="frac"><span class="fn">EF</span><span class="fd">BC</span></span> = <span class="frac"><span class="fn">15</span><span class="fd">20</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span><br>
-          שלושת היחסים שווים זה לזה, ולכן המשולשים <span class="math">DEF</span> ו-<span class="math">ABC</span> דומים זה לזה
-          (דמיון צלע-צלע-צלע), וסדר הקודקודים המתאים הוא <span class="math">D↔A , E↔B , F↔C</span>.<br>
-          <b>ב.</b> יחס הדמיון הוא היחס המשותף שמצאנו:<br>
+          שלושת היחסים שווים, כמצופה ממשולשים דומים, ולכן:<br>
           <span class="math">k = <span class="frac"><span class="fn">3</span><span class="fd">4</span></span> = 0.75</span><br>
           <b>ג.</b> <span class="math">P<sub>ABC</sub> = 16 + 12 + 20 = 48</span> מטרים<br>
           <span class="math">P<sub>DEF</sub> = 12 + 9 + 15 = 36</span> מטרים<br>
           היחס בין ההיקפים:
           <span class="math"><span class="frac"><span class="fn">36</span><span class="fd">48</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span> -
           שווה ליחס הדמיון, כמצופה.<br>
-          <b>ד. (1)</b> הצלע הארוכה ביותר בערוגה הגדולה היא <span class="math">BC</span>. נבדוק לפי משפט פיתגורס ההפוך:<br>
-          <span class="math">AB<sup>2</sup> + AC<sup>2</sup> = 16<sup>2</sup> + 12<sup>2</sup> = 256 + 144 = 400</span><br>
-          <span class="math">BC<sup>2</sup> = 20<sup>2</sup> = 400</span><br>
-          שני האגפים שווים, ולכן המשולש <span class="math">ABC</span> הוא ישר-זווית.
-          הזווית הישרה היא הזווית שמול הצלע הארוכה <span class="math">BC</span>, כלומר <span class="math">∢A</span>.<br>
-          <b>(2)</b> הצלעות <span class="math">AB</span> ו-<span class="math">AC</span> הן הניצבים, ולכן<br>
+          <b>ד. (1)</b> נתון <span class="math">∢A = 90°</span>, ולכן הצלעות <span class="math">AB</span> ו-<span class="math">AC</span> הן הניצבים:<br>
           <span class="math">S<sub>ABC</sub> = <span class="frac"><span class="fn">16 · 12</span><span class="fd">2</span></span> = 96</span> מ"ר<br>
           יחס השטחים שווה לריבוע יחס הדמיון:<br>
           <span class="math">S<sub>DEF</sub> = 96 · (<span class="frac"><span class="fn">3</span><span class="fd">4</span></span>)<sup>2</sup> = 96 · <span class="frac"><span class="fn">9</span><span class="fd">16</span></span> = 54</span> מ"ר<br>
-          (בדיקה ישירה: גם <span class="math">DEF</span> ישר-זווית, כי <span class="math">9<sup>2</sup> + 12<sup>2</sup> = 81 + 144 = 225 = 15<sup>2</sup></span>,
-          ולכן <span class="math">S<sub>DEF</sub> = <span class="frac"><span class="fn">12 · 9</span><span class="fd">2</span></span> = 54</span> מ"ר - מתאים.)<br>
-          שתי הערוגות יחד: <span class="math">96 + 54 = 150</span> מ"ר.<br>
+          (בדיקה ישירה: גם ב-<span class="math">DEF</span> נתון <span class="math">∢D = 90°</span>, ולכן
+          <span class="math">S<sub>DEF</sub> = <span class="frac"><span class="fn">12 · 9</span><span class="fd">2</span></span> = 54</span> מ"ר - מתאים.)<br>
+          <b>(2)</b> שתי הערוגות יחד: <span class="math">96 + 54 = 150</span> מ"ר.<br>
           <span class="math">150 &lt; 160</span>, ולכן <b>כן - שק אחד יספיק</b>, ותישאר בו אדמה לעוד <span class="math">10</span> מ"ר.
         </div>
       </div>
@@ -587,11 +587,11 @@ body {
     <tr><td>2</td><td>ב</td><td><span class="math">0.55</span></td></tr>
     <tr><td>2</td><td>ג</td><td><span class="math">0.15</span></td></tr>
     <tr><td>2</td><td>ד</td><td>מאורעות זרים המכסים את כל האפשרויות; <span class="math">0.3 + 0.55 + 0.15 = 1</span></td></tr>
-    <tr><td>3</td><td>א</td><td>דמיון צלע-צלע-צלע</td></tr>
+    <tr><td>3</td><td>א</td><td>דמיון זווית-זווית (<span class="math">∢A = ∢D = 90°</span> , <span class="math">∢B = ∢E</span>)</td></tr>
     <tr><td>3</td><td>ב</td><td>k = <span class="frac"><span class="fn">3</span><span class="fd">4</span></span> = <span class="math">0.75</span></td></tr>
     <tr><td>3</td><td>ג</td><td><span class="math">48</span> מטרים ו-<span class="math">36</span> מטרים; היחס <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></td></tr>
-    <tr><td>3</td><td>ד(1)</td><td>כן; <span class="math">∢A</span> ישרה (<span class="math">400 = 400</span>)</td></tr>
-    <tr><td>3</td><td>ד(2)</td><td><span class="math">96</span> מ"ר ו-<span class="math">54</span> מ"ר; כן (<span class="math">150</span> מ"ר מתוך <span class="math">160</span> מ"ר)</td></tr>
+    <tr><td>3</td><td>ד(1)</td><td><span class="math">96</span> מ"ר ו-<span class="math">54</span> מ"ר</td></tr>
+    <tr><td>3</td><td>ד(2)</td><td>כן (<span class="math">150</span> מ"ר מתוך <span class="math">160</span> מ"ר)</td></tr>
     <tr><td>4</td><td>א</td><td><span class="math">AB ≈ 2.82</span> מטרים</td></tr>
     <tr><td>4</td><td>ב</td><td><span class="math">BC ≈ 5.30</span> מטרים</td></tr>
     <tr><td>4</td><td>ג(1)</td><td><span class="math">AD ≈ 8.24</span> מטרים</td></tr>
@@ -1100,6 +1100,18 @@ body {
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -1387,6 +1399,9 @@ body {
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -1673,7 +1688,7 @@ body {
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

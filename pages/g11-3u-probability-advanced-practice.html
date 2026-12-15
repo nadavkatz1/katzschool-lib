@@ -1557,7 +1557,7 @@
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>שני מאורעות - וכמה נדרש השנה</h3>
-        <p>הכלל שנדרש בתשפ״ז הוא חיתוך של <b>שני</b> מאורעות בלתי תלויים: מכפילים את שתי ההסתברויות. שני עצים ברצף: <span class="math">½ · ½ = ¼</span>. חיתוך של עד שלושה מאורעות הוצא מהלימוד ומהבחינה בתשפ״ז.</p>
+        <p>בתשפ״ז נדרש חיתוך של <b>שני</b> מאורעות, בלתי תלויים ותלויים. בבלתי תלויים מכפילים את שתי ההסתברויות, למשל שני עצים ברצף: <span class="math">½ · ½ = ¼</span>; בתלויים מעדכנים את ההסתברות השנייה (כרטיס 3). חיתוך של שלושה מאורעות אינו נלמד ואינו נבחן בתשפ״ז.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
@@ -1601,7 +1601,7 @@
     <p class="body">שלוש דוגמאות, צעד אחר צעד. השיטה קבועה: מזהים אם המאורעות תלויים או בלתי תלויים, מכפילים לאורך המסלול, ועוברים למשלים כשמופיע "לפחות". אותה שיטה תעבוד בתרגול.</p>
     <div class="worked">
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">מטבע הוגן, 3 הטלות</span></div>
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">מטבע הוגן, 2 הטלות</span></div>
         <ol class="steps">
           <li><b>שני עצים:</b> ההטלות בלתי תלויות, לכן מכפילים: <span class="math">P(2 עצים) = ½ · ½ = ¼ = 0.25</span>.</li>
           <li><b>מעבר למשלים:</b> "לפחות עץ אחד" הוא ההפך של "אף עץ", כלומר "שני פלים". גם זה <span class="math">½ · ½ = ¼</span>.</li>
@@ -1750,7 +1750,7 @@
           <tr><td>שני מאורעות בלתי תלויים</td><td>מכפילים את שתי ההסתברויות</td><td><span class="mx"><span class="frac"><span class="fn">1</span><span class="fd">2</span></span> &#183; <span class="frac"><span class="fn">1</span><span class="fd">2</span></span> = <span class="frac"><span class="fn">1</span><span class="fd">4</span></span></span></td></tr>
           <tr><td>בלי החזרה</td><td>מעדכנים ומכפילים לאורך המסלול</td><td><span class="mx"><span class="frac"><span class="fn">5</span><span class="fd">8</span></span> * <span class="frac"><span class="fn">4</span><span class="fd">7</span></span> = <span class="frac"><span class="fn">5</span><span class="fd">14</span></span></span></td></tr>
           <tr><td>איחוד</td><td>P(A) ועוד P(B) פחות P(A∩B)</td><td><span class="mx">0.6 + 0.5 - 0.3 = 0.8</span></td></tr>
-          <tr><td>לפחות אחד</td><td>1 פחות "אף אחד"</td><td><span class="mx">1 - <span class="frac"><span class="fn">1</span><span class="fd">8</span></span> = <span class="frac"><span class="fn">7</span><span class="fd">8</span></span></span></td></tr>
+          <tr><td>לפחות אחד</td><td>1 פחות "אף אחד"</td><td><span class="mx">1 - <span class="frac"><span class="fn">1</span><span class="fd">4</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">4</span></span></span></td></tr>
         </tbody>
       </table>
     </div>
@@ -4226,6 +4226,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4513,6 +4525,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4799,7 +4814,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

@@ -1473,7 +1473,7 @@
       <div class="card glass-hover reveal">
         <span class="step">4</span>
         <h3>מיפוי הקשר הלוגי</h3>
-        <p>לכל קשר לוגי יש זוג מילים - אחת למחובר, אחת למורכב:<br><b>סיבה ותוצאה:</b> <span class="conn">ולכן</span> ↔ <span class="subw">מכיוון ש / כי</span> · <b>ניגוד:</b> <span class="conn">אבל</span> ↔ <span class="subw">אף על פי ש / למרות ש</span> · <b>זמן:</b> <span class="conn">ואז</span> ↔ <span class="subw">כאשר</span> · <b>תנאי:</b> <span class="subw">אם</span>.</p>
+        <p>לכל קשר לוגי יש זוג מילים - אחת למחובר, אחת למורכב:<br><b>סיבה ותוצאה:</b> <span class="conn">ולכן</span> ↔ <span class="subw">מכיוון ש / כי</span> · <b>ניגוד:</b> <span class="conn">אבל / אך / אולם / ברם</span> ↔ <b>ויתור:</b> <span class="subw">אף על פי ש / למרות ש</span> · <b>זמן:</b> <span class="conn">ואז</span> ↔ <span class="subw">כאשר</span> · <b>תנאי:</b> <span class="subw">אם</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">5</span>
@@ -1650,7 +1650,7 @@
       <ul>
         <li><span class="tick">1</span><span><b>המרה תחבירית:</b> אותו רעיון במבנה אחר - מחובר ↔ מורכב - כשהמשמעות והקשר הלוגי נשמרים.</span></li>
         <li><span class="tick">2</span><span><b>מחובר → מורכב:</b> אחד החלקים נעשה פסוקית הנפתחת במילת שעבוד; השני נשאר המשפט העיקרי.</span></li>
-        <li><span class="tick">3</span><span><b>מיפוי הקשר:</b> סיבה/תוצאה - ולכן ↔ מכיוון ש/כי · ניגוד - אבל ↔ אף על פי ש · זמן - ואז ↔ כאשר · תנאי - אם.</span></li>
+        <li><span class="tick">3</span><span><b>מיפוי הקשר:</b> סיבה/תוצאה - ולכן ↔ מכיוון ש/כי · ניגוד - אבל/אך/אולם/ברם ↔ ויתור - אף על פי ש/למרות ש · זמן - ואז ↔ כאשר · תנאי - אם.</span></li>
         <li><span class="tick">4</span><span><b>לאיזה חלק נצמדת מילת השעבוד:</b> לחלק המסביר - הסיבה, הזמן, התנאי או מה שלמרותו קרה הדבר. החלק השני נשאר המשפט העיקרי.</span></li>
         <li><span class="tick">5</span><span><b>כלל השימור:</b> משנים רק את המבנה. אם הקשר הלוגי או כיוון הסיבתיות השתנו - ההמרה שגויה.</span></li>
       </ul>
@@ -1663,7 +1663,7 @@
         </thead>
         <tbody>
           <tr><td class="tc-cause">סיבה ותוצאה</td><td>ולכן</td><td>מכיוון ש / כי</td></tr>
-          <tr><td class="tc-contrast">ניגוד</td><td>אבל / אך</td><td>אף על פי ש / למרות ש</td></tr>
+          <tr><td class="tc-contrast">ניגוד במחובר, ויתור במורכב</td><td>אבל / אך / אולם / ברם</td><td>אף על פי ש / למרות ש</td></tr>
           <tr><td class="tc-time">זמן</td><td>ואז</td><td>כאשר</td></tr>
           <tr><td class="tc-cond">תנאי</td><td>-</td><td>אם</td></tr>
         </tbody>
@@ -1781,7 +1781,7 @@
       { kind:'choose', pre:'התאמצנו מאוד, אבל הפסדנו', opts:['אף על פי ש','מכיוון ש','אם'], answer:'אף על פי ש', post:'- מילת השעבוד להמרה' },
       { kind:'choose', pre:'הסתיים השיעור, ואז יצאנו להפסקה', opts:['אבל','כי','כאשר'], answer:'כאשר', post:'- מילת השעבוד להמרה' },
       { kind:'choose', pre:'התאמנתי הרבה, ולכן ניצחתי', opts:['מכיוון ש','למרות ש','ואז'], answer:'מכיוון ש', post:'- מילת השעבוד להמרה' },
-      { kind:'choose', pre:'רצינו לצאת, אבל ירד גשם', opts:['מכיוון ש','אף על פי ש','כאשר'], answer:'אף על פי ש', post:'- מילת השעבוד להמרה' },
+      { kind:'choose', pre:'ירד גשם, אבל יצאנו לטייל', opts:['מכיוון ש','אף על פי ש','כאשר'], answer:'אף על פי ש', post:'- מילת השעבוד להמרה' },
       { kind:'choose', pre:'הגיע הערב, ואז חזרנו הביתה', opts:['אבל','כי','כאשר'], answer:'כאשר', post:'- מילת השעבוד להמרה' }
     ];
 
@@ -3677,6 +3677,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3964,6 +3976,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4250,7 +4265,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

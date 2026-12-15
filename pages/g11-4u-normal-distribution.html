@@ -2159,8 +2159,9 @@
       {type:'mc', text:'ציון התקן של ערך יצא שלילי. מה זה אומר על הערך?', options:['הערך מתחת לממוצע','הערך שווה לממוצע','הערך מעל הממוצע','אי אפשר לדעת'], correct:0, explain:'<span class="math">z < 0</span> פירושו <span class="math">x < \u03BC</span> - הערך נמצא מתחת לממוצע.'}
     ]},
     { title:'יישום - חלק יחסי, טווח וכלל 68-95-99.7', qs:[
-      {type:'num', text:'התפלגות נורמלית <span class="math">\u03BC = 70, \u03C3 = 8</span>. כמה אחוז (בערך) מהתלמידים קיבלו ציון מתחת ל-<span class="math">78</span>? (הכניסו מספר בלבד)', answer:84, explain:'<span class="math">z = 1</span>, ומהטבלה כ-<span class="math">84%</span> מתחת ל-<span class="math">z = 1</span>.', src:['מאגר']},
-      {type:'num', text:'לאותה התפלגות: כמה אחוז (בערך) מהתלמידים קיבלו ציון בין <span class="math">62</span> ל-<span class="math">78</span>?', answer:68, explain:'הציונים מתאימים ל-<span class="math">z = \u22121</span> ו-<span class="math">z = 1</span>; לפי הכלל כ-<span class="math">68%</span> נמצאים ביניהם.', src:['מאגר']},
+  // FIDELITY FIX G11-4U-11 (15.12.2026): exact-match numeric keys now follow the 4u formula-sheet table (Phi(1.00)=0.8410, Phi(-1.00)=0.1590) or name the 68-95-99.7 rule as an approximation; source נוסחאון-4-יחל-תכנית-חדשה.pdf p.4; 4יחל-תכנית-הלימודים-כיתה-יא-פירוט.txt:1226-1238
+      {type:'num', text:'התפלגות נורמלית <span class="math">\u03BC = 70, \u03C3 = 8</span>. כמה אחוז מהתלמידים קיבלו ציון מתחת ל-<span class="math">62</span>, לפי הטבלה? (הכניסו מספר בלבד)', answer:15.9, explain:'<span class="math">z = (62 − 70)/8 = −1</span>, ובטבלה ל-<span class="math">z = −1.00</span> רשום <span class="math">0.1590</span>, כלומר <span class="math">15.9%</span> מתחת ל-<span class="math">62</span>.', src:['מאגר']},
+      {type:'num', text:'לאותה התפלגות: כמה אחוז מהתלמידים קיבלו ציון בין <span class="math">54</span> ל-<span class="math">86</span>, לפי כלל <span class="math">68-95-99.7</span>? (הכניסו מספר בלבד)', answer:95, explain:'הציונים מתאימים ל-<span class="math">z = −2</span> ו-<span class="math">z = 2</span> (שתי סטיות תקן מכל צד); לפי הכלל כ-<span class="math">95%</span> נמצאים ביניהם.', src:['מאגר']},
       {type:'mc', text:'לפי כלל 68-95-99.7, כמה אחוז מהערכים נמצאים במרחק שתי סטיות תקן מהממוצע (<span class="math">\u03BC \u00B1 2\u03C3</span>)?', options:['<span class="math">68%</span>','<span class="math">95%</span>','<span class="math">99.7%</span>','<span class="math">50%</span>'], correct:1, explain:'במרחק <span class="math">2\u03C3</span> נמצאים כ-<span class="math">95%</span> מהערכים.'},
       {type:'num', text:'לאותה התפלגות <span class="math">\u03BC = 70, \u03C3 = 8</span>: מהו ציון התקן <span class="math">z</span> של ציון <span class="math">74</span>? (עד שתי ספרות אחרי הנקודה)', answer:0.5, explain:'<span class="math">z = (74 \u2212 70)/8 = <span class="frac"><span class="fn">4</span><span class="fd">8</span></span> = 0.5</span>.'},
       {type:'num', text:'בהתפלגות נורמלית, כמה אחוז (בערך) מהערכים גדולים מהממוצע? (מספר בלבד)', answer:50, explain:'ההתפלגות סימטרית סביב הממוצע, ולכן בדיוק <span class="math">50%</span> מעליו.'},
@@ -2168,7 +2169,7 @@
     ]},
     { title:'רמת בגרות - שאלה רב-שלבית ומעבר לערך', qs:[
       {type:'num', text:'משקל תפוחים מתפלג נורמלית עם <span class="math">\u03BC = 150</span> גרם ו-<span class="math">\u03C3 = 20</span> גרם. (א) מהו ציון התקן <span class="math">z</span> של תפוח במשקל <span class="math">170</span> גרם?', answer:1, explain:'<span class="math">z = (170 \u2212 150)/20 = <span class="frac"><span class="fn">20</span><span class="fd">20</span></span> = 1</span>.'},
-      {type:'num', text:'לאותה התפלגות (<span class="math">\u03BC = 150, \u03C3 = 20</span>): (ב) כמה אחוז (בערך) מהתפוחים שוקלים פחות מ-<span class="math">170</span> גרם?', answer:84, explain:'<span class="math">z = 1</span>, ומהטבלה כ-<span class="math">84%</span> מתחתיו.'},
+      {type:'num', text:'לאותה התפלגות (<span class="math">\u03BC = 150, \u03C3 = 20</span>): (ב) כמה אחוז מהתפוחים שוקלים פחות מ-<span class="math">170</span> גרם, לפי הטבלה?', answer:84.1, explain:'<span class="math">z = 1</span>, ובטבלה ל-<span class="math">z = 1.00</span> רשום <span class="math">0.8410</span>, כלומר <span class="math">84.1%</span> מתחתיו.'},
       {type:'num', text:'לאותה התפלגות: (ג) מהו המשקל שמתחתיו <span class="math">97.5%</span> מהתפוחים? (בגרמים)', answer:189.2, explain:'בטבלה <span class="math">0.9750</span> מופיע ב-<span class="math">z = 1.96</span>, ולכן <span class="math">x = 150 + 1.96\u00B720 = 150 + 39.2 = 189.2</span> גרם.'},
       {type:'mc', text:'לאותה התפלגות: (ד) כמה אחוז מהתפוחים שוקלים בין <span class="math">130</span> ל-<span class="math">170</span> גרם?', options:['<span class="math">95%</span>','<span class="math">99.7%</span>','<span class="math">50%</span>','<span class="math">68%</span>'], correct:3, explain:'<span class="math">130</span> ו-<span class="math">170</span> מתאימים ל-<span class="math">z = \u22121</span> ו-<span class="math">z = 1</span>; ביניהם כ-<span class="math">68%</span>.'},
       {type:'num', text:'לאותה התפלגות: (ה) מהו המשקל שציון התקן שלו הוא <span class="math">z = \u22121</span>? (בגרמים)', answer:130, explain:'<span class="math">x = \u03BC + z\u00B7\u03C3 = 150 + (\u22121)\u00B720 = 130</span> גרם.'},
@@ -2196,14 +2197,14 @@
     4:'כשמציבים את הממוצע עצמו, המונה מתאפס.',
     5:'ציון התקן מודד מרחק מהממוצע ביחידות של <span class="math">\u03C3</span>.',
     6:'<span class="math">z < 0</span> כאשר <span class="math">x < \u03BC</span>.',
-    7:'ציון <span class="math">78</span> נותן <span class="math">z = 1</span>; קראו מהטבלה את האחוז שמתחת ל-<span class="math">z = 1</span>.',
-    8:'הציונים <span class="math">62</span> ו-<span class="math">78</span> הם <span class="math">z = \u00B11</span> - השתמשו בכלל 68-95-99.7.',
+    7:'ציון <span class="math">62</span> נותן <span class="math">z = −1</span>; קראו בטבלה את הערך ב-<span class="math">z = −1.00</span>.',
+    8:'<span class="math">54</span> ו-<span class="math">86</span> הם <span class="math">z = ±2</span>; השתמשו בכלל 68-95-99.7.',
     9:'הכלל: <span class="math">\u03C3</span> אחד\u200f=68%, <span class="math">2\u03C3</span>=95%, <span class="math">3\u03C3</span>=99.7%.',
     10:'<span class="math">z = (74 \u2212 70)/8</span>.',
     11:'ההתפלגות סימטרית סביב הממוצע.',
     12:'<span class="math">z = 0</span> פירושו <span class="math">x = \u03BC</span>.',
     13:'<span class="math">z = (170 \u2212 150)/20</span>.',
-    14:'<span class="math">z = 1</span> נותן כ-84% מתחתיו.',
+    14:'<span class="math">z = 1</span>; קראו בטבלה את הערך ב-<span class="math">z = 1.00</span>.',
     15:'חפשו בתוך הטבלה את <span class="math">0.9750</span> ומצאו את <span class="math">z</span> שלו; חשבו <span class="math">x = \u03BC + z\u00B7\u03C3</span>.',
     16:'<span class="math">130</span> ו-<span class="math">170</span> הם <span class="math">z = \u00B11</span>.',
     17:'<span class="math">x = \u03BC + z\u00B7\u03C3</span> עם <span class="math">z = \u22121</span>.',
@@ -4273,6 +4274,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4560,6 +4573,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4846,7 +4862,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

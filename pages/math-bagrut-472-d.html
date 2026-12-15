@@ -513,7 +513,7 @@ body {
           בעבור <span class="math">x &gt; 5</span> מתקיים <span class="math">f'(x) &gt; 0</span>, ולכן <b>הפונקצייה עולה ב-<span class="math">x &gt; 5</span></b>, ו-<span class="math">(5 , 0)</span> היא נקודת מינימום.<br>
           (בדיקה: <span class="math">f'(4) = <span class="frac"><span class="fn">-2</span><span class="fd">2</span></span> = -1 &lt; 0</span> ואילו
           <span class="math">f'(7) = <span class="frac"><span class="fn">4</span><span class="fd">5</span></span> = 0.8 &gt; 0</span> ✓)<br>
-          סקיצה: הגרף מוגדר על כל הישר. משמאל הוא יורד מערכים גדולים, נוגע בציר ה-<span class="math">x</span> בנקודה <span class="math">(5 , 0)</span>, ומשם עולה שוב. אין לו אסימפטוטה כלל: לא אנכית (סעיף ג), וגם לא אופקית, מפני שכאשר <span class="math">x</span> גדל או קטן ללא גבול גדל איתו הביטוי <span class="math">(x - 5)² + 1</span> ללא גבול, ולכן גם <span class="math">f(x)</span> גדלה ללא גבול.<br>
+          סקיצה: הגרף מוגדר על כל הישר. משמאל הוא יורד מערכים גדולים, נוגע בציר ה-<span class="math">x</span> בנקודה <span class="math">(5 , 0)</span>, ומשם עולה שוב. אין לו אסימפטוטה אנכית (סעיף ג).<br>
           הגרף סימטרי ביחס לישר <span class="math">x = 5</span>, מפני שהביטוי <span class="math">(x - 5)²</span> תלוי רק במרחק מ-<span class="math">5</span>:
           <span class="math">f(5 + t) = f(5 - t) = ℓn(t² + 1)</span>.<br>
           נקודות עזר לסרטוט: <span class="math">(4 , ℓn2)</span> ו-<span class="math">(6 , ℓn2)</span> (בקירוב <span class="math">0.69</span>),
@@ -647,7 +647,7 @@ body {
         <tr><td>ב</td><td><span class="math">ℓn(a - 25) = 0</span> ⇐ <span class="math">a = 26</span></td></tr>
         <tr><td>ג</td><td>כל <span class="math">x</span> (מפני ש-<span class="math">(x - 5)² + 1 ≥ 1</span>) ; אין אסימפטוטה אנכית, שכן הביטוי שבתוך הלוגריתם אינו מתקרב ל-<span class="math">0</span></td></tr>
         <tr><td>ד</td><td><span class="math">(0 , ℓn26) ≈ (0 , 3.258)</span> ו-<span class="math">(5 , 0)</span> (נגיעה בציר ה-<span class="math">x</span>)</td></tr>
-        <tr><td>ה</td><td>יורדת ב-<span class="math">x &lt; 5</span> , עולה ב-<span class="math">x &gt; 5</span> ; מינימום <span class="math">(5 , 0)</span> ; סקיצה סימטרית ביחס לישר <span class="math">x = 5</span>, בלי אסימפטוטות</td></tr>
+        <tr><td>ה</td><td>יורדת ב-<span class="math">x &lt; 5</span> , עולה ב-<span class="math">x &gt; 5</span> ; מינימום <span class="math">(5 , 0)</span> ; סקיצה סימטרית ביחס לישר <span class="math">x = 5</span>, בלי אסימפטוטה אנכית</td></tr>
         <tr><td>ו</td><td><span class="math">x² - 10x + 21 &lt; 0</span> ⇐ <span class="math">3 &lt; x &lt; 7</span></td></tr>
         <tr><td rowspan="6">5</td><td>א</td><td><span class="math">x &gt; 0</span></td></tr>
         <tr><td>ב</td><td><span class="math">x = 0</span></td></tr>
@@ -1151,6 +1151,18 @@ body {
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -1438,6 +1450,9 @@ body {
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -1724,7 +1739,7 @@ body {
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

@@ -1857,7 +1857,7 @@
       {type:'mc', text:'כמה זה 42 : 6?', options:['5', '6', '7', '8'], correct:2, explain:'שואלים: 6 כפול כמה זה 42? 6×7=42, אז 42 : 6=7.'},
       {type:'mc', text:'כמה זה 9×9?', options:['72', '99', '88', '81'], correct:3, explain:'9×9 = 81 (הפינה של לוח הכפל).'},
       {type:'mc', text:'כמה זה 56 : 8?', options:['9', '6', '8', '7'], correct:3, explain:'מ-7×8=56 נובע גם 56 : 8=7.', src:['מאגר']},
-      {type:'mc', text:'כמה זה 10×7?', options:['70', '17', '700', '77'], correct:0, explain:'10 שורות של 7 = 70. כפל ב-10 מוסיף אפס.'}
+      {type:'mc', text:'כמה זה 10×7?', options:['70', '17', '700', '77'], correct:0, explain:'10 שורות של 7 = 70: אלה 7 עשרות.'}
     ]},
     { title:'אתגר - חידות והשוואה כפלית', qs:[
       {type:'mc', text:'לרוני 3 בלונים ולמאיה 15. פי כמה יש למאיה?', options:['פי 18', 'פי 5', 'פי 3', 'פי 12'], correct:1, explain:'"פי כמה" זו השוואה בכפל → חילוק: 15 : 3=5, פי 5.', src:['מאגר']},
@@ -1893,7 +1893,7 @@
     10:'6 כפול איזה מספר נותן 42?',
     11:'הפינה הכי גדולה בלוח: 9 שורות של 9.',
     12:'8 כפול איזה מספר נותן 56?',
-    13:'כפל ב-10 פשוט מוסיף אפס.',
+    13:'10 פעמים 7 הן 7 עשרות. כמה זה?',
     14:'"פי כמה" → חלקו 15 ב-3.',
     15:'"בכמה" → חסרו 3 מ-15.',
     16:'6 קבוצות, בכל אחת 8.',
@@ -3663,6 +3663,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3950,6 +3962,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4236,7 +4251,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

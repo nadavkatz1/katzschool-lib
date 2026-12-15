@@ -2136,8 +2136,8 @@
       {type:'num', text:'לאותו מעגל: (ג) הציבו את המשיק <span class="math">3x + 4y = 27</span> ב-<span class="math">x = 5</span> - מהו <span class="math">y</span>?', answer:3, explain:'<span class="math">3·5 + 4y = 27 → 15 + 4y = 27 → 4y = 12 → y = 3</span> - זו נקודת ההשקה עצמה.'},
       {type:'mc', text:'במעגל <span class="math">(x - 3)² + (y - 4)² = 16</span> תלמיד אמר שהרדיוס הוא <span class="math">16</span>. היכן טעה?', options:['לא טעה - הרדיוס הוא <span class="math">16</span>','טעה - הרדיוס הוא <span class="math">8</span>','<span class="math">16</span> הוא <span class="math">r²</span>, ולכן הרדיוס הוא <span class="math">r = <span class="rad"><span class="rad-s"></span><span class="rad-b">16</span></span> = 4</span>','טעה - הרדיוס הוא <span class="math">256</span>'], correct:2, explain:'באגף ימין מופיע <span class="math">r² = 16</span>, ולכן <span class="math">r = <span class="rad"><span class="rad-s"></span><span class="rad-b">16</span></span> = 4</span>; הוא קרא את <span class="math">r²</span> כאילו הוא <span class="math">r</span>. (איתור טעות)'},
       {type:'num', text:'נתון המעגל <span class="math">x² + y² = 100</span> והמשיק בנקודה <span class="math">(6, 8)</span>: <span class="math">3x + 4y = 50</span>. הציבו <span class="math">x = 2</span> - מהו <span class="math">y</span>?', answer:11, explain:'<span class="math">3·2 + 4y = 50 → 6 + 4y = 50 → 4y = 44 → y = 11</span>.'},
-      {type:'num', text:'למעגל <span class="math">x\u00B2 + y\u00B2 = 25</span> ולישר <span class="math">3x + 4y = 25</span>: מהו המרחק מהמרכז אל הישר?', answer:5, explain:'<span class="math">25 : <span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16</span></span> = 25 : 5 = 5</span> - שווה לרדיוס, ולכן הישר משיק.'},
-      {type:'num', text:'לאותו מעגל ולישר <span class="math">3x + 4y = 50</span>: בכמה נקודות הם נחתכים?', answer:0, explain:'<span class="math">d = 50 : 5 = 10 > R = 5</span>, ולכן אין נקודות משותפות.'},
+      {type:'num', text:'למעגל <span class="math">x\u00B2 + y\u00B2 = 25</span> ולישר <span class="math">3x + 4y = 25</span>: מהו המרחק מהמרכז אל הישר?', answer:5, explain:'האנך מן המרכז <span class="math">(0, 0)</span> לישר הוא <span class="math">y = (4/3)x</span>. הצבה: <span class="math">3x + (16/3)x = 25</span>, כלומר <span class="math">x = 3</span> ו-<span class="math">y = 4</span>. המרחק לנקודה <span class="math">(3, 4)</span>: <span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16</span></span> = 5</span> - שווה לרדיוס, ולכן הישר משיק.'},
+      {type:'num', text:'לאותו מעגל ולישר <span class="math">3x + 4y = 50</span>: בכמה נקודות הם נחתכים?', answer:0, explain:'האנך <span class="math">y = (4/3)x</span> פוגש את הישר כאשר <span class="math">3x + (16/3)x = 50</span>, כלומר בנקודה <span class="math">(6, 8)</span>. לכן <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">36 + 64</span></span> = 10 > R = 5</span>, ואין נקודות משותפות.'},
       {type:'num', text:'מעגל שרדיוסו <span class="math">3</span> ומרכזו <span class="math">(3, 3)</span>. לכמה צירים הוא משיק?', answer:2, explain:'<span class="math">|a| = |b| = 3 = R</span>, ולכן הוא משיק לשני הצירים.'}
     ]}
   ];
@@ -2180,7 +2180,7 @@
     22:'הציבו <span class="math">x = 5</span> במשיק ובודדו את <span class="math">y</span>.',
     23:'מה מופיע באגף ימין של משוואת המעגל - <span class="math">r</span> או <span class="math">r²</span>?',
     24:'הציבו <span class="math">x = 2</span> ב-<span class="math">3x + 4y = 50</span> ובודדו את <span class="math">y</span>.',
-    25:'חלקו את הביטוי בשורש סכום ריבועי מקדמי x ו-y.',
+    25:'העבירו מן המרכז אנך לישר, מצאו את נקודת החיתוך שלו עם הישר, וחשבו את המרחק בין המרכז לנקודה.',
     26:'השוו את d לרדיוס.',
     27:'בדקו את המרחק מהמרכז לכל אחד מהצירים.'
   };
@@ -4249,6 +4249,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4536,6 +4548,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4822,7 +4837,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

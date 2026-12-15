@@ -1642,8 +1642,8 @@
       </div>
       <div class="grapher-body">
         <div class="ps-lab" dir="ltr">
-          <p class="ps-instr">בכל שורה בחרו את הערך הנכון. קודם מזהים אם הסדרה חשבונית (מוסיפים <b>d</b>) או הנדסית (מכפילים ב-<b>q</b>), ואז בוחרים את הנוסחה: אבר כללי, סכום חלקי, או - בטור אינסופי - בודקים תחילה ש-<b>|q| &lt; 1</b> ומחשבים את הגבול. השורה הראשונה היא דוגמה פתורה. אחר כך לחצו על "בדיקה".
-            <span class="he-inline">חשבונית · הנדסית · סכום חלקי · טור אינסופי</span></p>
+          <p class="ps-instr">בכל שורה בחרו את הערך הנכון. קודם מזהים איך הסדרה נתונה: בכלל נסיגה (מחשבים אבר אחר אבר) או כסדרה הנדסית (מכפילים ב-<b>q</b>), ואז בוחרים את הנוסחה: אבר כללי, סכום חלקי, או - בטור אינסופי - בודקים תחילה ש-<b>|q| &lt; 1</b> ומחשבים את הגבול. השורה הראשונה היא דוגמה פתורה. אחר כך לחצו על "בדיקה".
+            <span class="he-inline">כלל נסיגה · הנדסית · סכום חלקי · טור אינסופי</span></p>
           <div class="ps-rows" id="psRows"></div>
           <div class="ps-foot">
             <button class="ps-btn ps-check" id="psCheck">בדיקה</button>
@@ -1715,7 +1715,7 @@
         <li><span class="tick">1</span><span><span class="pill gold">העשרה · לא נבחן בתשפ״ז</span> <b>חשבונית:</b> <span class="math" style="color:#9fd0ff">aₙ = a₁ + (n-1)d</span>, <span class="math" style="color:#9fd0ff">Sₙ = n(a₁ + aₙ)/2</span> - הפרש קבוע d.</span></li>
         <li><span class="tick">2</span><span><b>הנדסית:</b> <span class="math" style="color:#9fd0ff">aₙ = a₁·q<sup>n−1</sup></span>, <span class="math" style="color:#9fd0ff">Sₙ = a₁(q<sup>n</sup> - 1)/(q - 1)</span> - יחס קבוע q.</span></li>
         <li><span class="tick">3</span><span><b>טור מתכנס:</b> אם <span class="math" style="color:#ffd98a">|q| &lt; 1</span> אז <span class="math" style="color:#ffd98a">S = a₁/(1 - q)</span>; אם <span class="math" style="color:#ffd98a">|q| &gt;= 1</span> הטור מתבדר.</span></li>
-        <li><span class="tick">4</span><span><b>קודם מזהים:</b> חשבונית או הנדסית? ובטור אינסופי - בודקים תחילה ש-<span class="math">|q| &lt; 1</span>.</span></li>
+        <li><span class="tick">4</span><span><b>קודם מזהים:</b> כלל נסיגה, נוסחה מפורשת או סדרה הנדסית? ובטור אינסופי - בודקים תחילה ש-<span class="math">|q| &lt; 1</span>.</span></li>
         <li><span class="tick">5</span><span><b>דוגמאות מפתח:</b> <span class="math" style="color:#9fd0ff">S₅ = 93</span>, <span class="math" style="color:#9fd0ff">S₂₀ = 650</span> (העשרה, לא נבחן בתשפ״ז), <span class="math" style="color:#ffd98a">1 + <span class="frac"><span class="fn">1</span><span class="fd">2</span></span> + <span class="frac"><span class="fn">1</span><span class="fd">4</span></span> + ... = 2</span>.</span></li>
       </ul>
     </div>
@@ -1908,14 +1908,17 @@
 
     // pre = Hebrew lead-in (RTL) · expr = the sequence parameters rendered as an isolated LTR unit ·
     // opts = answer pills · post = Hebrew rule reminder (RTL).
+    // FIDELITY FIX G11-5U-01 (15.12.2026): the arithmetic sequence is removed from 571 in תשפ"ז (נושאים-שלא-יילמדו-תשפז.txt:84),
+    //   so rows 1-2 are now a recursion (geometric, a₁ = 2, aₙ₊₁ = 3aₙ → a₄ = 54) and a general sequence by recursion
+    //   (a₁ = 1, aₙ₊₁ = aₙ + 2n → 3, 7, 13); source המלצות-הוראה-תשפז-5-יחל.txt:164-176.
     // Only the formulas TAUGHT on the g11-5u sequences-and-series page:
-    //   arithmetic aₙ = a₁ + (n-1)d , Sₙ = n(a₁ + aₙ)/2 ;
+    //   general sequence by a recursion rule ;
     //   geometric  aₙ = a₁·q<sup>n−1</sup> , Sₙ = a₁(q<sup>n</sup> - 1)/(q - 1) ;
     //   infinite convergent series (|q| < 1): S = a₁/(1 - q).
     // Every value re-computed by hand (clean answers).
     var ROWS = [
-      { kind:'choose', pre:'מהו האבר a₂₀?', expr:'a₁ = 4, d = 3', opts:['64','61'], answer:'61', post:'aₙ = a₁ + (n-1)d, ולכן a₂₀ = 4 + 19·3 = 61', example:true },
-      { kind:'choose', pre:'מהו הסכום S₂₀?', expr:'a₁ = 4, d = 3', opts:['610','650'], answer:'650', post:'S₂₀ = 20(4 + 61)/2 = 650' },
+      { kind:'choose', pre:'מהו האבר a₄?', expr:'a₁ = 2, aₙ₊₁ = 3aₙ', opts:['18','54'], answer:'54', post:'לפי כלל הנסיגה: a₂ = 6, a₃ = 18, a₄ = 54', example:true },
+      { kind:'choose', pre:'מהו האבר a₄?', expr:'a₁ = 1, aₙ₊₁ = aₙ + 2n', opts:['10','13'], answer:'13', post:'a₂ = 1 + 2 = 3, a₃ = 3 + 4 = 7, a₄ = 7 + 6 = 13' },
       { kind:'choose', pre:'מהו האבר a₅?', expr:'a₁ = 3, q = 2', opts:['48','54'], answer:'48', post:'aₙ = a₁·q<sup>n−1</sup>, ולכן a₅ = 3·2⁴ = 48' },
       { kind:'choose', pre:'מהו הסכום S₅?', expr:'a₁ = 3, q = 2', opts:['96','93'], answer:'93', post:'S₅ = 3(2⁵ - 1)/(2 - 1) = 3·31 = 93' },
       { kind:'choose', pre:'מהו סכום הטור האינסופי?', expr:'a₁ = 8, q = 1/2', opts:['16','8'], answer:'16', post:'|q| < 1, ולכן S = 8/(1 - 1/2) = 16' },
@@ -3647,11 +3650,11 @@
   var charEl=document.getElementById('mascotChar');
   var closeBtn=document.getElementById('mascotClose');
   var tips={
-    top:'בכל שאלה זכרו: קודם מזהים אם הסדרה חשבונית או הנדסית, ואז בוחרים את הנוסחה.',
+    top:'בכל שאלה זכרו: קודם מזהים איך הסדרה נתונה (כלל נסיגה, נוסחה מפורשת או סדרה הנדסית), ואז בוחרים את הנוסחה.',
     hook:'קסם הטור המתכנס: 1 + <span class="frac"><span class="fn">1</span><span class="fd">2</span></span> + <span class="frac"><span class="fn">1</span><span class="fd">4</span></span> + ... מתקרב ל-2 בלי לעבור אותו - כי q=<span class="frac"><span class="fn">1</span><span class="fd">2</span></span> מקיים |q|<1.',
     anatomy:'טיפ: בחשבונית מוסיפים d, בהנדסית מכפילים ב-q. משם נובעים גם האבר הכללי וגם הסכום.',
     concepts:'זכרו: נוסחת הטור האינסופי S=a₁/(1-q) תקפה רק כאשר |q|<1, אחרת הטור מתבדר.',
-    examples:'בכל בעיה: קודם מזהים חשבונית או הנדסית, ואז בוחרים את הנוסחה המתאימה.',
+    examples:'בכל בעיה: קודם מזהים איך הסדרה נתונה, ואז בוחרים את הנוסחה המתאימה.',
     practice:'ארבעה סטים, מהקל אל הקשה. כל התשובות נקיות. בחרו, בדקו, והתקדמו לסט הבא.',
     challenge:'סדרה הנדסית וטור הנדסי מתכנס: תשובה נכונה מעלה שאלה דרגה, וטעות מורידה אותה שתי דרגות.',
     summary:'סיימתם תרגול שלם על סדרות וטורים ברמת 5 יח״ל. כל הכבוד - אתם מוכנים לבגרות!'
@@ -4253,6 +4256,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4540,6 +4555,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4826,7 +4844,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

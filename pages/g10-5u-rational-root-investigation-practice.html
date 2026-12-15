@@ -1549,7 +1549,7 @@
       <div class="card glass-hover reveal">
         <span class="step">4</span>
         <h3>הנגזרת</h3>
-        <p>גוזרים לפי חוק החזקה גם לחזקות שליליות: <span class="math">(1/x)' = (x⁻¹)' = -x⁻² = -1/x²</span>, ולכן <span class="math">(x + 1/x)' = 1 - 1/x²</span>. אותו חוק עובד גם לשורש: <span class="math">(<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)' = 1/(2<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)</span>.</p>
+        <p>את הנגזרת של <span class="math">1/x</span> מוכיחים לפי הגדרת הנגזרת, או מקבלים מכלל המנה: <span class="math">(1/x)' = (0·x - 1·1)/x² = -1/x²</span>. לכן <span class="math">(x + 1/x)' = 1 - 1/x²</span>. לשורש יש נגזרת משלו, שמקבלים מהשיקוף של הפרבולה ביחס לישר <span class="math">y = x</span> (השורש הוא הפונקציה ההפוכה של <span class="math">x²</span>): <span class="math">(<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)' = 1/(2<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">5</span>
@@ -1587,7 +1587,7 @@
         <ol class="steps">
           <li><b>תחום:</b> המכנה מתאפס ב-<span class="math">x = 0</span>, ולכן התחום הוא כל <span class="math">x ≠ 0</span>.</li>
           <li><b>אסימפטוטות:</b> המכנה מתאפס ב-<span class="math">x = 0</span> ← אסימפטוטה אנכית <span class="math">x = 0</span>. מעלת המכנה גדולה ממעלת המונה ← אסימפטוטה אופקית <span class="math">y = 0</span>.</li>
-          <li><b>נגזרת:</b> <span class="math">f'(x) = (x⁻¹)' = -x⁻² = -1/x²</span>. שלילי לכל <span class="math">x ≠ 0</span>, ולכן אין נקודות קיצון.</li>
+          <li><b>נגזרת:</b> לפי כלל המנה <span class="math">f'(x) = (0·x - 1·1)/x² = -1/x²</span>. שלילי לכל <span class="math">x ≠ 0</span>, ולכן אין נקודות קיצון.</li>
           <li class="result"><span class="res-lbl">התשובה</span> אסימפטוטות <span class="math">x = 0</span> ו-<span class="math">y = 0</span>; הפונקציה יורדת בכל תחומה (בכל אחד משני הענפים).</li>
         </ol>
       </div>
@@ -2096,7 +2096,7 @@
       {type:'num', text:'נתונה <span class="math">f(x) = \u221A(x - 3)</span>. מהו הערך הקטן ביותר של <span class="math">x</span> בתחום ההגדרה?', answer:3, explain:'הביטוי תחת השורש חייב להיות אי-שלילי: <span class="math">x - 3 \u2265 0</span>, כלומר <span class="math">x \u2265 3</span>. הקטן ביותר הוא <span class="math">3</span>.'},
       {type:'num', text:'נתונה <span class="math">f(x) = 1/x</span>. מהו ערך ה-<span class="math">x</span> של האסימפטוטה האנכית?', answer:0, explain:'המכנה מתאפס ב-<span class="math">x = 0</span>, ולכן האסימפטוטה האנכית היא <span class="math">x = 0</span>.', src:['מאגר']},
       {type:'num', text:'נתונה <span class="math">f(x) = 2/x</span>. מהו ערך ה-<span class="math">y</span> של האסימפטוטה האופקית?', answer:0, explain:'מעלת המכנה גדולה ממעלת המונה, ולכן הפונקציה שואפת ל-<span class="math">0</span>: אסימפטוטה אופקית <span class="math">y = 0</span>.'},
-      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = 1/x</span>?', options:['<span class="math">-1/x\u00B2</span>','<span class="math">1/x\u00B2</span>','<span class="math">-1/x</span>','<span class="math">-2/x\u00B3</span>'], correct:0, explain:'<span class="math">(1/x)\u0027 = (x\u207B\u00B9)\u0027 = -x\u207B\u00B2 = -1/x\u00B2</span>.', src:['מאגר']},
+      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = 1/x</span>?', options:['<span class="math">-1/x\u00B2</span>','<span class="math">1/x\u00B2</span>','<span class="math">-1/x</span>','<span class="math">-2/x\u00B3</span>'], correct:0, explain:'לפי כלל המנה, עם מונה <span class="math">1</span> (נגזרתו <span class="math">0</span>) ומכנה <span class="math">x</span> (נגזרתו <span class="math">1</span>): <span class="math">(1/x)\u0027 = (0\u00B7x - 1\u00B71)/x\u00B2 = -1/x\u00B2</span>.', src:['מאגר']},
       {type:'mc', text:'מהו התחום של <span class="math">f(x) = \u221A(x - 4)</span>?', options:['<span class="math">x \u2264 4</span>','<span class="math">x \u2260 4</span>','<span class="math">x \u2265 4</span>','כל ערכי <span class="math">x</span>'], correct:2, explain:'הביטוי תחת השורש חייב אי-שלילי: <span class="math">x - 4 \u2265 0</span>, כלומר <span class="math">x \u2265 4</span>.', src:['מאגר']},
       {type:'mc', text:'מהי האסימפטוטה האופקית של <span class="math">f(x) = 2/x</span>?', options:['<span class="math">y = 2</span>','<span class="math">x = 0</span>','<span class="math">y = 1</span>','<span class="math">y = 0</span>'], correct:3, explain:'מעלת המכנה (1) גדולה ממעלת המונה (0), ולכן <span class="math">y = 0</span>. שימו לב: <span class="math">x = 0</span> היא האסימפטוטה האנכית, לא האופקית.'}
     ]},
@@ -2105,7 +2105,7 @@
       {type:'num', text:'לאותה <span class="math">f(x) = x + 1/x</span>: מהו ערך המינימום <span class="math">f(1)</span>?', answer:2, explain:'<span class="math">f(1) = 1 + <span class="frac"><span class="fn">1</span><span class="fd">1</span></span> = 2</span>. מינימום ב-<span class="math">(1, 2)</span>.', src:['מאגר']},
       {type:'num', text:'נתונה <span class="math">f(x) = x + 4/x</span>, שנגזרתה <span class="math">f\u0027(x) = 1 - 4/x\u00B2</span>. מהו שיעור ה-<span class="math">x</span> החיובי שבו יש קיצון?', answer:2, explain:'<span class="math">1 - 4/x\u00B2 = 0</span> נותן <span class="math">x\u00B2 = 4</span>, כלומר <span class="math">x = \u00B12</span>; החיובי הוא <span class="math">2</span>.'},
       {type:'mc', text:'לפונקציה <span class="math">f(x) = 3/x</span>, איזו טענה על המונוטוניות נכונה?', options:['עולה בכל תחומה','יורדת בכל תחומה','עולה עבור <span class="math">x &gt; 0</span> בלבד','קבועה'], correct:1, explain:'<span class="math">f\u0027(x) = -3/x\u00B2 &lt; 0</span> לכל <span class="math">x \u2260 0</span>, ולכן הפונקציה יורדת בכל תחומה.', src:['מאגר']},
-      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = \u221A(x - 2)</span>?', options:['<span class="math">2\u221A(x - 2)</span>','<span class="math">1/\u221A(x - 2)</span>','<span class="math">1/(2(x - 2))</span>','<span class="math">1/(2\u221A(x - 2))</span>'], correct:3, explain:'לפי חוק החזקה לשורש: <span class="math">(\u221A(x - 2))\u0027 = 1/(2\u221A(x - 2))</span>.', src:['מאגר']},
+      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = \u221A(x - 2)</span>?', options:['<span class="math">2\u221A(x - 2)</span>','<span class="math">1/\u221A(x - 2)</span>','<span class="math">1/(2(x - 2))</span>','<span class="math">1/(2\u221A(x - 2))</span>'], correct:3, explain:'לפי נגזרת השורש: <span class="math">(\u221A(x - 2))\u0027 = 1/(2\u221A(x - 2))</span>.', src:['מאגר']},
       {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = x + 4/x</span>?', options:['<span class="math">1 - 4/x\u00B2</span>','<span class="math">1 + 4/x\u00B2</span>','<span class="math">-4/x\u00B2</span>','<span class="math">1 - 4/x</span>'], correct:0, explain:'<span class="math">(x)\u0027 = 1</span> ו-<span class="math">(4/x)\u0027 = -4/x\u00B2</span>, אז <span class="math">f\u0027(x) = 1 - 4/x\u00B2</span>.'}
     ]},
     { title:'סיווג קיצון ותחומי עלייה וירידה', qs:[
@@ -2143,7 +2143,7 @@
     1:'הביטוי תחת השורש חייב אי-שלילי: פתרו <span class="math">x - 3 \u2265 0</span>.',
     2:'אסימפטוטה אנכית נמצאת היכן שהמכנה מתאפס. פתרו <span class="math">x = 0</span>.',
     3:'כאשר מעלת המכנה גדולה מהמונה, הפונקציה שואפת ל-<span class="math">0</span>.',
-    4:'זכרו: <span class="math">1/x = x\u207B\u00B9</span>, וגוזרים לפי חוק החזקה גם לחזקה שלילית.',
+    4:'כלל המנה: מונה <span class="math">1</span> שנגזרתו <span class="math">0</span>, ומכנה <span class="math">x</span> שנגזרתו <span class="math">1</span>.',
     5:'הביטוי תחת השורש חייב אי-שלילי: פתרו <span class="math">x - 4 \u2265 0</span>.',
     6:'מעלת המכנה גדולה מהמונה ← <span class="math">y = 0</span>. <span class="math">x = 0</span> היא דווקא האסימפטוטה האנכית.',
     7:'פתרו <span class="math">1 - 1/x\u00B2 = 0</span> \u2192 <span class="math">x\u00B2 = 1</span>, ובחרו את הפתרון החיובי.',
@@ -4247,6 +4247,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4534,6 +4546,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4820,7 +4835,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

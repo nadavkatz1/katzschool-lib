@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-14T19:28:40.248Z",
+ "generated": "2026-12-15T00:29:44.491Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2180,
- "free": 1599,
+ "total": 2243,
+ "free": 1662,
  "paid": 581,
  "items": [
   {
@@ -175,6 +175,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-triangle-sides-median.html"
   },
   {
+   "slug": "g11-4u-rational-inequalities",
+   "title": "אי-שוויונות עם מנה של פולינומים",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "lesson",
+   "topic": "אי-שוויונות עם מנה של פולינומים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-rational-inequalities.html"
+  },
+  {
    "slug": "g8-inequalities",
    "title": "אי-שוויונות קוויים",
    "subject": "math",
@@ -268,6 +280,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-definite-integral-area.html"
+  },
+  {
+   "slug": "g12-4u-exp-log-ln-area-between",
+   "title": "אינטגרל שמוביל ל-ln, ושטח בין גרפים",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-4u",
+   "kind": "lesson",
+   "topic": "אינטגרל שמוביל ל-ln, ושטח בין גרפים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-4u-exp-log-ln-area-between.html"
   },
   {
    "slug": "f2-math-g7-data-and-frequency",
@@ -364,6 +388,18 @@
    "access": "free",
    "track": "arabic",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g9-participles.html"
+  },
+  {
+   "slug": "g12-5u-exp-log-base-a",
+   "title": "בסיס שאינו e: aˣ ו-logₐ x",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-5u",
+   "kind": "lesson",
+   "topic": "בסיס שאינו e: aˣ ו-logₐ x",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-5u-exp-log-base-a.html"
   },
   {
    "slug": "g10-3u-word-problems",
@@ -2046,6 +2082,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-5u-trig-identities.html"
   },
   {
+   "slug": "g11-4u-even-odd-derivative-graph",
+   "title": "זוגיות וגרף הנגזרת",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "lesson",
+   "topic": "זוגיות וגרף הנגזרת",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-even-odd-derivative-graph.html"
+  },
+  {
    "slug": "g8-angles-parallels",
    "title": "זוויות בין ישרים מקבילים",
    "subject": "math",
@@ -2127,6 +2175,18 @@
    "track": "math"
   },
   {
+   "slug": "f2-math-g7-angles-bisector-adjacent-vertical",
+   "title": "חוצה זווית, זוויות צמודות וקודקודיות · סכום והפרש של זוויות",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "חוצה זווית, זוויות צמודות וקודקודיות · סכום והפרש של זוויות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-angles-bisector-adjacent-vertical.html"
+  },
+  {
    "slug": "g6-commutative-associative",
    "title": "חוק החילוף וחוק הקיבוץ: חשבון בעל פה",
    "subject": "math",
@@ -2164,12 +2224,12 @@
   },
   {
    "slug": "g9-exponent-laws",
-   "title": "חוקי החזקות (מעריך טבעי)",
+   "title": "חוקי החזקות (מעריך טבעי או אפס)",
    "subject": "math",
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "lesson",
-   "topic": "חוקי החזקות (מעריך טבעי)",
+   "topic": "חוקי החזקות (מעריך טבעי או אפס)",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g9-exponent-laws.html"
@@ -2185,6 +2245,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g7-powers-roots.html"
+  },
+  {
+   "slug": "f2-math-g7-powers-and-roots",
+   "title": "חזקות ושורש ריבועי · חזקה: כתיבה מקוצרת של כפל חוזר",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "חזקות ושורש ריבועי · חזקה: כתיבה מקוצרת של כפל חוזר",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-powers-and-roots.html"
   },
   {
    "slug": "g4-powers-primes",
@@ -2363,6 +2435,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-decimal-add-sub.html"
   },
   {
+   "slug": "f2-math-g7-adding-signed-numbers",
+   "title": "חיבור וחיסור של מספרים מכוונים · חיבור בעזרת תנועות ובעזרת רווח והפסד",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "חיבור וחיסור של מספרים מכוונים · חיבור בעזרת תנועות ובעזרת רווח והפסד",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-adding-signed-numbers.html"
+  },
+  {
    "slug": "hebrew-g11-word-coinage",
    "title": "חידושי מילים ודיוקי הגייה בהקשר",
    "subject": "hebrew",
@@ -2501,6 +2585,18 @@
    "topic": "חיתוך בין גרפים",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "g8-ratio-division",
+   "title": "חלוקה ביחס נתון",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "חלוקה ביחס נתון",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-ratio-division.html"
   },
   {
    "slug": "g6-fraction-of-quantity",
@@ -2818,6 +2914,30 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-4u-trigonometry.html"
   },
   {
+   "slug": "g8-transformations",
+   "title": "טרנספורמציות וצורות חופפות",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "טרנספורמציות וצורות חופפות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-transformations.html"
+  },
+  {
+   "slug": "g11-4u-rational-transformations",
+   "title": "טרנספורמציות של פונקציה רציונלית וערך מוחלט",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "lesson",
+   "topic": "טרנספורמציות של פונקציה רציונלית וערך מוחלט",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-rational-transformations.html"
+  },
+  {
    "slug": "arabic-g10-nisba-agreement",
    "title": "יאא אלנסבה והתאמת השם והתואר",
    "subject": "arabic",
@@ -3017,6 +3137,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g10-far-demonstratives.html"
   },
   {
+   "slug": "f2-math-g7-like-terms-distributive",
+   "title": "כינוס איברים דומים וחוק הפילוג · כינוס איברים דומים",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "כינוס איברים דומים וחוק הפילוג · כינוס איברים דומים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-like-terms-distributive.html"
+  },
+  {
    "slug": "g7-like-terms-distribution",
    "title": "כינוס איברים ופתיחת סוגריים",
    "subject": "math",
@@ -3039,6 +3171,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-mult-vertical.html"
+  },
+  {
+   "slug": "f2-math-g7-multiplying-signed-numbers",
+   "title": "כפל וחילוק של מספרים מכוונים · מספר חיובי כפול מספר שלילי",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "כפל וחילוק של מספרים מכוונים · מספר חיובי כפול מספר שלילי",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-multiplying-signed-numbers.html"
   },
   {
    "slug": "g4-mult-multidigit",
@@ -3147,6 +3291,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g6-ktivat-meida-vetiun.html"
   },
   {
+   "slug": "hebrew-g8-merged-writing",
+   "title": "כתיבה ממזגת משני מקורות",
+   "subject": "hebrew",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "כתיבה ממזגת משני מקורות",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-merged-writing.html"
+  },
+  {
    "slug": "g8-proofs-isosceles",
    "title": "כתיבת הוכחה ומשולש שווה-שוקיים",
    "subject": "math",
@@ -3217,6 +3373,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g3-times-tables.html"
+  },
+  {
+   "slug": "hebrew-g7-spoken-written",
+   "title": "לשון דבורה ולשון כתובה",
+   "subject": "hebrew",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "לשון דבורה ולשון כתובה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g7-spoken-written.html"
   },
   {
    "slug": "hebrew-g5-lashon-tziyurit",
@@ -3661,6 +3829,18 @@
    "track": "math"
   },
   {
+   "slug": "hebrew-g8-formal-letter-email",
+   "title": "מכתב ודוא״ל רשמיים",
+   "subject": "hebrew",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "מכתב ודוא״ל רשמיים",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-formal-letter-email.html"
+  },
+  {
    "slug": "g9-rectangle-rhombus-square",
    "title": "מלבן, מעוין וריבוע",
    "subject": "math",
@@ -3753,6 +3933,30 @@
    "track": "math"
   },
   {
+   "slug": "g12-5u-complex-transformations",
+   "title": "מספרים מרוכבים כטרנספורמציות",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-5u",
+   "kind": "lesson",
+   "topic": "מספרים מרוכבים כטרנספורמציות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-5u-complex-transformations.html"
+  },
+  {
+   "slug": "f2-math-g7-negative-numbers",
+   "title": "מספרים שליליים ומספרים נגדיים · מספרים שליליים סביבנו",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "מספרים שליליים ומספרים נגדיים · מספרים שליליים סביבנו",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-negative-numbers.html"
+  },
+  {
    "slug": "g6-decimal-measures",
    "title": "מעבר בין יחידות מידה",
    "subject": "math",
@@ -3821,6 +4025,30 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g7-coordinate-system.html"
+  },
+  {
+   "slug": "f2-math-g7-coordinates-four-quadrants",
+   "title": "מערכת צירים בארבעת הרביעים · ארבעת הרביעים",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "מערכת צירים בארבעת הרביעים · ארבעת הרביעים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-coordinates-four-quadrants.html"
+  },
+  {
+   "slug": "f2-math-g7-coordinates-first-quadrant",
+   "title": "מערכת צירים ברביע הראשון · שיעורי נקודה",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "מערכת צירים ברביע הראשון · שיעורי נקודה",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-coordinates-first-quadrant.html"
   },
   {
    "slug": "g8-systems",
@@ -3914,6 +4142,18 @@
    "topic": "משבר פשוט לשבר עשרוני",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "f2-math-g7-equation-and-solution",
+   "title": "משוואה וזיהוי הפתרון שלה · משוואה, נעלם ופתרון",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "משוואה וזיהוי הפתרון שלה · משוואה, נעלם ופתרון",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-equation-and-solution.html"
   },
   {
    "slug": "g8-percent-equations",
@@ -4164,6 +4404,30 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-law-of-sines.html"
   },
   {
+   "slug": "g10-4u-angle-bisector-theorem",
+   "title": "משפט חוצה זווית במשולש",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-4u",
+   "kind": "lesson",
+   "topic": "משפט חוצה זווית במשולש",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-4u-angle-bisector-theorem.html"
+  },
+  {
+   "slug": "g10-5u-angle-bisector-theorem",
+   "title": "משפט חוצה זווית במשולש",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-5u",
+   "kind": "lesson",
+   "topic": "משפט חוצה זווית במשולש",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-5u-angle-bisector-theorem.html"
+  },
+  {
    "slug": "g7-pythagoras",
    "title": "משפט פיתגורס ויישומיו",
    "subject": "math",
@@ -4173,6 +4437,18 @@
    "topic": "משפט פיתגורס ויישומיו",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "f2-math-g7-pythagoras",
+   "title": "משפט פיתגורס ושימושיו · ניצבים, יתר והשטחים של הריבועים",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "משפט פיתגורס ושימושיו · ניצבים, יתר והשטחים של הריבועים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-pythagoras.html"
   },
   {
    "slug": "hebrew-g2-mishpatey-hashlama",
@@ -4532,6 +4808,18 @@
    "track": "hebrew"
   },
   {
+   "slug": "f2-math-g7-angles-in-triangles",
+   "title": "סוגי משולשים והזוויות שלהם · סיווג של משולשים",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "סוגי משולשים והזוויות שלהם · סיווג של משולשים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-angles-in-triangles.html"
+  },
+  {
    "slug": "g10-3u-statistics",
    "title": "סטטיסטיקה: מדדי מרכז",
    "subject": "math",
@@ -4603,6 +4891,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g3-siyomot-min-mispar.html"
   },
   {
+   "slug": "f2-math-g7-angles-marking-measuring",
+   "title": "סימון, השוואה ומדידה של זוויות · זווית והסימון שלה",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "סימון, השוואה ומדידה של זוויות · זווית והסימון שלה",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-angles-marking-measuring.html"
+  },
+  {
    "slug": "g4-symmetry",
    "title": "סימטרייה שיקופית וסיבובית",
    "subject": "math",
@@ -4671,6 +4971,18 @@
    "topic": "סימני פיסוק נוספים: סוגריים, מקף וקו מפריד, שלוש נקודות, נקודה ופסיק",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "f2-math-g7-angle-sum-triangle-quadrilateral",
+   "title": "סכום הזוויות במשולש ובמרובע · סכום הזוויות במשולש",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "סכום הזוויות במשולש ובמרובע · סכום הזוויות במשולש",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-angle-sum-triangle-quadrilateral.html"
   },
   {
    "slug": "arabic-g11-literature",
@@ -4788,6 +5100,18 @@
    "topic": "עתיד מנצוב ומג׳זום (المضارع المنصوب والمجزوم)",
    "access": "paid",
    "track": "arabic"
+  },
+  {
+   "slug": "g12-5u-exp-log-antiderivative-point",
+   "title": "פונקציה קדומה מנגזרת ותנאי",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-5u",
+   "kind": "lesson",
+   "topic": "פונקציה קדומה מנגזרת ותנאי",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-5u-exp-log-antiderivative-point.html"
   },
   {
    "slug": "g10-5u-special-functions",
@@ -4992,6 +5316,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-dictionary-grammar.html"
   },
   {
+   "slug": "g11-4u-parameter-derivative-area",
+   "title": "פרמטר בנגזרת, והשטח מתחת לגרף הנגזרת",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "lesson",
+   "topic": "פרמטר בנגזרת, והשטח מתחת לגרף הנגזרת",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-parameter-derivative-area.html"
+  },
+  {
    "slug": "hebrew-g11-correctness-review",
    "title": "פרק התקינות: עשר הנקודות",
    "subject": "hebrew",
@@ -5013,6 +5349,18 @@
    "topic": "פתגמים ומטבעות לשון",
    "access": "paid",
    "track": "arabic"
+  },
+  {
+   "slug": "f2-math-g7-solving-equations",
+   "title": "פתרון משוואה ממעלה ראשונה · פתרון בשיקולים מספריים",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "פתרון משוואה ממעלה ראשונה · פתרון בשיקולים מספריים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-solving-equations.html"
   },
   {
    "slug": "g10-3u-equations-inequalities",
@@ -5060,6 +5408,30 @@
    "topic": "צורות הפועל ודרכי בנייתן בגזרת השלמים",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "f2-math-g7-congruence-transformations",
+   "title": "צורות חופפות וטרנספורמציות · צורות חופפות",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "צורות חופפות וטרנספורמציות · צורות חופפות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-congruence-transformations.html"
+  },
+  {
+   "slug": "g7-transformations",
+   "title": "צורות חופפות: הזזה, סיבוב ושיקוף",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "צורות חופפות: הזזה, סיבוב ושיקוף",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g7-transformations.html"
   },
   {
    "slug": "hebrew-g2-tzurot-yotzot-dofen",
@@ -5188,6 +5560,30 @@
    "topic": "קדם אנליזה: פעולות על פונקציות",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "f2-math-g7-cube-and-box",
+   "title": "קובייה ותיבה · התיבה, הקובייה והפריסות שלהן",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "קובייה ותיבה · התיבה, הקובייה והפריסות שלהן",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-cube-and-box.html"
+  },
+  {
+   "slug": "g10-5u-midsegment",
+   "title": "קטע אמצעים במשולש ובטרפז",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-5u",
+   "kind": "lesson",
+   "topic": "קטע אמצעים במשולש ובטרפז",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-5u-midsegment.html"
   },
   {
    "slug": "g6-scale",
@@ -5495,6 +5891,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-composite-area-circle.html"
   },
   {
+   "slug": "g10-5u-triangle-area-sine",
+   "title": "שטח משולש בעזרת סינוס",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-5u",
+   "kind": "lesson",
+   "topic": "שטח משולש בעזרת סינוס",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-5u-triangle-area-sine.html"
+  },
+  {
    "slug": "g7-solids-volume",
    "title": "שטח פנים ונפח: תיבה ומנסרה",
    "subject": "math",
@@ -5517,6 +5925,30 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-composite-area.html"
+  },
+  {
+   "slug": "f2-math-g7-areas-a",
+   "title": "שטחים א · שטח והיקף של מלבן ושל ריבוע",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "שטחים א · שטח והיקף של מלבן ושל ריבוע",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-areas-a.html"
+  },
+  {
+   "slug": "f2-math-g7-areas-b",
+   "title": "שטחים ב: מקבילית וטרפז · גובה ושטח של מקבילית",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "שטחים ב: מקבילית וטרפז · גובה ושטח של מקבילית",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g7-areas-b.html"
   },
   {
    "slug": "g10-3u-areas",
@@ -5938,6 +6370,18 @@
    "track": "math"
   },
   {
+   "slug": "hebrew-g7-answer-writing",
+   "title": "תכנון תשובה, כתיבתה ושכתובה",
+   "subject": "hebrew",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "lesson",
+   "topic": "תכנון תשובה, כתיבתה ושכתובה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g7-answer-writing.html"
+  },
+  {
    "slug": "hebrew-g11-appositive-parenthetical",
    "title": "תמורה · הסגר · חלק כולל",
    "subject": "hebrew",
@@ -5995,6 +6439,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g5-shoresh-tetzura.html"
+  },
+  {
+   "slug": "hebrew-g9-flow-charts",
+   "title": "תרשימי זרימה: היסודות המארגנים בטקסט",
+   "subject": "hebrew",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "lesson",
+   "topic": "תרשימי זרימה: היסודות המארגנים בטקסט",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g9-flow-charts.html"
   },
   {
    "slug": "english-g8-passive-vs-active",
@@ -8095,6 +8551,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-triangle-sides-median-practice.html"
   },
   {
+   "slug": "g11-4u-rational-inequalities-practice",
+   "title": "תרגול: אי-שוויונות עם מנה של פולינומים",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "practice",
+   "topic": "אי-שוויונות עם מנה של פולינומים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-rational-inequalities-practice.html"
+  },
+  {
    "slug": "g8-inequalities-practice",
    "title": "תרגול אי-שוויונות קוויים",
    "subject": "math",
@@ -8188,6 +8656,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-definite-integral-area-practice.html"
+  },
+  {
+   "slug": "g12-4u-exp-log-ln-area-between-practice",
+   "title": "תרגול: אינטגרל שמוביל ל-ln, ושטח בין גרפים",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-4u",
+   "kind": "practice",
+   "topic": "אינטגרל שמוביל ל-ln, ושטח בין גרפים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-4u-exp-log-ln-area-between-practice.html"
   },
   {
    "slug": "hebrew-g10-reading-info-practice",
@@ -8292,6 +8772,18 @@
    "topic": "בינוני פועל ובינוני פעול (اسم الفاعل / اسم المفعول)",
    "access": "paid",
    "track": "arabic"
+  },
+  {
+   "slug": "g12-5u-exp-log-base-a-practice",
+   "title": "תרגול: בסיס שאינו e",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-5u",
+   "kind": "practice",
+   "topic": "בסיס שאינו e: aˣ ו-logₐ x",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-5u-exp-log-base-a-practice.html"
   },
   {
    "slug": "g10-3u-word-problems-practice",
@@ -9945,6 +10437,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-5u-trig-identities-practice.html"
   },
   {
+   "slug": "g11-4u-even-odd-derivative-graph-practice",
+   "title": "תרגול: זוגיות וגרף הנגזרת",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "practice",
+   "topic": "זוגיות וגרף הנגזרת",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-even-odd-derivative-graph-practice.html"
+  },
+  {
    "slug": "g8-angles-parallels-practice",
    "title": "תרגול זוויות בין ישרים מקבילים",
    "subject": "math",
@@ -10068,7 +10572,7 @@
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "practice",
-   "topic": "חוקי החזקות (מעריך טבעי)",
+   "topic": "חוקי החזקות (מעריך טבעי או אפס)",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g9-exponent-laws-practice.html"
@@ -10402,6 +10906,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g9-graph-intersections-practice.html"
   },
   {
+   "slug": "g8-ratio-division-practice",
+   "title": "תרגול חלוקה ביחס נתון",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "practice",
+   "topic": "חלוקה ביחס נתון",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-ratio-division-practice.html"
+  },
+  {
    "slug": "g6-fraction-of-quantity-practice",
    "title": "תרגול חלק של כמות ומציאת השלם",
    "subject": "math",
@@ -10701,6 +11217,30 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-4u-trigonometry-practice.html"
+  },
+  {
+   "slug": "g8-transformations-practice",
+   "title": "תרגול טרנספורמציות וצורות חופפות",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "practice",
+   "topic": "טרנספורמציות וצורות חופפות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-transformations-practice.html"
+  },
+  {
+   "slug": "g11-4u-rational-transformations-practice",
+   "title": "תרגול: טרנספורמציות של פונקציה רציונלית וערך מוחלט",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "practice",
+   "topic": "טרנספורמציות של פונקציה רציונלית וערך מוחלט",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-rational-transformations-practice.html"
   },
   {
    "slug": "arabic-g10-nisba-agreement-practice",
@@ -11031,6 +11571,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g6-ktivat-meida-vetiun-practice.html"
   },
   {
+   "slug": "hebrew-g8-merged-writing-practice",
+   "title": "תרגול מדורג - כתיבה ממזגת משני מקורות",
+   "subject": "hebrew",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "practice",
+   "topic": "כתיבה ממזגת משני מקורות",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-merged-writing-practice.html"
+  },
+  {
    "slug": "g8-proofs-isosceles-practice",
    "title": "תרגול משולש שווה-שוקיים וכתיבת הוכחה",
    "subject": "math",
@@ -11089,6 +11641,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g3-times-tables-practice.html"
+  },
+  {
+   "slug": "hebrew-g7-spoken-written-practice",
+   "title": "תרגול מדורג - לשון דבורה ולשון כתובה",
+   "subject": "hebrew",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "practice",
+   "topic": "לשון דבורה ולשון כתובה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g7-spoken-written-practice.html"
   },
   {
    "slug": "hebrew-g5-lashon-tziyurit-practice",
@@ -11534,6 +12098,18 @@
    "track": "math"
   },
   {
+   "slug": "hebrew-g8-formal-letter-email-practice",
+   "title": "תרגול מדורג - מכתב ודוא״ל רשמיים",
+   "subject": "hebrew",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "practice",
+   "topic": "מכתב ודוא״ל רשמיים",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-formal-letter-email-practice.html"
+  },
+  {
    "slug": "g9-rectangle-rhombus-square-practice",
    "title": "תרגול מלבן, מעוין וריבוע - תכונות האלכסונים",
    "subject": "math",
@@ -11624,6 +12200,18 @@
    "topic": "מספרים מרוכבים",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "g12-5u-complex-transformations-practice",
+   "title": "תרגול: מרוכבים כטרנספורמציות",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-5u",
+   "kind": "practice",
+   "topic": "מספרים מרוכבים כטרנספורמציות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-5u-complex-transformations-practice.html"
   },
   {
    "slug": "g6-decimal-measures-practice",
@@ -12013,6 +12601,30 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-law-of-sines-practice.html"
+  },
+  {
+   "slug": "g10-4u-angle-bisector-theorem-practice",
+   "title": "תרגול משפט חוצה זווית",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-4u",
+   "kind": "practice",
+   "topic": "משפט חוצה זווית במשולש",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-4u-angle-bisector-theorem-practice.html"
+  },
+  {
+   "slug": "g10-5u-angle-bisector-theorem-practice",
+   "title": "תרגול משפט חוצה זווית",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-5u",
+   "kind": "practice",
+   "topic": "משפט חוצה זווית במשולש",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-5u-angle-bisector-theorem-practice.html"
   },
   {
    "slug": "g7-pythagoras-practice",
@@ -12628,6 +13240,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g11-mansub-majzum-practice.html"
   },
   {
+   "slug": "g12-5u-exp-log-antiderivative-point-practice",
+   "title": "תרגול: פונקציה קדומה מנגזרת ותנאי",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12-5u",
+   "kind": "practice",
+   "topic": "פונקציה קדומה מנגזרת ותנאי",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-5u-exp-log-antiderivative-point-practice.html"
+  },
+  {
    "slug": "g10-5u-special-functions-practice",
    "title": "תרגול פונקציות מיוחדות:",
    "subject": "math",
@@ -12746,7 +13370,7 @@
   },
   {
    "slug": "g10-5u-function-operations-practice",
-   "title": "תרגול פעולות על פונקציות והזזות: הרכבה, הופכית, שיקוף ומתיחה",
+   "title": "תרגול פעולות על פונקציות והזזות: הרכבה, פונקציה הפוכה, שיקוף ומתיחה",
    "subject": "math",
    "grade": "10",
    "gradeTrack": "g10-5u",
@@ -12817,6 +13441,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-dictionary-grammar-practice.html"
   },
   {
+   "slug": "g11-4u-parameter-derivative-area-practice",
+   "title": "תרגול: פרמטר בנגזרת, והשטח מתחת לגרף הנגזרת",
+   "subject": "math",
+   "grade": "11",
+   "gradeTrack": "g11-4u",
+   "kind": "practice",
+   "topic": "פרמטר בנגזרת, והשטח מתחת לגרף הנגזרת",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-4u-parameter-derivative-area-practice.html"
+  },
+  {
    "slug": "hebrew-g11-correctness-review-practice",
    "title": "תרגול מדורג - פרק התקינות",
    "subject": "hebrew",
@@ -12885,6 +13521,18 @@
    "topic": "צורות הפועל ודרכי בנייתן בגזרת השלמים",
    "access": "paid",
    "track": "hebrew"
+  },
+  {
+   "slug": "g7-transformations-practice",
+   "title": "תרגול צורות חופפות: הזזה, סיבוב ושיקוף",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "practice",
+   "topic": "צורות חופפות: הזזה, סיבוב ושיקוף",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g7-transformations-practice.html"
   },
   {
    "slug": "hebrew-g2-tzurot-yotzot-dofen-practice",
@@ -13013,6 +13661,18 @@
    "topic": "קדם אנליזה: פעולות על פונקציות",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "g10-5u-midsegment-practice",
+   "title": "תרגול קטע אמצעים במשולש ובטרפז",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-5u",
+   "kind": "practice",
+   "topic": "קטע אמצעים במשולש ובטרפז",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-5u-midsegment-practice.html"
   },
   {
    "slug": "g6-scale-practice",
@@ -13316,6 +13976,18 @@
    "topic": "שטח מצולעים מורכבים עם עיגול",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "g10-5u-triangle-area-sine-practice",
+   "title": "תרגול שטח משולש בעזרת סינוס",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-5u",
+   "kind": "practice",
+   "topic": "שטח משולש בעזרת סינוס",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g10-5u-triangle-area-sine-practice.html"
   },
   {
    "slug": "g7-solids-volume-practice",
@@ -13752,6 +14424,18 @@
    "track": "math"
   },
   {
+   "slug": "hebrew-g7-answer-writing-practice",
+   "title": "תרגול מדורג - תכנון תשובה, כתיבתה ושכתובה",
+   "subject": "hebrew",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "practice",
+   "topic": "תכנון תשובה, כתיבתה ושכתובה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g7-answer-writing-practice.html"
+  },
+  {
    "slug": "hebrew-g11-appositive-parenthetical-practice",
    "title": "תרגול תמורה · הסגר · חלק כולל",
    "subject": "hebrew",
@@ -13808,6 +14492,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g5-shoresh-tetzura-practice.html"
+  },
+  {
+   "slug": "hebrew-g9-flow-charts-practice",
+   "title": "תרגול מדורג - תרשימי זרימה",
+   "subject": "hebrew",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "practice",
+   "topic": "תרשימי זרימה: היסודות המארגנים בטקסט",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g9-flow-charts-practice.html"
   },
   {
    "slug": "english-g12-practice-linking-words-advanced",
@@ -15478,7 +16174,7 @@
   },
   {
    "slug": "math-g12-4u-summary-471",
-   "title": "סיכום מקיף לשאלון 35471 (שאלון כיתה י״א)",
+   "title": "סיכום מקיף לשאלון 35471",
    "subject": "math",
    "grade": "11",
    "gradeTrack": "g11-4u",
@@ -15583,6 +16279,66 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-summary-end-of-year.html"
+  },
+  {
+   "slug": "math-g6-summary-fractions",
+   "title": "סיכום: שברים: כפל, חילוק וחלק של כמות",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-summary-fractions.html"
+  },
+  {
+   "slug": "math-g7-summary-expressions-equations",
+   "title": "סיכום: ביטויים אלגבריים ומשוואות",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g7-summary-expressions-equations.html"
+  },
+  {
+   "slug": "math-g8-summary-linear-function",
+   "title": "סיכום: פונקציה קווית, שיפוע ומשוואת הישר",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-summary-linear-function.html"
+  },
+  {
+   "slug": "math-g8-summary-ratio-percent",
+   "title": "סיכום: יחס, פרופורציה, קנה מידה ואחוזים",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-summary-ratio-percent.html"
+  },
+  {
+   "slug": "math-g9-summary-quadratic",
+   "title": "סיכום: הפונקציה הריבועית והמשוואה הריבועית",
+   "subject": "math",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-summary-quadratic.html"
   },
   {
    "slug": "arabic-g10-exam-quarter-a",
@@ -16703,7 +17459,7 @@
   },
   {
    "slug": "math-g12-4u-bagrut-exam",
-   "title": "מבחן בגרות - מתמטיקה",
+   "title": "מבחן מסכם שנתי - מתמטיקה",
    "subject": "math",
    "grade": "12",
    "gradeTrack": "g12-4u",
@@ -16738,7 +17494,7 @@
   },
   {
    "slug": "math-g12-5u-bagrut-exam",
-   "title": "מבחן בגרות - מתמטיקה",
+   "title": "מבחן חזרה שנתי - מתמטיקה",
    "subject": "math",
    "grade": "12",
    "gradeTrack": "g12-5u",
@@ -16972,7 +17728,7 @@
   },
   {
    "slug": "math-g7-exam-quarter-a",
-   "title": "מבחן רבעוני - רבעון א׳",
+   "title": "מבחן לדוגמה - מספרים מכוונים ואלגברה",
    "subject": "math",
    "grade": "7",
    "gradeTrack": "g7",
@@ -16984,7 +17740,7 @@
   },
   {
    "slug": "math-g7-exam-quarter-b",
-   "title": "מבחן רבעוני - רבעון ב׳",
+   "title": "מבחן לדוגמה - גאומטריה ובעיות מילוליות",
    "subject": "math",
    "grade": "7",
    "gradeTrack": "g7",
@@ -17019,7 +17775,7 @@
   },
   {
    "slug": "math-g8-exam-mafmar",
-   "title": "מבחן מפמ״ר - הערכה מרכזית",
+   "title": "מבחן לדוגמה לקראת מבחן המפמ״ר",
    "subject": "math",
    "grade": "8",
    "gradeTrack": "g8",
@@ -17031,7 +17787,7 @@
   },
   {
    "slug": "math-g8-exam-quarter-a",
-   "title": "מבחן רבעוני - רבעון א׳",
+   "title": "מבחן לדוגמה - הפונקציה הקווית",
    "subject": "math",
    "grade": "8",
    "gradeTrack": "g8",
@@ -17043,7 +17799,7 @@
   },
   {
    "slug": "math-g8-exam-quarter-b",
-   "title": "מבחן רבעוני - רבעון ב׳",
+   "title": "מבחן לדוגמה - גאומטריה וסטטיסטיקה",
    "subject": "math",
    "grade": "8",
    "gradeTrack": "g8",
@@ -18761,7 +19517,7 @@
   },
   {
    "slug": "summer-math-g10-g11-4u-ch3",
-   "title": "פרק 3: סדרות חשבוניות",
+   "title": "פרק 3: חשבון דיפרנציאלי, פולינום ופונקציית שורש",
    "subject": "math",
    "grade": "11",
    "gradeTrack": "g11-4u",
@@ -18867,7 +19623,7 @@
   },
   {
    "slug": "summer-math-g11-g12-4u-ch4",
-   "title": "פרק 4: גדילה, דעיכה וסטטיסטיקה",
+   "title": "פרק 4: גדילה ודעיכה (שאלון 472) וחזרה על סטטיסטיקה (שאלון 471)",
    "subject": "math",
    "grade": "12",
    "gradeTrack": "g12-4u",
@@ -20134,12 +20890,12 @@
   },
   {
    "slug": "summer-math-g8-g9-muatz",
-   "title": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "title": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "subject": "math",
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/summer-math-g8-g9-muatz.html"
@@ -20151,7 +20907,7 @@
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/summer-math-g8-g9-muatz-ch1.html"
@@ -20163,19 +20919,19 @@
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/summer-math-g8-g9-muatz-ch2.html"
   },
   {
    "slug": "summer-math-g8-g9-muatz-ch3",
-   "title": "פרק 3: חוקי חזקות ומעריכים שליליים",
+   "title": "פרק 3: חוקי החזקות, מעריך טבעי ואפס",
    "subject": "math",
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "paid",
    "track": "math"
   },
@@ -20186,7 +20942,7 @@
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/summer-math-g8-g9-muatz-ch4.html"
@@ -20198,19 +20954,19 @@
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/summer-math-g8-g9-muatz-ch5.html"
   },
   {
    "slug": "summer-math-g8-g9-muatz-ch6",
-   "title": "פרק 6: הרחבת מופ״ת, גאומטריה אנליטית וסטטיסטיקה",
+   "title": "פרק 6: גאומטריה אנליטית וסטטיסטיקה",
    "subject": "math",
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "paid",
    "track": "math"
   },
@@ -20221,7 +20977,7 @@
    "grade": "9",
    "gradeTrack": "g9",
    "kind": "summer",
-   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · מסלול מואץ עם הרחבת מופ״ת",
+   "topic": "חוברת קיץ במתמטיקה למסיימי כיתה ח׳ · הצצה לכיתה ט׳, רמה רגילה",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/summer-math-g8-g9-muatz-exam.html"

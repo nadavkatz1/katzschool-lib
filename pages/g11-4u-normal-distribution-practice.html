@@ -2090,8 +2090,9 @@
       {type:'mc', text:'לאותה התפלגות (<span class="math">μ = 70, σ = 8</span>): מהו ציון התקן <span class="math">z</span> של ציון <span class="math">94</span>?', options:['<span class="math">2</span>','<span class="math">3</span>','<span class="math">4</span>','<span class="math">1</span>'], correct:1, explain:'<span class="math">z = (94 - 70)/8 = <span class="frac"><span class="fn">24</span><span class="fd">8</span></span> = 3</span> - שלוש סטיות תקן מעל הממוצע.'}
     ]},
     { title:'יישום - חלק יחסי, אחוז בטווח וכלל 68-95-99.7', qs:[
-      {type:'num', text:'התפלגות נורמלית <span class="math">μ = 70, σ = 8</span>. כמה אחוז (בערך) מהתלמידים קיבלו ציון מתחת ל-<span class="math">78</span>? (מספר בלבד)', answer:84, explain:'<span class="math">z = (78 - 70)/8 = 1</span>, ומהטבלה כ-<span class="math">84%</span> מתחת ל-<span class="math">z = 1</span>.', src:['מאגר']},
-      {type:'num', text:'לאותה התפלגות: כמה אחוז (בערך) מהתלמידים קיבלו ציון בין <span class="math">62</span> ל-<span class="math">78</span>? (מספר בלבד)', answer:68, explain:'הציונים מתאימים ל-<span class="math">z = -1</span> ו-<span class="math">z = 1</span>; לפי הכלל כ-<span class="math">68%</span> נמצאים ביניהם.', src:['מאגר']},
+  // FIDELITY FIX G11-4U-12 (15.12.2026): exact-match numeric keys now follow the 4u formula-sheet table (Phi(1.00)=0.8410, Phi(-1.00)=0.1590) or name the 68-95-99.7 rule as an approximation; source נוסחאון-4-יחל-תכנית-חדשה.pdf p.4; 4יחל-תכנית-הלימודים-כיתה-יא-פירוט.txt:1226-1238
+      {type:'num', text:'התפלגות נורמלית <span class="math">μ = 70, σ = 8</span>. כמה אחוז מהתלמידים קיבלו ציון מתחת ל-<span class="math">62</span>, לפי הטבלה? (מספר בלבד)', answer:15.9, explain:'<span class="math">z = (62 - 70)/8 = -1</span>, ובטבלה ל-<span class="math">z = -1.00</span> רשום <span class="math">0.1590</span>, כלומר <span class="math">15.9%</span> מתחת ל-<span class="math">62</span>.', src:['מאגר']},
+      {type:'num', text:'לאותה התפלגות: כמה אחוז מהתלמידים קיבלו ציון בין <span class="math">54</span> ל-<span class="math">86</span>, לפי כלל <span class="math">68-95-99.7</span>? (מספר בלבד)', answer:95, explain:'הציונים מתאימים ל-<span class="math">z = -2</span> ו-<span class="math">z = 2</span> (שתי סטיות תקן מכל צד); לפי הכלל כ-<span class="math">95%</span> נמצאים ביניהם.', src:['מאגר']},
       {type:'mc', text:'לפי כלל 68-95-99.7, כמה אחוז מהערכים נמצאים במרחק שתי סטיות תקן מהממוצע (<span class="math">μ ± 2σ</span>)?', options:['<span class="math">95%</span>','<span class="math">68%</span>','<span class="math">99.7%</span>','<span class="math">50%</span>'], correct:0, explain:'במרחק <span class="math">2σ</span> מהממוצע נמצאים כ-<span class="math">95%</span> מהערכים.'},
       {type:'num', text:'בהתפלגות נורמלית, כמה אחוז (בערך) מהערכים גדולים מהממוצע? (מספר בלבד)', answer:50, explain:'ההתפלגות סימטרית סביב הממוצע, ולכן בדיוק <span class="math">50%</span> מעליו (ו-<span class="math">50%</span> מתחתיו).'},
       {type:'mc', text:'ציון בעל <span class="math">z = 0</span>. איזו טענה נכונה?', options:['הציון גבוה מאוד','הציון שווה בדיוק לממוצע, וכ-50% מתחתיו','הציון נמוך מאוד','כ-84% מתחתיו'], correct:1, explain:'<span class="math">z = 0</span> פירושו <span class="math">x = μ</span> - הציון שווה לממוצע, וכ-<span class="math">50%</span> מתחתיו.'},
@@ -2135,8 +2136,8 @@
     4:'<span class="math">z = (74 - 70)/8</span>; התוצאה עשרונית.',
     5:'<span class="math">z < 0</span> כאשר <span class="math">x < μ</span>.',
     6:'<span class="math">z = (94 - 70)/8</span>.',
-    7:'ציון <span class="math">78</span> נותן <span class="math">z = 1</span>; קראו מהטבלה את האחוז שמתחת ל-<span class="math">z = 1</span>.',
-    8:'<span class="math">62</span> ו-<span class="math">78</span> הם <span class="math">z = -1</span> ו-<span class="math">z = 1</span>; השתמשו בכלל 68-95-99.7.',
+    7:'ציון <span class="math">62</span> נותן <span class="math">z = -1</span>; קראו בטבלה את הערך ב-<span class="math">z = -1.00</span>.',
+    8:'<span class="math">54</span> ו-<span class="math">86</span> הם <span class="math">z = ±2</span>; השתמשו בכלל 68-95-99.7.',
     9:'הכלל: <span class="math">σ</span> אחד\u200f = 68%, <span class="math">2σ</span> = 95%, <span class="math">3σ</span> = 99.7%.',
     10:'ההתפלגות סימטרית סביב הממוצע.',
     11:'<span class="math">z = 0</span> פירושו <span class="math">x = μ</span>.',
@@ -4218,6 +4219,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4505,6 +4518,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4791,7 +4807,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

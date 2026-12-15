@@ -1427,17 +1427,17 @@
       <div class="card glass-hover reveal">
         <span class="step">4</span>
         <h3>בסיס</h3>
-        <p>הפאה שהגוף <b>עומד עליה</b> היא הבסיס. לגליל יש שני בסיסים עגולים, ולפירמידה בסיס אחד.</p>
+        <p>לפירמידה יש <b>בסיס</b> אחד: הפאה שמול החוד. למנסרה ולגליל יש <b>שני בסיסים</b> שווים, זה מול זה. לגליל שני הבסיסים עגולים.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">5</span>
         <h3>מגלגל או לא?</h3>
-        <p>גופים עם פאות עגולות - כדור, גליל, חרוט - <b>מתגלגלים</b>. גופים עם פאות שטוחות בלבד עומדים במקום.</p>
+        <p>גופים עם <b>משטח מעוגל</b> - כדור, גליל, חרוט - <b>מתגלגלים</b>. גופים שכל פניהם פאות שטוחות עומדים במקום.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
         <h3>צורה על הגוף</h3>
-        <p>על פני הגוף אפשר לראות צורות מישוריות. לפאה משולשת → זו <b>פירמידה משולשת</b>; פאות מרובעות → קובייה או תיבה.</p>
+        <p>על פני הגוף אפשר לראות צורות מישוריות. פאה בצורת <b>משולש</b> יש לכל פירמידה (גם לפירמידה שבסיסה ריבוע) ולמנסרה משולשת. לקובייה ולתיבה כל הפאות מרובעות.</p>
       </div>
     </div>
 
@@ -1470,7 +1470,7 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>שלושת החלקים של גוף</h2>
-    <p class="body">לגוף יש <b>פָּאות</b> - הצדדים השטוחים; <b>מְקצועות</b> - הקווים שבהם שתי פאות נפגשות; ו<b>קָדקודים</b> - הפינות החדות שבהן המקצועות נפגשים. הפאה שהגוף עומד עליה נקראת <b>בסיס</b>.</p>
+    <p class="body">לגוף יש <b>פָּאות</b> - הצדדים השטוחים; <b>מְקצועות</b> - הקווים שבהם שתי פאות נפגשות; ו<b>קָדקודים</b> - הפינות החדות שבהן המקצועות נפגשים. לפירמידה יש <b>בסיס</b> אחד, הפאה שמול החוד; למנסרה ולגליל יש שני <b>בסיסים</b> שווים, זה מול זה.</p>
 
     <div class="diagram-card reveal">
       <div class="cap">פאה, מקצוע וקודקוד בקובייה</div>
@@ -1542,11 +1542,11 @@
         </ol>
       </div>
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">לגוף יש פאה בצורת משולש. איזה גוף זה?</span></div>
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">לגוף יש פאה בצורת משולש. מי הוא מבין הגופים: כדור, תיבה, מנסרה משולשת?</span></div>
         <ol class="steps">
-          <li>מחפשים גוף שיש לו פאות משולשות.</li>
-          <li>לפירמידה משולשת יש פאות בצורת <b>משולש</b>; לקובייה יש רק פאות מרובעות.</li>
-          <li class="result"><span class="res-lbl">התשובה</span> זו פירמידה משולשת.</li>
+          <li>לכדור אין פאות שטוחות בכלל, ולתיבה כל הפאות מלבנים.</li>
+          <li>למנסרה משולשת יש שני בסיסים בצורת <b>משולש</b>.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> זו המנסרה המשולשת. שימו לב: פאה משולשת יש גם לכל פירמידה.</li>
         </ol>
       </div>
       <div class="example glass-hover reveal">
@@ -1743,6 +1743,9 @@
 
     // Each solid: name, faces (פאות), edges (מקצועות), vertices (קודקודים), and a simple 2.5D SVG.
     // Counts follow the grade-2 convention taught in the bank (§319-320).
+    // FIDELITY FIX math-g2-11/12 (15.12.2026): faces, edges and vertices are counted only for the polyhedra
+    //   (a face is a flat side); the round solids are described by their flat bases and curved surface;
+    //   source תכנית-לימודים-חדשה-כיתה-ב.txt:773-781 and 612-613.
     var SOLIDS = [
       {name:'קובייה', f:6, e:12, v:8, note:'כל הפאות ריבועים שווים',
         svg:'<polygon points="26,34 62,34 62,70 26,70" class="sd-front"/><polygon points="26,34 40,20 76,20 62,34" class="sd-top"/><polygon points="62,34 76,20 76,56 62,70" class="sd-side"/>'},
@@ -1752,17 +1755,17 @@
         svg:'<polygon points="24,68 48,26 72,68" class="sd-front"/><polygon points="48,26 64,20 40,20" class="sd-top"/><polygon points="72,68 64,20 48,26" class="sd-side"/><polygon points="24,68 40,62 64,62 72,68" class="sd-side"/>'},
       {name:'פירמידה', f:5, e:8, v:5, note:'בסיס מרובע וחוד אחד למעלה',
         svg:'<polygon points="24,68 72,68 60,54 36,54" class="sd-front"/><polygon points="36,54 60,54 48,18" class="sd-top"/><polygon points="24,68 36,54 48,18" class="sd-side"/><polygon points="72,68 60,54 48,18" class="sd-side2"/>'},
-      {name:'גליל', f:3, e:2, v:0, note:'שני בסיסים עגולים, כמו פחית',
+      {name:'גליל', round:'2 בסיסים עגולים ומשטח מעוגל · אין קודקודים', note:'שני בסיסים עגולים, כמו פחית',
         svg:'<ellipse cx="48" cy="26" rx="24" ry="9" class="sd-top"/><path d="M24,26 L24,66 A24,9 0 0 0 72,66 L72,26" class="sd-front"/><ellipse cx="48" cy="26" rx="24" ry="9" class="sd-ellipse"/>'},
-      {name:'חרוט', f:2, e:1, v:1, note:'בסיס עגול וחוד אחד, כמו גלידה',
+      {name:'חרוט', round:'בסיס עגול אחד, משטח מעוגל וחוד אחד', note:'בסיס עגול וחוד אחד, כמו גלידה',
         svg:'<path d="M48,16 L24,66 A24,9 0 0 0 72,66 Z" class="sd-front"/><ellipse cx="48" cy="66" rx="24" ry="9" class="sd-ellipse"/>'},
-      {name:'כדור', f:0, e:0, v:0, note:'עגול לגמרי, בלי פינות',
+      {name:'כדור', round:'משטח מעוגל בלבד · אין פאות, מקצועות וקודקודים', note:'עגול לגמרי, בלי פינות',
         svg:'<circle cx="48" cy="46" r="28" class="sd-front"/><ellipse cx="48" cy="46" rx="28" ry="10" class="sd-ellipse"/><path d="M20,46 A28,28 0 0 0 76,46" class="sd-ellipse"/>'}
     ];
 
     function describe(s){
       eqEl.textContent = s.name;
-      hintEl.textContent = s.f + ' פאות · ' + s.e + ' מקצועות · ' + s.v + ' קודקודים';
+      hintEl.textContent = s.round ? s.round : (s.f + ' פאות · ' + s.e + ' מקצועות · ' + s.v + ' קודקודים');
     }
     function clearPick(){
       var cards = stage.querySelectorAll('.sd-card');
@@ -1799,7 +1802,7 @@
     { title:'מכירים ומשיימים גופים', qs:[
       {type:'mc', text:'איך נקרא גוף שכל פאותיו ריבועים שווים?', options:['גליל','כדור','תיבה','קובייה'], correct:3, explain:'קובייה - כל שש הפאות שלה הן ריבועים שווים.'},
       {type:'mc', text:'איזה גוף עגול לגמרי ואין לו אף פאה שטוחה?', options:['כדור','קובייה','פירמידה','תיבה'], correct:0, explain:'כדור עגול מכל צד - אין לו פאות שטוחות, מקצועות או קודקודים.'},
-      {type:'mc', text:'לפחית משקה יש שני בסיסים עגולים ופאה מעוגלת. איזה גוף זה?', options:['קובייה','חרוט','פירמידה','גליל'], correct:3, explain:'גליל - שני בסיסים עגולים ופאה מעוגלת סביב, כמו פחית.'},
+      {type:'mc', text:'לפחית משקה יש שני בסיסים עגולים ומשטח מעוגל. איזה גוף זה?', options:['קובייה','חרוט','פירמידה','גליל'], correct:3, explain:'גליל - שני בסיסים עגולים ומשטח מעוגל סביב, כמו פחית.'},
       {type:'mc', text:'לגוף חוד אחד למעלה ובסיס עגול. איזה גוף זה?', options:['תיבה','חרוט','גליל','כדור'], correct:1, explain:'חרוט - בסיס עגול אחד וחוד (קודקוד) אחד למעלה, כמו גביע גלידה.'},
       {type:'mc', text:'קופסת דגני בוקר היא בצורת:', options:['גליל','כדור','תיבה','חרוט'], correct:2, explain:'תיבה - כמו קופסה, שש פאות מלבניות.'}
     ]},
@@ -1812,10 +1815,10 @@
       {type:'mc', text:'כמה פאות שטוחות יש לתיבה?', options:['4','5','6','8'], correct:2, explain:'לתיבה 6 פאות מלבניות, בדיוק כמו לקובייה.'}
     ]},
     { title:'ממיינים וחידות', qs:[
-      {type:'mc', text:'לגוף יש פאה בצורת משולש. איזה גוף זה יכול להיות?', options:['פירמידה משולשת','גליל','כדור','קובייה'], correct:0, explain:'פאה משולשת מצביעה על פירמידה משולשת.', src:['מאגר']},
+      {type:'mc', text:'לגוף יש פאה בצורת משולש. איזה גוף זה יכול להיות?', options:['פירמידה משולשת','גליל','כדור','קובייה'], correct:0, explain:'מבין הגופים האלה, רק לפירמידה יש פאה משולשת. (פאה משולשת יש לכל פירמידה, וגם למנסרה משולשת.)', src:['מאגר']},
       {type:'mc', text:'איזה גוף מתגלגל בקלות?', options:['תיבה','כדור','פירמידה','קובייה'], correct:1, explain:'כדור מתגלגל כי פניו עגולים לגמרי, בלי פאות שטוחות.'},
-      {type:'mc', text:'איזה גוף לא מתגלגל אלא עומד יציב?', options:['כדור','גליל','חרוט','קובייה'], correct:3, explain:'קובייה עומדת יציב - כל פאותיה שטוחות, אין פאה עגולה.'},
-      {type:'mc', text:'הפאה שהגוף עומד עליה נקראת:', options:['בסיס','פינה','קודקוד','מקצוע'], correct:0, explain:'בסיס - הפאה שהגוף עומד עליה.', src:['מאגר']},
+      {type:'mc', text:'איזה גוף לא מתגלגל אלא עומד יציב?', options:['כדור','גליל','חרוט','קובייה'], correct:3, explain:'קובייה עומדת יציב - כל פאותיה שטוחות, ואין לה משטח מעוגל.'},
+      {type:'mc', text:'הפאה של הפירמידה שנמצאת מול החוד נקראת:', options:['בסיס','פינה','קודקוד','מקצוע'], correct:0, explain:'בסיס - הפאה של הפירמידה שמול החוד. גם אם נהפוך את הפירמידה על הצד, זה עדיין הבסיס.', src:['מאגר']},
       {type:'mc', text:'הקו שבו שתי פאות נפגשות נקרא:', options:['מקצוע','קודקוד','בסיס','פאה'], correct:0, explain:'מקצוע - הקו שבו שתי פאות נפגשות.', src:['מאגר']},
       {type:'mc', text:'איזה גוף שונה מהאחרים כי אין לו אף מקצוע ישר?', options:['קובייה','תיבה','כדור','פירמידה'], correct:2, explain:'כדור - אין לו מקצועות ישרים כלל, בשונה מהגופים בעלי הפאות השטוחות.'}
     ]}
@@ -1849,7 +1852,7 @@
     12:'איזה גוף יש לו פאות בצורת משולש?',
     13:'איזה גוף עגול לגמרי ולכן מתגלגל?',
     14:'איזה גוף כל פאותיו שטוחות ולכן לא מתגלגל?',
-    15:'איך קוראים לפאה שהגוף עומד עליה?',
+    15:'איך קוראים לפאה של הפירמידה שמול החוד?',
     16:'איך קוראים לקו המפגש בין שתי פאות?',
     17:'איזה גוף אין לו קווים ישרים כלל?'
   };
@@ -3617,6 +3620,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3904,6 +3919,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4190,7 +4208,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

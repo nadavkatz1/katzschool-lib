@@ -1445,7 +1445,7 @@
       <div class="card glass-hover reveal">
         <span class="step">6</span>
         <h3>הערה על הגזרות</h3>
-        <p>הפרקים כאן מלמדים גם <b>לתת שם</b> לגזרה. שווה שתדעו שבבחינה עצמה, בהמשך התיכון, לא מבקשים בדרך כלל את השם אלא את ההתנהגות: מה קרה לאות, ואיפה. השם הוא כלי עבודה שלכם, ולא מטרה.</p>
+        <p>הפרקים כאן מזכירים את שמות הגזרות כדי להסביר איך הפועל משתנה, ואף שאלה בהם אינה מבקשת את השם. כך גם בבגרות בעברית: לא תתבקשו לכתוב את שם הגזרה או למיין פעלים לפי גזרות, אלא לנתח את הפועל (שורש, בניין, גוף וזמן), ליצור ולהטות צורות, ולומר מה קרה לאות החלשה ואיפה. השם הוא כלי עבודה שלכם, ולא מטרה.</p>
       </div>
     </div>
 
@@ -1496,7 +1496,7 @@
 
       <ol class="bk-toc">
         <li><a href="summer-hebrew-g10-g11-ch1.html"><span class="n">1</span><span class="t">מערכת הצורות: בניין, שורש וגזרה</span><span class="q">18 סגורות · 5 פתוחות</span></a></li>
-        <li><a href="summer-hebrew-g10-g11-ch2.html"><span class="n">2</span><span class="t">גזרות חפ"נ, נע"ו ונל"י, ושם פועל ושם פעולה</span><span class="q">18 סגורות · 5 פתוחות</span></a></li>
+        <li><a href="summer-hebrew-g10-g11-ch2.html"><span class="n">2</span><span class="t">גזרות פ"נ, פ"י/ו, ע"ו/י ול"י, ושם פועל ושם פעולה</span><span class="q">18 סגורות · 5 פתוחות</span></a></li>
         <li><a href="summer-hebrew-g10-g11-ch3.html"><span class="n">3</span><span class="t">תחביר: סוגי משפט והמרות</span><span class="q">18 סגורות · 5 פתוחות</span></a></li>
         <li class="is-exam"><a class="is-exam" href="summer-hebrew-g10-g11-exam.html"><span class="n">י״א</span><span class="t">מבחן פותח לקראת כיתה י״א</span><span class="q">24 סגורות · 5 פתוחות</span></a></li>
       </ol>
@@ -3654,6 +3654,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3941,6 +3953,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4227,7 +4242,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

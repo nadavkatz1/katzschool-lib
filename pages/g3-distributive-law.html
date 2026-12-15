@@ -1409,7 +1409,7 @@
       <div class="card glass-hover reveal">
         <span class="step">5</span>
         <h3>כפל בעשרות ובמאות שלמות</h3>
-        <p>3 × 40 קל: כופלים 3 × 4 = 12 ומוסיפים אפס → <b>120</b>. אותו רעיון עם מאות: 3 × 400 = 1,200.</p>
+        <p>3 × 40 קל: 3 פעמים 4 עשרות הן 12 עשרות → <b>120</b>. אותו רעיון עם מאות: 3 × 4 מאות = 12 מאות = 1,200.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
@@ -1527,7 +1527,7 @@
         <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">כמה זה 4 × 35?</span></div>
         <ol class="steps">
           <li>מפרקים: <b>35 = 30 + 5</b>.</li>
-          <li>חלק העשרות: <b>4 × 30 = 120</b> (כי 4 × 3 = 12, ועוד אפס).</li>
+          <li>חלק העשרות: <b>4 × 30 = 120</b> (כי 4 × 3 עשרות = 12 עשרות).</li>
           <li>חלק היחידות: <b>4 × 5 = 20</b>.</li>
           <li>מחברים: 120 + 20 = 140.</li>
           <li class="result"><span class="res-lbl">התשובה</span> 4 × 35 = 140.</li>
@@ -1796,11 +1796,11 @@
   var sets = [
     { title:'פירוק נכון וכפל בעשרות שלמות', qs:[
       {type:'mc', text:'איך מפרקים נכון את 6 × 23 לפי חוק הפילוג?', options:['6 × 20 + 6 × 3','6 × 2 + 6 × 3','6 × 20 + 6 × 30','6 × 23 + 6'], correct:0, explain:'מפצלים את 23 לעשרות וליחידות: 20 ו-3, אז 6 × 23 = 6 × 20 + 6 × 3.'},
-      {type:'mc', text:'כמה זה 3 × 40?', options:['70','1,200','120','43'], correct:2, explain:'3 × 4 = 12, ומוסיפים אפס: 3 × 40 = 120.'},
-      {type:'mc', text:'כמה זה 5 × 20?', options:['25','70','200','100'], correct:3, explain:'5 × 2 = 10, ומוסיפים אפס: 5 × 20 = 100.'},
-      {type:'mc', text:'כמה זה 6 × 20, כלומר חלק העשרות של 6 × 23?', options:['26','120','180','620'], correct:1, explain:'6 × 2 = 12, ומוסיפים אפס: 6 × 20 = 120.'},
+      {type:'mc', text:'כמה זה 3 × 40?', options:['70','1,200','120','43'], correct:2, explain:'3 × 4 עשרות = 12 עשרות, כלומר 3 × 40 = 120.'},
+      {type:'mc', text:'כמה זה 5 × 20?', options:['25','70','200','100'], correct:3, explain:'5 × 2 עשרות = 10 עשרות, כלומר 5 × 20 = 100.'},
+      {type:'mc', text:'כמה זה 6 × 20, כלומר חלק העשרות של 6 × 23?', options:['26','120','180','620'], correct:1, explain:'6 × 2 עשרות = 12 עשרות, כלומר 6 × 20 = 120.'},
       {type:'mc', text:'כמה זה 6 × 3, כלומר חלק היחידות של 6 × 23?', options:['9','63','18','36'], correct:2, explain:'6 × 3 = 18, ישר מלוח הכפל.'},
-      {type:'mc', text:'כמה זה 3 × 400?', options:['1,200','120','700','340'], correct:0, explain:'3 × 4 = 12, ומוסיפים שני אפסים: 3 × 400 = 1,200.'}
+      {type:'mc', text:'כמה זה 3 × 400?', options:['1,200','120','700','340'], correct:0, explain:'3 × 4 מאות = 12 מאות, כלומר 3 × 400 = 1,200.'}
     ]},
     { title:'פילוג מלא עד לתשובה', qs:[
       {type:'mc', text:'6 × 23 = 120 + 18. כמה זה יחד?', options:['128','1,218','132','138'], correct:3, explain:'מחברים את שני החלקים: 120 + 18 = 138.'},
@@ -1834,11 +1834,11 @@
   // ===== רמזים לכל שאלה (מכוונים בלי לגלות את התשובה) =====
   var hints = {
     1:'מפצלים את 23 לעשרות (20) וליחידות (3), לא לספרות 2 ו-3.',
-    2:'כפלו 3 × 4 ואז הוסיפו אפס אחד.',
-    3:'כפלו 5 × 2 ואז הוסיפו אפס אחד.',
-    4:'6 × 20 זה כמו 6 × 2 עם אפס בסוף.',
+    2:'3 פעמים 4 עשרות. כמה עשרות?',
+    3:'5 פעמים 2 עשרות. כמה עשרות?',
+    4:'6 × 20 הם 6 פעמים 2 עשרות.',
     5:'זה בדיוק לוח הכפל: 6 × 3.',
-    6:'3 × 4 ואז שני אפסים, כי אלה מאות.',
+    6:'3 פעמים 4 מאות. כמה מאות?',
     7:'חברו 120 ועוד 18.',
     8:'35 = 30 ועוד 5.',
     9:'120 ועוד 20.',
@@ -3615,6 +3615,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3902,6 +3914,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4188,7 +4203,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

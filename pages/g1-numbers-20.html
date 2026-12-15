@@ -1392,7 +1392,7 @@
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>גדול וקטן</h3>
-        <p>ככל שמתקדמים ימינה בשורה, המספר <b>גדול</b> יותר. 9 גדול מ-6, ו-6 קטן מ-9.</p>
+        <p>ככל שמתקדמים בשורה בכיוון החץ, המספר <b>גדול</b> יותר. 9 גדול מ-6, ו-6 קטן מ-9.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
@@ -1433,11 +1433,12 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>ישר המספרים</h2>
-    <p class="body">על ישר המספרים כל מספר יושב על שנתה משלו. משמאל המספרים קטנים, מימין הם גדֵלים, והחץ מראה לאן הם ממשיכים.</p>
+    <p class="body">על ישר המספרים כל מספר יושב על שנתה משלו. החץ מראה את הכיוון שבו המספרים גדֵלים: ככל שמתקדמים בכיוון החץ, המספר גדול יותר.</p>
 
     <div class="diagram-card reveal">
       <div class="cap">איך בנוי ישר המספרים</div>
-      <svg viewBox="0 0 720 200" role="img" aria-label="דיאגרמת ישר המספרים עם לפני ואחרי" dir="ltr">
+<!-- FIDELITY FIX math-g1-16 (15.12.2026): no second arrow in the label; a second line in another direction; source כיתה-א.txt:182-185, 218-219 -->
+      <svg viewBox="0 0 720 300" role="img" aria-label="שני ישרי מספרים: לפני ואחרי, והמספרים גדלים בכיוון החץ" dir="ltr">
   <defs>
     <marker id="nlArr" markerWidth="12" markerHeight="12" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#0A1B2E"/></marker>
   </defs>
@@ -1465,7 +1466,22 @@
     <text x="436" y="60" fill="#a2761f">אחרי</text>
   </g>
   <text x="100" y="186" font-family="Heebo" font-size="15" fill="#5d6c83" text-anchor="middle">ה-0 לא בקצה</text>
-  <text x="640" y="100" font-family="Heebo" font-weight="700" font-size="15" fill="#5d6c83" text-anchor="middle">גָּדֵל ←</text>
+  <text x="672" y="96" font-family="Heebo" font-weight="700" font-size="15" fill="#5d6c83" text-anchor="middle">גָּדֵל</text>
+  <!-- the same line drawn in the other direction: the numbers still grow toward the arrow -->
+  <line x1="690" y1="250" x2="70" y2="250" stroke="#0A1B2E" stroke-width="2.5" marker-end="url(#nlArr)"/>
+  <g stroke="#5d6c83" stroke-width="2">
+    <line x1="660" y1="242" x2="660" y2="258"/><line x1="604" y1="242" x2="604" y2="258"/><line x1="548" y1="242" x2="548" y2="258"/>
+    <line x1="492" y1="242" x2="492" y2="258"/><line x1="436" y1="242" x2="436" y2="258"/><line x1="380" y1="242" x2="380" y2="258"/>
+    <line x1="324" y1="242" x2="324" y2="258"/><line x1="268" y1="242" x2="268" y2="258"/><line x1="212" y1="242" x2="212" y2="258"/>
+    <line x1="156" y1="242" x2="156" y2="258"/><line x1="100" y1="242" x2="100" y2="258"/>
+  </g>
+  <g font-family="Inter" font-size="20" font-weight="700" fill="#0A1B2E" text-anchor="middle">
+    <text x="660" y="284">0</text><text x="604" y="284">1</text><text x="548" y="284">2</text><text x="492" y="284">3</text>
+    <text x="436" y="284">4</text><text x="380" y="284">5</text><text x="324" y="284">6</text><text x="268" y="284">7</text>
+    <text x="212" y="284">8</text><text x="156" y="284">9</text><text x="100" y="284">10</text>
+  </g>
+  <text x="88" y="228" font-family="Heebo" font-weight="700" font-size="15" fill="#5d6c83" text-anchor="middle">גָּדֵל</text>
+  <text x="380" y="222" font-family="Heebo" font-weight="700" font-size="15" fill="#1f57d6" text-anchor="middle">גם כאן המספרים גדלים בכיוון החץ</text>
 </svg>
     </div>
   </section>
@@ -1602,7 +1618,7 @@
       <ul>
         <li><span class="tick">1</span><span><b>שורה:</b> המספרים עומדים מהקטן לגדול.</span></li>
         <li><span class="tick">2</span><span><b>לפני ואחרי:</b> לכל מספר יש שכן קטן ושכן גדול.</span></li>
-        <li><span class="tick">3</span><span><b>גדול וקטן:</b> ימינה גדֵל, שמאלה קטֵן.</span></li>
+        <li><span class="tick">3</span><span><b>גדול וקטן:</b> בכיוון החץ המספרים גדֵלים.</span></li>
         <li><span class="tick">4</span><span><b>בין לבין:</b> המספר שיושב באמצע.</span></li>
         <li><span class="tick">5</span><span><b>מסדרים:</b> מהקטן לגדול, הקטן ראשון.</span></li>
       </ul>
@@ -1753,8 +1769,8 @@
     { title:'לפני, אחרי, גדול וקטן', qs:[
       {type:'mc', text:'מה בא אחרי 7?', options:['9','17','8','6'], correct:2, explain:'אחרי 7 בא השכן הגדול ב-1: 8.'},
       {type:'mc', text:'מה בא לפני 10?', options:['8','1','11','9'], correct:3, explain:'לפני 10 בא השכן הקטן ב-1: 9.'},
-      {type:'mc', text:'איזה מספר גדול יותר?', options:['6','9'], correct:1, explain:'9 נמצא ימינה יותר בשורה, ולכן הוא הגדול.'},
-      {type:'mc', text:'איזה מספר קטן יותר?', options:['8','12'], correct:0, explain:'8 נמצא שמאלה יותר בשורה, ולכן הוא הקטן.'},
+      {type:'mc', text:'איזה מספר גדול יותר?', options:['6','9'], correct:1, explain:'9 בא אחרי 6 בשורה, רחוק יותר בכיוון החץ, ולכן הוא הגדול.'},
+      {type:'mc', text:'איזה מספר קטן יותר?', options:['8','12'], correct:0, explain:'8 בא לפני 12 בשורה, ולכן הוא הקטן.'},
       {type:'mc', text:'מה בא אחרי 14?', options:['4','13','16','15'], correct:3, explain:'אחרי 14 בא 15.'}
     ]},
     { title:'בין לבין, השוואה וקרוב', qs:[
@@ -1788,8 +1804,8 @@
   var hints = {
     1:'חפשו את השכן שאחרי 7 בשורת המספרים.',
     2:'חפשו את השכן שלפני 10.',
-    3:'מי נמצא ימינה יותר בשורה?',
-    4:'מי נמצא שמאלה יותר בשורה?',
+    3:'מי נמצא רחוק יותר בכיוון החץ?',
+    4:'מי בא קודם בשורה?',
     5:'ספרו צעד אחד קדימה מ-14.',
     6:'איזה מספר יושב באמצע בין 9 ל-11?',
     7:'איזה מספר יושב באמצע בין 14 ל-16?',
@@ -2962,7 +2978,7 @@
   var tips={
     top:'היי! לחצו על מספר בישר וגלו מי בא לפניו ומי אחריו.',
     hook:'כל המספרים עומדים בשורה - הקטן בהתחלה, הגדול בסוף.',
-    anatomy:'טיפ: על הישר, שמאלה זה קטן וימינה זה גדול. החץ מראה לאן ממשיכים.',
+    anatomy:'טיפ: על הישר המספרים גדלים בכיוון החץ. בודקים תמיד לאן החץ מצביע.',
     concepts:'זכרו: לכל מספר יש שכן לפניו ושכן אחריו.',
     examples:'בכל חידה מסתכלים בשורת המספרים ומוצאים את התשובה.',
     practice:'לא נורא לטעות - נסו שוב. אתם מתקדמים יופי!',
@@ -3565,6 +3581,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3852,6 +3880,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4138,7 +4169,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

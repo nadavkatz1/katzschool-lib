@@ -1454,7 +1454,7 @@
       <div class="card glass-hover reveal">
         <span class="step">4</span>
         <h3>הנגזרת של רציונלית</h3>
-        <p>גוזרים לפי חוק החזקה גם עבור חזקות שליליות: <span class="math">(1/x)' = (x⁻¹)' = −x⁻² = −1/x²</span>. לכן <span class="math">(x + 1/x)' = 1 − 1/x²</span>. אותו חוק עובד גם לשורש: <span class="math">(<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)' = 1/(2<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)</span>.</p>
+        <p>את הנגזרת של <span class="math">1/x</span> מוכיחים לפי הגדרת הנגזרת, או מקבלים מכלל המנה: <span class="math">(1/x)' = (0·x − 1·1)/x² = −1/x²</span>. לכן <span class="math">(x + 1/x)' = 1 − 1/x²</span>. לשורש יש נגזרת משלו, שמקבלים מהשיקוף של הפרבולה ביחס לישר <span class="math">y = x</span> (השורש הוא הפונקציה ההפוכה של <span class="math">x²</span>): <span class="math">(<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)' = 1/(2<span class="rad"><span class="rad-s"></span><span class="rad-b">x</span></span>)</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">5</span>
@@ -1578,7 +1578,7 @@
         <ol class="steps">
           <li><b>תחום:</b> המכנה מתאפס ב-<span class="math">x = 0</span>, ולכן התחום הוא כל <span class="math">x ≠ 0</span>.</li>
           <li><b>אסימפטוטות:</b> המכנה מתאפס ב-<span class="math">x = 0</span> ← אסימפטוטה אנכית <span class="math">x = 0</span>. מעלת המכנה גדולה ממעלת המונה ← אסימפטוטה אופקית <span class="math">y = 0</span>.</li>
-          <li><b>נגזרת:</b> <span class="math">f'(x) = (x⁻¹)' = −x⁻² = −1/x²</span>. זה שלילי לכל <span class="math">x ≠ 0</span>, ולכן אין נקודות קיצון.</li>
+          <li><b>נגזרת:</b> לפי כלל המנה <span class="math">f'(x) = (0·x − 1·1)/x² = −1/x²</span>. זה שלילי לכל <span class="math">x ≠ 0</span>, ולכן אין נקודות קיצון.</li>
           <li class="result"><span class="res-lbl">התשובה</span> אסימפטוטות <span class="math">x = 0</span> ו-<span class="math">y = 0</span>; הפונקציה יורדת בכל תחומה (בכל אחד משני הענפים).</li>
         </ol>
       </div>
@@ -1675,7 +1675,7 @@
         <li><span class="tick">1</span><span><b>תחום:</b> רציונלית - מכנה <span class="math" style="color:#9fd0ff">≠ 0</span>; שורש - הביטוי תחת השורש <span class="math" style="color:#9fd0ff">≥ 0</span> (למשל <span class="math" style="color:#9fd0ff"><span class="rad"><span class="rad-s"></span><span class="rad-b">x−2</span></span></span>: <span class="math" style="color:#9fd0ff">x ≥ 2</span>).</span></li>
         <li><span class="tick">2</span><span><b>אסימפטוטה אנכית:</b> ערך שמאפס את המכנה - כמו <span class="math" style="color:#9fd0ff">x = 0</span> ב-<span class="math" style="color:#9fd0ff">1/x</span>.</span></li>
         <li><span class="tick">3</span><span><b>אסימפטוטה אופקית:</b> מעלת המכנה גדולה יותר ← <span class="math" style="color:#9fd0ff">y = 0</span>.</span></li>
-        <li><span class="tick">4</span><span><b>נגזרת:</b> חוק החזקה גם לחזקה שלילית: <span class="math" style="color:#9fd0ff">(1/x)' = −1/x²</span>, ולכן <span class="math" style="color:#9fd0ff">(x + 1/x)' = 1 − 1/x²</span>.</span></li>
+        <li><span class="tick">4</span><span><b>נגזרת:</b> בכלל המנה: <span class="math" style="color:#9fd0ff">(1/x)' = −1/x²</span>, ולכן <span class="math" style="color:#9fd0ff">(x + 1/x)' = 1 − 1/x²</span>.</span></li>
         <li><span class="tick">5</span><span><b>קיצון:</b> <span class="math" style="color:#ffd98a">−</span>→<span class="math" style="color:#ffd98a">+</span> מינימום, <span class="math" style="color:#ffd98a">+</span>→<span class="math" style="color:#ffd98a">−</span> מקסימום - למשל <span class="math" style="color:#9fd0ff">(1, 2)</span> ו-<span class="math" style="color:#9fd0ff">(−1, −2)</span> ב-<span class="math" style="color:#9fd0ff">x + 1/x</span>.</span></li>
       </ul>
     </div>
@@ -2224,7 +2224,7 @@
       {type:'num', text:'לאותה <span class="math">f(x) = 1/x</span>: מהו ערך ה-<span class="math">y</span> של האסימפטוטה האופקית?', answer:0, explain:'מעלת המכנה גדולה ממעלת המונה, ולכן הפונקציה שואפת ל-<span class="math">0</span>: אסימפטוטה אופקית <span class="math">y = 0</span>.', src:['מאגר']},
       {type:'num', text:'נתונה <span class="math">f(x) = x + 1/x</span>, שנגזרתה <span class="math">f\u0027(x) = 1 - 1/x\u00B2</span>. מהו שיעור ה-<span class="math">x</span> החיובי שבו <span class="math">f\u0027(x) = 0</span>?', answer:1, explain:'<span class="math">1 - 1/x\u00B2 = 0</span> נותן <span class="math">x\u00B2 = 1</span>, כלומר <span class="math">x = ±1</span>; החיובי הוא <span class="math">1</span>.', src:['מאגר']},
       {type:'num', text:'לאותה <span class="math">f(x) = x + 1/x</span>: מהו ערך המינימום <span class="math">f(1)</span>?', answer:2, explain:'<span class="math">f(1) = 1 + <span class="frac"><span class="fn">1</span><span class="fd">1</span></span> = 2</span>. מינימום ב-<span class="math">(1, 2)</span>.', src:['מאגר']},
-      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = 1/x</span>?', options:['<span class="math">-1/x\u00B2</span>','<span class="math">1/x\u00B2</span>','<span class="math">-1/x</span>','<span class="math">ln x</span>'], correct:0, explain:'<span class="math">(1/x)\u0027 = (x\u207B\u00B9)\u0027 = -x\u207B\u00B2 = -1/x\u00B2</span>.'}
+      {type:'mc', text:'מהי הנגזרת של <span class="math">f(x) = 1/x</span>?', options:['<span class="math">-1/x\u00B2</span>','<span class="math">1/x\u00B2</span>','<span class="math">-1/x</span>','<span class="math">ln x</span>'], correct:0, explain:'לפי כלל המנה, עם מונה <span class="math">1</span> (נגזרתו <span class="math">0</span>) ומכנה <span class="math">x</span> (נגזרתו <span class="math">1</span>): <span class="math">(1/x)\u0027 = (0\u00B7x - 1\u00B71)/x\u00B2 = -1/x\u00B2</span>.'}
     ]},
     { title:'יישום - חקירה רב-שלבית', qs:[
       {type:'num', text:'נתונה <span class="math">f(x) = x + 1/x</span>. מהו שיעור ה-<span class="math">x</span> השלילי שבו יש קיצון?', answer:-1, explain:'<span class="math">f\u0027(x) = 1 - 1/x\u00B2 = 0</span> נותן <span class="math">x = ±1</span>; השלילי הוא <span class="math">-1</span>.', src:['מאגר']},
@@ -2263,7 +2263,7 @@
     3:'כאשר מעלת המכנה גדולה יותר, הפונקציה שואפת ל-<span class="math">0</span>.',
     4:'פתרו <span class="math">1 - 1/x\u00B2 = 0</span> → <span class="math">x\u00B2 = 1</span>, ובחרו את הפתרון החיובי.',
     5:'הציבו <span class="math">x = 1</span> ב-<span class="math">f(x) = x + 1/x</span>: <span class="math">1 + 1</span>.',
-    6:'זכרו: <span class="math">1/x = x\u207B\u00B9</span>, וגוזרים לפי חוק החזקה גם לחזקה שלילית.',
+    6:'כלל המנה: מונה <span class="math">1</span> שנגזרתו <span class="math">0</span>, ומכנה <span class="math">x</span> שנגזרתו <span class="math">1</span>.',
     7:'פתרו <span class="math">x\u00B2 = 1</span> ובחרו את הפתרון השלילי.',
     8:'הציבו <span class="math">x = -1</span> ב-<span class="math">f(x) = x + 1/x</span>. שימו לב לסימנים.',
     9:'פתרו <span class="math">x - 5 ≥ 0</span>.',
@@ -4359,6 +4359,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4646,6 +4658,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4932,7 +4947,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

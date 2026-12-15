@@ -1457,7 +1457,7 @@
   </g>
   <!-- labels (RTL Hebrew) -->
   <g font-family="Heebo" font-weight="700" font-size="18">
-    <text x="150" y="196" fill="#1f57d6" text-anchor="middle">סכום (4 + 8 + 6)</text>
+    <text x="150" y="196" fill="#1f57d6" text-anchor="middle">סכום <tspan direction="ltr" unicode-bidi="isolate">(4 + 8 + 6)</tspan></text>
     <text x="320" y="196" fill="#0A1B2E" text-anchor="middle">מספר האיברים</text>
     <text x="480" y="196" fill="#a9791f" text-anchor="middle">ממוצע</text>
   </g>
@@ -1504,8 +1504,8 @@
       </div>
       <div class="card glass-hover reveal">
         <span class="step">5</span>
-        <h3>הוספת איבר משנה</h3>
-        <p>כשמוסיפים מספר חדש הממוצע <b>משתנה</b>. מספר חדש קטן מהממוצע <b>מוריד</b> אותו, ומספר גדול ממנו <b>מעלה</b> אותו.</p>
+        <h3>מתי הוספת איבר משנה?</h3>
+        <p>מוסיפים מספר <b>ששונה מהממוצע</b> - הממוצע <b>משתנה</b>: מספר קטן מהממוצע <b>מוריד</b> אותו, ומספר גדול ממנו <b>מעלה</b> אותו. מוסיפים מספר <b>ששווה לממוצע</b> - הממוצע <b>לא משתנה</b>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
@@ -1684,7 +1684,7 @@
         <li><span class="tick">2</span><span><b>ערך ביניים:</b> הממוצע תמיד בין הקטן לגדול - וזו גם בדיקת הסבירות.</span></li>
         <li><span class="tick">3</span><span><b>לא חייב להיות ברשימה:</b> הממוצע לא בהכרח אחד המספרים.</span></li>
         <li><span class="tick">4</span><span><b>חשיבה הפוכה:</b> סכום דרוש = ממוצע × מספר איברים, ואז משלימים את החסר.</span></li>
-        <li><span class="tick">5</span><span><b>הוספת איבר משנה:</b> מספר חדש קטן מהממוצע מוריד אותו, גדול ממנו מעלה.</span></li>
+        <li><span class="tick">5</span><span><b>הוספת איבר:</b> מספר קטן מהממוצע מוריד אותו, גדול ממנו מעלה, ושווה לו משאיר אותו.</span></li>
       </ul>
     </div>
 
@@ -1883,7 +1883,7 @@
     { title:'מתקדם - תכונות הממוצע וחשיבה הפוכה', qs:[
       {type:'mc', text:'איזה מהמשפטים תמיד נכון לגבי הממוצע?', options:['הוא תמיד המספר הגדול ביותר','הוא תמיד אחד המספרים ברשימה','הוא תמיד בין הקטן ביותר לגדול ביותר','הוא תמיד המספר הקטן ביותר'], correct:2, explain:'הממוצע הוא ערך ביניים - תמיד בין הקטן לגדול. הוא לא חייב להיות אחד המספרים.', src:['מאגר']},
       {type:'mc', text:'מהו הממוצע של 4 ו-10?', options:['14','7','4','10'], correct:1, explain:'סכום 4+10=14, מחלקים ב-2: 14 : 2=7. שימו לב: 7 אינו אף אחד מהמספרים ברשימה - וזה תקין.', src:['מאגר']},
-      {type:'mc', text:'לקבוצת מספרים ממוצע 6. מוסיפים לרשימה את המספר 0. מה יקרה לממוצע?', options:['יקטן','יישאר 6','יגדל','יתאפס'], correct:0, explain:'הסכום לא גדל אבל מספר האיברים גדל, לכן הממוצע קטן. אפילו הוספת 0 משנה את הממוצע.', src:['מאגר']},
+      {type:'mc', text:'לקבוצת מספרים ממוצע 6. מוסיפים לרשימה את המספר 0. מה יקרה לממוצע?', options:['יקטן','יישאר 6','יגדל','יתאפס'], correct:0, explain:'הסכום לא גדל אבל מספר האיברים גדל, לכן הממוצע קטן. 0 שונה מהממוצע 6, ולכן הוספתו משנה את הממוצע.', src:['מאגר']},
       {type:'mc', text:'הממוצע של שני מספרים הוא 12, ואחד מהם 15. מהו השני?', options:['27','3','12','9'], correct:3, explain:'הסכום = 12×2=24, והשני = 24-15=9.', src:['מאגר']},
       {type:'mc', text:'שני מספרים - אחד גדול מ-10 ואחד קטן מ-10. מה בטוח לגבי הממוצע שלהם?', options:['הוא בדיוק 10','הוא גדול מ-10','הוא נמצא בין שני המספרים','הוא אחד מהמספרים'], correct:2, explain:'הממוצע תמיד ערך ביניים - בין שני המספרים. הוא לא בהכרח 10 בדיוק.', src:['מאגר']},
       {type:'mc', text:'לתמר ממוצע 8 בארבעה מבחנים, והסכום שלה 32. כמה צריך לקלוע במבחן חמישי כדי שהממוצע יישאר 8?', options:['8','0','32','40'], correct:0, explain:'לחמישה מבחנים בממוצע 8 צריך סכום 8×5=40, כבר יש 32, אז החמישי = 40-32=8.'}
@@ -3701,6 +3701,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3988,6 +4000,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4274,7 +4289,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

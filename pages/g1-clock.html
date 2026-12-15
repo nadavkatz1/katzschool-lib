@@ -1396,7 +1396,7 @@
       <div class="card glass-hover reveal">
         <span class="step">5</span>
         <h3>מסדרים לפי שעה</h3>
-        <p>אירוע ב-8 בא לפני אירוע ב-11. השעה הקטנה קודם, הגדולה אחר כך.</p>
+        <p>מסדרים לפי מה שקורה קודם ביום. קימה ב-7 בבוקר באה לפני ארוחת ערב ב-6 בערב, אף ש-7 גדול מ-6. לכן אומרים תמיד אם השעה בבוקר או בערב.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
@@ -1811,7 +1811,7 @@
       {type:'mc', text:'האימון התחיל ב-8 ונמשך 4 שעות. מתי הסתיים?', options:['12','11','1','10'], correct:0, explain:'8+4=12. הסתיים ב-12.'}
     ]},
     { title:'מסדרים וסבירות', qs:[
-      {type:'mc', text:'מה בא קודם ביום - אירוע ב-8 או אירוע ב-11?', options:['ב-11','ב-8'], correct:1, explain:'8 קטן מ-11, אז האירוע ב-8 בא קודם.'},
+      {type:'mc', text:'מה בא קודם ביום - אירוע ב-8 בבוקר או אירוע ב-11 בבוקר?', options:['ב-11 בבוקר','ב-8 בבוקר'], correct:1, explain:'שתי השעות בבוקר, ו-8 בבוקר מגיעה לפני 11 בבוקר. לכן האירוע ב-8 בבוקר בא קודם.'},
       {type:'mc', text:'האם תיתכן ארוחת צוהריים ב-9 בבוקר?', options:['כן','לא'], correct:1, explain:'9 בבוקר מוקדם מדי לצוהריים - זה זמן ארוחת בוקר.', src:['מאגר']},
       {type:'mc', text:'מתי הולכים לישון בלילה?', options:['בשעה 8 בבוקר','בשעה 8 בערב'], correct:1, explain:'הולכים לישון בערב, בשעה 8 בערב - לא בבוקר.'},
       {type:'mc', text:'ארוחת בוקר בבית הספר: איזו שעה סבירה?', options:['בשעה 10 בלילה','בשעה 10 בבוקר'], correct:1, explain:'ארוחת בוקר בבית הספר היא בבוקר, בשעה 10 - לא בלילה.'}
@@ -1842,7 +1842,7 @@
     8:'ספרו 6+3.',
     9:'ספרו 2+2.',
     10:'ספרו 8+4.',
-    11:'איזה מספר קטן יותר, 8 או 11?',
+    11:'שתי השעות בבוקר. איזו מהן מגיעה קודם?',
     12:'מתי אוכלים צוהריים - בבוקר או באמצע היום?',
     13:'ישנים בלילה או בבוקר?',
     14:'ארוחת בוקר היא בבוקר או בלילה?'
@@ -3611,6 +3611,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3898,6 +3910,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4184,7 +4199,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

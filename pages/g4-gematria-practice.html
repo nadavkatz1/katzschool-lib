@@ -1850,7 +1850,7 @@
       {type:'mc', text:'מה הערך המספרי של המילה ישראל?', options:['531','514','541','451'], correct:2, explain:'10 + 300 + 200 + 1 + 30.'},
       {type:'mc', text:'מהו סכום האותיות בשנה תשפ"ז?', options:['877','778','787','708'], correct:2, explain:'400 + 300 + 80 + 7.'},
       {type:'mc', text:'איזו שנה עברית מלאה נכתבת תשפ"ז?', options:['5,877','4,787','5,780','5,787'], correct:3, explain:'משמיטים את חמשת האלפים; 787 הוא 5,787.'},
-      {type:'mc', text:'תשפ"ז נפתחה בראש השנה של ספטמבר 2026. איך עוברים משנה לועזית לעברית?', options:['כופלים ב-3','מחסרים 3,761','מוסיפים 5,000','מוסיפים 3,761'], correct:3, explain:'2026 + 3,761 = 5,787; ולכיוון ההפוך מחסרים.'},
+      {type:'mc', text:'תשפ"ז נפתחה בראש השנה של ספטמבר 2026. איך מגיעים מ-2026 ל-5,787?', options:['כופלים ב-3','מחסרים 3,761','מוסיפים 5,000','מוסיפים 3,761'], correct:3, explain:'2026 + 3,761 = 5,787. ההפרש 3,761 נכון מראש השנה ועד סוף דצמבר. לפני ראש השנה, למשל באוגוסט 2026, עוד הייתה שנת תשפ"ו, 5,786, וההפרש היה 3,760.'},
       {type:'mc', text:'מה ההבדל העיקרי בין השיטה העשרונית לשיטת האלף-בית?', options:['אין הבדל','באלף-בית כופלים','בעשרונית מחברים ערכים','בעשרונית המקום קובע ויש 0; באלף-בית מחברים ערכים ואין 0'], correct:3, explain:'ב-248 המקום קובע; ב-רמ"ח פשוט מחברים 200 ועוד 40 ועוד 8.'}
     ]}
   ];
@@ -3658,6 +3658,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3945,6 +3957,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4231,7 +4246,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

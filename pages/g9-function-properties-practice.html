@@ -1440,7 +1440,7 @@
   <section class="hero" id="top">
     <span class="eyebrow">דף תרגול</span>
     <h1>תרגול <span class="accent">תכונות של פונקציה</span></h1>
-    <p class="lede">כל מה שלמדנו על קריאת גרף פונקציה - שש התכונות ומה כל אחת אומרת: <b>חיתוך עם ציר x</b> (האפסים, שם <span class="math">f(x) = 0</span>), <b>חיתוך עם ציר y</b> (מציבים <span class="math">x = 0</span>), <b>תחום חיוביות</b> (<span class="math">f &gt; 0</span>) ו<b>תחום שליליות</b> (<span class="math">f &lt; 0</span>), <b>נקודת קיצון</b> (מקסימום או מינימום, תמיד כזוג סדור) ו<b>תחומי עלייה וירידה</b> - עכשיו לתרגול. כאן לא לומדים מחדש אלא מתרגלים: תזכורת קצרה, ואז <b>24 שאלות מדורגות</b> מקריאה ישירה ועד איתור טעות וטענות ברמת מבחן.</p>
+    <p class="lede">כל מה שלמדנו על קריאת גרף פונקציה - שש התכונות ומה כל אחת אומרת: <b>חיתוך עם ציר x</b> (האפסים, שם <span class="math">f(x) = 0</span>), <b>חיתוך עם ציר y</b> (מציבים <span class="math">x = 0</span>), <b>תחום חיוביות</b> (<span class="math">f &gt; 0</span>) ו<b>תחום שליליות</b> (<span class="math">f &lt; 0</span>), <b>נקודת קיצון</b> (מקסימום או מינימום, תמיד כזוג סדור) ו<b>תחומי עלייה וירידה</b> - עכשיו לתרגול. כאן לא לומדים מחדש אלא מתרגלים: תזכורת קצרה, ואז <b>27 שאלות מדורגות</b> מקריאה ישירה ועד איתור טעות וטענות ברמת מבחן.</p>
   </section>
 
   <!-- HOOK -->
@@ -1545,7 +1545,7 @@
       <div class="card glass-hover reveal">
         <span class="step">3</span>
         <h3>נקודת קיצון</h3>
-        <p>הנקודה הגבוהה (מקסימום) או הנמוכה (מינימום) ביותר, ותמיד רושמים אותה כ<b>זוג סדור</b>. עבור <span class="math">y = (x - 2)² + 5</span> נקודת המינימום היא <span class="math">(2, 5)</span>.</p>
+        <p>נקודת <b>מקסימום</b> היא נקודה שערך הפונקציה בה גדול מכל הערכים שבסביבתה, ונקודת <b>מינימום</b> היא נקודה שערכה קטן מכל הערכים שבסביבתה. אם הערך הזה הוא הגדול או הקטן ביותר בכל תחום ההגדרה, הקיצון <b>מוחלט</b>; אחרת הוא <b>מקומי</b>. רושמים נקודת קיצון כ<b>זוג סדור</b>. בפרבולה הקודקוד הוא קיצון מוחלט: עבור <span class="math">y = (x - 2)² + 5</span> נקודת המינימום היא <span class="math">(2, 5)</span>. יש גם פונקציות בלי נקודת קיצון כלל, למשל הפונקציה הקווית <span class="math">y = 2x + 1</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
@@ -2135,13 +2135,16 @@
       {type:'mc', text:'מזיזים את <span class="math">y = (x - 2)\u00B2 + 5</span> שלוש יחידות <b>ימינה</b>. באיזה תחום הפונקציה יורדת?', options:['<span class="math">x &lt; 2</span>','<span class="math">x &gt; 5</span>','<span class="math">x &lt; 5</span>','<span class="math">x &gt; 2</span>'], correct:2, explain:'מתקבל <span class="math">y = (x - 5)\u00B2 + 5</span> והקדקוד עובר ל-<span class="math">(5, 5)</span>. משמאל לקדקוד הפונקציה יורדת.'},
       {type:'mc', text:'פונקציה <span class="math">f</span> חותכת את ציר ה-x ב-<span class="math">(-1, 0)</span> וב-<span class="math">(4, 0)</span>. היכן חותכת <span class="math">-f(x)</span> את ציר ה-x?', options:['ב-<span class="math">(1, 0)</span> וב-<span class="math">(-4, 0)</span>','באותן נקודות בדיוק','אין לה חיתוך עם ציר x','ב-<span class="math">(0, -1)</span> וב-<span class="math">(0, 4)</span>'], correct:1, explain:'בשיקוף ביחס לציר ה-x כל ערך מחליף סימן, אבל <span class="math">0</span> נשאר <span class="math">0</span> - ולכן האפסים אינם זזים. מה שמתחלף הוא תחומי החיוביות והשליליות.'}
     ]},
-    { title:'ניתוח, איתור טעות ונכון או לא נכון (רמת מבחן)', qs:[
+    { title:'ניתוח, קיצון, איתור טעות ונכון או לא נכון (רמת מבחן)', qs:[
       {type:'mc', text:'תלמיד טוען שהפונקציה <span class="math">y = (x - 2)² + 5</span> חיובית רק בתחום שבו היא עולה, כלומר רק ל-<span class="math">x &gt; 2</span>. היכן הטעות?', options:['לא נכון - הערך הקטן ביותר הוא 5, ולכן הפונקציה חיובית לכל <span class="math">x</span>; "עולה" (<span class="math">x &gt; 2</span>) היא תכונה אחרת מ"חיובי"','נכון, היא חיובית רק ל-<span class="math">x &gt; 2</span>','לא נכון - היא חיובית רק ל-<span class="math">x &lt; 2</span>','לא נכון - אין לה נקודת קיצון'], correct:0, explain:'הערך הקטן ביותר של הפונקציה הוא 5 (בקדקוד), ולכן <span class="math">y &gt; 0</span> לכל <span class="math">x</span> - חיובית בכל מקום. "עלייה" ו"חיוביות" הן שתי תכונות שונות: הפונקציה עולה רק ל-<span class="math">x &gt; 2</span>, אך חיובית תמיד.', src:['מאגר, כיתה ט, איתור טעות']},
       {type:'mc', text:'תלמיד אמר שהפונקציה <span class="math">f = (x - 2)(x + 3)</span> שלילית ל-<span class="math">x &lt; -3</span> או <span class="math">x &gt; 2</span>. היכן הטעות?', options:['אין טעות','הפונקציה שלילית לכל <span class="math">x</span>','הפונקציה חיובית בין האפסים','התלמיד החליף - פרבולה כלפי מעלה שלילית בין האפסים (<span class="math">-3 &lt; x &lt; 2</span>) וחיובית מחוצה להם'], correct:3, explain:'פרבולה שנפתחת כלפי מעלה נמצאת מתחת לציר x בין האפסים, ולכן שלילית ב-<span class="math">-3 &lt; x &lt; 2</span> וחיובית מחוצה להם. התלמיד החליף בין התחומים.', src:['מאגר, כיתה ט, איתור טעות']},
       {type:'num', text:'עבור <span class="math">f = (x + 2)(x - 4)</span>, מהו שיעור ה-y של החיתוך עם ציר ה-y?', answer:-8, explain:'מציבים <span class="math">x = 0</span>: <span class="math">(0 + 2)(0 - 4) = (2)(-4) = -8</span>.'},
       {type:'mc', text:'נכון או לא נכון: הפונקציה <span class="math">f = (x - 4)(x - 6)</span> שלילית בתחום <span class="math">4 &lt; x &lt; 6</span>.', options:['לא נכון, היא חיובית שם','נכון - בין האפסים 4 ו-6 הפרבולה (שנפתחת כלפי מעלה) נמצאת מתחת לציר x','לא נכון, אין לה תחום שליליות','נכון, אך רק ל-<span class="math">x &lt; 4</span>'], correct:1, explain:'האפסים הם 4 ו-6, והפרבולה נפתחת כלפי מעלה, ולכן בין האפסים היא מתחת לציר x - שלילית ב-<span class="math">4 &lt; x &lt; 6</span>. הטענה נכונה.', src:['מאגר, כיתה ט']},
       {type:'mc', text:'עבור <span class="math">f = (x + 2)(x - 4)</span>, מהו שיעור ה-x של נקודת הקיצון?', options:['<span class="math">1</span>','<span class="math">-1</span>','<span class="math">3</span>','<span class="math">-3</span>'], correct:0, explain:'שיעור ה-x של הקדקוד הוא אמצע האפסים <span class="math">-2</span> ו-<span class="math">4</span>: <span class="math"><span class="frac"><span class="fn">-2 + 4</span><span class="fd">2</span></span> = 1</span>.'},
-      {type:'mc', text:'תלמיד טוען שלפונקציה <span class="math">y = (x - 2)² + 5</span> יש נקודת מקסימום. היכן הטעות?', options:['נכון, מקסימום ב-<span class="math">(2, 5)</span>','לא נכון, אין לה נקודת קיצון','לא נכון - המקדם של הריבוע חיובי, הפרבולה נפתחת כלפי מעלה, ולכן זו נקודת מינימום ב-<span class="math">(2, 5)</span>','לא נכון, המקסימום ב-<span class="math">(5, 2)</span>'], correct:2, explain:'המקדם של הריבוע חיובי, ולכן הפרבולה נפתחת כלפי מעלה והקדקוד הוא הנקודה הנמוכה ביותר - מינימום ב-<span class="math">(2, 5)</span>, לא מקסימום.', src:['מאגר, כיתה ט, איתור טעות']}
+      {type:'mc', text:'תלמיד טוען שלפונקציה <span class="math">y = (x - 2)² + 5</span> יש נקודת מקסימום. היכן הטעות?', options:['נכון, מקסימום ב-<span class="math">(2, 5)</span>','לא נכון, אין לה נקודת קיצון','לא נכון - המקדם של הריבוע חיובי, הפרבולה נפתחת כלפי מעלה, ולכן זו נקודת מינימום ב-<span class="math">(2, 5)</span>','לא נכון, המקסימום ב-<span class="math">(5, 2)</span>'], correct:2, explain:'המקדם של הריבוע חיובי, ולכן הפרבולה נפתחת כלפי מעלה והקדקוד הוא הנקודה הנמוכה ביותר - מינימום ב-<span class="math">(2, 5)</span>, לא מקסימום.', src:['מאגר, כיתה ט, איתור טעות']},
+      {type:'mc', text:'על פונקציה רציפה f ידוע: היא עולה עד <span class="math">x = -2</span>, ושם <span class="math">f(-2) = 6</span>; אחר כך היא יורדת עד <span class="math">x = 3</span>, ושם <span class="math">f(3) = -1</span>; ומשם היא עולה, ולמשל <span class="math">f(9) = 12</span>. מה נכון לגבי הנקודה <span class="math">(3, -1)</span>?', options:['זו נקודת מקסימום מקומי','זו נקודת מקסימום מוחלט','זו אינה נקודת קיצון','זו נקודת מינימום'], correct:3, explain:'בסביבת <span class="math">x = 3</span> הפונקציה יורדת ואחר כך עולה, ולכן אין שם ערך קטן מ-<span class="math">(-1)</span>: זו נקודת מינימום. הנקודה <span class="math">(-2, 6)</span> היא נקודת מקסימום מקומי, ואינה מוחלטת, כי <span class="math">f(9) = 12</span> גדול מ-6.'},
+      {type:'mc', text:'לאיזו מן הפונקציות הבאות אין נקודת קיצון כלל?', options:['<span class="math">y = -(x + 1)² + 3</span>','<span class="math">y = x² - 9</span>','<span class="math">y = (x - 3)(x + 5)</span>','<span class="math">y = -2x + 5</span>'], correct:3, explain:'<span class="math">y = -2x + 5</span> היא פונקציה קווית יורדת: בכל נקודה יש בסביבתה ערכים גדולים יותר וגם קטנים יותר, ולכן אין לה נקודת קיצון. לשלוש הפרבולות יש קודקוד, והוא נקודת קיצון.'},
+      {type:'num', text:'לפרבולה <span class="math">y = (x - 1)² + 3</span> נקודת מינימום <span class="math">(1, 3)</span>. כמה פתרונות יש למשוואה <span class="math">(x - 1)² + 3 = 3</span>?', answer:1, explain:'מספר הפתרונות הוא מספר נקודות המפגש של הגרף עם הישר האופקי <span class="math">y = 3</span>. הישר הזה עובר בדיוק דרך נקודת המינימום, וכל שאר נקודות הפרבולה מעליו, ולכן יש נקודת מפגש אחת: <span class="math">x = 1</span>.'}
     ]}
   ];
 
@@ -2182,7 +2185,10 @@
     21:'הציבו <span class="math">x = 0</span> בביטוי <span class="math">(x + 2)(x - 4)</span>.',
     22:'האפסים 4 ו-6; בין האפסים פרבולה כלפי מעלה נמצאת מתחת לציר x.',
     23:'שיעור ה-x של הקדקוד הוא אמצע האפסים <span class="math">-2</span> ו-<span class="math">4</span>.',
-    24:'בדקו את סימן המקדם של הריבוע: חיובי - פתיחה כלפי מעלה - קדקוד הוא הנקודה הנמוכה ביותר.'
+    24:'בדקו את סימן המקדם של הריבוע: חיובי - פתיחה כלפי מעלה - קדקוד הוא הנקודה הנמוכה ביותר.',
+    25:'בדקו מה הפונקציה עושה משני צדי x = 3: יורדת? עולה?',
+    26:'איזו מן הפונקציות אינה פרבולה?',
+    27:'הישר y = 3 עובר בגובה של נקודת המינימום. כמה פעמים הוא פוגש את הפרבולה?'
   };
 
   // ===== מעקב סיום + חגיגות =====
@@ -4220,6 +4226,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4507,6 +4525,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4793,7 +4814,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

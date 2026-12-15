@@ -1452,7 +1452,7 @@
 
     <div class="diagram-card reveal">
       <div class="cap">בודקים את ההפרש בין איבר לאיבר</div>
-      <svg viewBox="0 0 720 250" role="img" aria-label="סדרה צורנית: ריבועים שגדלים 1, 4, 9, 16 - הסרטוט ה-n הוא n כפול n" dir="ltr">
+      <svg viewBox="0 0 720 250" role="img" aria-label="סדרה צורנית: ריבועים שגדלים 1, 4, 9, 16 - בכל סרטוט: מספר הסרטוט כפול עצמו" dir="ltr">
   <!-- figure 1: 1x1 -->
   <g fill="#2B73FF">
     <rect x="70" y="120" width="18" height="18" rx="3"/>
@@ -1482,7 +1482,7 @@
     <text x="370" y="172">9</text>
     <text x="551" y="172">16</text>
   </g>
-  <!-- n×n labels -->
+  <!-- product labels. FIDELITY FIX math-g3-2-04 (15.12.2026): rule in words, no letter n (grade 3); source מקורות-קבועים/מתמטיקה/יסודי-א-ו/תכנית-חדשה/תכנית-לימודים-חדשה-כיתה-ג.txt:204-207; algebra_7.txt:74-92 -->
   <g font-family="Inter" font-weight="700" font-size="15" text-anchor="middle" fill="#8a97ab">
     <text x="79" y="196">1×1</text>
     <text x="219" y="196">2×2</text>
@@ -1490,7 +1490,7 @@
     <text x="551" y="196">4×4</text>
   </g>
   <!-- rule (RTL Hebrew) -->
-  <text x="360" y="230" font-family="Heebo" font-weight="800" font-size="18" fill="#0A1B2E" text-anchor="middle">הסרטוט ה-n בנוי מ-n×n ריבועים · השביעי: <tspan direction="ltr" unicode-bidi="isolate">7×7 = 49</tspan></text>
+  <text x="360" y="230" font-family="Heebo" font-weight="800" font-size="18" fill="#0A1B2E" text-anchor="middle">בכל סרטוט: מספר הסרטוט כפול עצמו · השביעי: <tspan direction="ltr" unicode-bidi="isolate">7×7 = 49</tspan></text>
 </svg>
     </div>
   </section>
@@ -1560,7 +1560,7 @@
         <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl">כמה ריבועים קטנים יהיו בסרטוט השביעי? (1, 4, 9, 16...)</span></div>
         <ol class="steps">
           <li>סרטוט 1 → שורה של 1×1 = 1. סרטוט 2 → 2×2 = 4. סרטוט 3 → 3×3 = 9.</li>
-          <li>הכלל: הסרטוט ה-<b>n</b> הוא ריבוע של n על n, כלומר n×n.</li>
+          <li>הכלל: בכל סרטוט מספר הריבועים הוא <b>מספר הסרטוט כפול עצמו</b>. בסרטוט החמישי 5 × 5 = 25.</li>
           <li>הסרטוט השביעי: <b>7 × 7 = 49</b>.</li>
           <li class="result"><span class="res-lbl">התשובה</span> בסרטוט השביעי יהיו 49 ריבועים.</li>
         </ol>
@@ -1641,7 +1641,7 @@
         <li><span class="tick">2</span><span><b>ההפרש הוא הרמז:</b> בודקים את הקפיצה בין שכנים.</span></li>
         <li><span class="tick">3</span><span><b>קפיצות לא אחידות:</b> ההפרש עצמו יכול לגדול - +2, +3, +4.</span></li>
         <li><span class="tick">4</span><span><b>מתנדנדת:</b> 1,3,2,4,3,5 עולה ויורדת לסירוגין.</span></li>
-        <li><span class="tick">5</span><span><b>סדרה צורנית:</b> ריבועים 1,4,9,16 - הסרטוט ה-n הוא n×n.</span></li>
+        <li><span class="tick">5</span><span><b>סדרה צורנית:</b> ריבועים 1,4,9,16 - בכל סרטוט: מספר הסרטוט כפול עצמו.</span></li>
       </ul>
     </div>
 
@@ -1831,7 +1831,7 @@
       {type:'mc', text:'הסדרה 10, 12, 11, 13, 12, 14 - מה הכלל?', options:['−1 בכל פעם', '+1 בכל פעם', '+2 בכל פעם', '+2 ואז −1 לסירוגין'], correct:3, explain:'עולה +2, יורד −1, וחוזר - סדרה מתנדנדת.'}
     ]},
     { title:'סדרות צורניות וחידות', qs:[
-      {type:'mc', text:'ריבועים בסרטוטים: 1, 4, 9, 16... כמה בסרטוט החמישי?', options:['24', '30', '20', '25'], correct:3, explain:'הסרטוט ה-n הוא n×n, אז החמישי הוא 5×5=25.'},
+      {type:'mc', text:'ריבועים בסרטוטים: 1, 4, 9, 16... כמה בסרטוט החמישי?', options:['24', '30', '20', '25'], correct:3, explain:'בכל סרטוט מספר הריבועים הוא מספר הסרטוט כפול עצמו, אז בחמישי 5×5=25.'},
       {type:'mc', text:'כמה ריבועים בסרטוט השביעי בסדרה 1, 4, 9, 16... ?', options:['48', '49', '56', '42'], correct:1, explain:'7×7=49.', src:['מאגר']},
       {type:'mc', text:'בסדרת הריבועים 1, 4, 9, 16 - מה ההפרש בין הסרטוט השלישי לרביעי?', options:['5', '6', '7', '9'], correct:2, explain:'16−9=7. (ההפרשים הם 3,5,7 - גדלים ב-2).'},
       {type:'mc', text:'סדרת משולשים: 1, 3, 6, 10... מה האיבר הבא?', options:['14', '15', '16', '13'], correct:1, explain:'הקפיצות +2,+3,+4,+5, אז 10+5=15.'},
@@ -1865,7 +1865,7 @@
     9:'אחרי הירידה תמיד באה עלייה של +2.',
     10:'רשמו את כל הקפיצות ובדקו כמה כל אחת גדלה.',
     11:'הביטו: עולה 2, יורד 1, שוב ושוב.',
-    12:'הסרטוט ה-n הוא n כפול n.',
+    12:'מספר הסרטוט כפול עצמו.',
     13:'כפלו 7 בעצמו.',
     14:'חשבו 16 פחות 9.',
     15:'הקפיצות גדלות: +2,+3,+4,+5.',
@@ -3636,6 +3636,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3923,6 +3935,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4209,7 +4224,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

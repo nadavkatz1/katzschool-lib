@@ -1558,12 +1558,12 @@
         </ol>
       </div>
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">פריסה עם 6 ריבועים שווים - לאיזה גוף היא מתקפלת?</span></div>
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">פריסה של 6 ריבועים שווים נסגרה בקיפול בלי חפיפה ובלי חור. איזה גוף התקבל?</span></div>
         <ol class="steps">
-          <li>סופרים את הפאות בפריסה: יש 6 - בדיוק כמספר פאות של גוף כזה.</li>
+          <li>קיפלנו ובדקנו: הפריסה נסגרת בלי חפיפה ובלי חור, ויש בה 6 פאות.</li>
           <li>כל 6 הפאות הן <b>ריבועים שווים</b> בגודלם.</li>
           <li>גוף שכל פאותיו ריבועים שווים הוא <b>קובייה</b> (ולא תיבה מלבנית).</li>
-          <li class="result"><span class="res-lbl">התשובה</span> הפריסה מתקפלת לקובייה.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> התקבלה קובייה. לא כל סידור של 6 ריבועים שווים נסגר, ולכן בודקים בקיפול.</li>
         </ol>
       </div>
       <div class="example glass-hover reveal">
@@ -1897,7 +1897,7 @@
       {type:'mc', text:'כשמקפלים פריסה של תיבה, מספר הפאות בגוף שנוצר הוא...', options:['יותר מ-6','משתנה בכל פעם','פחות מ-6','בדיוק 6'], correct:3, explain:'הקיפול לא מוסיף ולא מוריד פאות - נשארות 6 הפאות.', src:['מאגר §435']}
     ]},
     { title:'אתגר · קובייה, תיבה ושטחים', qs:[
-      {type:'mc', text:'איזו פריסה מתקפלת לקובייה?', options:['פריסה עם 6 ריבועים שווים','פריסה עם 6 מלבנים שונים','פריסה עם 4 משולשים','פריסה עם 5 ריבועים'], correct:0, explain:'קובייה = כל 6 הפאות ריבועים שווים.', src:['מאגר §471']},
+      {type:'mc', text:'פריסה נסגרה בקיפול בלי חפיפה ובלי חור, והתקבלה קובייה. ממה הייתה בנויה הפריסה?', options:['מ-6 ריבועים שווים','מ-6 מלבנים שונים','מ-4 משולשים שווים','מ-5 ריבועים שווים'], correct:0, explain:'בקובייה כל 6 הפאות ריבועים שווים, ולכן הפריסה שנסגרה לקובייה בנויה מ-6 ריבועים שווים.', src:['מאגר §471']},
       {type:'mc', text:'במה שונה קובייה מתיבה שאינה קובייה?', options:['בקובייה כל הפאות ריבועים שווים','לקובייה אין מקצועות','לקובייה יש 8 פאות','לקובייה יש יותר פאות'], correct:0, explain:'בקובייה כל הפאות ריבועים שווים; בתיבה אחרת יש פאות בגדלים שונים.', src:['מאגר §471']},
       {type:'mc', text:'מהו שטח של פאה שאורכה 3 משבצות ורוחבה 2 משבצות?', options:['5 משבצות','6 משבצות','8 משבצות','9 משבצות'], correct:1, explain:'שטח מלבן = אורך × רוחב = 3 × 2 = 6 משבצות.', src:['מאגר §470']},
       {type:'mc', text:'לקובייה יש פאה בגודל 4×4 משבצות. מה שטח כל פאה?', options:['8 משבצות','12 משבצות','16 משבצות','20 משבצות'], correct:2, explain:'בקובייה כל הפאות ריבועים שווים, 4×4 = 16 משבצות בכל פאה.', src:['מאגר §471']},
@@ -3701,6 +3701,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3988,6 +4000,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4274,7 +4289,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

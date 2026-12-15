@@ -1450,7 +1450,7 @@
         <span class="step">3</span>
         <h3>המצב ההדדי בין מעגל וישר</h3>
         <p>העיקרון המרכזי: המשיק בנקודה שעל המעגל <b>ניצב לרדיוס</b> לנקודת ההשקה. לכן אם שיפוע הרדיוס הוא <span class="math">m</span>, שיפוע המשיק הוא הנגדי־ההופכי <span class="pill gold">−1/m</span>.</p>
-        <p>יש <b>שתי דרכים</b> לקבוע את המצב ההדדי, ושתיהן נדרשות. <b>דרך א - מרחק מול רדיוס:</b> מחשבים את המרחק <span class="math">d</span> ממרכז המעגל אל הישר ומשווים ל-<span class="math">R</span>: <span class="math">d > R</span> ⟵ אין נקודות משותפות; <span class="pill gold"><span class="math">d = R</span> ⟵ הישר משיק</span>; <span class="math">d < R</span> ⟵ שתי נקודות חיתוך. <b>דרך ב - פתרון מערכת:</b> מציבים את משוואת הישר במשוואת המעגל ומקבלים משוואה ריבועית: שני פתרונות ⟵ שתי נקודות; פתרון יחיד ⟵ משיק; אין פתרון ⟵ אין חיתוך. למשל למעגל <span class="math">x² + y² = 25</span> והישר <span class="math">3x + 4y = 25</span> מתקיים <span class="math">d = 25 : 5 = 5 = R</span>, ולכן הישר משיק.</p>
+        <p>יש <b>שתי דרכים</b> לקבוע את המצב ההדדי, ושתיהן נדרשות. <b>דרך א - מרחק מול רדיוס:</b> מחשבים את המרחק <span class="math">d</span> ממרכז המעגל אל הישר (מעבירים מן המרכז אנך לישר, מוצאים את נקודת החיתוך של האנך עם הישר, ומחשבים את המרחק בין המרכז לנקודה הזאת) ומשווים ל-<span class="math">R</span>: <span class="math">d > R</span> ⟵ אין נקודות משותפות; <span class="pill gold"><span class="math">d = R</span> ⟵ הישר משיק</span>; <span class="math">d < R</span> ⟵ שתי נקודות חיתוך. <b>דרך ב - פתרון מערכת:</b> מציבים את משוואת הישר במשוואת המעגל ומקבלים משוואה ריבועית: שני פתרונות ⟵ שתי נקודות; פתרון יחיד ⟵ משיק; אין פתרון ⟵ אין חיתוך. למשל למעגל <span class="math">x² + y² = 25</span> והישר <span class="math">3x + 4y = 25</span>: האנך מן הראשית הוא <span class="math">y = (4/3)x</span>, הוא פוגש את הישר בנקודה <span class="math">(3, 4)</span>, ולכן <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">3² + 4²</span></span> = 5 = R</span> והישר משיק.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
@@ -2172,7 +2172,7 @@
       {type:'mc', text:'לאותו מעגל ונקודה <span class="math">(4, 6)</span>: (ג) מהי משוואת המשיק?', options:['<span class="math">3x \u2212 4y = 12</span>','<span class="math">3x + 4y = 12</span>','<span class="math">3x + 4y = 36</span>','<span class="math">4x + 3y = 34</span>'], correct:2, explain:'<span class="math">y \u2212 6 = \u2212\u00BE(x \u2212 4) \u2192 4y \u2212 24 = \u22123x + 12 \u2192 3x + 4y = 36</span>.'},
       {type:'num', text:'לאותו מעגל: (ד) הציבו את המשיק <span class="math">3x + 4y = 36</span> ב-<span class="math">x = 0</span> - מהו החיתוך עם ציר ה-y?', answer:9, explain:'<span class="math">4y = 36 \u2192 y = 9</span>.'},
       {type:'mc', text:'לאותו מעגל: (ה) איזו טענה נכונה על היחס בין המשיק לרדיוס בנקודת ההשקה?', options:['הם מקבילים','הם מאונכים','הם חופפים','הרדיוס משיק גם הוא'], correct:1, explain:'המשיק תמיד ניצב לרדיוס לנקודת ההשקה.', src:['מאגר']},
-      {type:'num', text:'למעגל <span class="math">x\u00B2 + y\u00B2 = 25</span> ולישר <span class="math">3x + 4y = 10</span>: מהו המרחק <span class="math">d</span> מהמרכז אל הישר?', answer:2, explain:'<span class="math">d = 10 : <span class="rad"><span class="rad-s"></span><span class="rad-b">3\u00B2 + 4\u00B2</span></span> = 10 : 5 = 2</span>.'},
+      {type:'num', text:'למעגל <span class="math">x\u00B2 + y\u00B2 = 25</span> ולישר <span class="math">3x + 4y = 10</span>: מהו המרחק <span class="math">d</span> מהמרכז אל הישר?', answer:2, explain:'שיפוע הישר <span class="math">-3/4</span>, ולכן האנך מן המרכז <span class="math">(0, 0)</span> הוא <span class="math">y = (4/3)x</span>. הצבה בישר: <span class="math">3x + (16/3)x = 10</span>, כלומר <span class="math">x = 1.2</span> ו-<span class="math">y = 1.6</span>. המרחק מן המרכז לנקודה <span class="math">(1.2, 1.6)</span>: <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">1.44 + 2.56</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">4</span></span> = 2</span>.'},
       {type:'num', text:'לאותו מעגל וישר: בכמה נקודות נחתכים המעגל והישר?', answer:2, explain:'<span class="math">d = 2 < R = 5</span>, ולכן הישר חותך את המעגל בשתי נקודות.'},
       {type:'num', text:'מעגל שמרכזו <span class="math">(3, 3)</span> משיק לשני הצירים. מהו רדיוסו?', answer:3, explain:'משיק לציר ה-x דורש <span class="math">|b| = R</span> ומשיק לציר ה-y דורש <span class="math">|a| = R</span>; כאן שניהם 3.'}
     ]}
@@ -2209,7 +2209,7 @@
     15:'<span class="math">y \u2212 6 = \u2212\u00BE(x \u2212 4)</span> - הכפילו ב-4 וסדרו.',
     16:'הציבו <span class="math">x = 0</span> במשוואת המשיק.',
     17:'מהו היחס הקבוע בין משיק לרדיוס בנקודת ההשקה?',
-    18:'מרחק מנקודה לישר: מחלקים את הביטוי בשורש סכום ריבועי המקדמים.',
+    18:'העבירו מן המרכז אנך לישר (שיפועו הפוך ונגדי לשיפוע הישר), מצאו את נקודת החיתוך שלו עם הישר, וחשבו את המרחק בין המרכז לנקודה.',
     19:'השוו את d לרדיוס R = 5.',
     20:'המרחק מהמרכז לכל ציר חייב להיות בדיוק הרדיוס.'
   };
@@ -4278,6 +4278,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4565,6 +4577,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4851,7 +4866,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

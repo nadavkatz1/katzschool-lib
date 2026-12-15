@@ -1506,7 +1506,7 @@
       <div class="card glass-hover reveal">
         <span class="step">5</span>
         <h3>שתי משפחות של אסימפטוטות</h3>
-        <p><b>אנכית</b> נובעת מערך שהפונקציה אינה מוגדרת בו: מכנה שמתאפס, או ביטוי פנימי של לוגריתם טבעי שמתאפס. <b>אופקית</b> נובעת מן ההתנהגות כאשר <span class="math" dir="ltr">x</span> גדל מאוד. אצל <span class="math" dir="ltr">y = e<sup>x</sup></span> האסימפטוטה האופקית היא הציר עצמו, וכל הזזה אנכית מסיעה גם אותה.</p>
+        <p><b>אנכית</b> נובעת מערך שהפונקציה אינה מוגדרת בו: מכנה שמתאפס, או ביטוי פנימי של לוגריתם טבעי שמתאפס. <b>אופקית</b> נובעת מן ההתנהגות כאשר <span class="math" dir="ltr">x</span> גדל מאוד. אצל <span class="math" dir="ltr">y = e<sup>x</sup></span> האסימפטוטה האופקית היא הציר עצמו, וכל הזזה אנכית מסיעה גם אותה. בפונקציות מעריכיות אחרות, כמו מכפלה של פולינום ב-<span class="math" dir="ltr">e<sup>x</sup></span>, היא ניתנת בשאלה כנתון.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
@@ -1653,7 +1653,7 @@
         </ol>
       </div>
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">חקרו את <span class="math" dir="ltr">g(x) = x² · e<sup>−x</sup></span>: נגזרת, נקודות קיצון, וההתנהגות כאשר <span class="math" dir="ltr">x</span> גדל מאוד.</span></div>
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">חקרו את <span class="math" dir="ltr">g(x) = x² · e<sup>−x</sup></span>: נגזרת ונקודות קיצון. נתון שלפונקציה יש אסימפטוטה אופקית <span class="math" dir="ltr">y = 0</span> בצד הימני של הגרף.</span></div>
         <ol class="steps">
           <li><b>תחום הגדרה.</b> אין מכנה, אין שורש ואין לוגריתם, ולכן התחום הוא כל המספרים.</li>
           <li><b>נגזרת לפי כלל המכפלה.</b> נגזרת הגורם הראשון היא <span class="math" dir="ltr">2x</span>, ונגזרת הגורם השני היא <span class="math" dir="ltr">−e<sup>−x</sup></span> לפי כלל ההרכבה. מקבלים <span class="math" dir="ltr">2x · e<sup>−x</sup> − x² · e<sup>−x</sup></span>.</li>
@@ -1661,7 +1661,7 @@
           <li><b>איפוס.</b> נשאר <span class="math" dir="ltr">x · (2 − x) = 0</span>, כלומר <span class="math" dir="ltr">x = 0</span> או <span class="math" dir="ltr">x = 2</span>.</li>
           <li><b>סיווג.</b> הביטוי <span class="math" dir="ltr">x · (2 − x)</span> שלילי משמאל לאפס, חיובי בין אפס לשתיים, ושלילי מימין לשתיים. לכן ב-<span class="math" dir="ltr">x = 0</span> יש מינימום, וב-<span class="math" dir="ltr">x = 2</span> יש מקסימום.</li>
           <li><b>ערכים.</b> <span class="math" dir="ltr">g(0) = 0</span>, ו-<span class="math" dir="ltr">g(2) = 4 · e<sup>−2</sup></span>, שהוא בערך <span class="math" dir="ltr">0.54</span>.</li>
-          <li><b>לאן שואף הגרף.</b> כאשר <span class="math" dir="ltr">x</span> גדל מאוד, החזקה השלילית של <span class="math" dir="ltr">e</span> מתקרבת לאפס מהר יותר מכל פולינום, ולכן הגרף נצמד לציר האופקי. האסימפטוטה האופקית היא <span class="math" dir="ltr">y = 0</span>.</li>
+          <li><b>האסימפטוטה הנתונה.</b> האסימפטוטה האופקית <span class="math" dir="ltr">y = 0</span> נתונה בשאלה. אחרי המקסימום ב-<span class="math" dir="ltr">x = 2</span> הגרף יורד ומתקרב אליה מלמעלה, כי <span class="math" dir="ltr">g(x) ≥ 0</span> לכל <span class="math" dir="ltr">x</span>. בבגרות של ארבע יחידות מחשבים אסימפטוטה אופקית רק ל-<span class="math" dir="ltr">e<sup>x</sup></span> ולהזזות שלה, ובשאר הפונקציות היא ניתנת כנתון.</li>
           <li class="result"><span class="res-lbl">התשובה</span> מינימום ב-<span class="math" dir="ltr">(0, 0)</span>, מקסימום ב-<span class="math" dir="ltr">(2, 4e<sup>−2</sup>)</span>, ואסימפטוטה אופקית <span class="math" dir="ltr">y = 0</span> בצד הימני של הגרף.</li>
         </ol>
       </div>
@@ -4316,6 +4316,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4603,6 +4615,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4889,7 +4904,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

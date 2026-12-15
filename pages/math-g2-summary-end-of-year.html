@@ -1464,7 +1464,7 @@
       <div class="card glass-hover reveal">
         <span class="step">5</span>
         <h3>גופים ונפח</h3>
-        <p>לגוף יש <b>פאות</b> (הצדדים השטוחים), <b>מקצועות</b> (הקווים שבהם שתי פאות נפגשות) ו<b>קודקודים</b> (הפינות). לקובייה <span class="math">6</span> פאות, <span class="math">12</span> מקצועות ו-<span class="math">8</span> קודקודים. הפאה שהגוף עומד עליה היא ה<b>בסיס</b>. הגופים שלמדנו: קובייה, תיבה, מנסרה, פירמידה, גליל, חרוט וכדור.</p>
+        <p>לגוף יש <b>פאות</b> (הצדדים השטוחים), <b>מקצועות</b> (הקווים שבהם שתי פאות נפגשות) ו<b>קודקודים</b> (הפינות). לקובייה <span class="math">6</span> פאות, <span class="math">12</span> מקצועות ו-<span class="math">8</span> קודקודים. לפירמידה <b>בסיס</b> אחד, ולמנסרה ולגליל שני <b>בסיסים</b> שווים זה מול זה. הגופים שלמדנו: קובייה, תיבה, מנסרה, פירמידה, גליל, חרוט וכדור.</p>
         <p><b>נפח</b> הוא כמה מקום יש בפנים. משווים נפחים ישירות, כלי בתוך כלי, או בעזרת מתווך כמו מים או חול. בתיבה שבנויה מקוביות סופרים כמה קוביות יש בשכבה אחת, וכופלים במספר השכבות: שכבה של <span class="math">6</span> קוביות ו-<span class="math">2</span> שכבות הן <span class="math">2 × 6 = 12</span> קוביות.</p>
         <p class="sum-links">לדפי הלימוד: <a href="g2-solids.html">גופים</a> · <a href="g2-volume.html">נפח וקוביות</a></p>
       </div>
@@ -1940,7 +1940,7 @@
     18:'כל מחברת עולה <span class="math">5</span> ש״ח. דלגו בחמישות, קפיצה לכל מחברת.',
     19:'במשולש שווה-צלעות כל שלוש הצלעות באותו אורך.',
     20:'האורך של קו שבור הוא סכום האורכים של הקטעים.',
-    21:'בסיס הוא הפאה שהגוף עומד עליה. לאיזה גוף יש שתיים כאלה, עגולות?',
+    21:'לאיזה גוף יש שני בסיסים עגולים, אחד מול השני?',
     22:'כמה קוביות בשכבה אחת, וכמה שכבות יש?',
     23:'ספרו שעה אחר שעה, ובסוף הוסיפו את חצי השעה.',
     24:'"בסך הכול" פירושו לחבר את כל השורות בטבלה.'
@@ -3709,6 +3709,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -3996,6 +4008,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4282,7 +4297,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

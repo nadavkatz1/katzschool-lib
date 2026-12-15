@@ -2098,7 +2098,7 @@
       {type:'mc', text:'בהוכחה ש-<span class="math">△ABC ≅ △ADC</span> בדלתון עם <span class="math">AB = AD</span> ו-<span class="math">CB = CD</span>, על פי איזה משפט חפיפה מוכיחים?', options:['ז.צ.ז','צ.ז.צ','צ.צ.צ (שלוש צלעות)','שתי זוויות בלבד'], correct:2, explain:'<span class="math">AB = AD</span>, <span class="math">CB = CD</span> ו-<span class="math">AC</span> משותפת - שלוש צלעות, כלומר צ.צ.צ.', src:['מאגר, ההוכחה המרכזית']},
       {type:'num', text:'בדלתון <span class="math">ABCD</span> האלכסון הראשי <span class="math">AC</span> חוצה את <span class="math">BD</span> ב-<span class="math">M</span> וניצב לו. נתון <span class="math">BD = 10</span> ו-<span class="math">AM = 9</span>. מהו שטח המשולש <span class="math">ABD</span> (ביחידות ריבועיות)?', answer:45, explain:'<span class="math">AM</span> הוא הגובה אל <span class="math">BD</span>: <span class="math">S = (BD · AM) : 2 = (10 · 9) : 2 = 45</span>.', src:['מאגר, ניצבות + חצייה']},
       {type:'mc', text:'בדלתון האלכסון הראשי חוצה את המשני. איזו טענה נכונה בהכרח?', options:['<span class="math">AM = MC</span>','<span class="math">BM = MD</span>','<span class="math">AM = MD</span>','<span class="math">AC = BD</span>'], correct:1, explain:'הראשי חוצה את המשני, ולכן נקודת החיתוך היא אמצע המשני: <span class="math">BM = MD</span>. את הראשי הוא לא בהכרח חוצה.', src:['מאגר §1240']},
-      {type:'num', text:'בדלתון <span class="math">ABCD</span> האלכסונים נחתכים ב-<span class="math">M</span> בזווית ישרה. נתון <span class="math">AM = 4</span>, <span class="math">MC = 9</span> ו-<span class="math">BM = 6</span>. מהו האורך <span class="math">BC</span>? (משולש <span class="math">BMC</span> ישר־זווית ב-<span class="math">M</span>).', answer:10.816653826391969, explain:'במשולש ישר־זווית <span class="math">BMC</span>: <span class="math">BC = <span class="rad"><span class="rad-s"></span><span class="rad-b">MC² + BM²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">81 + 36</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">117</span></span> ≈ 10.82</span>.', src:['מאגר, ניצבות + פיתגורס']}
+      {type:'num', text:'בדלתון <span class="math">ABCD</span> האלכסונים נחתכים ב-<span class="math">M</span> בזווית ישרה. נתון <span class="math">MC = 9</span> ו-<span class="math">BM = 6</span>. מהו האורך <span class="math">BC</span>? (משולש <span class="math">BMC</span> ישר־זווית ב-<span class="math">M</span>.) עגלו לשתי ספרות אחרי הנקודה.', answer:10.82, explain:'במשולש ישר־זווית <span class="math">BMC</span>: <span class="math">BC = <span class="rad"><span class="rad-s"></span><span class="rad-b">MC² + BM²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">81 + 36</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">117</span></span> ≈ 10.82</span>. הערך שהמחשבון מראה הוא קירוב: הערך המדויק הוא השורש של 117.', src:['מאגר, ניצבות + פיתגורס']}
     ]},
     { title:'טיעון והכללה (שלב אתגר)', qs:[
       {type:'mc', text:'טענה: "בכל דלתון האלכסון המשני חוצה את האלכסון הראשי". הטענה נכונה:', options:['תמיד','אף פעם','רק בריבוע','לא בהכרח (רק לפעמים)'], correct:3, explain:'הראשי חוצה את המשני תמיד, אבל המשני חוצה את הראשי רק כאשר הדלתון הוא מעוין - לכן "לא בהכרח".', src:['מאגר §1240']},
@@ -4171,6 +4171,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4458,6 +4470,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4744,7 +4759,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);

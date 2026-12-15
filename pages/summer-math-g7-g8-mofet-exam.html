@@ -1635,7 +1635,7 @@
       <div class="card glass-hover reveal">
         <span class="step">4</span>
         <h3>משוואות</h3>
-        <p>סוגריים ומכנים, נעלם במכנה ותחום הצבה, ומכפלה שווה לאפס. <a href="summer-math-g7-g8-mofet-ch4.html">לפרק 4</a></p>
+        <p>סוגריים ומכנים מספריים, בדיקת פתרון בהצבה, ומשוואה שאין לה פתרון או שכל מספר פותר אותה. <a href="summer-math-g7-g8-mofet-ch4.html">לפרק 4</a></p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">5</span>
@@ -1691,12 +1691,12 @@
         </ol>
       </div>
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">תחום ההצבה, והרגע שבו הוא נזכר</span></div>
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl">הבדיקה בהצבה, ואיפה מציבים</span></div>
         <ol class="steps">
-          <li>ברגע שהנעלם יושב במכנה, רושמים את הערכים האסורים <b>לפני</b> שמתחילים לפתור.</li>
-          <li>אחרי הפתרון בודקים את התוצאה מול הרשימה הזאת, וערך שנמצא בה נפסל בלי דיון.</li>
-          <li>ערך כזה אינו פתרון גרוע יותר, הוא פשוט אינו פתרון, והמסקנה הנכונה היא שקבוצת הפתרונות ריקה.</li>
-          <li class="result"><span class="res-lbl">התשובה</span> מי שרושם את התחום רק בסוף, אם בכלל, יכתוב כפתרון בדיוק את הערך שהמשוואה אינה מוגדרת בו.</li>
+          <li>את הפתרון מציבים <b>במשוואה המקורית</b>, ולא במשוואה שהגעתם אליה בדרך.</li>
+          <li>מחשבים כל אגף בנפרד, עד שמקבלים שני מספרים.</li>
+          <li>שני מספרים שווים מאשרים את הפתרון. מספרים שונים אומרים שיש טעות בדרך, ולרוב היא בסימן או בפתיחת סוגריים.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> מי שמציב רק בשורה האחרונה של הפתרון בודק את הצעד האחרון בלבד, ולא את כל הדרך שהובילה אליו.</li>
         </ol>
       </div>
       <div class="example glass-hover reveal">
@@ -1721,13 +1721,14 @@
         <span class="hint">סמנו את הפרקים שאתם בטוחים בהם, וראו מה נשאר</span>
       </div>
       <div class="grapher-body">
+<!-- FIDELITY FIX math-g8-2-06 (15.12.2026): chapter 4 card follows the content fix -->
         <div class="canvas-pane">
           <div class="mm-wrap">
             <div class="mm-grid" id="mmGrid" role="group" aria-label="שישה פרקים לסימון עצמי">
               <button type="button" class="mm-card" data-i="0"><span class="mm-n">1</span><span class="mm-t">פעולות אלגבריות</span><span class="mm-s">סדר פעולות, סימנים, וצירוף ידוע של משתנים</span></button>
               <button type="button" class="mm-card" data-i="1"><span class="mm-n">2</span><span class="mm-t">תכונות מספרים</span><span class="mm-s">סימני התחלקות, שאריות, זוגיות והנמקה כללית</span></button>
               <button type="button" class="mm-card" data-i="2"><span class="mm-n">3</span><span class="mm-t">סדרות ותבניות</span><span class="mm-s">ביטוי כללי משני הכיוונים, ופסילת ערך</span></button>
-              <button type="button" class="mm-card" data-i="3"><span class="mm-n">4</span><span class="mm-t">משוואות</span><span class="mm-s">מכנים, תחום הצבה, ושלוש התוצאות האפשריות</span></button>
+              <button type="button" class="mm-card" data-i="3"><span class="mm-n">4</span><span class="mm-t">משוואות</span><span class="mm-s">מכנים מספריים, בדיקה בהצבה, ושלוש התוצאות האפשריות</span></button>
               <button type="button" class="mm-card new" data-i="4"><span class="mm-n">5</span><span class="mm-t">מערכות משוואות</span><span class="mm-s">הצבה והשוואת מקדמים · תוכן שמקדים את כיתה ח</span></button>
               <button type="button" class="mm-card" data-i="5"><span class="mm-n">6</span><span class="mm-t">בעיות מילוליות</span><span class="mm-s">אחוזים, תנועה, העברה, והנמקה</span></button>
             </div>
@@ -2099,8 +2100,8 @@
     { title:'מקטע ג · משוואות ומערכות', qs:[
       {type:'mc', text:'פתרו את המשוואה <span class="math" dir="ltr">5(x − 3) = 3(x + 1)</span>.', options:['<span class="math" dir="ltr">9</span>','<span class="math" dir="ltr">6</span>','<span class="math" dir="ltr">3</span>','<span class="math" dir="ltr">12</span>'], correct:0, explain:'<b>פרק 4.</b> פותחים את שתי קבוצות הסוגריים ומקבלים <span class="math" dir="ltr">5x − 15 = 3x + 3</span>, ומכאן <span class="math" dir="ltr">2x = 18</span>. בדיקה בהצבה: שני האגפים נותנים <span class="math" dir="ltr">30</span>.'},
       {type:'mc', text:'פתרו את המשוואה <span class="frac"><span class="fn">x</span><span class="fd">2</span></span><span class="math" dir="ltr"> − </span><span class="frac"><span class="fn">x</span><span class="fd">10</span></span><span class="math" dir="ltr"> = 4</span>.', options:['<span class="math" dir="ltr">7</span>','<span class="math" dir="ltr">14</span>','<span class="math" dir="ltr">5</span>','<span class="math" dir="ltr">10</span>'], correct:3, explain:'<b>פרק 4.</b> המכנה הגדול מתחלק בקטן, ולכן המכנה המשותף הקטן ביותר הוא <span class="math" dir="ltr">10</span> עצמו. מכפילים בו את כל האגפים כולל את ה-<span class="math" dir="ltr">4</span>, ומתקבל <span class="math" dir="ltr">5x − x = 40</span>. מי שהחסיר את המכנים במקום את האיברים מגיע לתשובה אחרת לגמרי.'},
-      {type:'mc', text:'פתרו את המשוואה <span class="math" dir="ltr">(x + 5)(3x − 12) = 0</span>.', options:['<span class="math" dir="ltr">−5</span> וגם <span class="math" dir="ltr">4</span>','<span class="math" dir="ltr">5</span> וגם <span class="math" dir="ltr">4</span>','<span class="math" dir="ltr">−5</span> וגם <span class="math" dir="ltr">−4</span>','רק <span class="math" dir="ltr">4</span>'], correct:0, explain:'<b>פרק 4.</b> מכפלה מתאפסת רק כאשר אחד הגורמים מתאפס, ולכן משווים כל גורם לאפס בנפרד. הראשון נותן ערך שלילי והשני נותן <span class="math" dir="ltr">3x = 12</span>. שני הפתרונות תקפים, ובחירה באחד מהם בלבד היא תשובה חלקית.'},
-      {type:'mc', text:'פתרו את המשוואה <span class="frac"><span class="fn">8</span><span class="fd">x − 1</span></span><span class="math" dir="ltr"> = 2</span>, וציינו את תחום ההצבה.', options:['<span class="math" dir="ltr">x = 5</span>, ואין צורך בתחום הצבה','<span class="math" dir="ltr">x = 5</span>, ותחום ההצבה הוא כל <span class="math" dir="ltr">x</span> השונה מאחת','<span class="math" dir="ltr">x = 17</span>, ותחום ההצבה הוא כל <span class="math" dir="ltr">x</span>','<span class="math" dir="ltr">x = 4</span>, ותחום ההצבה הוא כל <span class="math" dir="ltr">x</span> השונה מאחת'], correct:1, explain:'<b>פרק 4.</b> הנעלם במכנה, ולכן רושמים תחילה שהערך שמאפס את המכנה אסור. אחר כך מכפילים ומקבלים <span class="math" dir="ltr">8 = 2(x − 1)</span>, כלומר <span class="math" dir="ltr">x − 1 = 4</span>. <span class="math" dir="ltr">x = 4</span> הוא ערכן של הסוגריים ולא של המשתנה.'},
+      {type:'mc', text:'פתרו את המשוואה <span class="frac"><span class="fn">x + 4</span><span class="fd">3</span></span><span class="math" dir="ltr"> = x − 2</span>.', options:['<span class="math" dir="ltr">5</span>','<span class="math" dir="ltr">1</span>','<span class="math" dir="ltr">−1</span>','<span class="math" dir="ltr">3</span>'], correct:0, explain:'<b>פרק 4.</b> מכפילים את שני האגפים בשלוש, וגם אגף ימין כולו מוכפל: <span class="math" dir="ltr">x + 4 = 3x − 6</span>. מכאן <span class="math" dir="ltr">10 = 2x</span>. בדיקה בהצבה: שמאל <span class="frac"><span class="fn">9</span><span class="fd">3</span></span>, כלומר <span class="math" dir="ltr">3</span>, וימין <span class="math" dir="ltr">5 − 2 = 3</span>. <span class="math" dir="ltr">3</span> מתקבל אצל מי שהכפיל בשלוש רק את ה-<span class="math" dir="ltr">x</span> ולא את ה-<span class="math" dir="ltr">2</span>.'},
+      {type:'mc', text:'פתרו את המשוואה <span class="math" dir="ltr">2(x − 3) = x + 1</span>.', options:['<span class="math" dir="ltr">4</span>','<span class="math" dir="ltr">7</span>','<span class="math" dir="ltr">−5</span>','<span class="math" dir="ltr">5</span>'], correct:1, explain:'<b>פרק 4.</b> פותחים סוגריים: <span class="math" dir="ltr">2x − 6 = x + 1</span>. מעבירים: <span class="math" dir="ltr">2x − x = 1 + 6</span>, ולכן <span class="math" dir="ltr">x = 7</span>. בדיקה בהצבה, כל אגף בנפרד: שמאל <span class="math" dir="ltr">2 × (7 − 3) = 8</span>, ימין <span class="math" dir="ltr">7 + 1 = 8</span>. <span class="math" dir="ltr">4</span> מתקבל אצל מי שפתח את הסוגריים כ-<span class="math" dir="ltr">2x − 3</span> ושכח להכפיל את ה-<span class="math" dir="ltr">3</span>, ו-<span class="math" dir="ltr">−5</span> אצל מי שהעביר <span class="math" dir="ltr">6</span> בלי להפוך סימן.'},
       {type:'mc', text:'פתרו את המערכת <span class="math" dir="ltr">y = 3x − 5</span> ו-<span class="math" dir="ltr">x + y = 11</span>.', options:['<span class="math" dir="ltr">(7, 4)</span>','<span class="math" dir="ltr">(3, 8)</span>','<span class="math" dir="ltr">(5, 6)</span>','<span class="math" dir="ltr">(4, 7)</span>'], correct:3, explain:'<b>פרק 5.</b> המשתנה כבר מבודד, ולכן מציבים ומקבלים <span class="math" dir="ltr">4x − 5 = 11</span>. אחר כך חוזרים אל הביטוי כדי למצוא גם את המשתנה השני. <span class="math" dir="ltr">(7, 4)</span> הוא אותם מספרים בסדר הפוך, וזו תשובה אחרת לגמרי.'},
       {type:'mc', text:'פתרו את המערכת <span class="math" dir="ltr">2(x + y) = 18</span> ו-<span class="math" dir="ltr">x − y = 5</span>.', options:['<span class="math" dir="ltr">(7, 2)</span>','<span class="math" dir="ltr">(2, 7)</span>','<span class="math" dir="ltr">(5, 3)</span>','<span class="math" dir="ltr">(7, 4)</span>'], correct:0, explain:'<b>פרק 5.</b> מסדרים קודם: חלוקת המשוואה הראשונה בשתיים נותנת <span class="math" dir="ltr">x + y = 9</span>. עכשיו מקדמי ה-<span class="math" dir="ltr">y</span> נגדיים, וחיבור שתי המשוואות מוחק אותו ומשאיר <span class="math" dir="ltr">2x = 14</span>. הסידור המוקדם, ולא השיטה, הוא מה שחסך כאן את העבודה.'}
     ]},
@@ -2149,8 +2150,8 @@
     12:'רשמו את שורת ההפרשים.',
     13:'פתחו את שתי קבוצות הסוגריים.',
     14:'האם אחד המכנים מתחלק בשני?',
-    15:'מכפלה מתאפסת אם אחד הגורמים מתאפס.',
-    16:'איזה ערך מאפס את המכנה, ומתי רושמים אותו?',
+    15:'הכפילו את שני האגפים בשלוש. מה קורה לאגף ימין כולו?',
+    16:'פתחו סוגריים, וזכרו להכפיל ב-2 את שני האיברים שבפנים.',
     17:'משתנה כבר מבודד. מה זה מזמין?',
     18:'סדרו את המשוואה הראשונה לפני שאתם בוחרים שיטה.',
     19:'כמה רגליים לתרנגולת וכמה לארנב?',
@@ -4189,6 +4190,18 @@
 
   /* עטיפה בלבד. הטקסט עצמו אינו נוגע: textContent לפני ואחרי זהה, ולכן
      מנוע המשחק, מפתח התשובות וכל השוואת מחרוזת ממשיכים לראות אותו דבר. */
+  /* <tspan> מצויר רק בתוך <text>. מחוץ לו (ישר תחת <svg>, תחת <g>) הוא אינו
+     מצייר דבר, וכל מה שנכנס לתוכו נעלם מן המסך: קווים, מצולעים ותוויות.
+     נמדד 15.12.2026: mergeNeighbours איחד <g> של אותיות קודקודים, <line>
+     ו-<g> של "AB = 6" שישבו זה לצד זה תחת <svg> לתיבה אחת, והשרטוט כולו
+     נעלם בזמן ריצה בעוד שה-HTML הסטטי תקין (tools/check-svg-runtime.js).
+     לכן עוטפים בתוך SVG רק ילדים של <text>, <tspan> או <textPath>. */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TEXT = { text:1, tspan:1, textPath:1, textpath:1 };
+  function wrapOK(parent){
+    if (!parent || parent.namespaceURI !== SVG_NS) return true;
+    return !!SVG_TEXT[parent.localName];
+  }
   /* בתוך SVG אין <span>: הוא אינו נצבע כלל. שם העוטפת היא <tspan>. */
   function mkWrap(node, opp, mark){
     var owner = node.parentNode;
@@ -4476,6 +4489,9 @@
       return (strong >= 2 || (strong >= 1 && weakTail)) && !hasPinned(run);
     }
     function flush(){
+      /* ראו wrapOK: תחת <svg> או <g> אין עטיפה, ואין גם שחרור זנב, שהיה
+         מוציא צומת טקסט מתוך <text> אל מקום שבו הוא אינו מצויר. */
+      if (!wrapOK(el)){ run = []; strong = 0; return; }
       trimTail();
       if (willMerge()) releaseRunTail();
       trimTail();
@@ -4762,7 +4778,7 @@
       if (run.length === 1 && run[0].nodeType === 1 && run[0].getAttribute &&
           run[0].getAttribute('data-bidi-wrap') !== null &&
           run[0].getAttribute('data-bidi') === target){ run = []; return; }
-      if (strong && !hasPinned(run)){
+      if (strong && !hasPinned(run) && wrapOK(el)){
         var sp = mkWrap(run[0], target, 'data-bidi');
         el.insertBefore(sp, run[0]);
         for (var q = 0; q < run.length; q++) sp.appendChild(run[q]);
