@@ -1543,10 +1543,10 @@
           <div class="readout">
             <div class="eq" id="eq">y = x²</div>
             <div class="qm-facts">
-              <span class="qm-fact gold">שיא (קודקוד) <b id="qmVertex">(0, 0)</b></span>
+              <span class="qm-fact gold">קודקוד <b id="qmVertexRead" dir="ltr">(0, 0)</b></span>
               <span class="qm-fact"><b id="qmType">מינימום</b></span>
               <span class="qm-fact">נקודות איזון <b id="qmZeros">x = 0</b></span>
-              <span class="qm-fact">ציר סימטריה <b id="qmAxis">x = 0</b></span>
+              <span class="qm-fact">ציר סימטריה <b id="qmAxis" dir="ltr">x = 0</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1858,7 +1858,7 @@
   var aS = document.getElementById('aSlider'), bS = document.getElementById('bSlider'), cS = document.getElementById('cSlider');
   var aV = document.getElementById('aVal'), bV = document.getElementById('bVal'), cV = document.getElementById('cVal');
   var eqEl = document.getElementById('eq');
-  var vtxEl = document.getElementById('qmVertex'), typeEl = document.getElementById('qmType'), zerosEl = document.getElementById('qmZeros'), axisEl = document.getElementById('qmAxis');
+  var vtxEl = document.getElementById('qmVertexRead'), typeEl = document.getElementById('qmType'), zerosEl = document.getElementById('qmZeros'), axisEl = document.getElementById('qmAxis');
   var xMin=-2, xMax=12, yMin=-20, yMax=16, pad=28;
 
   function plotW(w){ return w - 2*pad; }
@@ -1935,6 +1935,7 @@
     var w = canvas.clientWidth, h = canvas.clientHeight, gx, gy;
     var a = ksCur.a, b = ksCur.b, c = ksCur.c;
     var vx = -b/(2*a), vy = a*vx*vx + b*vx + c;
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

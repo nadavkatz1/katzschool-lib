@@ -1833,7 +1833,7 @@
   </div>
 
   <div class="calc-pane hidden" id="paneEqn">
-    <div class="eqn-note">מחבר שני שברים שמכניהם לינאריים: <span class="math" dir="ltr">a/(x + p) + b/(x + q)</span></div>
+    <div class="eqn-note">מחבר שני שברים שמכניהם קוויים: <span class="math" dir="ltr">a/(x + p) + b/(x + q)</span></div>
     <div style="margin-top:14px;">
       <div class="eqn-row"><label>a =</label><input type="text" inputmode="decimal" id="sfA" placeholder="1"></div>
       <div class="eqn-row"><label>p =</label><input type="text" inputmode="decimal" id="sfP" placeholder="0"></div>
@@ -1981,7 +1981,7 @@
         h+='<div class="ln"><span>גורם משלים לשבר השני</span><b>'+paren(p)+'</b></div>';
         h+='<div class="ln"><span>המונה אחרי הכינוס</span><b>'+poly(a,b)+'</b></div>';
         flagEl.textContent = minus
-          ? 'בחיסור המשתנה מתבטל במונה, ונשאר מספר בלבד. זה קורה מפני ששני המונים לינאריים באותו מקדם.'
+          ? 'בחיסור המשתנה מתבטל במונה, ונשאר מספר בלבד. זה קורה מפני ששני המונים קוויים באותו מקדם.'
           : 'בחיבור נשארים במונה שני איקסים, ולכן מקדם המשתנה בתוצאה הוא 2.';
       }
       factEl.innerHTML=h;

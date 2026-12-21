@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<!-- פורמט 2, כיוון שני (10.11.2026), החלק הפתוח לספרייה: הפרק הראשון ותשובות סופיות. התוכן: annual-math/content/g8/u4-02-range-centre-measures.yaml, כל משפט מצוטט ממנו. -->
+<html lang="he" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>טווח נתונים ומדדי מרכז · שכיח, חציון וממוצע | חומרי למידה נדב כץ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.21/katex.min.css">
+<style>/* פורמט 2, כיוון שני: דף מקצועי בסגנון משרד החינוך, עם צבע ואיור לכל נושא.
+   אסימונים: navy ו-gold של חוברות הליווי השנתי (annual-math/engine/src/print.css), צבע המקצוע מן הפלטות. */
+:root{
+  --acc:#C2671B; --acc-soft:#FBEFE4; --acc-ink:#97500F;
+  --navy:#13243f; --ink:#1d2433; --muted:#5f6779; --gold:#b8872b; --gold-soft:#fbf5e8; --cream:#fffaf0;
+  --line:#dfe3ea; --desk:#eceef2; --paper:#ffffff; --good:#1b8a52; --good-soft:#e7f6ee; --bad:#c0392b; --bad-soft:#fdeceb;
+  --disp:'Rubik','Assistant',sans-serif; --body:'Assistant','Rubik',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{font-size:18px}
+body{margin:0; background:var(--desk); color:var(--ink); font-family:var(--body); line-height:1.75; padding:0 12px 40px}
+.katex{font-size:1.04em}
+u{text-decoration-color:var(--acc); text-decoration-thickness:2px; text-underline-offset:5px}
+
+/* סרגל התצוגה */
+.viewbar{position:sticky; top:0; z-index:5; display:flex; gap:8px; justify-content:center; padding:10px 0; background:var(--desk)}
+.viewbar button{font:600 .86rem var(--body); padding:7px 16px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--navy); cursor:pointer}
+.viewbar button[aria-pressed="true"]{background:var(--navy); color:#fff; border-color:var(--navy)}
+.viewbar .pr{border-style:dashed}
+
+/* הגיליון */
+.sheet{position:relative; max-width:820px; margin:14px auto 22px; background:var(--paper); border-radius:4px; box-shadow:0 1px 3px rgba(19,36,63,.08), 0 10px 30px rgba(19,36,63,.08); padding:30px 58px 54px}
+.runhead{display:flex; justify-content:space-between; font-size:.74rem; color:var(--muted); border-bottom:1px solid var(--gold); padding-bottom:6px; margin-bottom:22px}
+.runhead span:first-child{color:var(--navy); font-weight:700}
+.folio{position:absolute; bottom:18px; inset-inline:0; text-align:center; font-size:.78rem; font-weight:700; color:var(--navy)}
+
+/* פתיחה */
+.opener{margin-bottom:8px}
+.series{margin:0; font-size:.8rem; letter-spacing:.02em; color:var(--acc-ink); font-weight:700}
+h1{font-family:var(--disp); font-weight:700; color:var(--navy); font-size:2.15rem; line-height:1.2; margin:.15em 0 .45em; text-wrap:balance}
+h1 + .subtitle{margin:-.2em 0 .4em; font:600 1.12rem var(--disp); color:var(--acc-ink)}
+h1::after{content:""; display:block; width:64px; height:5px; border-radius:3px; background:var(--acc); margin-top:12px}
+.learn{display:flex; gap:14px; align-items:flex-start; background:var(--acc-soft); border-radius:12px; padding:12px 18px; margin:18px 0 6px}
+.learn b{font-family:var(--disp); color:var(--acc-ink); white-space:nowrap; padding-top:1px}
+.learn ul{margin:0; padding:0; list-style:none; display:grid; gap:2px}
+.learn li{position:relative; padding-inline-start:20px; font-size:.96rem}
+.learn li::before{content:""; position:absolute; inset-inline-start:2px; top:.62em; width:8px; height:8px; border-radius:50%; background:var(--acc)}
+
+/* מקטע */
+.sec{margin-top:26px}
+h2{font-family:var(--disp); font-weight:700; color:var(--navy); font-size:1.42rem; display:flex; align-items:center; gap:12px; margin:0 0 16px; padding-bottom:10px; border-bottom:1px solid var(--line)}
+h2 .sn{display:inline-grid; place-items:center; min-width:38px; height:38px; border-radius:10px; background:var(--acc); color:#fff; font-size:1.1rem}
+h3{font-family:var(--disp); font-weight:600; color:var(--navy); font-size:1.12rem; margin:26px 0 12px}
+h4{font-family:var(--disp); font-weight:600; color:var(--navy); margin:0 0 4px; font-size:1.02rem}
+p{margin:0 0 .7em}
+.lead-p{font-size:1.08rem; margin-bottom:14px}
+
+/* מסגרות: הגדרה, כלל, דוגמה, שימו לב */
+.tab{position:absolute; top:-12px; inset-inline-start:16px; font:700 .74rem var(--disp); letter-spacing:.02em; padding:2px 10px; border-radius:6px; background:var(--navy); color:#fff}
+.defs{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin:22px 0 18px}
+.def{position:relative; border:1.5px solid var(--acc); border-radius:12px; padding:18px 18px 12px}
+.def .tab{background:var(--acc)}
+.def p{margin:0}
+.rule{position:relative; background:var(--gold-soft); border-inline-start:4px solid var(--gold); border-radius:0 10px 10px 0; padding:18px 18px 10px; margin:22px 0 16px}
+html[dir="rtl"] .rule{border-radius:10px 0 0 10px}
+.rule .tab{background:var(--gold)}
+.worked{position:relative; border:1px solid var(--line); border-radius:12px; padding:20px 20px 10px; margin:22px 0 16px; background:#fcfcfd}
+.worked .wq{font-weight:600}
+.worked ol{margin:0 0 6px; padding-inline-start:22px}
+.worked li{margin:4px 0}
+.worked li::marker{color:var(--acc-ink); font-weight:700}
+.note{display:flex; gap:12px; align-items:flex-start; background:var(--acc-soft); border-radius:10px; padding:10px 14px; margin:14px 0}
+.note .ic{flex:0 0 auto; display:grid; place-items:center; width:26px; height:26px; border-radius:50%; background:var(--acc); color:#fff; font-weight:800}
+.note p{margin:0}
+.note b{color:var(--acc-ink)}
+
+/* איורים */
+figure{margin:0}
+.info{margin:18px auto 20px; text-align:center}
+.f2fig{width:100%; max-width:640px; height:auto; display:block; margin:0 auto; font-family:'Rubik','Assistant',sans-serif}
+.qfig{margin:10px 0; overflow-x:auto; text-align:center}
+.qfig svg{max-width:100%; height:auto}
+.tbl-wrap{overflow-x:auto; margin:14px 0}
+.tbl{border-collapse:collapse; margin:0 auto; font-size:.96rem; min-width:min(100%,460px)}
+.tbl caption{caption-side:top; font-weight:700; color:var(--navy); padding-bottom:6px}
+.tbl th{background:var(--acc-soft); color:var(--navy); font-weight:700; padding:7px 12px; border:1px solid var(--line)}
+.tbl td{padding:7px 12px; border:1px solid var(--line); text-align:center}
+
+/* תרגילים */
+.practice{margin-top:28px; padding-top:4px; border-top:2px solid var(--navy)}
+.practice h3{display:inline-block; margin-top:14px; background:var(--navy); color:#fff; padding:2px 14px; border-radius:6px; font-size:1rem}
+.ex{display:grid; grid-template-columns:36px minmax(0,1fr); gap:12px; padding:14px 0; border-bottom:1px dashed var(--line)}
+.ex:last-child{border-bottom:0}
+.ex-n{display:grid; place-items:center; width:32px; height:32px; border-radius:50%; border:2px solid var(--navy); color:var(--navy); font:700 .95rem var(--disp)}
+.stem p{margin:0 0 .4em}
+.passage{margin:8px 0; padding:10px 14px; background:var(--cream); border-radius:8px; font-size:1.04rem; line-height:1.9}
+.sentences{margin:6px 0; padding-inline-start:20px}
+.parts{list-style:none; margin:8px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:6px 22px}
+.parts li{display:grid; grid-template-columns:1.4em minmax(0,1fr); align-items:baseline; gap:6px 8px; min-width:0}
+.parts li > :not(.pl):not(.pt){grid-column:2}
+.pl{font-family:var(--disp); color:var(--acc-ink); min-width:1.1em}
+.pt{min-width:0}
+.part.solo{margin-top:8px}
+
+/* בקרות התרגול */
+.inp{display:inline-flex; gap:6px; align-items:center}
+.inp select{font:inherit; font-size:.92rem; padding:3px 8px; border:1.5px solid var(--line); border-radius:8px; background:#fff; color:var(--ink)}
+.inp.good select{border-color:var(--good); background:var(--good-soft)} .inp.bad select{border-color:var(--bad); background:var(--bad-soft)}
+.inp input{width:8.5em; font:inherit; font-size:.95rem; padding:3px 10px; border:1.5px solid var(--line); border-radius:8px; background:#fff; text-align:center}
+.inp input:focus{outline:2px solid var(--acc); outline-offset:1px; border-color:var(--acc)}
+.chk, .show, .opts button{font:600 .82rem var(--body); padding:4px 12px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--navy); cursor:pointer}
+.inp.good input{border-color:var(--good); background:var(--good-soft)} .inp.bad input{border-color:var(--bad); background:var(--bad-soft)}
+.inp.good .chk::after{content:" ✓"; color:var(--good)} .inp.bad .chk::after{content:" ✗"; color:var(--bad)}
+.opts{display:flex; flex-wrap:wrap; gap:6px; width:100%}
+.opts button.good{background:var(--good-soft); border-color:var(--good); color:var(--good)} .opts button.bad{background:var(--bad-soft); border-color:var(--bad); color:var(--bad)}
+.ans{color:var(--navy); font-weight:600}
+.tools{display:flex; flex-wrap:wrap; gap:6px 22px; margin-top:10px}
+.tools .full[open]{flex:1 1 100%}
+.full{margin:0}
+.full summary{display:inline-block; cursor:pointer; font:600 .86rem var(--body); color:var(--acc-ink); list-style:none}
+.full summary::-webkit-details-marker{display:none}
+.full summary::before{content:"+ "} .full[open] summary::before{content:"− "}
+.full > div{margin-top:8px; padding:10px 14px; background:#fbfcfe; border-radius:8px; border:1px solid var(--line); font-size:.96rem}
+.sp{display:grid; grid-template-columns:auto minmax(0,1fr); gap:2px 10px; margin:4px 0}
+.sp ol{margin:0; padding-inline-start:18px} .sp > :not(.pl){grid-column:2}
+.line, .opts-print{display:none}
+
+/* סיכום ופתרונות */
+.sum-idea{background:var(--acc-soft); border-radius:10px; padding:12px 16px}
+.sumdefs{display:grid; gap:8px; margin:14px 0}
+.sumdefs div{display:grid; grid-template-columns:minmax(120px,max-content) minmax(0,1fr); gap:14px}
+.sumdefs dt{font-weight:700; color:var(--navy)} .sumdefs dd{margin:0}
+.sumrules, .know{padding-inline-start:20px; margin:0} .sumrules li, .know li{margin:6px 0}
+.sumrules li::marker{color:var(--gold)}
+.mistakes{margin-top:18px; border:1.5px solid rgba(192,57,43,.35); border-radius:10px; padding:4px 16px 8px}
+.mistakes h3{color:var(--bad); margin-top:10px} .mistakes ul{margin:0; padding-inline-start:20px}
+.sol-item{padding:10px 0; border-bottom:1px dashed var(--line); font-size:.96rem}
+.sol-item h4{margin:0 0 4px}
+.finals{display:flex; flex-wrap:wrap; gap:4px 18px; margin-bottom:4px; color:var(--navy)}
+
+/* תרגול באתר: דף הפתרונות מוסתר, הפתרון בתוך כל תרגיל */
+.practice-view .solsheet{display:none}
+
+/* תצוגת דף: אין בקרות; שורת תשובה; הפתרונות בגיליון האחרון */
+.page-view .ctl{display:none !important}
+.page-view .line{display:inline-block; min-width:7em; border-bottom:1.5px solid #9aa2b1; height:1.2em}
+.page-view .line.wide{min-width:12em}
+.page-view .opts-print{display:flex; flex-wrap:wrap; gap:4px 18px}
+.page-view .opts-print span::before{content:"◯ "; color:var(--muted)}
+
+@media (max-width:640px){
+  html{font-size:17px}
+  body{padding:0 6px 30px}
+  .sheet{padding:20px 18px 46px; margin:10px auto 16px}
+  h1{font-size:1.75rem} h2{font-size:1.25rem}
+  .learn{flex-direction:column; gap:4px}
+  .sumdefs div{grid-template-columns:1fr; gap:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+@media print{
+  @page{size:A4; margin:12mm 14mm}
+  body{background:#fff; padding:0} .viewbar{display:none}
+  .sheet{box-shadow:none; margin:0; padding:0 0 30px; max-width:none; break-after:page}
+  .ex, .worked, .rule, .def, .info{break-inside:avoid}
+}
+
+/* ניתוח משפט מתוך היחידה: צירוף ותפקידו */
+.pf{margin:10px 0 4px}
+.pf-row{display:flex; flex-wrap:wrap; gap:10px 8px; align-items:flex-start}
+.pf-seg{display:inline-flex; flex-direction:column; align-items:center; gap:4px; padding:8px 12px 6px; border-radius:10px; border:1.5px solid var(--line); background:#fff}
+.pf-words{font-size:1.12rem; font-weight:600; color:var(--navy)}
+.pf-role{font:700 .8rem var(--disp); padding:1px 10px; border-radius:999px; color:#fff}
+.pf-c0{border-color:var(--acc)} .pf-c0 .pf-role{background:var(--acc)}
+.pf-c1{border-color:#1b8a52} .pf-c1 .pf-role{background:#1b8a52}
+.pf-c2{border-color:var(--gold)} .pf-c2 .pf-role{background:var(--gold)}
+.pf-c3{border-color:#b04a7a} .pf-c3 .pf-role{background:#b04a7a}
+.pf-sub{display:inline-flex; flex-direction:column; align-items:center; vertical-align:top; margin:0 2px}
+.pf-sub .pf-w{text-decoration:underline; text-decoration-style:dotted; text-underline-offset:4px}
+.pf-sub .pf-r{font:600 .68rem var(--disp); color:var(--muted)}
+.clauses .pf-seg{flex:1 1 220px; align-items:flex-start}
+
+.more{margin:18px 0 0; padding:12px 16px; border-radius:12px; background:var(--acc-soft); color:var(--acc-ink); font-weight:600}
+.m{white-space:nowrap}</style><!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/f2-math-g8-range-centre-measures"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/f2-math-g8-range-centre-measures"><!--/katz-export:head--></head>
+<body class="practice-view">
+<div class="viewbar" role="toolbar" aria-label="תצוגה">
+  <button type="button" data-view="practice-view" aria-pressed="true">תרגול באתר</button>
+  <button type="button" data-view="page-view" aria-pressed="false">תצוגת דף</button>
+  <button type="button" class="pr">הדפסה או PDF</button>
+</div>
+<div class="sheet learnsheet">
+  <div class="runhead"><span>טווח נתונים ומדדי מרכז</span><span>נדב כץ · חומרי למידה</span></div>
+  <header class="opener"><p class="series">מתמטיקה · כיתה ח׳ · תחום אי ודאות</p><h1>טווח נתונים ומדדי מרכז</h1>
+    <div class="learn"><b>בנושא הזה</b><ul><li>למצוא שכיח, חציון וממוצע מרשימה, מטבלת שכיחויות ומדיאגרמת עמודות</li><li>למצוא את טווח הנתונים, ולבחור מדד מרכז שמתאים לנתונים ולשאלה</li><li>לדעת מה קורה למדדים כשמשנים את כל הנתונים, ולפתור שאלות על ממוצע בעזרת משוואה</li></ul></div></header><section class="sec"><h2><span class="sn">1</span>שכיח, חציון וממוצע</h2><div class="lead-p"><b>מדדי המרכז</b>, השכיח, החציון והממוצע, הם מספרים שמייצגים קבוצה של נתונים.</div><div class="defs"><div class="def"><span class="tab">הגדרה</span><h4>שכיח</h4><p>הערך שמופיע בנתונים יותר פעמים מכל ערך אחר. השכיח הוא תמיד אחד מן הנתונים, ויש שכיח גם לנתונים שמיים, כמו צבע או סוג של מוזיקה.</p></div><div class="def"><span class="tab">הגדרה</span><h4>חציון</h4><p>הנתון האמצעי כשהנתונים מסודרים בסדר עולה. כשמספר הנתונים זוגי יש שני נתונים אמצעיים, והחציון הוא הממוצע שלהם.</p></div></div><div class="rule"><span class="tab">ממוצע</span><p>סכום הנתונים חלקי מספר הנתונים.</p></div><div class="rule"><span class="tab">מציאת החציון</span><p>מסדרים את הנתונים בסדר עולה.</p></div><div class="rule"><span class="tab">מספר זוגי של נתונים</span><p>מתוך <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">6</span></span></span></span></span> נתונים החציון הוא הממוצע של השלישי ושל הרביעי: בנתונים <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">9</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">10</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">12</span></span></span></span></span> החציון <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span><span class="mbin mtight">+</span><span class="mord mtight">9</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">7.5</span></span></span></span></span>.</p></div><figure class="info"><svg class="f2fig" viewBox="0 0 680 310" role="img" aria-label="החציון הוא הנתון האמצעי כשהנתונים מסודרים בסדר עולה. מתוך 6 נתונים, 2, 4, 6, 9, 10, 12, החציון הוא הממוצע של השלישי ושל הרביעי: 6 ועוד 9 חלקי 2, 7.5" xmlns="http://www.w3.org/2000/svg" style="direction:ltr"><text x="340" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#13243f" direction="rtl">החציון: הנתון האמצעי כשהנתונים מסודרים בסדר עולה</text><circle cx="160" cy="66" r="18" fill="#fff" stroke="#d9dee8" stroke-width="2"/><circle cx="220" cy="66" r="18" fill="#fff" stroke="#d9dee8" stroke-width="2"/><circle cx="280" cy="66" r="18" fill="#fff" stroke="#d9dee8" stroke-width="2"/><circle cx="340" cy="66" r="18" fill="#C2671B" stroke="#C2671B" stroke-width="2"/><text x="340" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#97500F" direction="rtl">החציון</text><circle cx="400" cy="66" r="18" fill="#fff" stroke="#d9dee8" stroke-width="2"/><circle cx="460" cy="66" r="18" fill="#fff" stroke="#d9dee8" stroke-width="2"/><circle cx="520" cy="66" r="18" fill="#fff" stroke="#d9dee8" stroke-width="2"/><text x="340" y="160" text-anchor="middle" font-size="17" font-weight="700" fill="#13243f" direction="rtl">מתוך 6 נתונים: הממוצע של השלישי ושל הרביעי</text><circle cx="130" cy="200" r="21" fill="#fff" stroke="#13243f" stroke-width="2"/><text x="130" y="207" text-anchor="middle" font-size="19" font-weight="700" fill="#13243f" font-family="Assistant, sans-serif">2</text><circle cx="214" cy="200" r="21" fill="#fff" stroke="#13243f" stroke-width="2"/><text x="214" y="207" text-anchor="middle" font-size="19" font-weight="700" fill="#13243f" font-family="Assistant, sans-serif">4</text><circle cx="298" cy="200" r="21" fill="#C2671B" stroke="#97500F" stroke-width="2"/><text x="298" y="207" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Assistant, sans-serif">6</text><circle cx="382" cy="200" r="21" fill="#C2671B" stroke="#97500F" stroke-width="2"/><text x="382" y="207" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Assistant, sans-serif">9</text><circle cx="466" cy="200" r="21" fill="#fff" stroke="#13243f" stroke-width="2"/><text x="466" y="207" text-anchor="middle" font-size="19" font-weight="700" fill="#13243f" font-family="Assistant, sans-serif">10</text><circle cx="550" cy="200" r="21" fill="#fff" stroke="#13243f" stroke-width="2"/><text x="550" y="207" text-anchor="middle" font-size="19" font-weight="700" fill="#13243f" font-family="Assistant, sans-serif">12</text><path d="M298 230 L298 246 L382 246 L382 230" fill="none" stroke="#b8872b" stroke-width="2.5"/><rect x="230" y="256" width="220" height="42" rx="12" fill="#fff8e7" stroke="#b8872b" stroke-width="1.5"/><text x="340" y="284" text-anchor="middle" font-size="19" font-weight="700" fill="#8a6418" font-family="Assistant, sans-serif">(6 + 9) : 2 = 7.5</text></svg></figure><div class="note"><span class="ic" aria-hidden="true">!</span><p><b>טעות נפוצה:</b> למצוא חציון בלי לסדר את הנתונים בסדר עולה.</p></div>
+    <div class="practice"><h3>תרגלו</h3><article class="ex" id="8-TKAD">
+  <div class="ex-n">1</div>
+  <div class="ex-body">
+    <div class="stem"><p>במועדון קריאה של השכונה <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span></span> ילדים רשמו כמה ספרים כל אחד מהם קרא בחופשת הקיץ: <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">6</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">11</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span></span>. מדד מרכז הוא מספר אחד שמייצג את כל הנתונים.</p></div>
+    
+    
+    
+    <ol class="parts"><li><b class="pl">א</b><span class="pt">סדרו את הנתונים בסדר עולה, מן הקטן לגדול.</span><span class="line wide"></span></li><li><b class="pl">ב</b><span class="pt"><b>השכיח</b> הוא הערך שמופיע בנתונים הכי הרבה פעמים. מהו השכיח?</span><span class="ctl inp"><input type="text" inputmode="decimal" aria-label="התשובה" data-kind="num" data-ok="2"><button type="button" class="chk">בדיקה</button></span><span class="line"></span></li><li><b class="pl">ג</b><span class="pt"><b>החציון</b> הוא הנתון האמצעי כשהנתונים מסודרים בסדר עולה. מהו החציון? כמה נתונים באים לפניו ברשימה המסודרת, וכמה אחריו?</span><span class="line wide"></span></li><li><b class="pl">ד</b><span class="pt"><b>הממוצע</b> הוא סכום הנתונים חלקי מספר הנתונים. מהו הממוצע?</span><span class="ctl inp"><input type="text" inputmode="decimal" aria-label="התשובה" data-kind="num" data-ok="5"><button type="button" class="chk">בדיקה</button></span><span class="line"></span></li><li><b class="pl">ה</b><span class="pt">איזה מן המדדים אינו אחד מן הנתונים? בדקו ששלושת המדדים נמצאים בין הנתון הקטן ביותר לנתון הגדול ביותר.</span><span class="line wide"></span></li></ol>
+    <div class="ctl tools"><details class="full"><summary>התשובות</summary><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">8</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">9</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">11</span></span></span></span></span></span><span><b class="pl">ב</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span></span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>. ארבעה לפניו וארבעה אחריו</span><span><b class="pl">ד</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span></span></span><span><b class="pl">ה</b> הממוצע. <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">11</span></span></span></span></span></span></div></details></div>
+  </div>
+</article><article class="ex" id="8-72R3">
+  <div class="ex-n">2</div>
+  <div class="ex-body">
+    <div class="stem"><p>קבוצת הכדוריד של בית הספר שיחקה <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span></span> משחקים בליגה. אלה מספרי השערים שהיא הבקיעה, לפי סדר המשחקים: <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">24</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">31</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">27</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">19</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">31</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">28</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">25</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">31</span></span></span></span></span>.</p></div>
+    
+    
+    
+    <ol class="parts"><li><b class="pl">א</b><span class="pt">מהו השכיח? המאמן אמר: &quot;ברוב המשחקים הבקענו <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">31</span></span></span></span></span> שערים&quot;. האם הוא צודק?</span><span class="line wide"></span></li><li><b class="pl">ב</b><span class="pt">מהו החציון? האם באחד המשחקים הקבוצה הבקיעה מספר כזה של שערים?</span><span class="line wide"></span></li><li><b class="pl">ג</b><span class="pt">מהו הממוצע?</span><span class="ctl inp"><input type="text" inputmode="decimal" aria-label="התשובה" data-kind="num" data-ok="27"><button type="button" class="chk">בדיקה</button></span><span class="line"></span></li><li><b class="pl">ד</b><span class="pt">במשחק התשיעי הקבוצה הבקיעה <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">36</span></span></span></span></span> שערים. מה החציון ומה הממוצע של תשעת המשחקים?</span><span class="line wide"></span></li></ol>
+    <div class="ctl tools"><details class="full"><summary>התשובות</summary><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">31</span></span></span></span></span>. לא, רק בשלושה משחקים מתוך שמונה</span><span><b class="pl">ב</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">27.5</span></span></span></span></span>. לא</span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">27</span></span></span></span></span></span><span><b class="pl">ד</b> החציון והממוצע שניהם <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">28</span></span></span></span></span></span></div></details></div>
+  </div>
+</article><article class="ex" id="8-9RHB">
+  <div class="ex-n">3</div>
+  <div class="ex-body">
+    <div class="stem"><p>מתנדבים בעמותה בחיפה ארזו סלי מזון למשפחות במשך <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">7</span></span></span></span></span> ערבים, ובכל ערב רשמו כמה סלים נארזו. הדף שבו נרשם המספר של הערב הרביעי אבד. אלה מספרי הסלים בששת הערבים האחרים: <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">44</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">39</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">47</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">41</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">39</span></span></span></span></span>, <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">50</span></span></span></span></span>.</p></div>
+    
+    
+    
+    <ol class="parts"><li><b class="pl">א</b><span class="pt">רכזת העמותה זוכרת שבשבעת הערבים נארזו בממוצע <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">42</span></span></span></span></span> סלים בערב. כמה סלים נארזו בערב הרביעי?</span><span class="ctl inp"><input type="text" inputmode="decimal" aria-label="התשובה" data-kind="num" data-ok="34"><button type="button" class="chk">בדיקה</button></span><span class="line"></span></li><li><b class="pl">ב</b><span class="pt">מהם החציון והשכיח של מספר הסלים בשבעת הערבים, עם המספר שמצאתם בסעיף א? כתבו לפי הסדר, החציון ואחריו השכיח.</span><span class="line wide"></span></li><li><b class="pl">ג</b><span class="pt">מתנדב אחר אינו זוכר את הממוצע, אבל זוכר שהחציון של מספר הסלים בשבעת הערבים היה <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">43</span></span></span></span></span>. אם הוא זוכר נכון, כמה סלים נארזו בערב הרביעי? האם ייתכן שגם הרכזת וגם המתנדב זוכרים נכון?</span><span class="line wide"></span></li><li><b class="pl">ד</b><span class="pt">נניח שאין שום מידע על הערב הרביעי. האם ייתכן שהחציון של מספר הסלים בשבעת הערבים הוא <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">45</span></span></span></span></span>? נמקו.</span><span class="line wide"></span></li></ol>
+    <div class="ctl tools"><details class="full"><summary>התשובות</summary><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">34</span></span></span></span></span></span><span><b class="pl">ב</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">41</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">39</span></span></span></span></span></span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">43</span></span></span></span></span>. לא, לפי הממוצע זה מספר אחר</span><span><b class="pl">ד</b> לא, החציון הוא לכל היותר <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">44</span></span></span></span></span></span></div></details></div>
+  </div>
+</article><article class="ex" id="8-9Y5E">
+  <div class="ex-n">4</div>
+  <div class="ex-body">
+    <div class="stem"><p>נועה חושבת על <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span></span> מספרים שלמים. השכיח שלהם <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>, כלומר <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span> מופיע ביניהם יותר פעמים מכל מספר אחר. החציון שלהם <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">6</span></span></span></span></span>, והממוצע <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5.8</span></span></span></span></span>.</p></div>
+    
+    
+    
+    <ol class="parts"><li><b class="pl">א</b><span class="pt">מה הסכום של חמשת המספרים?</span><span class="ctl inp"><input type="text" inputmode="decimal" aria-label="התשובה" data-kind="num" data-ok="29"><button type="button" class="chk">בדיקה</button></span><span class="line"></span></li><li><b class="pl">ב</b><span class="pt">הסבירו למה <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span> מופיע בדיוק פעמיים, ולמה ברשימה המסודרת הוא בשני המקומות הראשונים.</span><span class="line wide"></span></li><li><b class="pl">ג</b><span class="pt">מה הסכום של שני המספרים האחרונים ברשימה המסודרת? הסבירו למה כל אחד מהם גדול מ־<span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">6</span></span></span></span></span>, ולמה הם שונים זה מזה.</span><span class="line wide"></span></li><li><b class="pl">ד</b><span class="pt">מצאו את שני המספרים האחרונים, וכתבו את כל חמשת המספרים מן הקטן לגדול.</span><span class="line wide"></span></li></ol>
+    <div class="ctl tools"><details class="full"><summary>התשובות</summary><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">29</span></span></span></span></span></span><span><b class="pl">ב</b> רק שני מקומות לפני החציון, ופעם אחת אינה מספיקה לשכיח</span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span></span>. אחרת מספר נוסף מופיע פעמיים, כמו <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span></span><span><b class="pl">ד</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">7</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">8</span></span></span></span></span></span></div></details></div>
+  </div>
+</article></div><p class="more">זה הפרק הראשון בנושא. הנושא כולו, עם כל הפרקים והפתרונות המלאים, נמצא באתר התכנים של הליווי השנתי במתמטיקה.</p></section>
+  <div class="folio">עמוד 1 מתוך 2</div>
+</div>
+<div class="sheet solsheet">
+  <div class="runhead"><span>טווח נתונים ומדדי מרכז</span><span>נדב כץ · חומרי למידה</span></div>
+  <section class="sec"><h2><span class="sn">✓</span>תשובות</h2><div class="sol-item"><h4>תרגיל 1</h4><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">8</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">9</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">11</span></span></span></span></span></span><span><b class="pl">ב</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span></span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>. ארבעה לפניו וארבעה אחריו</span><span><b class="pl">ד</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span></span></span><span><b class="pl">ה</b> הממוצע. <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">11</span></span></span></span></span></span></div></div><div class="sol-item"><h4>תרגיל 2</h4><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">31</span></span></span></span></span>. לא, רק בשלושה משחקים מתוך שמונה</span><span><b class="pl">ב</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">27.5</span></span></span></span></span>. לא</span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">27</span></span></span></span></span></span><span><b class="pl">ד</b> החציון והממוצע שניהם <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">28</span></span></span></span></span></span></div></div><div class="sol-item"><h4>תרגיל 3</h4><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">34</span></span></span></span></span></span><span><b class="pl">ב</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">41</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">39</span></span></span></span></span></span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">43</span></span></span></span></span>. לא, לפי הממוצע זה מספר אחר</span><span><b class="pl">ד</b> לא, החציון הוא לכל היותר <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">44</span></span></span></span></span></span></div></div><div class="sol-item"><h4>תרגיל 4</h4><div class="finals"><span><b class="pl">א</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">29</span></span></span></span></span></span><span><b class="pl">ב</b> רק שני מקומות לפני החציון, ופעם אחת אינה מספיקה לשכיח</span><span><b class="pl">ג</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span></span>. אחרת מספר נוסף מופיע פעמיים, כמו <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span></span><span><b class="pl">ד</b> <span class="m" dir="ltr"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">7</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">8</span></span></span></span></span></span></div></div></section>
+  <div class="folio">עמוד 2 מתוך 2</div>
+</div>
+<script>
+(function(){
+  var body=document.body;
+  function setView(v){ body.className=v; [].forEach.call(document.querySelectorAll('.viewbar [data-view]'),function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-view')===v); }); }
+  [].forEach.call(document.querySelectorAll('.viewbar [data-view]'),function(b){ b.addEventListener('click',function(){ setView(b.getAttribute('data-view')); }); });
+  document.querySelector('.viewbar .pr').addEventListener('click',function(){ window.print(); });
+  window.addEventListener('beforeprint',function(){ body.dataset.was=body.className; body.className='page-view'; });
+  window.addEventListener('afterprint',function(){ if(body.dataset.was) body.className=body.dataset.was; });
+  var heb=function(s){ return String(s||'').replace(/[^\u05D0-\u05EA]/g,''); };
+  [].forEach.call(document.querySelectorAll('.inp'),function(w){
+    var i=w.querySelector('input,select'), b=w.querySelector('.chk');
+    function check(){ var ok=JSON.parse(i.getAttribute('data-ok')), v=i.value.trim(), good;
+      if(i.getAttribute('data-kind')==='sel'){ good=v!=='' && ok.indexOf(+v)>=0; }
+      else if(i.getAttribute('data-kind')==='num'){ v=v.replace(/\u2212/g,'-').replace(',', '.'); good=v!=='' && Math.abs(parseFloat(v)-parseFloat(ok))<1e-9; }
+      else { good=ok.indexOf(heb(v))>=0 && heb(v)!==''; }
+      w.classList.remove('good','bad'); w.classList.add(good?'good':'bad'); }
+    b.addEventListener('click',check); i.addEventListener('keydown',function(e){ if(e.key==='Enter') check(); });
+  });
+  [].forEach.call(document.querySelectorAll('.opts.ctl'),function(g){
+    var ok=JSON.parse(g.getAttribute('data-ok'));
+    [].forEach.call(g.querySelectorAll('button'),function(b){ b.addEventListener('click',function(){
+      [].forEach.call(g.querySelectorAll('button'),function(x){ x.classList.remove('good','bad'); });
+      b.classList.add(ok.indexOf(+b.getAttribute('data-i'))>=0?'good':'bad'); }); });
+  });
+  [].forEach.call(document.querySelectorAll('.show'),function(b){ b.addEventListener('click',function(){ var a=b.nextElementSibling; a.hidden=!a.hidden; }); });
+})();
+</script>
+<!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){
+var SITE="https://nadav-katz.co.il/learning/page/",SLUG="f2-math-g8-range-centre-measures";
+var framed;try{framed=window.self!==window.top;}catch(e){framed=true;}
+if(framed)document.documentElement.classList.add('katz-embed');
+function sheet(s){return SITE+s;}
+function say(m){var t=document.getElementById('toast');if(!t)return;t.textContent=m;t.classList.add('show');clearTimeout(t._k);t._k=setTimeout(function(){t.classList.remove('show');},2600);}
+function copy(u){
+ function ok(){say('\u05d4\u05e7\u05d9\u05e9\u05d5\u05e8 \u05d4\u05d5\u05e2\u05ea\u05e7');}
+ function old(){try{var a=document.createElement('textarea');a.value=u;a.setAttribute('readonly','');a.style.position='absolute';a.style.left='-9999px';document.body.appendChild(a);a.select();var d=document.execCommand('copy');document.body.removeChild(a);if(d){ok();return;}}catch(e){}window.prompt('',u);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,old);}else{old();}
+}
+document.addEventListener('click',function(e){
+ var el=e.target;if(!el||!el.closest)return;
+ if(el.closest('#btnShare')){e.preventDefault();e.stopImmediatePropagation();copy(sheet(SLUG));return;}
+ var a=el.closest('a[href]');if(!a)return;
+ var m=/^([a-z0-9-]+)\.html$/.exec(a.getAttribute('href')||'');if(!m)return;
+ e.preventDefault();
+ if(framed){window.parent.postMessage({type:'katz:open',slug:m[1]},'*');}else{window.location.href=sheet(m[1]);}
+},true);
+if(framed)window.parent.postMessage({type:'katz:ready',slug:SLUG},'*');
+})();</script><!--/katz-export:body--></body></html>

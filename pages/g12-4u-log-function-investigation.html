@@ -1530,9 +1530,9 @@
           <div class="readout">
             <div class="eq" id="eq">f(x) = x − ln x</div>
             <div class="lg-facts">
-              <span class="lg-fact gold">נקודה על הגרף <b id="lgPoint">(1, 1)</b></span>
-              <span class="lg-fact">אסימפטוטה אנכית <b id="lgVA">x = 0</b></span>
-              <span class="lg-fact">מינימום <b id="lgExt">(1, 1)</b></span>
+              <span class="lg-fact gold">נקודה על הגרף <b id="lgPoint" dir="ltr">(1, 1)</b></span>
+              <span class="lg-fact">אסימפטוטה אנכית <b id="lgVA" dir="ltr">x = 0</b></span>
+              <span class="lg-fact">מינימום <b id="lgExtRead" dir="ltr">(1, 1)</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1833,7 +1833,7 @@
   var ctx = canvas.getContext('2d');
   var xS = document.getElementById('xSlider');
   var xV = document.getElementById('xVal');
-  var pointEl = document.getElementById('lgPoint'), vaEl = document.getElementById('lgVA'), extEl = document.getElementById('lgExt');
+  var pointEl = document.getElementById('lgPoint'), vaEl = document.getElementById('lgVA'), extEl = document.getElementById('lgExtRead');
   var xMin=-1, xMax=8, yMin=-2, yMax=9, pad=28;
   var VA=0;           // vertical asymptote x = 0 (edge of the domain x > 0)
   var EXT=[[1,1]];    // minimum (1, 1)
@@ -1884,6 +1884,7 @@
   function ksRender(){
     var w = canvas.clientWidth, h = canvas.clientHeight, gx, gy;
     var x0 = ksCur, y0 = f(x0);
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

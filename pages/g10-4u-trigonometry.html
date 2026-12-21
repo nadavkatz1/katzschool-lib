@@ -1542,8 +1542,8 @@
             <div class="tr-facts">
               <span class="tr-fact gold">שטח <b id="trArea">12</b></span>
               <span class="tr-fact">sinC <b id="trSin">0.5</b></span>
-              <span class="tr-fact">צלע a <b id="trA">6</b></span>
-              <span class="tr-fact">צלע b <b id="trB">8</b></span>
+              <span class="tr-fact">צלע a <b id="trAFact">6</b></span>
+              <span class="tr-fact">צלע b <b id="trBFact">8</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1853,7 +1853,7 @@
   var aS = document.getElementById('aSlider'), bS = document.getElementById('bSlider'), cS = document.getElementById('cSlider');
   var aV = document.getElementById('aVal'), bV = document.getElementById('bVal'), cV = document.getElementById('cVal');
   var eqEl = document.getElementById('eq');
-  var areaEl = document.getElementById('trArea'), sinEl = document.getElementById('trSin'), aFactEl = document.getElementById('trA'), bFactEl = document.getElementById('trB');
+  var areaEl = document.getElementById('trArea'), sinEl = document.getElementById('trSin'), aFactEl = document.getElementById('trAFact'), bFactEl = document.getElementById('trBFact');
 
   function num(v){ return (Math.round(v*100)/100).toString(); }
   function rad(d){ return d*Math.PI/180; }
@@ -1886,6 +1886,7 @@
   function ksRender(){
     var w = canvas.clientWidth, h = canvas.clientHeight;
     var a = ksCur.a, b = ksCur.b, C = ksCur.C;
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

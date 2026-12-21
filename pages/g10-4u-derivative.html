@@ -1534,9 +1534,9 @@
           <div class="readout">
             <div class="eq" id="eq">f(x) = x³ - 6x² + 9x</div>
             <div class="dv-facts">
-              <span class="dv-fact gold">שיפוע המשיק <b id="dvSlope">f'(x₀) = 9</b></span>
-              <span class="dv-fact">נקודת מגע <b id="dvPoint">(0, 0)</b></span>
-              <span class="dv-fact">הנגזרת <b id="dvDeriv">f'(x) = 3x² - 12x + 9</b></span>
+              <span class="dv-fact gold">שיפוע המשיק <b id="dvSlope" dir="ltr">f'(x₀) = 9</b></span>
+              <span class="dv-fact">נקודת מגע <b id="dvPointRead" dir="ltr">(0, 0)</b></span>
+              <span class="dv-fact">הנגזרת <b id="dvDeriv" dir="ltr">f'(x) = 3x² - 12x + 9</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1840,7 +1840,7 @@
   var ctx = canvas.getContext('2d');
   var x0S = document.getElementById('x0Slider');
   var x0V = document.getElementById('x0Val');
-  var slopeEl = document.getElementById('dvSlope'), pointEl = document.getElementById('dvPoint'), derivEl = document.getElementById('dvDeriv');
+  var slopeEl = document.getElementById('dvSlope'), pointEl = document.getElementById('dvPointRead'), derivEl = document.getElementById('dvDeriv');
   var xMin=-1.5, xMax=5.5, yMin=-6, yMax=8, pad=28;
 
   function f(x){ return x*x*x - 6*x*x + 9*x; }
@@ -1888,6 +1888,7 @@
   function ksRender(){
     var w = canvas.clientWidth, h = canvas.clientHeight, gx, gy;
     var x0 = ksCur, m = fp(x0), y0 = f(x0);
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

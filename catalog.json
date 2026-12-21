@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-15T00:29:44.491Z",
+ "generated": "2026-12-21T18:13:50.744Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2243,
- "free": 1662,
+ "total": 2261,
+ "free": 1680,
  "paid": 581,
  "items": [
   {
@@ -292,6 +292,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g12-4u-exp-log-ln-area-between.html"
+  },
+  {
+   "slug": "f2-math-g8-data-relative-frequency",
+   "title": "איסוף וקריאת מידע, שכיחות ושכיחות יחסית · משתנה, מיון וטבלת שכיחויות",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "איסוף וקריאת מידע, שכיחות ושכיחות יחסית · משתנה, מיון וטבלת שכיחויות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-data-relative-frequency.html"
   },
   {
    "slug": "f2-math-g7-data-and-frequency",
@@ -665,6 +677,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g3-gematria.html"
   },
   {
+   "slug": "f2-math-g8-cylinder-cone",
+   "title": "גליל וחרוט · הגליל, החרוט ופריסת הגליל",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "גליל וחרוט · הגליל, החרוט ופריסת הגליל",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-cylinder-cone.html"
+  },
+  {
    "slug": "g8-cylinder-cone",
    "title": "גליל וחרוט: נפח, מעטפת וחתך צירי",
    "subject": "math",
@@ -689,12 +713,12 @@
   },
   {
    "slug": "g8-linear-graphs",
-   "title": "גרפים של תופעות ליניאריות",
+   "title": "גרפים של תופעות קוויות",
    "subject": "math",
    "grade": "8",
    "gradeTrack": "g8",
    "kind": "lesson",
-   "topic": "גרפים של תופעות ליניאריות",
+   "topic": "גרפים של תופעות קוויות",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-linear-graphs.html"
@@ -780,6 +804,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-3u-similar-triangles-applied.html"
+  },
+  {
+   "slug": "f2-lashon-tahbir-reported-speech",
+   "title": "דרכי המסירה · שלוש דרכי מסירה, והפיסוק שלהן",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "דרכי המסירה · שלוש דרכי מסירה, והפיסוק שלהן",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-reported-speech.html"
   },
   {
    "slug": "hebrew-g11-noun-formation",
@@ -1388,6 +1424,18 @@
    "track": "math"
   },
   {
+   "slug": "f2-lashon-tahbir-transformations",
+   "title": "המרות משפטים · פשוט, מורכב ואיחוי",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "המרות משפטים · פשוט, מורכב ואיחוי",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-transformations.html"
+  },
+  {
    "slug": "hebrew-g9-conversions",
    "title": "המרות תחביריות - ממשפט מחובר למורכב ובחזרה",
    "subject": "hebrew",
@@ -1883,6 +1931,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g1-ot-venikud.html"
+  },
+  {
+   "slug": "f2-lashon-tahbir-logical-connectives",
+   "title": "הקשרים הלוגיים · הקשר הלוגי ומילת הקישור",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "הקשרים הלוגיים · הקשר הלוגי ומילת הקישור",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-logical-connectives.html"
   },
   {
    "slug": "hebrew-g6-rvadim-historiyim",
@@ -2846,6 +2906,18 @@
    "track": "math"
   },
   {
+   "slug": "f2-math-g8-range-centre-measures",
+   "title": "טווח נתונים ומדדי מרכז · שכיח, חציון וממוצע",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "טווח נתונים ומדדי מרכז · שכיח, חציון וממוצע",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-range-centre-measures.html"
+  },
+  {
    "slug": "hebrew-g9-argumentation",
    "title": "טיעון, שכנוע ונקיטת עמדה",
    "subject": "hebrew",
@@ -2924,6 +2996,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-transformations.html"
+  },
+  {
+   "slug": "f2-math-g8-transformations-congruence",
+   "title": "טרנספורמציות וצורות חופפות · צורות חופפות",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "טרנספורמציות וצורות חופפות · צורות חופפות",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-transformations-congruence.html"
   },
   {
    "slug": "g11-4u-rational-transformations",
@@ -3457,6 +3541,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g2-multiplication.html"
   },
   {
+   "slug": "f2-math-g8-intro-functions",
+   "title": "מבוא לפונקציות · קריאה של גרפים ותחומים",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "מבוא לפונקציות · קריאה של גרפים ותחומים",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-intro-functions.html"
+  },
+  {
    "slug": "g8-function-intro",
    "title": "מבוא לפונקציות: התאמה חד-ערכית וייצוגים",
    "subject": "math",
@@ -3504,6 +3600,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-dictionary-definition.html"
   },
   {
+   "slug": "f2-lashon-tahbir-emphasis-structures",
+   "title": "מבני הדגשה · שינוי סדר המילים להדגשה",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "מבני הדגשה · שינוי סדר המילים להדגשה",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-emphasis-structures.html"
+  },
+  {
    "slug": "hebrew-g1-mivnim-chozrim",
    "title": "מבנים חוזרים של מילים",
    "subject": "hebrew",
@@ -3525,6 +3633,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-rhetorical-structures.html"
+  },
+  {
+   "slug": "f2-lashon-tahbir-modality",
+   "title": "מבנים מודליים · נשוא מודלי ונשוא מורחב",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "מבנים מודליים · נשוא מודלי ונשוא מורחב",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-modality.html"
   },
   {
    "slug": "g1-length",
@@ -3968,6 +4088,18 @@
    "track": "math"
   },
   {
+   "slug": "f2-math-g8-circle",
+   "title": "מעגל ועיגול · המעגל וחלקיו",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "מעגל ועיגול · המעגל וחלקיו",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-circle.html"
+  },
+  {
    "slug": "g12-5u-tangent-circles",
    "title": "מעגלים משיקים לישרים ולצירים",
    "subject": "math",
@@ -4215,6 +4347,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g11-5u-trig-equations.html"
   },
   {
+   "slug": "f2-math-g8-special-percent-equations",
+   "title": "משוואות מיוחדות ומשוואות עם אחוזים · פתרון משוואה ממעלה ראשונה",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "משוואות מיוחדות ומשוואות עם אחוזים · פתרון משוואה ממעלה ראשונה",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-special-percent-equations.html"
+  },
+  {
    "slug": "math-linear-eq-7",
    "title": "משוואות ממעלה ראשונה עם נעלם אחד",
    "subject": "math",
@@ -4236,6 +4380,18 @@
    "topic": "משוואות עם נעלם במכנה ותחום הצבה",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "f2-math-g8-line-equation",
+   "title": "משוואת הישר · השיפוע ונקודת החיתוך עם ציר y",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "משוואת הישר · השיפוע ונקודת החיתוך עם ציר y",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-line-equation.html"
   },
   {
    "slug": "g8-line-equation",
@@ -4390,6 +4546,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g7-word-families.html"
+  },
+  {
+   "slug": "f2-lashon-tahbir-inclusive-parts",
+   "title": "משפט בעל חלקים כוללים · מהו חלק כולל ומה הקשר בין החלקים",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "משפט בעל חלקים כוללים · מהו חלק כולל ומה הקשר בין החלקים",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-inclusive-parts.html"
   },
   {
    "slug": "g11-4u-law-of-sines",
@@ -5031,6 +5199,18 @@
    "track": "math"
   },
   {
+   "slug": "f2-math-g8-rise-fall-linear-graphs",
+   "title": "עלייה וירידה, ייצוג אלגברי ופונקציה קווית · עלייה וירידה",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "עלייה וירידה, ייצוג אלגברי ופונקציה קווית · עלייה וירידה",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-rise-fall-linear-graphs.html"
+  },
+  {
    "slug": "arabic-g7-spoken-greetings",
    "title": "ערבית דבורה: ברכות, נימוס והיכרות",
    "subject": "arabic",
@@ -5173,6 +5353,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-punctuation.html"
   },
   {
+   "slug": "f2-lashon-tahbir-punctuation",
+   "title": "פיסוק תקין · סוף המשפט, ופסיק בין חלקים ובין איברים",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "פיסוק תקין · סוף המשפט, ופסיק בין חלקים ובין איברים",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-punctuation.html"
+  },
+  {
    "slug": "hebrew-g11-question-cracking",
    "title": "פיצוח שאלה וניסוח תשובה",
    "subject": "hebrew",
@@ -5183,6 +5375,18 @@
    "access": "free",
    "track": "hebrew",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-question-cracking.html"
+  },
+  {
+   "slug": "f2-lashon-tahbir-split-and-combine",
+   "title": "פירוק והרכבה · פירוק: משפט פשוט לכל נשוא",
+   "subject": "hebrew",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": "פירוק והרכבה · פירוק: משפט פשוט לכל נשוא",
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-lashon-tahbir-split-and-combine.html"
   },
   {
    "slug": "g9-factoring",
@@ -5595,6 +5799,18 @@
    "topic": "קנה מידה",
    "access": "paid",
    "track": "math"
+  },
+  {
+   "slug": "f2-math-g8-rate-of-change-slope",
+   "title": "קצב שינוי ושיפוע של ישר · קצב שינוי אחיד ולא אחיד",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "lesson",
+   "topic": "קצב שינוי ושיפוע של ישר · קצב שינוי אחיד ולא אחיד",
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/f2-math-g8-rate-of-change-slope.html"
   },
   {
    "slug": "hebrew-g3-kria-bli-nikud",
@@ -9025,12 +9241,12 @@
   },
   {
    "slug": "g8-linear-graphs-practice",
-   "title": "תרגול גרפים של תופעות ליניאריות",
+   "title": "תרגול גרפים של תופעות קוויות",
    "subject": "math",
    "grade": "8",
    "gradeTrack": "g8",
    "kind": "practice",
-   "topic": "גרפים של תופעות ליניאריות",
+   "topic": "גרפים של תופעות קוויות",
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g8-linear-graphs-practice.html"
@@ -20831,7 +21047,7 @@
   },
   {
    "slug": "summer-math-g8-g9-b-ch1",
-   "title": "פרק 1: משוואות ליניאריות",
+   "title": "פרק 1: משוואות קוויות",
    "subject": "math",
    "grade": "9",
    "gradeTrack": "g9",

@@ -1528,11 +1528,11 @@
         </div>
         <div class="controls">
           <div class="readout">
-            <div class="eq" id="eq">f(x) = x&middot;e&#8339;</div>
+            <div class="eq" id="eq">f(x) = x&middot;e<sup>x</sup></div>
             <div class="ei-facts">
-              <span class="ei-fact gold">נקודה על הגרף <b id="eiPoint">(0, 0)</b></span>
-              <span class="ei-fact">אסימפטוטה אופקית (נתונה) <b id="eiHA">y = 0</b></span>
-              <span class="ei-fact">מינימום <b id="eiExt">(-1, -0.37)</b></span>
+              <span class="ei-fact gold">נקודה על הגרף <b id="eiPoint" dir="ltr">(0, 0)</b></span>
+              <span class="ei-fact">אסימפטוטה אופקית (נתונה) <b id="eiHA" dir="ltr">y = 0</b></span>
+              <span class="ei-fact">מינימום <b id="eiExtRead" dir="ltr">(-1, -0.37)</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1833,7 +1833,7 @@
   var ctx = canvas.getContext('2d');
   var xS = document.getElementById('xSlider');
   var xV = document.getElementById('xVal');
-  var pointEl = document.getElementById('eiPoint'), haEl = document.getElementById('eiHA'), extEl = document.getElementById('eiExt');
+  var pointEl = document.getElementById('eiPoint'), haEl = document.getElementById('eiHA'), extEl = document.getElementById('eiExtRead');
   var xMin=-4, xMax=2, yMin=-1.6, yMax=6.5, pad=28;
   var HA=0;                 // horizontal asymptote y = 0 (as x → −∞)
   var EXT=[-1, -1/Math.E];   // minimum at (−1, −1/e ≈ −0.37)
@@ -1883,6 +1883,7 @@
   function ksRender(){
     var w = canvas.clientWidth, h = canvas.clientHeight, gx, gy;
     var x0 = ksCur, y0 = f(x0);
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

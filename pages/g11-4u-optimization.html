@@ -1532,9 +1532,9 @@
           <div class="readout">
             <div class="eq" id="eq">P(x) = 2x + 200/x&nbsp;&nbsp;(שטח = 100)</div>
             <div class="dv-facts">
-              <span class="dv-fact gold">היקף <b id="dvSlope">P(x₀) = 40</b></span>
-              <span class="dv-fact">צלעות <b id="dvPoint">10 × 10</b></span>
-              <span class="dv-fact">הנגזרת <b id="dvDeriv">P'(x) = 2 - 200/x²</b></span>
+              <span class="dv-fact gold">היקף <b id="dvSlope" dir="ltr">P(x₀) = 40</b></span>
+              <span class="dv-fact">צלעות <b id="dvPointRead" dir="ltr">10 × 10</b></span>
+              <span class="dv-fact">הנגזרת <b id="dvDeriv" dir="ltr">P'(x) = 2 - 200/x²</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1841,7 +1841,7 @@
   var ctx = canvas.getContext('2d');
   var x0S = document.getElementById('x0Slider');
   var x0V = document.getElementById('x0Val');
-  var slopeEl = document.getElementById('dvSlope'), pointEl = document.getElementById('dvPoint'), derivEl = document.getElementById('dvDeriv');
+  var slopeEl = document.getElementById('dvSlope'), pointEl = document.getElementById('dvPointRead'), derivEl = document.getElementById('dvDeriv');
   var AREA = 100, XMIN_OPT = 10;                 // minimum of P is at x = sqrt(AREA) = 10
   var xMin=0, xMax=32, yMin=0, yMax=90, pad=30;
 
@@ -1889,6 +1889,7 @@
   function ksRender(){
     var w = canvas.clientWidth, h = canvas.clientHeight, gx, gy;
     var x0 = ksCur, y0 = P(x0);
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

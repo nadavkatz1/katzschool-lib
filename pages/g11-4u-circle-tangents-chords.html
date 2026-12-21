@@ -1543,9 +1543,9 @@
           <div class="readout">
             <div class="eq" id="eq">r = 5 , d = 13</div>
             <div class="ct-facts">
-              <span class="ct-fact gold">אורך המשיק <b id="ctTan">t = 12</b></span>
-              <span class="ct-fact">מרחק מהמרכז <b id="ctDist">d = 13</b></span>
-              <span class="ct-fact">רדיוס <b id="ctRad">r = 5</b></span>
+              <span class="ct-fact gold">אורך המשיק <b id="ctTanRead" dir="ltr">t = 12</b></span>
+              <span class="ct-fact">מרחק מהמרכז <b id="ctDist" dir="ltr">d = 13</b></span>
+              <span class="ct-fact">רדיוס <b id="ctRad" dir="ltr">r = 5</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1842,7 +1842,7 @@
   var ctx = canvas.getContext('2d');
   var dS = document.getElementById('dSlider');
   var dV = document.getElementById('dVal');
-  var tanEl = document.getElementById('ctTan'), distEl = document.getElementById('ctDist'), radEl = document.getElementById('ctRad');
+  var tanEl = document.getElementById('ctTanRead'), distEl = document.getElementById('ctDist'), radEl = document.getElementById('ctRad');
   var R = 5;                 // fixed radius (units)
   var unit = 22;             // px per unit
   var pad = 26;
@@ -1854,6 +1854,8 @@
     tanEl.textContent = 't = ' + num(tanLen(d));
     distEl.textContent = 'd = ' + num(d);
     radEl.textContent = 'r = ' + R;
+    var eqEl = document.getElementById('eq');   /* 21.12.2026: the headline stayed 'r = 5 , d = 13' while d moved */
+    if (eqEl) eqEl.textContent = 'r = ' + R + ' , d = ' + num(d);
   }
 
   function resize(){
@@ -1877,6 +1879,7 @@
     var Px = cx + d*unit, Py = cy;        // external point P (to the right of O)
     var t = tanLen(d);
     var Rpx = R*unit;
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

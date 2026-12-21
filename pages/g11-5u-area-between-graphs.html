@@ -1542,8 +1542,8 @@
           <div class="readout">
             <div class="eq" id="eq">f(x) = x² - 4</div>
             <div class="ar-facts">
-              <span class="ar-fact" id="arInt">∫ₐᵇ f dx = -</span>
-              <span class="ar-fact gold">שטח <b id="arArea">-</b></span>
+              <span class="ar-fact" id="arInt" dir="ltr">∫ₐᵇ f dx = -</span>
+              <span class="ar-fact gold">שטח <b id="arAreaRead">-</b></span>
               <span class="ar-fact">חיתוכים <b id="arRoots">±2</b></span>
             </div>
           </div>
@@ -1858,7 +1858,7 @@
   var aS = document.getElementById('aSlider'), bS = document.getElementById('bSlider');
   var aV = document.getElementById('aVal'), bV = document.getElementById('bVal');
   var absM = document.getElementById('absMode');
-  var intEl = document.getElementById('arInt'), areaEl = document.getElementById('arArea');
+  var intEl = document.getElementById('arInt'), areaEl = document.getElementById('arAreaRead');
   var xMin=-3.4, xMax=3.4, yMin=-6, yMax=8, pad=28;
 
   /* fixed function for the lab: f(x) = x² − 4 (bank example), roots ±2 */
@@ -1870,7 +1870,8 @@
   function plotH(h){ return h - 2*pad; }
   function PX(x,w){ return pad + (x - xMin)/(xMax - xMin) * plotW(w); }
   function PY(y,h){ return pad + (yMax - y)/(yMax - yMin) * plotH(h); }
-  function num(v){ var r = Math.round(v*100)/100; return (Object.is(r,-0)?0:r).toString(); }
+  /* 21.12.2026: round half away from zero, so an integral of -4.875 and its area 4.875 both read 4.88 */
+  function num(v){ var r = (v<0?-1:1)*Math.round(Math.abs(v)*100)/100; return (Object.is(r,-0)?0:r).toString(); }
 
   /* signed integral of f from a to b */
   function signedInt(a,b){ return Hanti(b) - Hanti(a); }
@@ -1885,10 +1886,11 @@
   }
 
   function readout(a,b){
-    if(b<a){ var t=a; a=b; b=t; }
+    /* 21.12.2026: the integral keeps the order of the sliders (∫ from 3 to 2 of x² − 4 is −2.33, it was shown +2.33);
+       only the area, which does not depend on the order, uses the sorted bounds. */
     var si = signedInt(a,b);
     intEl.textContent = '∫ₐᵇ f dx = ' + num(si);
-    if(absM.checked){ areaEl.textContent = num(areaAbs(a,b)); }
+    if(absM.checked){ areaEl.textContent = num(areaAbs(Math.min(a,b), Math.max(a,b))); }
     else { areaEl.textContent = num(si) + ' (מסומן)'; }
   }
 
@@ -1937,6 +1939,7 @@
   function ksRender(){
     var w = canvas.clientWidth, h = canvas.clientHeight, gx, gy;
     var a = Math.min(ksCur.a,ksCur.b), b = Math.max(ksCur.a,ksCur.b);
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */

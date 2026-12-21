@@ -1540,9 +1540,9 @@
           <div class="readout">
             <div class="eq" id="eq">f(x) = x² - 4</div>
             <div class="ar-facts">
-              <span class="ar-fact gold">השטח (ערך מוחלט) <b id="arArea">10.67</b></span>
-              <span class="ar-fact">האינטגרל המסוים <b id="arInt">∫ₐᵇ = -5.33</b></span>
-              <span class="ar-fact">גבולות <b id="arBounds">[-2, 2]</b></span>
+              <span class="ar-fact gold">השטח (ערך מוחלט) <b id="arAreaRead">10.67</b></span>
+              <span class="ar-fact">האינטגרל המסוים <b id="arInt" dir="ltr">∫ₐᵇ = -10.67</b></span>
+              <span class="ar-fact">גבולות <b id="arBounds" dir="ltr">[-2, 2]</b></span>
             </div>
           </div>
           <div class="slider">
@@ -1854,7 +1854,7 @@
   var ctx = canvas.getContext('2d');
   var aS = document.getElementById('aSlider'), bS = document.getElementById('bSlider');
   var aV = document.getElementById('aVal'), bV = document.getElementById('bVal');
-  var areaEl = document.getElementById('arArea'), intEl = document.getElementById('arInt'), boundsEl = document.getElementById('arBounds');
+  var areaEl = document.getElementById('arAreaRead'), intEl = document.getElementById('arInt'), boundsEl = document.getElementById('arBounds');
   var xMin=-3.5, xMax=3.5, yMin=-5, yMax=6, pad=28;
 
   function f(x){ return x*x - 4; }
@@ -1864,7 +1864,8 @@
   function PX(x,w){ return pad + (x - xMin)/(xMax - xMin) * plotW(w); }
   function PY(y,h){ return pad + (yMax - y)/(yMax - yMin) * plotH(h); }
   function invX(px,w){ return xMin + (px - pad)/plotW(w) * (xMax - xMin); }
-  function num(v){ return (Math.round(v*100)/100).toString(); }
+  /* 21.12.2026: round half away from zero, so an integral of -4.875 and its area 4.875 both read 4.88 */
+  function num(v){ var r = (v<0?-1:1)*Math.round(Math.abs(v)*100)/100; return (Object.is(r,-0)?0:r).toString(); }
 
   /* signed integral of f from a to b */
   function integral(a,b){ return F(b) - F(a); }
@@ -1929,6 +1930,7 @@
   function ksRender(){
     var w = canvas.clientWidth, h = canvas.clientHeight, gx, gy;
     var a=aCur, b=bCur;
+    ctx.direction = 'ltr';   /* 21.12.2026: the canvas inherits the page RTL and drew -1 as "1-" */
     ctx.clearRect(0,0,w,h);
 
     /* soft background grid */
