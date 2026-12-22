@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-22T20:15:53.000Z",
+ "generated": "2026-12-22T21:10:47.000Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2288,
- "free": 1707,
+ "total": 2295,
+ "free": 1714,
  "paid": 581,
  "items": [
   {
@@ -26881,6 +26881,90 @@
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g9-vocab-false-friends.html"
+  },
+  {
+   "slug": "arabic-g9-spoken-food",
+   "title": "אוכל בערבית מדוברת",
+   "subject": "arabic",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g9-spoken-food.html"
+  },
+  {
+   "slug": "arabic-g10-spoken-shopping-clothes",
+   "title": "קניות ובגדים בערבית מדוברת",
+   "subject": "arabic",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g10-spoken-shopping-clothes.html"
+  },
+  {
+   "slug": "arabic-g10-spoken-directions",
+   "title": "כיוונים בערבית מדוברת",
+   "subject": "arabic",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g10-spoken-directions.html"
+  },
+  {
+   "slug": "arabic-g10-spoken-doctor",
+   "title": "אצל הרופא בערבית מדוברת",
+   "subject": "arabic",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g10-spoken-doctor.html"
+  },
+  {
+   "slug": "arabic-g10-spoken-weather",
+   "title": "מזג אוויר בערבית מדוברת",
+   "subject": "arabic",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g10-spoken-weather.html"
+  },
+  {
+   "slug": "english-g10-summary-reported-speech",
+   "title": "Reported Speech: the full table of changes (דיבור עקיף באנגלית)",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-summary-reported-speech.html"
+  },
+  {
+   "slug": "english-g9-summary-modals",
+   "title": "Modal Verbs: all the meanings in one table (פעלי עזר מודאליים באנגלית)",
+   "subject": "english",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g9-summary-modals.html"
   }
  ]
 }
