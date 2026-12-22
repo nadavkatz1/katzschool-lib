@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-22T21:10:47.000Z",
+ "generated": "2026-12-22T22:39:30.000Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2295,
- "free": 1714,
+ "total": 2302,
+ "free": 1721,
  "paid": 581,
  "items": [
   {
@@ -26965,6 +26965,90 @@
    "access": "free",
    "track": "english",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g9-summary-modals.html"
+  },
+  {
+   "slug": "math-g9-summary-triangle-30-60-90",
+   "title": "משולש 30-60-90: היחס בין הצלעות, הוכחה ותרגול",
+   "subject": "math",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-summary-triangle-30-60-90.html"
+  },
+  {
+   "slug": "math-g8-summary-pythagoras-3d",
+   "title": "משפט פיתגורס במרחב: אלכסון של תיבה וקובייה, נוסחה ותרגול",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-summary-pythagoras-3d.html"
+  },
+  {
+   "slug": "math-g12-5u-summary-two-circles",
+   "title": "שני מעגלים בגאומטריה אנליטית: מצב הדדי, נקודות חיתוך ומיתר משותף",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g12-5u-summary-two-circles.html"
+  },
+  {
+   "slug": "english-g4-vocab-sight-words",
+   "title": "Sight Words: מילים שכיחות באנגלית לכיתות ג׳ ד׳",
+   "subject": "english",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "vocab",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g4-vocab-sight-words.html"
+  },
+  {
+   "slug": "arabic-g10-spoken-verbs",
+   "title": "פעלים בערבית מדוברת: עבר, הווה ועתיד בטבלה אחת",
+   "subject": "arabic",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g10-spoken-verbs.html"
+  },
+  {
+   "slug": "arabic-g11-spoken-hobbies-media",
+   "title": "תחביבים, סדרות ורשתות חברתיות בערבית מדוברת",
+   "subject": "arabic",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g11-spoken-hobbies-media.html"
+  },
+  {
+   "slug": "arabic-g12-spoken-trips-jobs",
+   "title": "טיולים, מקצועות ותוכניות לעתיד בערבית מדוברת",
+   "subject": "arabic",
+   "grade": "12",
+   "gradeTrack": "g12",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g12-spoken-trips-jobs.html"
   }
  ]
 }
