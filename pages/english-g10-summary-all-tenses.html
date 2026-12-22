@@ -2156,7 +2156,7 @@
   })();
   /* ===== Practice quiz (paginated by sub-topic) ===== */
   var sets = [
-    { title:'Which tense is it? · מזהים את הזמן', qs:[
+    { title:'<bdi dir="ltr">Which tense is it?</bdi> · מזהים את הזמן', qs:[
       {type:'mc', text:'They <b>were playing</b> football at six.', options:['Past Simple', 'Present Progressive', 'Past Progressive', 'Past Perfect'], correct:2, explain:'was / were + V-ing → Past Progressive. At six the game was in the middle.', src:['English · all tenses']},
       {type:'mc', text:'She <b>has</b> already <b>eaten</b> lunch.', options:['Present Perfect', 'Past Simple', 'Past Perfect', 'Present Simple'], correct:0, explain:'has + V3 (eaten) → Present Perfect.', src:['English · all tenses']},
       {type:'mc', text:'My brother <b>plays</b> the guitar every weekend.', options:['Present Progressive', 'Future Simple', 'Present Perfect', 'Present Simple'], correct:3, explain:'V1 + -s and every weekend: a habit → Present Simple.', src:['English · all tenses']},
@@ -3357,7 +3357,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
-  }, {threshold:0.12}) : null;
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
+  }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
 })();

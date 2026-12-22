@@ -1023,12 +1023,18 @@
   .dr-b{cursor:pointer;}
   .dr-b rect{fill:#fff; stroke:var(--blue); stroke-width:1.5;}
   .dr-b text{font-family:var(--body),sans-serif; font-weight:800; font-size:17px; fill:var(--ink);}
+  .dr-b text.long{font-size:15px;}
   .dr-b:hover rect,.dr-b:focus-visible rect{fill:#eaf7f0; stroke-width:3;}
   .dr-b:focus{outline:none;}
   .dr-b.hit rect{fill:var(--blue-deep); stroke:var(--blue-deep);}
   .dr-b.hit text{fill:#fff;}
   .dr-me circle{fill:var(--gold-strong); stroke:#fff; stroke-width:2;}
   .dr-me path{fill:#fff;}
+  .dr-msg{max-width:340px; min-height:92px; margin:12px auto 0; padding:8px 12px; border-radius:12px; border:1px solid var(--line); background:var(--surface); color:var(--ink-soft); font-size:.98rem; line-height:1.5; direction:rtl; text-align:right;}
+  .dr-msg b{display:block; color:var(--ink); font-size:1.05rem;}
+  .dr-msg span{display:block;}
+  .dr-msg.no{border-color:#9c2f1b; background:#fdf0ed;} .dr-msg.no b{color:#9c2f1b;}
+  .dr-msg.ok{border-color:var(--blue-deep); background:rgba(15,157,88,.12);} .dr-msg.ok b{color:var(--blue-deep);}
   .dr-pad{display:grid; grid-template-columns:repeat(4,1fr); gap:8px; max-width:340px; margin:12px auto 0;}
   .dr-btn{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; min-height:58px; padding:6px 2px; border-radius:14px; border:0; background:var(--blue-deep); color:#fff; font-family:var(--body),sans-serif; font-weight:700; font-size:.95rem; cursor:pointer;}
   .dr-ic{font-size:1.35rem; line-height:1;}
@@ -1114,7 +1120,7 @@
       .kw-table .gl-w{font-size:1.22rem;}
     .glossary{padding:16px 16px 18px;}
   }
-  html[data-view="sheet"] .kw-check,html[data-view="sheet"] .dr-pad,html[data-view="sheet"] .dr-pick{display:none;}
+  html[data-view="sheet"] .kw-check,html[data-view="sheet"] .dr-pad,html[data-view="sheet"] .dr-msg,html[data-view="sheet"] .dr-pick{display:none;}
   /* בנייר: הטבלה והשיחות עוברות עמוד, ושורה או שיחה אחת אינה נחתכת */
   html[data-view="sheet"] .kw-scroll{overflow:visible;}
   html[data-view="sheet"] #anatomy .diagram-card{break-inside:auto; overflow:visible;}
@@ -1690,6 +1696,7 @@
             <div class="dr-pick" id="drWho" role="group" aria-label="למי מדברים"></div>
             <ol class="dr-steps" id="drSteps"></ol>
             <div class="dr-map" id="drMap" dir="ltr"></div>
+            <p class="dr-msg" id="drMsg" aria-live="polite"></p>
             <div class="dr-pad" id="drPad" dir="ltr"></div>
           </div>
           <div class="kw-check" dir="rtl">
@@ -1702,7 +1709,7 @@
         <div class="controls">
           <div class="readout vo-readout">
             <div class="s-eq" id="drEq">קראו את ההוראה המסומנת</div>
-            <div class="s-hint" id="drHint" aria-live="polite">ולחצו על הכפתור שמתאים לה</div>
+            <div class="s-hint" id="drHint">ולחצו על הכפתור שמתאים לה</div>
           </div>
           <button class="reset-btn" id="drReset">איפוס</button>
         </div>
@@ -1941,6 +1948,7 @@
     var routesEl = document.getElementById('drRoutes'), whoEl = document.getElementById('drWho');
     var stepsEl = document.getElementById('drSteps'), pad = document.getElementById('drPad');
     var eqEl = document.getElementById('drEq'), hintEl = document.getElementById('drHint');
+    var msgEl = document.getElementById('drMsg');
     var resetBtn = document.getElementById('drReset');
     var host = document.getElementById('kwRows');
     var checkBtn = document.getElementById('kwCheck'), scoreEl = document.getElementById('kwScore');
@@ -2014,10 +2022,10 @@
       X.forEach(function(x){ h += '<line x1="' + x + '" y1="10" x2="' + x + '" y2="370" class="dr-dash"/>'; });
       Y.forEach(function(y){ h += '<line x1="10" y1="' + y + '" x2="310" y2="' + y + '" class="dr-dash"/>'; });
       PLACES.forEach(function(p){
-        var x = X[p.cx] + 17, y = Y[p.ry] + 17;
+        var x = X[p.cx] + 14, y = Y[p.ry] + 17;
         h += '<g class="dr-b' + (done && p.id === ROUTES[ri].goal ? ' hit' : '') + '" data-id="' + p.id + '" tabindex="0" role="button" aria-label="' + p.ar + '">' +
-          '<rect x="' + x + '" y="' + y + '" width="86" height="66" rx="10"/>' +
-          '<text x="' + (x + 43) + '" y="' + (y + 40) + '" text-anchor="middle" direction="rtl" lang="ar">' + p.ar + '</text></g>';
+          '<rect x="' + x + '" y="' + y + '" width="92" height="66" rx="10"/>' +
+          '<text' + (p.id === 'hosp' ? ' class="long"' : '') + ' x="' + (x + 46) + '" y="' + (y + 40) + '" text-anchor="middle" direction="rtl" lang="ar">' + p.ar + '</text></g>';
       });
       var deg = { up:0, right:90, down:180, left:270 }[face];
       h += '<g class="dr-me" transform="translate(' + px(pos.c, X) + ' ' + px(pos.r, Y) + ') rotate(' + deg + ')"><circle r="13"/><path d="M0 -9 L7 6 L0 2 L-7 6 Z"/></g></svg>';
@@ -2032,7 +2040,13 @@
     var ORDER = ['up', 'right', 'down', 'left'], DELTA = { up:[0, -1], right:[1, 0], down:[0, 1], left:[-1, 0] };
     function turn(d){ face = ORDER[(ORDER.indexOf(face) + (d === 'right' ? 1 : 3)) % 4]; }
 
-    function say(a, b){ eqEl.textContent = a; hintEl.textContent = b; }
+    // אותה הודעה בלוח הצד וגם בשורה שמעל הכפתורים, כדי שבטלפון תיראה ליד המפה
+    function say(a, b, kind){
+      eqEl.textContent = a; hintEl.textContent = b;
+      msgEl.className = 'dr-msg' + (kind ? ' ' + kind : '');
+      msgEl.innerHTML = '';
+      msgEl.appendChild(make('b', '', a)); msgEl.appendChild(make('span', '', b));
+    }
     function prompt(){
       var s = list()[at];
       if(s === 'find') say('לחצו על הבניין במפה', 'המקום נמצא בצד שכתוב בשורה המסומנת, לפי הכיוון שאליו מצביע החץ.');
@@ -2042,9 +2056,9 @@
     function press(b){
       if(done) return;
       var s = list()[at];
-      if(s === 'find'){ say('כבר עצרתם', 'עכשיו לחצו על הבניין המתאים במפה.'); return; }
+      if(s === 'find'){ say('כבר עצרתם', 'עכשיו לחצו על הבניין המתאים במפה.', 'no'); return; }
       var need = s === 'on' ? 'go' : s;
-      if(b !== need){ say('עוד לא. קראו שוב', TIP[s]); return; }
+      if(b !== need){ say('עוד לא. קראו שוב', TIP[s], 'no'); return; }
       if(s === 'left' || s === 'right') turn(s);
       if(s !== 'stop'){
         var n = at === ROUTES[ri].steps.length - 1 ? 0.5 : 1, d = DELTA[face];
@@ -2056,13 +2070,13 @@
 
     function choose(id){
       if(done) return;
-      if(list()[at] !== 'find'){ say('עוד לא הגעתם', 'בצעו קודם את ההוראה המסומנת.'); return; }
+      if(list()[at] !== 'find'){ say('עוד לא הגעתם', 'בצעו קודם את ההוראה המסומנת.', 'no'); return; }
       var r = ROUTES[ri];
-      if(id !== r.goal){ say('לא הבניין הזה', 'בדקו לאן מצביע החץ, ואז חפשו: ' + sideWord() + (r.side === 'right' ? ' ("ע(א)לימין").' : ' ("ע(אל)שמאל").')); return; }
+      if(id !== r.goal){ say('לא הבניין הזה', 'בדקו לאן מצביע החץ, ואז חפשו: ' + sideWord() + (r.side === 'right' ? ' ("ע(א)לימין").' : ' ("ע(אל)שמאל").'), 'no'); return; }
       done = true; at++;
       var p = PLACES.filter(function(x){ return x.id === id; })[0];
       drawSteps(); drawMap();
-      say('הגעתם: ' + p.ar, p.he + '. עכשיו נסו מסלול אחר, או בחרו למי מדברים.');
+      say('הגעתם: ' + p.ar, p.he + '. עכשיו נסו מסלול אחר, או בחרו למי מדברים.', 'ok');
     }
 
     function start(){
@@ -3332,7 +3346,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
-  }, {threshold:0.12}) : null;
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
+  }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
 })();

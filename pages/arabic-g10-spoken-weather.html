@@ -16,9 +16,9 @@
 <meta name="twitter:title" content="מזג אוויר בערבית מדוברת | ערבית · כיתה י׳ | נדב כץ">
 <meta name="twitter:description" content="עונות השנה, שמש וגשם, חם וקר: כל המילים בטבלאות, עם תעתיק ותרגום. אחר כך נגיד מה מזג האוויר היום , מה היה אתמול , מה יהיה מחר , ומה כדאי ללבוש.">
 <meta name="katz:subject" content="ערבית">
-<meta name="katz:level" content="ערבית מדוברת · כיתה י׳">
+<meta name="katz:level" content="ערבית מדוברת">
 <meta name="katz:kind" content="דף לימוד">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"מזג אוויר בערבית מדוברת | ערבית · כיתה י׳ | נדב כץ","description":"עונות השנה, שמש וגשם, חם וקר: כל המילים בטבלאות, עם תעתיק ותרגום. אחר כך נגיד מה מזג האוויר היום , מה היה אתמול , מה יהיה מחר , ומה כדאי ללבוש.","inLanguage":"he","learningResourceType":"Lesson","educationalLevel":"ערבית מדוברת · כיתה י׳","typicalAgeRange":"15-16","teaches":"מזג אוויר בערבית מדוברת","isAccessibleForFree":true,"author":{"@type":"Person","name":"נדב כץ"},"publisher":{"@type":"Organization","name":"נדב כץ"},"educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"ערבית","educationalFramework":"תכנית הלימודים של משרד החינוך"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"מזג אוויר בערבית מדוברת | ערבית · כיתה י׳ | נדב כץ","description":"עונות השנה, שמש וגשם, חם וקר: כל המילים בטבלאות, עם תעתיק ותרגום. אחר כך נגיד מה מזג האוויר היום , מה היה אתמול , מה יהיה מחר , ומה כדאי ללבוש.","inLanguage":"he","learningResourceType":"Lesson","educationalLevel":"ערבית מדוברת","typicalAgeRange":"15-16","teaches":"מזג אוויר בערבית מדוברת","isAccessibleForFree":true,"author":{"@type":"Person","name":"נדב כץ"},"publisher":{"@type":"Organization","name":"נדב כץ"},"educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"ערבית","educationalFramework":"תכנית הלימודים של משרד החינוך"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&family=Secular+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1436,7 +1436,7 @@
     </div>
     <div class="badge-group">
       <span class="badge"><span class="dot"></span> ערבית · כיתה י׳</span>
-      <span class="level-pill" title="רמת התכנית">ערבית מדוברת · כיתה י׳</span>
+      <span class="level-pill" title="רמת התכנית">ערבית מדוברת</span>
     </div>
   </div>
 </header>
@@ -3278,7 +3278,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
-  }, {threshold:0.12}) : null;
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
+  }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
 })();

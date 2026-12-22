@@ -1010,14 +1010,15 @@
   .en-block{display:block; direction:ltr; text-align:left; font-family:var(--body); font-weight:700; color:var(--blue-deep); line-height:1.9; margin-top:8px; letter-spacing:.1px;}
   .hl{color:var(--blue); font-weight:800; border-bottom:2px solid var(--gold);}
   /* Hebrew-primary section chrome reads right-to-left; the English H1 stays left */
-  #examples h2, #summary .summary h2, section .section-eyebrow{direction:rtl; text-align:right;}
+  #summary .summary h2, section .section-eyebrow{direction:rtl; text-align:right;}
+  #examples h2{direction:ltr; text-align:left;}
   .hero .eyebrow{letter-spacing:.14em;}
   .example-head .formula{direction:ltr; unicode-bidi:isolate; font-family:var(--body); font-weight:800; font-size:1.12rem; color:var(--blue-deep);}
   .concept h3{font-family:var(--disp); letter-spacing:.2px;}
   .concept h3 .he-inline{font-weight:500; font-size:.72em;}
   .wrong-x{color:var(--bad); text-decoration:line-through; text-decoration-color:var(--bad); font-weight:700;}
   .ps-input-wide{width:172px;}
-  .ps-input-sentence{width:300px; max-width:100%;}
+  .ps-input.ps-input-sentence{display:block; width:100%; max-width:460px; margin-top:6px;}
   .ps-formtag{flex:none; width:26px; height:26px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-family:var(--disp); font-weight:700; font-size:1rem; color:#fff; background:var(--gold-strong);}
   .ps-conj-3 .ps-formcol{font-family:var(--disp); font-weight:800; font-size:1.15rem; color:var(--gold-strong); text-align:center; width:34px;}
   .ps-conj-3 .ps-3rdcell{background:rgba(157,36,73,.08); border-color:rgba(157,36,73,.30); color:var(--blue-deep);}
@@ -1032,9 +1033,9 @@
 
   /* ===== the interactive worksheet ===== */
   .ps-lab{padding:6px 4px 4px;}
-  .ps-instr{font-size:1.02rem; color:var(--ink-soft); margin:0 0 20px; line-height:1.7;}
+  .ps-instr{text-align:start; font-size:1.02rem; color:var(--ink-soft); margin:0 0 20px; line-height:1.7;}
   .ps-instr b{color:var(--blue-deep);}
-  .ps-instr .he-inline{margin-inline-start:6px;}
+  .ps-instr .he{margin-top:6px;}
   .ps-rows{display:flex; flex-direction:column; gap:14px;}
   .ps-row{display:flex; align-items:center; gap:14px; background:var(--surface); border:1px solid var(--line);
     border-radius:16px; padding:16px 18px; box-shadow:var(--shadow-soft); transition:border-color .2s, background .2s;}
@@ -1525,28 +1526,28 @@
         <table class="ad-table" dir="ltr">
           <thead><tr><th scope="col">Phrase</th><th scope="col" class="ad-he">בעברית</th><th scope="col" class="ad-he">איפה מתאים</th></tr></thead>
           <tbody>
-            <tr class="ad-group"><th colspan="3" scope="colgroup"><span class="ad-gen">1. Agree strongly</span> <span class="ad-ghe">הסכמה מלאה</span></th></tr>
+            <tr class="ad-group"><th colspan="3" scope="colgroup" dir="ltr"><span class="ad-gen">1. Agree strongly</span> <span class="ad-ghe">הסכמה מלאה</span></th></tr>
             <tr><td class="ad-en"><span class="ad-star" title="start here">★</span> I totally agree.</td><td class="ad-he">אני לגמרי מסכים/ה.</td><td class="ad-he ad-fit">בכל מקום</td></tr>
             <tr><td class="ad-en"><span class="ad-star" title="start here">★</span> Absolutely, you're right.</td><td class="ad-he">בהחלט, את/ה צודק/ת.</td><td class="ad-he ad-fit">חברים, כיתה</td></tr>
             <tr><td class="ad-en">I couldn't agree more.</td><td class="ad-he">אני מסכים/ה במאה אחוז.</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
             <tr><td class="ad-en">Exactly!</td><td class="ad-he">בדיוק!</td><td class="ad-he ad-fit">חברים, כיתה</td></tr>
           </tbody>
           <tbody>
-            <tr class="ad-group"><th colspan="3" scope="colgroup"><span class="ad-gen">2. Agree</span> <span class="ad-ghe">הסכמה</span></th></tr>
+            <tr class="ad-group"><th colspan="3" scope="colgroup" dir="ltr"><span class="ad-gen">2. Agree</span> <span class="ad-ghe">הסכמה</span></th></tr>
             <tr><td class="ad-en"><span class="ad-star" title="start here">★</span> I agree.</td><td class="ad-he">אני מסכים/ה.</td><td class="ad-he ad-fit">בכל מקום</td></tr>
             <tr><td class="ad-en">I agree with you.</td><td class="ad-he">אני מסכים/ה איתך.</td><td class="ad-he ad-fit">חברים, כיתה</td></tr>
             <tr><td class="ad-en">That's a good point.</td><td class="ad-he">זו נקודה טובה.</td><td class="ad-he ad-fit">חברים, כיתה</td></tr>
             <tr><td class="ad-en"><span class="ad-star" title="start here">★</span> I'm inclined to agree.</td><td class="ad-he">אני נוטה להסכים.</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
           </tbody>
           <tbody>
-            <tr class="ad-group"><th colspan="3" scope="colgroup"><span class="ad-gen">3. Agree partly</span> <span class="ad-ghe">הסכמה חלקית</span></th></tr>
+            <tr class="ad-group"><th colspan="3" scope="colgroup" dir="ltr"><span class="ad-gen">3. Agree partly</span> <span class="ad-ghe">הסכמה חלקית</span></th></tr>
             <tr><td class="ad-en">I agree up to a point.</td><td class="ad-he">אני מסכים/ה במידה מסוימת.</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
             <tr><td class="ad-en">I partly agree.</td><td class="ad-he">אני מסכים/ה חלקית.</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
             <tr><td class="ad-en">That's true, but ...</td><td class="ad-he">זה נכון, אבל ...</td><td class="ad-he ad-fit">בכל מקום</td></tr>
             <tr><td class="ad-en">You may be right, but ...</td><td class="ad-he">אולי את/ה צודק/ת, אבל ...</td><td class="ad-he ad-fit">חברים, כיתה</td></tr>
           </tbody>
           <tbody>
-            <tr class="ad-group"><th colspan="3" scope="colgroup"><span class="ad-gen">4. Disagree politely</span> <span class="ad-ghe">אי-הסכמה בנימוס</span></th></tr>
+            <tr class="ad-group"><th colspan="3" scope="colgroup" dir="ltr"><span class="ad-gen">4. Disagree politely</span> <span class="ad-ghe">אי-הסכמה בנימוס</span></th></tr>
             <tr><td class="ad-en"><span class="ad-star" title="start here">★</span> I'm afraid I don't agree.</td><td class="ad-he">לצערי אני לא מסכים/ה.</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
             <tr><td class="ad-en"><span class="ad-star" title="start here">★</span> I see your point, but I disagree.</td><td class="ad-he">אני מבין/ה את הנקודה, אבל לא מסכים/ה.</td><td class="ad-he ad-fit">בכל מקום</td></tr>
             <tr><td class="ad-en"><span class="ad-star" title="start here">★</span> I'm not convinced.</td><td class="ad-he">אני לא משוכנע/ת.</td><td class="ad-he ad-fit">בכל מקום</td></tr>
@@ -1555,20 +1556,20 @@
             <tr><td class="ad-en">I see it differently.</td><td class="ad-he">אני רואה את זה אחרת.</td><td class="ad-he ad-fit">בכל מקום</td></tr>
           </tbody>
           <tbody>
-            <tr class="ad-group"><th colspan="3" scope="colgroup"><span class="ad-gen">5. Disagree strongly but politely</span> <span class="ad-ghe">אי-הסכמה נחרצת, ועדיין בנימוס</span></th></tr>
+            <tr class="ad-group"><th colspan="3" scope="colgroup" dir="ltr"><span class="ad-gen">5. Disagree strongly but politely</span> <span class="ad-ghe">אי-הסכמה נחרצת, ועדיין בנימוס</span></th></tr>
             <tr><td class="ad-en">I respect your opinion, but I strongly disagree.</td><td class="ad-he">אני מכבד/ת את דעתך, אבל ממש לא מסכים/ה.</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
             <tr><td class="ad-en">I'm sorry, but I don't agree at all.</td><td class="ad-he">אני מצטער/ת, אבל אני בכלל לא מסכים/ה.</td><td class="ad-he ad-fit">חברים, כיתה</td></tr>
             <tr><td class="ad-en">I'm afraid I have to disagree.</td><td class="ad-he">לצערי אני חייב/ת להביע אי-הסכמה.</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
           </tbody>
           <tbody>
-            <tr class="ad-group"><th colspan="3" scope="colgroup"><span class="ad-gen">6. Ask for an opinion</span> <span class="ad-ghe">לבקש דעה</span></th></tr>
+            <tr class="ad-group"><th colspan="3" scope="colgroup" dir="ltr"><span class="ad-gen">6. Ask for an opinion</span> <span class="ad-ghe">לבקש דעה</span></th></tr>
             <tr><td class="ad-en">What do you think?</td><td class="ad-he">מה דעתך?</td><td class="ad-he ad-fit">בכל מקום</td></tr>
             <tr><td class="ad-en">Do you agree?</td><td class="ad-he">האם את/ה מסכים/ה?</td><td class="ad-he ad-fit">בכל מקום</td></tr>
             <tr><td class="ad-en">How do you feel about ...?</td><td class="ad-he">מה דעתך על ...?</td><td class="ad-he ad-fit">חברים, כיתה</td></tr>
             <tr><td class="ad-en">What is your opinion on this?</td><td class="ad-he">מה דעתך בנושא הזה?</td><td class="ad-he ad-fit">כיתה</td></tr>
           </tbody>
           <tbody>
-            <tr class="ad-group"><th colspan="3" scope="colgroup"><span class="ad-gen">7. Give an opinion</span> <span class="ad-ghe">להביע דעה</span></th></tr>
+            <tr class="ad-group"><th colspan="3" scope="colgroup" dir="ltr"><span class="ad-gen">7. Give an opinion</span> <span class="ad-ghe">להביע דעה</span></th></tr>
             <tr><td class="ad-en">I think (that) ...</td><td class="ad-he">אני חושב/ת ש...</td><td class="ad-he ad-fit">בכל מקום</td></tr>
             <tr><td class="ad-en">In my opinion, ...</td><td class="ad-he">לדעתי, ...</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
             <tr><td class="ad-en">I believe (that) ...</td><td class="ad-he">אני מאמין/ה ש...</td><td class="ad-he ad-fit">כיתה, מבחן</td></tr>
@@ -1717,8 +1718,8 @@
       </div>
       <div class="grapher-body">
         <div class="ps-lab" dir="ltr">
-          <p class="ps-instr">Rows 1 to 4: is it <b>polite</b> or <b>rude</b>? Rows 5 to 8: choose the <b>right words</b>. Rows 9 and 10: <b>type the whole sentence</b>.
-            <span class="he-inline">שורה 1 היא דוגמה פתורה. בשורות 9 ו-10 מקלידים משפט שלם.</span></p>
+          <p class="ps-instr" dir="ltr">Rows 1 to 4: is it <b>polite</b> or <b>rude</b>? Rows 5 to 8: choose the <b>right words</b>. Rows 9 and 10: <b>type the whole sentence</b>.
+            <span class="he">שורה 1 היא דוגמה פתורה. בשורות 9 ו-10 מקלידים משפט שלם.</span></p>
           <div class="ps-rows" id="psRows"></div>
           <div class="ps-foot">
             <button class="ps-btn ps-check" id="psCheck">Check</button>
@@ -2025,15 +2026,16 @@
     }
     function clearMark(row){ row.classList.remove('correct','wrong'); var m = row.querySelector('.ps-mark'); if(m && !row.classList.contains('is-example')) m.textContent = ''; }
     function doCheck(){
-      var right = 0, total = 0;
+      var right = 0, total = 0, empty = 0;
       state.forEach(function(st){
-        if(st.row.example){ right++; total++; return; }
+        if(st.row.example) return;
         total++;
+        if(!norm(st.get())){ clearMark(st.el); empty++; return; }
         var ok = [st.row.answer].concat(st.row.alt || []).some(function(a){ return norm(st.get()) === norm(a); });
         st.el.classList.remove('correct','wrong'); st.el.classList.add(ok ? 'correct' : 'wrong');
         st.mark.textContent = ok ? '✓' : '✗'; if(ok) right++;
       });
-      scoreEl.textContent = right + ' / ' + total + '  ' + (right === total ? '- well done!' : '');
+      scoreEl.textContent = right + ' / ' + total + '  ' + (right === total ? 'well done!' : empty ? '(' + empty + ' empty)' : '');
       scoreEl.className = 'ps-score' + (right === total ? ' all-good' : '');
     }
     checkBtn.addEventListener('click', doCheck);
@@ -2042,7 +2044,7 @@
   })();
   /* ===== Practice quiz (paginated by sub-topic) ===== */
   var sets = [
-    { title:'What does it mean? · משמעות', qs:[
+    { title:'<bdi dir="ltr">What does it mean?</bdi> · משמעות', qs:[
       {type:'mc', text:'“I’m not convinced.” means:', options:['אני לא מבין/ה.', 'אני לא משוכנע/ת.', 'אני לא מעוניין/ת.', 'אני לא מופתע/ת.'], correct:1, explain:'convinced = משוכנע. זו דרך מנומסת לומר שהרעיון עוד לא שכנע אתכם.', src:['English · speaking']},
       {type:'mc', text:'What does “I’m afraid” do in “I’m afraid I don’t agree”?', options:['It shows real fear.', 'It makes the sentence angry.', 'It asks for help.', 'It makes the sentence softer.'], correct:3, explain:'לפני אי-הסכמה הביטוי מרכך, קרוב למילה “לצערי”. אין כאן פחד.', src:['English · speaking']},
       {type:'mc', text:'Someone says: “I couldn’t agree more.” This person ...', options:['agrees completely', 'agrees only a little', 'disagrees politely', 'has no opinion'], correct:0, explain:'פירוש המשפט: אי אפשר להסכים יותר מזה, כלומר הסכמה מלאה.', src:['English · speaking']},
@@ -2050,7 +2052,7 @@
       {type:'mc', text:'You agree with half of an idea, but not with all of it. Which phrase fits?', options:['Absolutely, you’re right.', 'I partly agree.', 'I don’t agree at all.', 'What do you think?'], correct:1, explain:'partly = חלקית. מסכימים עם חלק מהרעיון ולא עם כולו.', src:['English · speaking']},
       {type:'mc', text:'Someone says: “I’m inclined to agree.” How sure is this person?', options:['They lean towards yes, but carefully.', 'They are completely sure.', 'They refuse to answer.', 'They are sure it is wrong.'], correct:0, explain:'inclined to = נוטה. זו הסכמה זהירה, לא מוחלטת.', src:['English · speaking']}
     ]},
-    { title:'Polite or rude? · מנומס או גס', qs:[
+    { title:'<bdi dir="ltr">Polite or rude?</bdi> · מנומס או גס', qs:[
       {type:'mc', text:'Which answer is rude?', options:['I’m not sure about that.', 'I see it differently.', 'That’s a stupid idea.', 'I’m afraid I don’t agree.'], correct:2, explain:'stupid היא מילה פוגעת. שלושת המשפטים האחרים מביעים אי-הסכמה בנימוס.', src:['English · speaking']},
       {type:'mc', text:'Which answer is polite?', options:['You know nothing about this subject.', 'Wrong again, as always.', 'Stop talking nonsense.', 'You may be right, but I’m not sure.'], correct:3, explain:'המשפט משאיר מקום לדעה של האחר, ואחרי but באה הדעה שלכם.', src:['English · speaking']},
       {type:'mc', text:'What is the main problem with “No, you’re wrong”?', options:['It is too long.', 'It attacks the person, not the idea.', 'It has a grammar mistake.', 'It is only for writing.'], correct:1, explain:'המשפט נכון מבחינה דקדוקית, אבל הוא מדבר על האדם: you’re wrong.', src:['English · speaking']},
@@ -3237,7 +3239,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
-  }, {threshold:0.12}) : null;
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
+  }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
 })();

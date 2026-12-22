@@ -1008,16 +1008,18 @@
   .he-inline{direction:rtl; unicode-bidi:isolate; color:var(--ink-soft); font-size:.94em;}
   .en, .en-block, .en b{direction:ltr; unicode-bidi:isolate;}
   .en-block{display:block; direction:ltr; text-align:left; font-family:var(--body); font-weight:700; color:var(--blue-deep); line-height:1.9; margin-top:8px; letter-spacing:.1px;}
+  .nw{white-space:nowrap;}
   .hl{color:var(--blue); font-weight:800; border-bottom:2px solid var(--gold);}
   /* Hebrew-primary section chrome reads right-to-left; the English H1 stays left */
-  #examples h2, #summary .summary h2, section .section-eyebrow{direction:rtl; text-align:right;}
+  #summary .summary h2, section .section-eyebrow{direction:rtl; text-align:right;}
+  #examples h2{direction:ltr; text-align:left;}
   .hero .eyebrow{letter-spacing:.14em;}
   .example-head .formula{direction:ltr; unicode-bidi:isolate; font-family:var(--body); font-weight:800; font-size:1.12rem; color:var(--blue-deep);}
   .concept h3{font-family:var(--disp); letter-spacing:.2px;}
   .concept h3 .he-inline{font-weight:500; font-size:.72em;}
   .wrong-x{color:var(--bad); text-decoration:line-through; text-decoration-color:var(--bad); font-weight:700;}
   .ps-input-wide{width:172px;}
-  .ps-input-sentence{display:block; width:460px; max-width:100%;}
+  .ps-input.ps-input-sentence{display:block; width:100%; max-width:460px; margin-top:6px;}
 
   /* ===== the interactive worksheet ===== */
   .ps-lab{padding:6px 4px 4px;}
@@ -1037,6 +1039,7 @@
 
   /* option chips (circle / choose) */
   .ps-opts{display:inline-flex; gap:8px; flex-wrap:wrap; vertical-align:middle; margin:0 4px;}
+  .ps-keep{display:inline-flex; align-items:baseline; gap:4px; white-space:nowrap;}
   .ps-opt{font-family:var(--body); font-weight:700; font-size:1rem; color:var(--blue-deep); background:var(--surface-2);
     border:1.5px solid var(--line-strong); border-radius:999px; padding:5px 15px; cursor:pointer; transition:all .18s;}
   .ps-opt:hover{border-color:var(--blue); color:var(--blue);}
@@ -1103,6 +1106,7 @@
   .pt-h{font-family:var(--disp); color:var(--blue-deep); font-size:1.2rem; margin:28px 4px 12px; text-align:left;}
   .pt-note{margin-top:14px; color:var(--ink-soft); font-size:1rem;}
   .pt-note .he{margin-bottom:6px;}
+  .pt-note .en-block{margin:0 0 10px;}
   /* short three column tables: they stay a table on a phone */
   .rs-table{width:100%; table-layout:fixed; border-collapse:collapse; font-family:var(--body); font-size:1.02rem; line-height:1.45;}
   .rs-table th, .rs-table td{border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:middle; overflow-wrap:break-word;}
@@ -1552,11 +1556,13 @@
             <tr><td class="pt-name"><b>might</b><span class="pt-form">no change</span></td><td class="pt-act" data-l="Direct">"I <b class="pt-be">might take</b> photos."</td><td class="pt-pas" data-l="Reported">She said that she <b class="pt-be">might take</b> photos.</td></tr>
           </tbody>
         </table>
-        <div class="pt-note"><span class="he">הפועל <span class="en">be</span> משתנה באותה דרך: <span class="en">am, is → was</span>, ובצורת הרבים <span class="en">are → were</span>.</span>
-          <span class="he">גם השלילה זזה: <span class="en">do not take → did not take</span>, <span class="en">did not take → had not taken</span>, <span class="en">will not → would not</span>.</span>
-          <span class="he">שתי שורות נפגשות באותה צורה: גם <span class="en">have taken</span> וגם <span class="en">took</span> נעשים <span class="en">had taken</span>.</span>
-          <span class="he">בטקסטים תפגשו גם <span class="en">Past Simple</span> שלא השתנה, וגם <span class="en">must</span> שלא השתנה. בתרגילים כותבים את הצורה שבטבלה.</span>
-          <span class="he">האיסור <span class="en">must not</span> נשאר בדרך כלל כמו שהוא: <span class="en">She said that we must not take photos</span>.</span>
+        <div class="pt-note"><span class="he">הפועל <span class="en">be</span> משתנה באותה דרך: <span class="en nw">am, is → was</span>, ובצורת הרבים <span class="en nw">are → were</span>.</span>
+          <span class="he">גם השלילה זזה:</span>
+          <span class="en-block">do not take → did not take<br>did not take → had not taken<br>will not → would not</span>
+          <span class="he">שתי שורות נפגשות באותה צורה: גם <span class="en nw">have taken</span> וגם <span class="en">took</span> נעשים <span class="en nw">had taken</span>.</span>
+          <span class="he">בטקסטים תפגשו גם <span class="en nw">Past Simple</span> שלא השתנה, וגם <span class="en">must</span> שלא השתנה. בתרגילים כותבים את הצורה שבטבלה.</span>
+          <span class="he">האיסור <span class="en nw">must not</span> נשאר בדרך כלל כמו שהוא:</span>
+          <span class="en-block">She said that we must not take photos.</span>
           <span class="he">מאיפה מתחילים? ממשפטים רגילים עם <span class="en">say</span> ו-<span class="en">tell</span>. בתוכנית הלימודים שינוי הזמן שייך ל-4 ול-5 יחידות.</span></div>
         <h3 class="pt-h">Every type of sentence</h3>
         <table class="pt-table">
@@ -1607,7 +1613,8 @@
             <tr><td>your</td><td><b>my, our, his, her, their</b></td><td><span class="he">לפי מי שדיברו אליו</span></td></tr>
           </tbody>
         </table>
-        <div class="pt-note"><span class="he">אם אתם מדווחים על משהו שאתם עצמכם אמרתם, <span class="en">I</span> נשאר <span class="en">I</span>: <span class="en">I said that I was tired</span>.</span></div>
+        <div class="pt-note"><span class="he">אם אתם מדווחים על משהו שאתם עצמכם אמרתם, <span class="en">I</span> נשאר <span class="en">I</span>:</span>
+          <span class="en-block">I said that I was tired.</span></div>
       </div>
     </div>
   </section>
@@ -1822,7 +1829,7 @@
       <h2>Remember</h2>
       <ul>
         <li><span class="tick">1</span><span class="he">אחרי <span class="en">said, told, asked</span> הזמן זז צעד אחד אחורה. הווה נעשה עבר, ועבר נעשה <b class="en">had + V3</b>.</span></li>
-        <li><span class="tick">2</span><span class="he">משתנים: <b class="en">will → would, can → could, may → might, must → had to</b>. לא משתנים: <b class="en">should, could, would, might</b>.</span></li>
+        <li><span class="tick">2</span><span class="he">משתנים: <b class="en nw">will → would</b>, <b class="en nw">can → could</b>, <b class="en nw">may → might</b>, <b class="en nw">must → had to</b>. לא משתנים: <b class="en">should, could, would, might</b>.</span></li>
         <li><span class="tick">3</span><span class="he">אחרי <b class="en">tell</b> כותבים למי אמרו. אחרי <b class="en">say</b> לא.</span></li>
         <li><span class="tick">4</span><span class="he">שאלה נעשית משפט רגיל: <b class="en">if</b> או מילת שאלה, אחר כך נושא, ואז פועל.</span></li>
         <li><span class="tick">5</span><span class="he">הוראה ובקשה נמסרות עם <b class="en">to</b>, ובשלילה עם <b class="en">not to</b>.</span></li>
@@ -1983,13 +1990,20 @@
             var b = document.createElement('button'); b.className = 'ps-opt'; b.type = 'button'; b.textContent = op;
             b.addEventListener('click', function(){
               if(r.example) return;
-              Array.prototype.forEach.call(group.children, function(c){ c.classList.remove('picked'); });
+              Array.prototype.forEach.call(group.querySelectorAll('.ps-opt'), function(c){ c.classList.remove('picked'); });
               b.classList.add('picked'); st.value = op; clearMark(row);
             });
             if(r.example && op === r.answer){ b.classList.add('picked'); }
             group.appendChild(b);
           });
           if(r.example) st.value = r.answer;
+          if(/^[.?!,]+$/.test(r.post || '')){
+            // a closing mark alone stays on one line with the last button
+            var keep = document.createElement('span'); keep.className = 'ps-keep';
+            keep.appendChild(group.lastChild);
+            var end = document.createElement('span'); end.className = 'ps-post'; end.textContent = r.post; keep.appendChild(end);
+            group.appendChild(keep);
+          }
           sent.appendChild(group);
           st.get = function(){ return st.value; };
         } else {
@@ -2002,7 +2016,7 @@
           sent.appendChild(inp);
           st.get = function(){ return inp.value; };
         }
-        if(r.post){ var post = document.createElement('span'); post.className = 'ps-post'; post.textContent = (r.post === '.' ? '' : ' ') + r.post; sent.appendChild(post); }
+        if(r.post && !/^[.?!,]+$/.test(r.post)){ var post = document.createElement('span'); post.className = 'ps-post'; post.textContent = ' ' + r.post; sent.appendChild(post); }
         if(r.why){ var why = document.createElement('span'); why.className = 'ps-why he'; why.textContent = r.why; sent.appendChild(why); }
         row.appendChild(sent);
         var mark = document.createElement('span'); mark.className = 'ps-mark'; row.appendChild(mark);
@@ -2034,19 +2048,19 @@
   /* ===== Practice quiz (paginated by sub-topic) ===== */
   var sets = [
     { title:'The tense moves back · הזמן זז אחורה', qs:[
-      {type:'mc', text:'"I need a new bag." → She said that she ___ a new bag.', options:['needs', 'needed', 'has needed', 'will need'], correct:1, explain:'הווה פשוט נעשה עבר פשוט: <span class="en">need → needed</span>.', src:['English · reported speech']},
+      {type:'mc', text:'"I need a new bag." → She said that she ___ a new bag.', options:['needs', 'needed', 'has needed', 'will need'], correct:1, explain:'הווה פשוט נעשה עבר פשוט: <span class="en nw">need → needed</span>.', src:['English · reported speech']},
       {type:'mc', text:'"We are waiting outside." → They said that they ___ outside.', options:['were waiting', 'are waiting', 'had waited', 'was waiting'], correct:0, explain:'הווה ממושך נעשה עבר ממושך. הנושא <span class="en">they</span> ברבים, ולכן <span class="en">were waiting</span>.', src:['English · reported speech']},
-      {type:'mc', text:'"I have lost my keys." → He said that he ___ his keys.', options:['has lost', 'have lost', 'is losing', 'had lost'], correct:3, explain:'הווה מושלם נעשה עבר מושלם: <span class="en">have lost → had lost</span>.', src:['English · reported speech']},
+      {type:'mc', text:'"I have lost my keys." → He said that he ___ his keys.', options:['has lost', 'have lost', 'is losing', 'had lost'], correct:3, explain:'הווה מושלם נעשה עבר מושלם: <span class="en nw">have lost → had lost</span>.', src:['English · reported speech']},
       {type:'mc', text:'"I sent the email." → She said that she ___ the email.', options:['sends', 'has sent', 'had sent', 'had send'], correct:2, explain:'עבר פשוט נעשה עבר מושלם: <span class="en">had</span> ואחריו הצורה השלישית, <span class="en">sent</span>.', src:['English · reported speech']},
       {type:'mc', text:'"I will pay for the tickets." → He said that he ___ for the tickets.', options:['will pay', 'would pay', 'would paid', 'had paid'], correct:1, explain:'המילה <span class="en">will</span> נעשית <span class="en">would</span>, ואחריה פועל הבסיס <span class="en">pay</span>.', src:['English · reported speech']},
-      {type:'mc', text:'"They were sleeping." → She said that they ___.', options:['had been sleeping', 'have been sleeping', 'are sleeping', 'had being sleeping'], correct:0, explain:'עבר ממושך נעשה עבר מושלם ממושך: <span class="en">were sleeping → had been sleeping</span>.', src:['English · reported speech']}
+      {type:'mc', text:'"They were sleeping." → She said that they ___.', options:['had been sleeping', 'have been sleeping', 'are sleeping', 'had being sleeping'], correct:0, explain:'עבר ממושך נעשה עבר מושלם ממושך: <span class="en nw">were sleeping</span> נעשה <span class="en nw">had been sleeping</span>.', src:['English · reported speech']}
     ]},
     { title:'Modals, time words and pronouns · פעלים מודאליים, מילות זמן וכינויי גוף', qs:[
       {type:'mc', text:'"I can fix it." → He said that he ___ it.', options:['can fix', 'could fixed', 'could fix', 'would fix'], correct:2, explain:'הפועל <span class="en">can</span> נעשה <span class="en">could</span>, ואחריו פועל הבסיס <span class="en">fix</span>.', src:['English · reported speech']},
       {type:'mc', text:'"I must leave." → She said that she ___.', options:['must left', 'had to leave', 'has to leave', 'had leave'], correct:1, explain:'הפועל <span class="en">must</span> נעשה <span class="en">had to</span>, ואחריו פועל הבסיס <span class="en">leave</span>.', src:['English · reported speech']},
       {type:'mc', text:'"You should rest." → The doctor said that I ___.', options:['had should rest', 'would rest', 'shall rest', 'should rest'], correct:3, explain:'הפועל <span class="en">should</span> שייך לקבוצה שלא משתנה, יחד עם <span class="en">could, would, might</span>.', src:['English · reported speech']},
       {type:'mc', text:'"It may rain." → He said that it ___ rain.', options:['might', 'may', 'must', 'had to'], correct:0, explain:'הפועל <span class="en">may</span> נעשה <span class="en">might</span>. המשמעות נשארת אפשרות.', src:['English · reported speech']},
-      {type:'mc', text:'"I saw the film yesterday." → A month later: She said that she ___.', options:['had seen the film the next day', 'had seen the film that day', 'had seen the film the day before', 'has seen the film yesterday'], correct:2, explain:'שני שינויים: <span class="en">saw → had seen</span>, ו-<span class="en">yesterday</span> נעשה <span class="en">the day before</span>, כלומר יום לפני השיחה.', src:['English · reported speech']},
+      {type:'mc', text:'"I saw the film yesterday." → A month later: She said that she ___.', options:['had seen the film the next day', 'had seen the film that day', 'had seen the film the day before', 'has seen the film yesterday'], correct:2, explain:'שני שינויים: <span class="en nw">saw → had seen</span>, ו-<span class="en">yesterday</span> נעשה <span class="en">the day before</span>, כלומר יום לפני השיחה.', src:['English · reported speech']},
       {type:'mc', text:'"You can use your books," the teacher told our class. → The teacher said that we could use ___ books.', options:['your', 'their', 'my', 'our'], correct:3, explain:'הדברים נאמרו לכיתה שלנו, ולכן <span class="en">you</span> נעשה <span class="en">we</span>, ו-<span class="en">your</span> נעשה <span class="en">our</span>.', src:['English · reported speech']}
     ]},
     { title:'say, tell and questions · say, tell ושאלות', qs:[
@@ -2061,16 +2075,16 @@
       {type:'mc', text:'"Open your books." → The teacher told us ___ our books.', options:['open', 'to open', 'that open', 'opening'], correct:1, explain:'הוראה נמסרת עם <span class="en">to</span> ופועל בסיס: <span class="en">told us to open</span>.', src:['English · reported speech']},
       {type:'mc', text:'"Don’t touch the paint." → He told me ___ the paint.', options:['to don’t touch', 'don’t touch', 'not touch', 'not to touch'], correct:3, explain:'בהוראה בשלילה כותבים <span class="en">not to</span> ואחריו פועל בסיס. המילה <span class="en">don’t</span> נעלמת.', src:['English · reported speech']},
       {type:'mc', text:'"Please wait for me." → She asked us ___.', options:['to wait for her', 'wait for her', 'to wait for me', 'that we wait for me'], correct:0, explain:'בקשה: <span class="en">asked us to wait</span>. היא דיברה על עצמה, ולכן <span class="en">me</span> נעשה <span class="en">her</span>.', src:['English · reported speech']},
-      {type:'mc', text:'He is on the phone now: "I am hungry." → He says that he ___ hungry.', options:['was', 'is', 'had been', 'were'], correct:1, explain:'פועל הדיווח <span class="en">says</span> עומד בהווה, ולכן הזמן לא זז. רק הגוף משתנה: <span class="en">I am → he is</span>.', src:['English · reported speech']},
+      {type:'mc', text:'He is on the phone now: "I am hungry." → He says that he ___ hungry.', options:['was', 'is', 'had been', 'were'], correct:1, explain:'פועל הדיווח <span class="en">says</span> עומד בהווה, ולכן הזמן לא זז. רק הגוף משתנה: <span class="en nw">I am → he is</span>.', src:['English · reported speech']},
       {type:'mc', text:'In which sentence is the present tense correct after "said"?', options:['He said that he is late that morning.', 'He said that I am late the day before.', 'He said that the moon goes around the earth.', 'He said that they are waiting for us then.'], correct:2, explain:'זאת עובדה שנכונה תמיד, ולכן ההווה יכול להישאר. בשאר המשפטים מדובר ברגע שכבר עבר.', src:['English · reported speech']},
       {type:'mc', text:'"Don’t be late," the driver said to us. Which report is correct?', options:['The driver said us not to be late.', 'The driver told us to not late.', 'The driver told us not be late.', 'The driver told us not to be late.'], correct:3, explain:'קודם <span class="en">told</span> ואחריו <span class="en">us</span>, ואז <span class="en">not to</span> ופועל הבסיס <span class="en">be</span>.', src:['English · reported speech']}
     ]},
     { title:'Challenge · אתגר', qs:[
       {type:'mc', text:'Find the mistake: "She asked me where did I work."', options:['asked → told', 'where did I work → where I worked', 'me → I', 'There is no mistake.'], correct:1, explain:'בדיווח על שאלה אין <span class="en">did</span> ואין היפוך: <span class="en">where I worked</span>.', src:['English · reported speech']},
-      {type:'mc', text:'"We are meeting here tomorrow," they said. Which report fits a month later, in another place?', options:['They said that they were meeting there the next day.', 'They said that they were meeting here tomorrow.', 'They said that they are meeting there the day before.', 'They said that they had met there the day before.'], correct:0, explain:'ארבעה שינויים: <span class="en">we → they</span>, <span class="en">are → were</span>, <span class="en">here → there</span>, <span class="en">tomorrow → the next day</span>.', src:['English · reported speech']},
+      {type:'mc', text:'"We are meeting here tomorrow," they said. Which report fits a month later, in another place?', options:['They said that they were meeting there the next day.', 'They said that they were meeting here tomorrow.', 'They said that they are meeting there the day before.', 'They said that they had met there the day before.'], correct:0, explain:'ארבעה שינויים: <span class="en nw">we → they</span>, <span class="en nw">are → were</span>, <span class="en nw">here → there</span>, <span class="en nw">tomorrow → the next day</span>.', src:['English · reported speech']},
       {type:'mc', text:'"He told me that he had already eaten." What were his words?', options:['"I am already eating."', '"I will already eat."', '"I have already eaten."', '"I had already eat."'], correct:2, explain:'הולכים אחורה בטבלה: <span class="en">had eaten</span> יכול לבוא מן <span class="en">have eaten</span>.', src:['English · reported speech']},
-      {type:'mc', text:'"Can you help me with my homework?" she asked me. Which report is correct?', options:['She asked me if I can help me with my homework.', 'She asked me could I help her with her homework.', 'She asked me that I could help her with her homework.', 'She asked me if I could help her with her homework.'], correct:3, explain:'שאלת כן או לא: <span class="en">if</span>, סדר רגיל, <span class="en">can → could</span>. הכינויים: <span class="en">you → I</span>, <span class="en">me → her</span>, <span class="en">my → her</span>.', src:['English · reported speech']},
-      {type:'mc', text:'"I won’t be here next week," he said. Which report fits a month later, in another place?', options:['He said that he won’t be there the week after.', 'He said that he wouldn’t be there the week after.', 'He said that he wouldn’t be here the week before.', 'He said that I wouldn’t be there the week after.'], correct:1, explain:'ארבעה שינויים: <span class="en">won’t → wouldn’t</span>, <span class="en">here → there</span>, <span class="en">next week → the week after</span>, והגוף <span class="en">I → he</span>.', src:['English · reported speech']},
+      {type:'mc', text:'"Can you help me with my homework?" she asked me. Which report is correct?', options:['She asked me if I can help me with my homework.', 'She asked me could I help her with her homework.', 'She asked me that I could help her with her homework.', 'She asked me if I could help her with her homework.'], correct:3, explain:'שאלת כן או לא: <span class="en">if</span>, סדר רגיל, <span class="en nw">can → could</span>. הכינויים: <span class="en nw">you → I</span>, <span class="en nw">me → her</span>, <span class="en nw">my → her</span>.', src:['English · reported speech']},
+      {type:'mc', text:'"I won’t be here next week," he said. Which report fits a month later, in another place?', options:['He said that he won’t be there the week after.', 'He said that he wouldn’t be there the week after.', 'He said that he wouldn’t be here the week before.', 'He said that I wouldn’t be there the week after.'], correct:1, explain:'ארבעה שינויים: <span class="en nw">won’t → wouldn’t</span>, <span class="en nw">here → there</span>, <span class="en nw">next week → the week after</span>, והגוף <span class="en nw">I → he</span>.', src:['English · reported speech']},
       {type:'mc', text:'"She asked me not to tell anyone." What were her words?', options:['"Please don’t tell anyone."', '"I don’t tell anyone."', '"You didn’t tell anyone."', '"Did you tell anyone?"'], correct:0, explain:'המבנה <span class="en">asked me not to</span> מוסר בקשה בשלילה, ולכן המקור הוא <span class="en">Please don’t</span>.', src:['English · reported speech']}
     ]}
   ];
@@ -3242,7 +3256,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
-  }, {threshold:0.12}) : null;
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
+  }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
 })();

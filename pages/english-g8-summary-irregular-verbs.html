@@ -2091,7 +2091,7 @@
       {type:'mc', text:'Complete the row: drink, drank, ___', options:['drinked', 'drunk', 'drank', 'drinken'], correct:1, explain:'<span class="he">משפחה 4, לפי הסדר <span class="en">i, a, u</span>: <span class="en">drink, drank, drunk</span>.</span>', src:['English · irregular verbs']},
       {type:'mc', text:'What is V3 of "write"?', options:['wrote', 'writed', 'written', 'writing'], correct:2, explain:'<span class="he">משפחה 4: <span class="en">write, wrote, written</span>. האות <span class="en">t</span> כפולה רק ב-<span class="en">V3</span>.</span>', src:['English · irregular verbs']}
     ]},
-    { title:'V2 or V3? · בוחרים צורה', qs:[
+    { title:'<bdi dir="ltr">V2 or V3?</bdi> · בוחרים צורה', qs:[
       {type:'mc', text:'Yesterday we ___ pizza for dinner. (eat)', options:['eaten', 'eats', 'have eaten', 'ate'], correct:3, explain:'<span class="he">כתוב <span class="en">Yesterday</span>, זמן שנגמר, ולכן <span class="en">V2</span>: <span class="en">ate</span>.</span>', src:['English · past simple']},
       {type:'mc', text:'She has ___ three emails today. (write)', options:['wrote', 'written', 'writes', 'write'], correct:1, explain:'<span class="he">אחרי <span class="en">has</span> באה <span class="en">V3</span>: <span class="en">written</span>.</span>', src:['English · V3 after have and has']},
       {type:'mc', text:'I ___ my grandparents last week. (see)', options:['saw', 'seen', 'have seen', 'see'], correct:0, explain:'<span class="he">כתוב <span class="en">last week</span>, ולכן <span class="en">V2</span>: <span class="en">saw</span>. עם זמן שנגמר לא משתמשים ב-<span class="en">have seen</span>.</span>', src:['English · past simple']},
@@ -3278,7 +3278,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
-  }, {threshold:0.12}) : null;
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
+  }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
 })();

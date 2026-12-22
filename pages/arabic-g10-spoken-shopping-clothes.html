@@ -1014,6 +1014,7 @@
     color:var(--ink); cursor:pointer; transition:background .2s, color .2s, border-color .2s; direction:rtl;}
   .vo-word-btn:hover{border-color:var(--blue);}
   .vo-word-btn.family.on{background:var(--blue); color:#fff; border-color:var(--blue);}
+  .vo-word-btn.on .kw-dot{border-color:#fff; box-shadow:0 0 0 2px #fff;}
   .vo-word-btn.body.on{background:var(--gold-strong); color:#fff; border-color:var(--gold-strong);}
   .vo-word-btn.home.on{background:var(--turq); color:#fff; border-color:var(--turq);}
   .vo-row-lbl{font-family:var(--disp),sans-serif; font-size:.95rem; color:var(--ink-soft); text-align:center; margin:0 0 8px; direction:rtl;}
@@ -3319,7 +3320,8 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
-  }, {threshold:0.12}) : null;
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
+  }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
 })();
