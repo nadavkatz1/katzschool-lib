@@ -369,7 +369,7 @@
   /* Practice */
   .practice-head{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:22px;}
   .score{display:inline-flex; align-items:center; gap:11px; background:var(--surface); border:1px solid var(--line-strong); border-radius:999px; padding:10px 20px; font-family:var(--disp); font-size:1.05rem; box-shadow:var(--shadow-soft);}
-  .score .s-num{font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
+  .score .s-num{direction:ltr; unicode-bidi:isolate; font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
   .pcard{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow-soft); margin-bottom:16px; transition:border-color .2s, box-shadow .2s;}
   .pcard.correct{border-color:#bfe6cd; box-shadow:0 0 0 3px rgba(27,158,90,.13);}
   .pcard .p-top{display:flex; gap:14px; align-items:flex-start; margin-bottom:14px;}
@@ -668,7 +668,7 @@
   .kb-inner{max-width:560px; margin:0 auto;}
   .kb-title{display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; color:#fff;}
   .kb-title span{font-family:var(--disp); font-size:1.02rem; color:var(--math-gold);}
-  .kb-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:9px;}
+  .kb-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:9px; direction:ltr;}
   .kb-grid button{font-family:'Inter',sans-serif; font-size:1.2rem; font-weight:600; padding:14px 0; border-radius:12px; border:none; cursor:pointer; background:#16335a; color:#fff; transition:.12s; box-shadow:0 2px 0 rgba(0,0,0,.2);}
   .kb-grid button:hover{background:#1d4174; transform:translateY(-1px);}
   .kb-grid button:active{transform:translateY(1px);}
@@ -700,7 +700,7 @@
   .calc-disp .mode{font-family:'Inter',sans-serif; font-size:.78rem; color:var(--cyan); align-self:flex-start; letter-spacing:1px;}
   .calc-disp .expr{font-family:'Inter',sans-serif; direction:ltr; color:#cfe0ff; font-size:1.05rem; min-height:1.4em; word-break:break-all;}
   .calc-disp .res{font-family:'Inter',sans-serif; direction:ltr; color:#fff; font-size:1.7rem; font-weight:700;}
-  .calc-keys{display:flex; flex-direction:column; gap:6px;}
+  .calc-keys{display:flex; flex-direction:column; gap:6px; direction:ltr;}
   .calc-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:6px;}
   .calc-keys button{font-family:'Inter',sans-serif; font-size:.98rem; font-weight:600; padding:9px 0; border-radius:10px; border:none; cursor:pointer; background:#222834; color:#fff; transition:.12s; box-shadow:0 2px 0 rgba(0,0,0,.25);}
   .calc-keys button:hover{background:#2c3340; transform:translateY(-1px);}
@@ -1075,8 +1075,6 @@
   .tc-tbl th, .tc-tbl td{border:1px solid var(--line); padding:6px 9px; text-align:center; vertical-align:middle;}
   .tc-tbl th{background:var(--surface-2); font-weight:800; color:var(--ink);}
   .tc-tbl td{color:var(--ink);}
-  #concepts .card p .math, #concepts .card td .math, #concepts .card li .math, .tc-err .math{white-space:nowrap;}
-  #examples .steps .math{display:inline-block; max-width:100%; vertical-align:middle;}
 
   /* the rule: a big formula in a soft box */
   .tc-rule{display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px 18px; margin:10px 0 12px; padding:12px 14px; border-radius:16px; background:linear-gradient(135deg,rgba(43,115,255,.09),rgba(43,115,255,.03)); border:1.5px solid rgba(43,115,255,.32);}
@@ -1142,6 +1140,17 @@
   .tc-fact b{color:var(--blue-deep); font-weight:800;}
   .tc-fact.gold b{color:#7a5a10;}
   .tc-fact .math{white-space:nowrap;}
+  /* the values grow to the right, like the x axis */
+  #lab .slider input[type=range]{direction:ltr;}
+  .tc-top{display:contents;}
+  /* phone: the drawing stays on the screen while the sliders under it move */
+  @media screen and (max-width:700px){
+    #lab .grapher{overflow:visible; overflow:clip;}
+    .tc-top{display:block;}
+    .tc-top .canvas-pane{position:sticky; top:0; z-index:6; min-height:0; padding:8px 12px; background:#fff; border-bottom:1px solid var(--line); box-shadow:0 6px 12px -8px rgba(10,27,46,.35);}
+    .tc-top canvas#graph{height:226px;}
+    .tc-top .controls{gap:14px; padding:14px 16px 18px; border-top:0;}
+  }
   /* the worksheet takes the whole width under the drawing and the sliders */
   .tc-ws{grid-column:1 / -1; border-top:1px solid var(--line); padding:18px 20px 22px; text-align:right;}
   .tc-ws-h{font-family:var(--disp),sans-serif; font-size:1.15rem; color:var(--blue-deep); margin:0 0 4px;}
@@ -1286,6 +1295,18 @@
   @media (max-width:560px){ .tc-box{padding:10px 11px;} .tc-box p{font-size:1rem;} }
   html[data-view="sheet"] .tc-ws{display:none;}
   html[data-view="sheet"] .tc-main .tc-pic svg{max-width:120px;}
+
+  /* ===== phone check, 22.12.2026: formulas ===== */
+  /* a formula does not break; a long chain (.mchain) stands on its own ltr lines, and on a phone each "=" opens a line */
+  .math, .mnb, .math .mp{white-space:nowrap;}
+  .mchain{display:block; width:fit-content; max-width:100%; margin:5px 0; padding:3px 0; overflow-x:auto; overflow-y:hidden; text-align:left; line-height:1.75;}
+  .mchain .ln{display:inline-block; white-space:nowrap;}
+  .mchain.rows .ln{display:block;}
+  figcaption .mchain{width:auto; text-align:center;}
+  @media (max-width:700px){ .mchain{width:auto;} .mchain .ln{display:block;} .example-head .formula{font-size:1.1rem;} }
+  @media (max-width:479px){ html body .math.long{white-space:normal;} .mchain .ln.fit{white-space:normal;} }
+  /* the drawings of the two "compare" cards stand in the middle of the card */
+  .compare .mini svg{margin-inline:auto;}
 
   /* ===== fix: custom step numbers fully inside the example card (no clipping) ===== */
   .steps{list-style:none; counter-reset:stepc; direction:rtl; padding:12px 28px 22px;}
@@ -1620,12 +1641,12 @@
   <!-- CONCEPTS -->
   <section class="reveal" id="concepts">
     <h2>מן המצב ההדדי ועד אורך המיתר</h2>
-    <p class="body">R הוא הרדיוס הגדול, r הוא הרדיוס הקטן, ו-d הוא המרחק בין המרכזים <span class="math">M₁</span> ו-<span class="math">M₂</span>.</p>
+    <p class="body">R הוא הרדיוס הגדול, r הוא הרדיוס הקטן, ו-d הוא המרחק בין המרכזים <span class="math">M₁</span> <span class="mnb">ו-<span class="math">M₂</span>.</span></p>
     <div class="concepts">
       <div class="card glass-hover reveal">
         <span class="step">1</span>
         <h3>הטבלה: מצב הדדי של שני מעגלים</h3>
-        <p>בכל הציורים שבטבלה <span class="math">R = 3</span> ו-<span class="math">r = 2</span>, ולכן <span class="math">R + r = 5</span> ו-<span class="math">R - r = 1</span>. רק המרחק d משתנה.</p>
+        <p>בכל הציורים שבטבלה <span class="math">R = 3</span> <span class="mnb">ו-<span class="math">r = 2</span>,</span> ולכן <span class="math">R + r = 5</span> <span class="mnb">ו-<span class="math">R - r = 1</span>.</span> רק המרחק d משתנה.</p>
         <div class="tc-scroll"><table class="tc-tbl tc-main">
           <tr><th>הציור</th><th>המצב והתנאי</th><th>נקודות משותפות</th></tr>
           <tr><td class="tc-pic"><svg viewBox="0 0 140 78" aria-hidden="true"><circle cx="40.0" cy="39.0" r="36.0" class="tc-c1"/><circle cx="112.0" cy="39.0" r="24.0" class="tc-c2"/><circle cx="40.0" cy="39.0" r="2.6" class="tc-dot"/><circle cx="112.0" cy="39.0" r="2.6" class="tc-dot2"/></svg><small><span class="math">d = 6</span></small></td><td><b>אחד מחוץ לשני</b><br><span class="math">d &gt; R + r</span></td><td>0</td></tr>
@@ -1635,33 +1656,33 @@
           <tr><td class="tc-pic"><svg viewBox="0 0 140 78" aria-hidden="true"><circle cx="70.0" cy="39.0" r="36.0" class="tc-c1"/><circle cx="76.0" cy="39.0" r="24.0" class="tc-c2"/><circle cx="70.0" cy="39.0" r="2.6" class="tc-dot"/><circle cx="76.0" cy="39.0" r="2.6" class="tc-dot2"/></svg><small><span class="math">d = 0.5</span></small></td><td><b>אחד בתוך השני</b><br><span class="math">0 &lt; d &lt; R - r</span></td><td>0</td></tr>
           <tr><td class="tc-pic"><svg viewBox="0 0 140 78" aria-hidden="true"><circle cx="70.0" cy="39.0" r="36.0" class="tc-c1"/><circle cx="70.0" cy="39.0" r="24.0" class="tc-c2"/><circle cx="70.0" cy="39.0" r="2.6" class="tc-dot"/><circle cx="70.0" cy="39.0" r="2.6" class="tc-dot2"/></svg><small><span class="math">d = 0</span></small></td><td><b>מרכז משותף</b><br><span class="math">d = 0</span><br><span class="math">R &gt; r</span></td><td>0</td></tr>
         </table></div>
-        <p class="tc-note">כשלא ידוע איזה רדיוס גדול יותר, כותבים <span class="math">|R - r|</span> במקום <span class="math">R - r</span>. אם הרדיוסים שווים, <span class="math">R - r = 0</span>: שני מעגלים כאלה אינם יכולים להשיק מבפנים, ואם גם <span class="math">d = 0</span> הם מתלכדים.</p>
+        <p class="tc-note">כשלא ידוע איזה רדיוס גדול יותר, כותבים <span class="math">|R - r|</span> במקום <span class="mnb"><span class="math">R - r</span>.</span> אם הרדיוסים שווים, <span class="mnb"><span class="math">R - r = 0</span>:</span> שני מעגלים כאלה אינם יכולים להשיק מבפנים, ואם גם <span class="math">d = 0</span> הם מתלכדים.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>איך קובעים את המצב: שלושה מספרים</h3>
         <figure class="tc-fig"><svg viewBox="0 0 232 100" aria-hidden="true"><line x1="16" y1="44" x2="76" y2="44" class="tc-z1"/><line x1="76" y1="44" x2="156" y2="44" class="tc-z2"/><line x1="156" y1="44" x2="216" y2="44" class="tc-z3"/><circle cx="16" cy="44" r="5" class="tc-hit"/><circle cx="76" cy="44" r="5" class="tc-hit"/><circle cx="156" cy="44" r="5" class="tc-hit"/><text x="46" y="26" class="tc-h" text-anchor="middle">בפנים</text><text x="116" y="26" class="tc-h" text-anchor="middle">נחתכים</text><text x="188" y="26" class="tc-h" text-anchor="middle">בחוץ</text><text x="16" y="64" class="tc-t" text-anchor="middle">0</text><text x="76" y="64" class="tc-t" text-anchor="middle">R - r</text><text x="156" y="64" class="tc-t" text-anchor="middle">R + r</text><text x="76" y="80" class="tc-hs" text-anchor="middle">משיקים</text><text x="76" y="93" class="tc-hs" text-anchor="middle">מבפנים</text><text x="156" y="80" class="tc-hs" text-anchor="middle">משיקים</text><text x="156" y="93" class="tc-hs" text-anchor="middle">מבחוץ</text></svg><figcaption>ציר המרחק d: שני הגבולות הם מצבי ההשקה</figcaption></figure>
         <ol class="tc-steps">
-          <li><b>מרכז ורדיוס של כל מעגל.</b> מן הצורה <span class="math">(x - a)² + (y - b)² = R²</span> קוראים אותם מיד. בצורה פתוחה משלימים קודם לריבוע.</li>
-          <li><b>המרחק בין המרכזים:</b> <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">(a₂ - a₁)² + (b₂ - b₁)²</span></span></span>.</li>
+          <li><b>מרכז ורדיוס של כל מעגל.</b> מן הצורה <span class="math long"><span class="mp">(x - a)² + (y - b)²</span> <span class="mp">= R²</span></span> קוראים אותם מיד. בצורה פתוחה משלימים קודם לריבוע.</li>
+          <li><b>המרחק בין המרכזים:</b> <span class="math mchain"><span class="ln">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">(a₂ - a₁)² + (b₂ - b₁)²</span></span>.</span></span></li>
           <li><b>השוואה</b> של d לסכום הרדיוסים ולהפרש שלהם.</li>
         </ol>
         <div class="tc-box"><h4>דוגמה עם השלמה לריבוע</h4>
-          <p>מעגל I: <span class="math">x² + y² - 6x + 4y - 12 = 0</span>. מעגל II: <span class="math">(x + 1)² + (y - 1)² = 4</span>.</p>
-          <p>במעגל I מעבירים את 12 לאגף ימין. אל <span class="math">x² - 6x</span> מוסיפים 9, ואל <span class="math">y² + 4y</span> מוסיפים 4. באגף ימין מתקבל <span class="math">12 + 9 + 4 = 25</span>, והמשוואה היא <span class="math">(x - 3)² + (y + 2)² = 25</span>. לכן <span class="math">M₁(3, -2)</span>, <span class="math">R = 5</span>, <span class="math">M₂(-1, 1)</span> ו-<span class="math">r = 2</span>.</p>
-          <p><span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">(-4)² + 3²</span></span> = 5</span>. סכום הרדיוסים 7 וההפרש 3. <span class="math">3 &lt; 5 &lt; 7</span>, ולכן המעגלים נחתכים.</p></div>
-        <p class="tc-tip"><b>בלי שורשים:</b> כש-d הוא שורש, אפשר להשוות ריבועים. משווים את <span class="math">d²</span> אל <span class="math">(R + r)²</span> ואל <span class="math">(R - r)²</span>.</p>
+          <p>מעגל I: <span class="mnb"><span class="math long"><span class="mp">x² + y² - 6x + 4y - 12</span> <span class="mp">= 0</span></span>.</span> מעגל II: <span class="mnb"><span class="math long"><span class="mp">(x + 1)² + (y - 1)²</span> <span class="mp">= 4</span></span>.</span></p>
+          <p>במעגל I מעבירים את 12 לאגף ימין. אל <span class="math">x² - 6x</span> מוסיפים 9, ואל <span class="math">y² + 4y</span> מוסיפים 4. באגף ימין מתקבל <span class="mnb"><span class="math">12 + 9 + 4 = 25</span>,</span> והמשוואה היא <span class="mnb"><span class="math long"><span class="mp">(x - 3)² + (y + 2)²</span> <span class="mp">= 25</span></span>.</span> לכן <span class="math">M₁(3, -2)</span>, <span class="math">R = 5</span>, <span class="math">M₂(-1, 1)</span> <span class="mnb">ו-<span class="math">r = 2</span>.</span></p>
+          <p><span class="mnb"><span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">(-4)² + 3²</span></span> = 5</span>.</span> סכום הרדיוסים 7 וההפרש 3. <span class="mnb"><span class="math">3 &lt; 5 &lt; 7</span>,</span> ולכן המעגלים נחתכים.</p></div>
+        <p class="tc-tip"><b>בלי שורשים:</b> כש-d הוא שורש, אפשר להשוות ריבועים. משווים את <span class="math">d²</span> אל <span class="math">(R + r)²</span> ואל <span class="mnb"><span class="math">(R - r)²</span>.</span></p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
         <h3>נקודות החיתוך: מחסרים את המשוואות</h3>
         <figure class="tc-fig"><svg viewBox="0 0 224 222" aria-hidden="true"><circle cx="88.0" cy="136.0" r="75.9" class="tc-c1"/><circle cx="160.0" cy="64.0" r="48.0" class="tc-c2"/><line x1="88.0" y1="136.0" x2="160.0" y2="64.0" class="tc-dash"/><line x1="112.0" y1="64.0" x2="160.0" y2="112.0" class="tc-chord"/><polyline points="141.8,82.2 136.0,76.5 130.2,82.2" class="tc-mark"/><circle cx="88.0" cy="136.0" r="4" class="tc-dot"/><circle cx="160.0" cy="64.0" r="4" class="tc-dot2"/><circle cx="112.0" cy="64.0" r="4.5" class="tc-hit"/><circle cx="160.0" cy="112.0" r="4.5" class="tc-hit"/><text x="106.0" y="49.6" class="tc-t" direction="ltr" text-anchor="end">A(1, 3)</text><text x="167.2" y="125.2" class="tc-t" direction="ltr" text-anchor="start">B(3, 1)</text><text x="88.0" y="155.2" class="tc-t" direction="ltr" text-anchor="middle">M₁(0, 0)</text><text x="162.4" y="52.0" class="tc-t2" direction="ltr" text-anchor="middle">M₂(3, 3)</text></svg><figcaption>המעגלים נחתכים ב-A וב-B, והמיתר המשותף AB מונח על הישר <span class="math">x + y = 4</span></figcaption></figure>
-        <p>נתונים המעגלים <span class="math">x² + y² = 10</span> ו-<span class="math">(x - 3)² + (y - 3)² = 4</span>.</p>
+        <p>נתונים המעגלים <span class="math">x² + y² = 10</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 3)² + (y - 3)²</span> <span class="mp">= 4</span></span>.</span></p>
         <ol class="tc-steps">
-          <li><b>פותחים סוגריים</b> במעגל II: <span class="math">x² + y² - 6x - 6y + 14 = 0</span>.</li>
-          <li><b>מחסרים</b> מן המשוואה <span class="math">x² + y² - 10 = 0</span> את המשוואה הזאת. <span class="math">x²</span> ו-<span class="math">y²</span> מתבטלים: <span class="math">6x + 6y - 24 = 0</span>, כלומר <span class="math">x + y = 4</span>.</li>
-          <li><b>מציבים</b> <span class="math">y = 4 - x</span> במעגל I: <span class="math">x² + (4 - x)² = 10</span>, כלומר <span class="math">x² - 4x + 3 = 0</span>.</li>
-          <li><b>הפתרונות:</b> <span class="math">x = 1</span> או <span class="math">x = 3</span>, והנקודות <span class="math">A(1, 3)</span> ו-<span class="math">B(3, 1)</span>.</li>
+          <li><b>פותחים סוגריים</b> במעגל II: <span class="mnb"><span class="math long"><span class="mp">x² + y² - 6x - 6y + 14</span> <span class="mp">= 0</span></span>.</span></li>
+          <li><b>מחסרים</b> מן המשוואה <span class="math">x² + y² - 10 = 0</span> את המשוואה הזאת. <span class="math">x²</span> <span class="mnb">ו-<span class="math">y²</span></span> מתבטלים: <span class="mnb"><span class="math">6x + 6y - 24 = 0</span>,</span> כלומר <span class="mnb"><span class="math">x + y = 4</span>.</span></li>
+          <li><b>מציבים</b> <span class="math">y = 4 - x</span> במעגל I: <span class="mnb"><span class="math">x² + (4 - x)² = 10</span>,</span> כלומר <span class="mnb"><span class="math">x² - 4x + 3 = 0</span>.</span></li>
+          <li><b>הפתרונות:</b> <span class="math">x = 1</span> או <span class="mnb"><span class="math">x = 3</span>,</span> והנקודות <span class="math">A(1, 3)</span> <span class="mnb">ו-<span class="math">B(3, 1)</span>.</span></li>
         </ol>
         <p>נקודה שמקיימת את שתי המשוואות מקיימת גם את ההפרש שלהן. לכן שתי נקודות החיתוך נמצאות על הישר שהתקבל, והוא <b>הישר שעליו מונח המיתר המשותף</b>.</p>
         <div class="tc-scroll"><table class="tc-tbl">
@@ -1675,15 +1696,15 @@
       <div class="card glass-hover reveal">
         <span class="step">4</span>
         <h3>המיתר המשותף מאונך לישר המרכזים</h3>
-        <p><b>הוכחה בשיפועים.</b> בוחרים את הראשית במרכז של מעגל I. המעגלים הם <span class="math">x² + y² = R²</span> ו-<span class="math">(x - a)² + (y - b)² = r²</span>. מחסרים:</p>
-        <div class="tc-rule"><span class="math">2ax + 2by = R² - r² + a² + b²</span></div>
+        <p><b>הוכחה בשיפועים.</b> בוחרים את הראשית במרכז של מעגל I. המעגלים הם <span class="math">x² + y² = R²</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - a)² + (y - b)²</span> <span class="mp">= r²</span></span>.</span> מחסרים:</p>
+        <div class="tc-rule"><span class="math long"><span class="mp">2ax + 2by</span> <span class="mp">= R² - r² + a² + b²</span></span></div>
         <div class="tc-scroll"><table class="tc-tbl">
           <tr><th>הישר</th><th>השיפוע</th></tr>
-          <tr><td>ישר המרכזים, דרך <span class="math">(0, 0)</span> ו-<span class="math">(a, b)</span></td><td><span class="math"><span class="frac"><span class="fn">b</span><span class="fd">a</span></span></span></td></tr>
+          <tr><td>ישר המרכזים, דרך <span class="math">(0, 0)</span> <span class="mnb">ו-<span class="math">(a, b)</span></span></td><td><span class="math"><span class="frac"><span class="fn">b</span><span class="fd">a</span></span></span></td></tr>
           <tr><td>הישר של המיתר המשותף</td><td><span class="math">-<span class="frac"><span class="fn">a</span><span class="fd">b</span></span></span></td></tr>
         </table></div>
-        <p>מכפלת השיפועים <span class="math">-1</span>, ולכן הישרים מאונכים. אם <span class="math">b = 0</span>, ישר המרכזים אופקי והמיתר אנכי, ואם <span class="math">a = 0</span> להפך. גם אז הזווית ישרה.</p>
-        <p><b>ולמה המיתר גם נחצה?</b> <span class="math">M₁A = M₁B</span> ו-<span class="math">M₂A = M₂B</span>, כי אלה רדיוסים. המרובע <span class="math">M₁AM₂B</span> הוא דלתון, והישר של האלכסון הראשי <span class="math">M₁M₂</span> מאונך ל-AB וחוצה אותו.</p>
+        <p>מכפלת השיפועים <span class="mnb"><span class="math">-1</span>,</span> ולכן הישרים מאונכים. אם <span class="mnb"><span class="math">b = 0</span>,</span> ישר המרכזים אופקי והמיתר אנכי, ואם <span class="math">a = 0</span> להפך. גם אז הזווית ישרה.</p>
+        <p><b>ולמה המיתר גם נחצה?</b> <span class="math">M₁A = M₁B</span> <span class="mnb">ו-<span class="math">M₂A = M₂B</span>,</span> כי אלה רדיוסים. המרובע <span class="math">M₁AM₂B</span> הוא דלתון, והישר של האלכסון הראשי <span class="math">M₁M₂</span> מאונך ל-AB וחוצה אותו.</p>
         <p class="tc-tip"><b>מה עושים עם זה:</b> אם ידועים שני המרכזים ונקודת חיתוך אחת, הנקודה השנייה היא השיקוף שלה בישר המרכזים. בשאלת הוכחה הראו את הזווית הישרה בחישוב שיפועים, ואל תסתפקו באמירה שהיא ידועה.</p>
       </div>
       <div class="card glass-hover reveal">
@@ -1693,24 +1714,24 @@
           <figure><svg viewBox="0 0 170 170" aria-hidden="true"><circle cx="48.0" cy="122.0" r="30.0" class="tc-c1"/><circle cx="93.0" cy="62.0" r="45.0" class="tc-c2"/><line x1="48.0" y1="122.0" x2="93.0" y2="62.0" class="tc-dash"/><circle cx="48.0" cy="122.0" r="4" class="tc-dot"/><circle cx="93.0" cy="62.0" r="4" class="tc-dot2"/><circle cx="66.0" cy="98.0" r="4.5" class="tc-hit"/><text x="48.0" y="137.8" class="tc-t" direction="ltr" text-anchor="middle">M₁</text><text x="99.8" y="59.0" class="tc-t2" direction="ltr" text-anchor="start">M₂</text><text x="46.5" y="86.8" class="tc-t" direction="ltr" text-anchor="end">T</text></svg><figcaption>מבחוץ: T בין המרכזים</figcaption></figure>
           <figure><svg viewBox="0 0 170 170" aria-hidden="true"><circle cx="85.0" cy="88.0" r="73.6" class="tc-c1"/><circle cx="112.6" cy="51.2" r="27.6" class="tc-c2"/><line x1="85.0" y1="88.0" x2="129.2" y2="29.1" class="tc-dash"/><circle cx="85.0" cy="88.0" r="4" class="tc-dot"/><circle cx="112.6" cy="51.2" r="4" class="tc-dot2"/><circle cx="129.2" cy="29.1" r="4.5" class="tc-hit"/><text x="85.0" y="105.5" class="tc-t" direction="ltr" text-anchor="middle">M₁</text><text x="108.5" y="49.4" class="tc-t2" direction="ltr" text-anchor="end">M₂</text><text x="135.6" y="24.5" class="tc-t" direction="ltr" text-anchor="start">T</text></svg><figcaption>מבפנים: T אחרי המרכז של המעגל הקטן</figcaption></figure>
         </div>
-        <p>יוצאים מן המרכז <span class="math">M₁(a₁, b₁)</span> אל המרכז <span class="math">M₂(a₂, b₂)</span>, ומתקדמים מרחק <span class="math">R₁</span>, הרדיוס של המעגל שממנו יצאנו. בהשקה מבחוץ אפשר לצאת מכל אחד מן המרכזים. <b>בהשקה מבפנים יוצאים מן המרכז של המעגל הגדול.</b></p>
+        <p>יוצאים מן המרכז <span class="math">M₁(a₁, b₁)</span> אל המרכז <span class="mnb"><span class="math">M₂(a₂, b₂)</span>,</span> ומתקדמים מרחק <span class="mnb"><span class="math">R₁</span>,</span> הרדיוס של המעגל שממנו יצאנו. בהשקה מבחוץ אפשר לצאת מכל אחד מן המרכזים. <b>בהשקה מבפנים יוצאים מן המרכז של המעגל הגדול.</b></p>
         <div class="tc-rule gold"><span class="math">x<sub>T</sub> = a₁ + <span class="frac"><span class="fn">R₁</span><span class="fd">d</span></span>(a₂ - a₁)</span><span class="math">y<sub>T</sub> = b₁ + <span class="frac"><span class="fn">R₁</span><span class="fd">d</span></span>(b₂ - b₁)</span></div>
-        <p>בשתי השורות מעגל II הוא <span class="math">(x - 3)² + (y - 4)² = 9</span>, ולכן <span class="math">M₂(3, 4)</span> ו-<span class="math">d = 5</span>. הציורים למעלה הם של שני המקרים האלה.</p>
+        <p>בשתי השורות מעגל II הוא <span class="mnb"><span class="math long"><span class="mp">(x - 3)² + (y - 4)²</span> <span class="mp">= 9</span></span>,</span> ולכן <span class="math">M₂(3, 4)</span> <span class="mnb">ו-<span class="math">d = 5</span>.</span> הציורים למעלה הם של שני המקרים האלה.</p>
         <div class="tc-scroll"><table class="tc-tbl">
           <tr><th>מעגל I</th><th>ההשקה</th><th>T</th></tr>
           <tr><td><span class="math">x² + y² = 4</span></td><td>מבחוץ<br><span class="math">5 = 2 + 3</span></td><td><span class="math">(1.2, 1.6)</span></td></tr>
           <tr><td><span class="math">x² + y² = 64</span></td><td>מבפנים<br><span class="math">5 = 8 - 3</span></td><td><span class="math">(4.8, 6.4)</span></td></tr>
         </table></div>
-        <p>בשורה הראשונה <span class="math">R₁ = 2</span>, ולכן <span class="math">x<sub>T</sub> = <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> · 3 = 1.2</span> ו-<span class="math">y<sub>T</sub> = <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> · 4 = 1.6</span>. בשורה השנייה <span class="math">R₁ = 8</span>, והכפל הוא ב-<span class="math"><span class="frac"><span class="fn">8</span><span class="fd">5</span></span></span>.</p>
-        <p class="tc-note"><b>דרך שנייה:</b> מחסרים את המשוואות ומציבים את הישר באחד המעגלים. בהשקה מתקבלת משוואה ריבועית עם פתרון יחיד. בשורה הראשונה החיסור נותן <span class="math">3x + 4y = 10</span>, וזה המשיק המשותף ב-T.</p>
+        <p>בשורה הראשונה <span class="mnb"><span class="math">R₁ = 2</span>,</span> ולכן <span class="math">x<sub>T</sub> = <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> · 3 = 1.2</span> <span class="mnb">ו-<span class="math">y<sub>T</sub> = <span class="frac"><span class="fn">2</span><span class="fd">5</span></span> · 4 = 1.6</span>.</span> בשורה השנייה <span class="mnb"><span class="math">R₁ = 8</span>,</span> והכפל הוא <span class="mnb">ב-<span class="math"><span class="frac"><span class="fn">8</span><span class="fd">5</span></span></span>.</span></p>
+        <p class="tc-note"><b>דרך שנייה:</b> מחסרים את המשוואות ומציבים את הישר באחד המעגלים. בהשקה מתקבלת משוואה ריבועית עם פתרון יחיד. בשורה הראשונה החיסור נותן <span class="mnb"><span class="math">3x + 4y = 10</span>,</span> וזה המשיק המשותף ב-T.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
         <h3>אורך המיתר המשותף: שתי דרכים</h3>
-        <figure class="tc-fig"><svg viewBox="0 0 214 200" aria-hidden="true"><circle cx="100.0" cy="104.0" r="82.2" class="tc-c1"/><line x1="126.0" y1="26.0" x2="178.0" y2="78.0" class="tc-chord"/><line x1="100.0" y1="104.0" x2="152.0" y2="52.0" class="tc-dash"/><line x1="100.0" y1="104.0" x2="126.0" y2="26.0" class="tc-ln"/><polyline points="145.4,58.6 138.8,52.0 145.4,45.4" class="tc-mark"/><circle cx="100.0" cy="104.0" r="4" class="tc-dot"/><circle cx="152.0" cy="52.0" r="4" class="tc-dot2"/><circle cx="126.0" cy="26.0" r="4.5" class="tc-hit"/><circle cx="178.0" cy="78.0" r="4.5" class="tc-hit"/><text x="100.0" y="124.8" class="tc-t" direction="ltr" text-anchor="middle">M₁</text><text x="127.3" y="15.6" class="tc-t" direction="ltr" text-anchor="middle">A</text><text x="187.1" y="83.2" class="tc-t" direction="ltr" text-anchor="start">B</text><text x="150.7" y="74.9" class="tc-t2" direction="ltr" text-anchor="start">H</text><text x="107.3" y="62.4" class="tc-t" direction="ltr" text-anchor="end">R</text><text x="126.0" y="93.6" class="tc-t2" direction="ltr" text-anchor="start">h</text></svg><figcaption>במשולש ישר הזווית <span class="math">M₁HA</span>: היתר הוא הרדיוס R, ו-<span class="math">AH</span> הוא חצי מן המיתר</figcaption></figure>
+        <figure class="tc-fig"><svg viewBox="0 0 214 200" aria-hidden="true"><circle cx="100.0" cy="104.0" r="82.2" class="tc-c1"/><line x1="126.0" y1="26.0" x2="178.0" y2="78.0" class="tc-chord"/><line x1="100.0" y1="104.0" x2="152.0" y2="52.0" class="tc-dash"/><line x1="100.0" y1="104.0" x2="126.0" y2="26.0" class="tc-ln"/><polyline points="145.4,58.6 138.8,52.0 145.4,45.4" class="tc-mark"/><circle cx="100.0" cy="104.0" r="4" class="tc-dot"/><circle cx="152.0" cy="52.0" r="4" class="tc-dot2"/><circle cx="126.0" cy="26.0" r="4.5" class="tc-hit"/><circle cx="178.0" cy="78.0" r="4.5" class="tc-hit"/><text x="100.0" y="124.8" class="tc-t" direction="ltr" text-anchor="middle">M₁</text><text x="127.3" y="15.6" class="tc-t" direction="ltr" text-anchor="middle">A</text><text x="187.1" y="83.2" class="tc-t" direction="ltr" text-anchor="start">B</text><text x="150.7" y="74.9" class="tc-t2" direction="ltr" text-anchor="start">H</text><text x="107.3" y="62.4" class="tc-t" direction="ltr" text-anchor="end">R</text><text x="126.0" y="93.6" class="tc-t2" direction="ltr" text-anchor="start">h</text></svg><figcaption>במשולש ישר הזווית <span class="mnb"><span class="math">M₁HA</span>:</span> היתר הוא הרדיוס R, <span class="mnb">ו-<span class="math">AH</span></span> הוא חצי מן המיתר</figcaption></figure>
         <div class="tc-two">
-          <div class="tc-box"><h4>דרך א: שתי הנקודות ידועות</h4><p>נוסחת המרחק בין <span class="math">A(1, 3)</span> ל-<span class="math">B(3, 1)</span>:</p><p><span class="math">AB = <span class="rad"><span class="rad-s"></span><span class="rad-b">2² + (-2)²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">8</span></span></span>, כלומר <span class="math">AB = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>.</p></div>
-          <div class="tc-box"><h4>דרך ב: בלי למצוא נקודות</h4><p>h הוא המרחק מן המרכז אל הישר <span class="math">x + y - 4 = 0</span>:</p><p><span class="math">h = <span class="frac"><span class="fn">|0 + 0 - 4|</span><span class="fd"><span class="rad"><span class="rad-s"></span><span class="rad-b">1² + 1²</span></span></span></span> = <span class="frac"><span class="fn">4</span><span class="fd"><span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span></span></span>, כלומר <span class="math">h = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>.</p><p><span class="math">AB = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">10 - 8</span></span> = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>.</p></div>
+          <div class="tc-box"><h4>דרך א: שתי הנקודות ידועות</h4><p>נוסחת המרחק בין <span class="math">A(1, 3)</span> <span class="mnb">ל-<span class="math">B(3, 1)</span>:</span></p><p><span class="mnb"><span class="math">AB = <span class="rad"><span class="rad-s"></span><span class="rad-b">2² + (-2)²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">8</span></span></span>,</span> כלומר <span class="mnb"><span class="math">AB = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>.</span></p></div>
+          <div class="tc-box"><h4>דרך ב: בלי למצוא נקודות</h4><p>h הוא המרחק מן המרכז אל הישר <span class="mnb"><span class="math">x + y - 4 = 0</span>:</span></p><p><span class="mnb"><span class="math long"><span class="mp">h = <span class="frac"><span class="fn">|0 + 0 - 4|</span><span class="fd"><span class="rad"><span class="rad-s"></span><span class="rad-b">1² + 1²</span></span></span></span></span> <span class="mp">= <span class="frac"><span class="fn">4</span><span class="fd"><span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span></span></span></span>,</span> כלומר <span class="mnb"><span class="math">h = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>.</span></p><p><span class="mnb"><span class="math">AB = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">10 - 8</span></span> = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>.</span></p></div>
         </div>
         <div class="tc-rule"><span class="tc-cap">מרחק מנקודה לישר</span><span class="math">h = <span class="frac"><span class="fn">|Ax₀ + By₀ + C|</span><span class="fd"><span class="rad"><span class="rad-s"></span><span class="rad-b">A² + B²</span></span></span></span></span></div>
         <div class="tc-rule"><span class="tc-cap">אורך המיתר</span><span class="math">AB = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">R² - h²</span></span></span></div>
@@ -1722,12 +1743,12 @@
       <div class="mini">
         <svg viewBox="0 0 200 120" aria-hidden="true"><circle cx="79.0" cy="60.0" r="48.0" class="tc-c1"/><circle cx="127.0" cy="60.0" r="42.9" class="tc-c2"/><line x1="79.0" y1="60.0" x2="127.0" y2="60.0" class="tc-dash"/><line x1="107.8" y1="98.4" x2="107.8" y2="21.6" class="tc-chord"/><polyline points="100.1,60.0 100.1,52.3 107.8,52.3" class="tc-mark"/><circle cx="79.0" cy="60.0" r="4" class="tc-dot"/><circle cx="127.0" cy="60.0" r="4" class="tc-dot2"/><circle cx="107.8" cy="21.6" r="4" class="tc-hit"/><circle cx="107.8" cy="98.4" r="4" class="tc-hit"/></svg>
         <div class="t"><span class="math">x² + y² = 25</span><br><span class="math">(x - 5)² + y² = 20</span></div>
-        <div class="s">נחתכים. החיסור נותן <span class="math">x = 3</span>: המיתר המשותף, מאונך לישר המרכזים.</div>
+        <div class="s">נחתכים. החיסור נותן <span class="mnb"><span class="math">x = 3</span>:</span> המיתר המשותף, מאונך לישר המרכזים.</div>
       </div>
       <div class="mini">
         <svg viewBox="0 0 200 120" aria-hidden="true"><circle cx="72.0" cy="60.0" r="42.0" class="tc-c1"/><circle cx="142.0" cy="60.0" r="28.0" class="tc-c2"/><line x1="72.0" y1="60.0" x2="142.0" y2="60.0" class="tc-dash"/><line x1="114.0" y1="111.8" x2="114.0" y2="8.2" class="tc-chord"/><polyline points="106.3,60.0 106.3,52.3 114.0,52.3" class="tc-mark"/><circle cx="72.0" cy="60.0" r="4" class="tc-dot"/><circle cx="142.0" cy="60.0" r="4" class="tc-dot2"/><circle cx="114.0" cy="60.0" r="4" class="tc-hit"/></svg>
         <div class="t"><span class="math">x² + y² = 9</span><br><span class="math">(x - 5)² + y² = 4</span></div>
-        <div class="s">משיקים. החיסור נותן <span class="math">x = 3</span>: המשיק המשותף, מאונך לישר המרכזים.</div>
+        <div class="s">משיקים. החיסור נותן <span class="mnb"><span class="math">x = 3</span>:</span> המשיק המשותף, מאונך לישר המרכזים.</div>
       </div>
     </div>
   </section>
@@ -1774,6 +1795,7 @@
         <span class="hint">הזיזו את המרכז של מעגל II, שנו רדיוסים וראו מתי המצב מתחלף</span>
       </div>
       <div class="grapher-body">
+        <div class="tc-top">
         <div class="canvas-pane">
           <canvas id="graph" aria-label="מערכת צירים ובה שני מעגלים, קטע המרכזים והישר שמתקבל בחיסור המשוואות"></canvas>
         </div>
@@ -1795,6 +1817,7 @@
           <div class="slider"><div class="row"><span class="lbl">מרכז II: שיעור y</span><span class="val" id="tcBV"></span></div><input type="range" id="tcB" min="0" max="6" step="1" value="3" aria-label="שיעור y של המרכז של מעגל II"></div>
           <button type="button" class="reset-btn" id="tcReset">איפוס</button>
         </div>
+        </div>
         <div class="tc-ws" dir="rtl">
           <h3 class="tc-ws-h">תרגול במעבדה</h3>
           <p class="tc-ws-p">בחרו את המצב ההדדי, ובשלוש השורות האחרונות כתבו מספר. שורה 1 היא דוגמה פתורה.</p>
@@ -1811,45 +1834,45 @@
     <p class="body">בכל דוגמה כל שלב כתוב בשורה משלו, עם הסיבה.</p>
     <div class="worked">
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">מעגל I: <span class="math">(x - 1)² + (y - 2)² = 16</span></span></div>
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">מעגל I: <span class="math long"><span class="mp">(x - 1)² + (y - 2)²</span> <span class="mp">= 16</span></span></span></div>
         <ol class="steps">
-          <li><b>המשימה:</b> קבעו את המצב ההדדי של מעגל I עם מעגל II, <span class="math">(x - 7)² + (y - 10)² = 36</span>, ועם מעגל III, <span class="math">(x - 2)² + (y - 4)² = 1</span>. אם יש נקודת השקה, מצאו אותה.</li>
+          <li><b>המשימה:</b> קבעו את המצב ההדדי של מעגל I עם מעגל II, <span class="mnb"><span class="math long"><span class="mp">(x - 7)² + (y - 10)²</span> <span class="mp">= 36</span></span>,</span> ועם מעגל III, <span class="mnb"><span class="math long"><span class="mp">(x - 2)² + (y - 4)²</span> <span class="mp">= 1</span></span>.</span> אם יש נקודת השקה, מצאו אותה.</li>
           <li><b>מרכזים ורדיוסים:</b> <span class="math">M₁(1, 2)</span> עם רדיוס 4, <span class="math">M₂(7, 10)</span> עם רדיוס 6, <span class="math">M₃(2, 4)</span> עם רדיוס 1.</li>
-          <li><b>I ו-II:</b> <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">6² + 8²</span></span> = 10</span>. סכום הרדיוסים <span class="math">4 + 6 = 10</span>. שוויון, ולכן המעגלים משיקים מבחוץ.</li>
-          <li><b>נקודת ההשקה:</b> היא על קטע המרכזים, במרחק 4 מ-<span class="math">M₁</span> מתוך 10. <span class="math">x = 1 + 0.4 · 6 = 3.4</span> ו-<span class="math">y = 2 + 0.4 · 8 = 5.2</span>.</li>
-          <li><b>בדיקה במעגל II:</b> <span class="math">(3.4 - 7)² + (5.2 - 10)² = 12.96 + 23.04 = 36</span>.</li>
-          <li><b>I ו-III:</b> <span class="math">d² = 1² + 2² = 5</span>. הפרש הרדיוסים <span class="math">4 - 1 = 3</span>, ו-<span class="math">3² = 9</span>. <span class="math">5 &lt; 9</span>, כלומר d קטן מן ההפרש.</li>
-          <li class="result"><span class="res-lbl">התשובה</span> I ו-II משיקים מבחוץ בנקודה <span class="math">(3.4, 5.2)</span>. מעגל III נמצא בתוך מעגל I, ואין להם נקודה משותפת.</li>
+          <li><b>I ו-II:</b> <span class="mnb"><span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">6² + 8²</span></span> = 10</span>.</span> סכום הרדיוסים <span class="mnb"><span class="math">4 + 6 = 10</span>.</span> שוויון, ולכן המעגלים משיקים מבחוץ.</li>
+          <li><b>נקודת ההשקה:</b> היא על קטע המרכזים, במרחק 4 <span class="mnb">מ-<span class="math">M₁</span></span> מתוך 10. <span class="math mchain rows"><span class="ln">x = 1 + 0.4 · 6 = 3.4</span> <span class="ln">y = 2 + 0.4 · 8 = 5.2.</span></span></li>
+          <li><b>בדיקה במעגל II:</b> <span class="math mchain"><span class="ln">(3.4 - 7)² + (5.2 - 10)²</span> <span class="ln">= 12.96 + 23.04</span> <span class="ln">= 36.</span></span></li>
+          <li><b>I ו-III:</b> <span class="mnb"><span class="math">d² = 1² + 2² = 5</span>.</span> הפרש הרדיוסים <span class="mnb"><span class="math">4 - 1 = 3</span>,</span> <span class="mnb">ו-<span class="math">3² = 9</span></span>. <span class="mnb"><span class="math">5 &lt; 9</span>,</span> כלומר d קטן מן ההפרש.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> I ו-II משיקים מבחוץ בנקודה <span class="mnb"><span class="math">(3.4, 5.2)</span>.</span> מעגל III נמצא בתוך מעגל I, ואין להם נקודה משותפת.</li>
         </ol>
       </div>
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl"><span class="math">x² + y² = 25</span> ו-<span class="math">x² + y² - 20x - 10y + 25 = 0</span></span></div>
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula" dir="rtl"><span class="math">x² + y² = 25</span> <span class="mnb">ו-<span class="math long"><span class="mp">x² + y² - 20x - 10y + 25</span> <span class="mp">= 0</span></span></span></span></div>
         <ol class="steps">
           <li><b>המשימה:</b> הראו שהמעגלים נחתכים, מצאו את נקודות החיתוך A ו-B, הראו ש-AB מאונך לישר המרכזים וחשבו את אורך AB.</li>
-          <li><b>השלמה לריבוע:</b> <span class="math">(x - 10)² + (y - 5)² = -25 + 100 + 25 = 100</span>. המרכז <span class="math">M₂(10, 5)</span> והרדיוס 10. במעגל הראשון <span class="math">M₁(0, 0)</span> והרדיוס 5.</li>
-          <li><b>המצב ההדדי:</b> <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">10² + 5²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">125</span></span> ≈ 11.18</span>. <span class="math">10 - 5 = 5</span> ו-<span class="math">10 + 5 = 15</span>. <span class="math">5 &lt; 11.18 &lt; 15</span>, ולכן המעגלים נחתכים.</li>
-          <li><b>חיסור:</b> <span class="math">(x² + y² - 25) - (x² + y² - 20x - 10y + 25) = 0</span>, כלומר <span class="math">20x + 10y - 50 = 0</span> ו-<span class="math">y = 5 - 2x</span>.</li>
-          <li><b>הצבה במעגל הראשון:</b> <span class="math">x² + (5 - 2x)² = 25</span>, כלומר <span class="math">5x² - 20x = 0</span> ו-<span class="math">5x(x - 4) = 0</span>. לכן <span class="math">x = 0</span> או <span class="math">x = 4</span>.</li>
-          <li><b>הנקודות:</b> מציבים בישר ולא במעגל, כדי לקבל y אחד לכל x: <span class="math">A(0, 5)</span> ו-<span class="math">B(4, -3)</span>.</li>
-          <li><b>הזווית:</b> שיפוע AB הוא <span class="math">-2</span>, ושיפוע ישר המרכזים <span class="math"><span class="frac"><span class="fn">5</span><span class="fd">10</span></span> = 0.5</span>. המכפלה <span class="math">-1</span>, ולכן הישרים מאונכים.</li>
-          <li><b>האורך:</b> <span class="math">AB = <span class="rad"><span class="rad-s"></span><span class="rad-b">4² + (-8)²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">80</span></span> = 4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span> ≈ 8.94</span>. זה קטן מ-10, הקוטר של המעגל הקטן.</li>
-          <li class="result"><span class="res-lbl">התשובה</span> <span class="math">A(0, 5)</span>, <span class="math">B(4, -3)</span>, המיתר על הישר <span class="math">y = -2x + 5</span>, ואורכו <span class="math">4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>.</li>
+          <li><b>השלמה לריבוע:</b> <span class="math mchain"><span class="ln">(x - 10)² + (y - 5)²</span> <span class="ln">= -25 + 100 + 25</span> <span class="ln">= 100.</span></span> המרכז <span class="math">M₂(10, 5)</span> והרדיוס 10. במעגל הראשון <span class="math">M₁(0, 0)</span> והרדיוס 5.</li>
+          <li><b>המצב ההדדי:</b> <span class="math mchain"><span class="ln fit"><span class="mp">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">10² + 5²</span></span></span> <span class="mp">= <span class="rad"><span class="rad-s"></span><span class="rad-b">125</span></span> ≈ 11.18.</span></span></span> <span class="math">10 - 5 = 5</span> <span class="mnb">ו-<span class="math">10 + 5 = 15</span></span>. <span class="mnb"><span class="math">5 &lt; 11.18 &lt; 15</span>,</span> ולכן המעגלים נחתכים.</li>
+          <li><b>חיסור:</b> מן המשוואה <span class="math">x² + y² - 25 = 0</span> מחסרים את המשוואה השנייה. <span class="math">x²</span> <span class="mnb">ו-<span class="math">y²</span></span> מתבטלים, והסימן של כל שאר האיברים שלה מתהפך: <span class="math mchain"><span class="ln fit"><span class="mp">20x + 10y - 25 - 25</span> <span class="mp">= 0,</span></span></span> כלומר <span class="math">20x + 10y = 50</span> <span class="mnb">ו-<span class="math">y = 5 - 2x</span>.</span></li>
+          <li><b>הצבה במעגל הראשון:</b> <span class="mnb"><span class="math">x² + (5 - 2x)² = 25</span>,</span> כלומר <span class="math">5x² - 20x = 0</span> <span class="mnb">ו-<span class="math">5x(x - 4) = 0</span>.</span> לכן <span class="math">x = 0</span> או <span class="mnb"><span class="math">x = 4</span>.</span></li>
+          <li><b>הנקודות:</b> מציבים בישר ולא במעגל, כדי לקבל y אחד לכל x: <span class="math">A(0, 5)</span> <span class="mnb">ו-<span class="math">B(4, -3)</span>.</span></li>
+          <li><b>הזווית:</b> שיפוע AB הוא <span class="mnb"><span class="math">-2</span>,</span> ושיפוע ישר המרכזים <span class="mnb"><span class="math"><span class="frac"><span class="fn">5</span><span class="fd">10</span></span> = 0.5</span>.</span> המכפלה <span class="mnb"><span class="math">-1</span>,</span> ולכן הישרים מאונכים.</li>
+          <li><b>האורך:</b> <span class="math mchain"><span class="ln">AB = <span class="rad"><span class="rad-s"></span><span class="rad-b">4² + (-8)²</span></span></span> <span class="ln">= <span class="rad"><span class="rad-s"></span><span class="rad-b">80</span></span></span> <span class="ln">= 4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span> ≈ 8.94.</span></span> זה קטן מ-10, הקוטר של המעגל הקטן.</li>
+          <li class="result"><span class="res-lbl">התשובה</span> <span class="math">A(0, 5)</span>, <span class="mnb"><span class="math">B(4, -3)</span>,</span> המיתר על הישר <span class="mnb"><span class="math">y = -2x + 5</span>,</span> ואורכו <span class="mnb"><span class="math">4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>.</span></li>
         </ol>
       </div>
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl"><span class="math">(x + 1)² + (y - 2)² = 64</span> ו-<span class="math">(x - 8)² + (y + 10)² = m²</span></span></div>
+        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl"><span class="math long"><span class="mp">(x + 1)² + (y - 2)²</span> <span class="mp">= 64</span></span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 8)² + (y + 10)²</span> <span class="mp">= m²</span></span></span></span></div>
         <ol class="steps">
           <li><b>המשימה</b> (<span class="math">m &gt; 0</span> פרמטר): <b>א.</b> לאילו ערכי m המעגלים משיקים, ומאיזה סוג ההשקה? <b>ב.</b> לאילו ערכי m יש למערכת המשוואות שני פתרונות? <b>ג.</b> הביעו בעזרת m את משוואת המיתר המשותף. <b>ד.</b> לאיזה m המיתר המשותף הוא קוטר של המעגל הראשון?</li>
-          <li><b>הנתונים:</b> <span class="math">M₁(-1, 2)</span> עם רדיוס 8, <span class="math">M₂(8, -10)</span> עם רדיוס m, ו-<span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">9² + (-12)²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">225</span></span> = 15</span>.</li>
-          <li><b>א. השקה מבחוץ:</b> <span class="math">8 + m = 15</span>, ולכן <span class="math">m = 7</span>.</li>
-          <li><b>א. השקה מבפנים:</b> <span class="math">|8 - m| = 15</span>, כלומר <span class="math">m = 23</span> או <span class="math">m = -7</span>. רק <span class="math">m = 23</span> חיובי.</li>
-          <li><b>ב.</b> שני פתרונות פירושם מעגלים נחתכים: <span class="math">|8 - m| &lt; 15 &lt; 8 + m</span>. מן התנאי הימני <span class="math">m &gt; 7</span>, ומן השמאלי <span class="math">m &lt; 23</span>.</li>
-          <li><b>ג. פתיחת סוגריים:</b> <span class="math">x² + y² + 2x - 4y - 59 = 0</span> ו-<span class="math">x² + y² - 16x + 20y + 164 - m² = 0</span>.</li>
-          <li><b>ג. חיסור:</b> <span class="math">18x - 24y - 223 + m² = 0</span>, כלומר <span class="math">18x - 24y = 223 - m²</span>, כאשר <span class="math">7 &lt; m &lt; 23</span>.</li>
+          <li><b>הנתונים:</b> <span class="math">M₁(-1, 2)</span> עם רדיוס 8, <span class="math">M₂(8, -10)</span> עם רדיוס m. המרחק בין המרכזים: <span class="math mchain"><span class="ln">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">9² + (-12)²</span></span></span> <span class="ln">= <span class="rad"><span class="rad-s"></span><span class="rad-b">225</span></span></span> <span class="ln">= 15.</span></span></li>
+          <li><b>א. השקה מבחוץ:</b> <span class="mnb"><span class="math">8 + m = 15</span>,</span> ולכן <span class="mnb"><span class="math">m = 7</span>.</span></li>
+          <li><b>א. השקה מבפנים:</b> <span class="mnb"><span class="math">|8 - m| = 15</span>,</span> כלומר <span class="math">m = 23</span> או <span class="mnb"><span class="math">m = -7</span>.</span> רק <span class="math">m = 23</span> חיובי.</li>
+          <li><b>ב.</b> שני פתרונות פירושם מעגלים נחתכים: <span class="mnb"><span class="math">|8 - m| &lt; 15 &lt; 8 + m</span>.</span> מן התנאי הימני <span class="mnb"><span class="math">m &gt; 7</span>,</span> ומן השמאלי <span class="mnb"><span class="math">m &lt; 23</span>.</span></li>
+          <li><b>ג. פתיחת סוגריים,</b> והמספרים עוברים לאגף ימין: <span class="math mchain rows"><span class="ln">x² + y² + 2x - 4y = 59,</span></span> <span class="math mchain"><span class="ln fit"><span class="mp">x² + y² - 16x + 20y</span> <span class="mp">= m² - 164.</span></span></span></li>
+          <li><b>ג. חיסור:</b> באגף ימין <span class="mnb"><span class="math">59 - (m² - 164)</span>,</span> ולכן <span class="mnb"><span class="math">18x - 24y = 223 - m²</span>,</span> כאשר <span class="mnb"><span class="math">7 &lt; m &lt; 23</span>.</span></li>
           <li><b>ד. הרעיון:</b> מיתר הוא קוטר בדיוק כשהוא עובר במרכז. לכן <span class="math">M₁(-1, 2)</span> צריך לקיים את משוואת הישר.</li>
-          <li><b>ד. הצבה:</b> <span class="math">18 · (-1) - 24 · 2 = -66</span>, ולכן <span class="math">223 - m² = -66</span>, <span class="math">m² = 289</span> ו-<span class="math">m = 17</span>. הערך נמצא בין 7 ל-23.</li>
-          <li><b>בדיקה:</b> אז <span class="math">M₁A</span> מאונך ל-<span class="math">M₁M₂</span>, ובמשולש <span class="math">M₁AM₂</span> מתקיים <span class="math">8² + 15² = 64 + 225 = 289 = 17²</span>.</li>
-          <li class="result"><span class="res-lbl">התשובה</span> <b>א.</b> <span class="math">m = 7</span> מבחוץ, <span class="math">m = 23</span> מבפנים. <b>ב.</b> <span class="math">7 &lt; m &lt; 23</span>. <b>ג.</b> <span class="math">18x - 24y = 223 - m²</span>. <b>ד.</b> <span class="math">m = 17</span>, ואורך המיתר 16.</li>
+          <li><b>ד. הצבה:</b> <span class="mnb"><span class="math long"><span class="mp">18 · (-1) - 24 · 2</span> <span class="mp">= -66</span></span>,</span> ולכן <span class="math">223 - m² = -66</span>, <span class="math">m² = 289</span> <span class="mnb">ו-<span class="math">m = 17</span>.</span> הערך נמצא בין 7 ל-23.</li>
+          <li><b>בדיקה:</b> אז <span class="math">M₁A</span> מאונך <span class="mnb">ל-<span class="math">M₁M₂</span>,</span> ובמשולש <span class="math">M₁AM₂</span> מתקיים <span class="math mchain"><span class="ln">8² + 15²</span> <span class="ln">= 64 + 225</span> <span class="ln">= 289</span> <span class="ln">= 17².</span></span></li>
+          <li class="result"><span class="res-lbl">התשובה</span> <b>א.</b> <span class="math">m = 7</span> מבחוץ, <span class="math">m = 23</span> מבפנים. <b>ב.</b> <span class="mnb"><span class="math">7 &lt; m &lt; 23</span>.</span> <b>ג.</b> <span class="mnb"><span class="math">18x - 24y = 223 - m²</span>.</span> <b>ד.</b> <span class="mnb"><span class="math">m = 17</span>,</span> ואורך המיתר 16.</li>
         </ol>
       </div>
     </div>
@@ -1925,20 +1948,20 @@
       <h2>תקציר לפני מבחן</h2>
       <ul>
         <li><span class="tick">1</span><span><b>שלושה מספרים:</b> d, סכום הרדיוסים והפרש הרדיוסים. הם קובעים את המצב ההדדי לפני כל פתרון.</span></li>
-        <li><span class="tick">2</span><span><b>נחתכים:</b> <span class="math" style="color:#9fd0ff">|R - r| &lt; d &lt; R + r</span>. בודקים את שני הצדדים.</span></li>
+        <li><span class="tick">2</span><span><b>נחתכים:</b> <span class="mnb"><span class="math" style="color:#9fd0ff">|R - r| &lt; d &lt; R + r</span>.</span> בודקים את שני הצדדים.</span></li>
         <li><span class="tick">3</span><span><b>משיקים:</b> <span class="math" style="color:#ffd98a">d = R + r</span> מבחוץ, <span class="math" style="color:#ffd98a">d = |R - r|</span> מבפנים.</span></li>
         <li><span class="tick">4</span><span><b>נקודות חיתוך:</b> מחסרים את המשוואות, מקבלים ישר, ומציבים אותו באחד המעגלים.</span></li>
         <li><span class="tick">5</span><span><b>המיתר המשותף</b> מאונך לישר המרכזים, ונחצה על ידו.</span></li>
-        <li><span class="tick">6</span><span><b>אורך המיתר:</b> מרחק בין שתי הנקודות, או <span class="math" style="color:#ffd98a">2<span class="rad"><span class="rad-s"></span><span class="rad-b">R² - h²</span></span></span>.</span></li>
+        <li><span class="tick">6</span><span><b>אורך המיתר:</b> מרחק בין שתי הנקודות, או <span class="mnb"><span class="math" style="color:#ffd98a">2<span class="rad"><span class="rad-s"></span><span class="rad-b">R² - h²</span></span></span>.</span></span></li>
       </ul>
     </div>
     <div class="tc-err reveal">
       <h3 class="tc-asked-h">טעויות נפוצות</h3>
       <div class="tc-scroll"><table class="tc-tbl tc-errtbl">
         <tr><th>הטעות</th><th>הנכון</th></tr>
-        <tr><td>ב-<span class="math">(x - 1)² + y² = 16</span> הרדיוס הוא 16</td><td>באגף ימין כתוב הרדיוס בריבוע. הרדיוס הוא 4.</td></tr>
-        <tr><td>המרכז של <span class="math">(x + 1)² + y² = 9</span> הוא <span class="math">(1, 0)</span></td><td>הסימן מתהפך: <span class="math">(-1, 0)</span>.</td></tr>
-        <tr><td><span class="math">d &lt; R + r</span>, ולכן המעגלים נחתכים</td><td>צריך גם <span class="math">d &gt; |R - r|</span>. אחרת מעגל אחד נמצא בתוך השני או משיק לו מבפנים.</td></tr>
+        <tr><td><span class="mnb">ב-<span class="math">(x - 1)² + y² = 16</span></span> הרדיוס הוא 16</td><td>באגף ימין כתוב הרדיוס בריבוע. הרדיוס הוא 4.</td></tr>
+        <tr><td>המרכז של <span class="math">(x + 1)² + y² = 9</span> הוא <span class="math">(1, 0)</span></td><td>הסימן מתהפך: <span class="mnb"><span class="math">(-1, 0)</span>.</span></td></tr>
+        <tr><td><span class="mnb"><span class="math">d &lt; R + r</span>,</span> ולכן המעגלים נחתכים</td><td>צריך גם <span class="mnb"><span class="math">d &gt; |R - r|</span>.</span> אחרת מעגל אחד נמצא בתוך השני או משיק לו מבפנים.</td></tr>
         <tr><td>נקודה משותפת אחת פירושה השקה מבחוץ</td><td>ייתכן גם שההשקה מבפנים. בשאלה עם פרמטר בודקים את שני המקרים.</td></tr>
         <tr><td>בחיסור משנים סימן רק לאיבר הראשון</td><td>כותבים את המשוואה השנייה בסוגריים. הסימן של כל האיברים בה מתהפך.</td></tr>
         <tr><td>החיסור נתן ישר, ולכן יש נקודות חיתוך</td><td>גם למעגלים בלי נקודה משותפת מתקבל ישר. בודקים קודם את המצב ההדדי.</td></tr>
@@ -2138,7 +2161,8 @@
   var ids = ['tcR1', 'tcR2', 'tcA', 'tcB'], S = {};
   ids.forEach(function(id){ S[id] = document.getElementById(id); });
   var XMIN = -5.6, XMAX = 13.6, YMIN = -5.6, YMAX = 11.6, pad = 8;
-  function mm(s){ return '<span class="math">' + s + '</span>'; }
+  /* p: the closing mark, kept in one piece with the formula */
+  function mm(s, p){ var h = '<span class="math">' + s + '</span>'; return p ? '<span class="mnb">' + h + p + '</span>' : h; }
   function gcd(a, b){ a = Math.abs(a); b = Math.abs(b); while (b){ var t = b; b = a % b; a = t; } return a || 1; }
   function r2(v){ return String(Math.round(v * 100) / 100); }
   function rad(v){ /* √v simplified: k√r */
@@ -2201,6 +2225,17 @@
     for (i = Math.ceil(XMIN); i <= XMAX; i++) seg(i, YMIN, i, YMAX);
     for (i = Math.ceil(YMIN); i <= YMAX; i++) seg(XMIN, i, XMAX, i);
     ctx.strokeStyle = 'rgba(10,27,46,0.5)'; ctx.lineWidth = 1.4; seg(0, YMIN, 0, YMAX); seg(XMIN, 0, XMAX, 0);
+    /* axis names and a few numbers, on a white edge so that they stay readable over the circles */
+    ctx.font = '600 11px Inter, sans-serif'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    function tag(s, px, py, al){ ctx.textAlign = al; ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.strokeText(s, px, py); ctx.fillStyle = 'rgba(10,27,46,0.72)'; ctx.fillText(s, px, py); }
+    function axes(){
+      [-5, 5, 10].forEach(function(v){
+        ctx.strokeStyle = 'rgba(10,27,46,0.5)'; ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(X(v), Y(0) - 3); ctx.lineTo(X(v), Y(0) + 3); ctx.moveTo(X(0) - 3, Y(v)); ctx.lineTo(X(0) + 3, Y(v)); ctx.stroke();
+        tag(String(v), X(v), Y(0) + 10, 'center'); tag(String(v), X(0) - 6, Y(v), 'right');
+      });
+      tag('x', X(XMAX) - 2, Y(0) - 9, 'right'); tag('y', X(0) + 7, Y(YMAX) + 6, 'left');
+    }
     circ(0, 0, o.R1, '#2B73FF', 'rgba(43,115,255,0.08)'); circ(o.a, o.b, o.R2, '#C9962E', 'rgba(201,150,46,0.10)');
     if (o.d2){
       var root = Math.sqrt(o.d2), t = o.k / (2 * o.d2), fx = t * o.a, fy = t * o.b, vx = -o.b / root, vy = o.a / root, hh = o.R1 * o.R1 - t * t * o.d2;
@@ -2211,6 +2246,7 @@
       if (o.st === 'tout' || o.st === 'tin') dot(fx, fy, '#c0264f', 6);
       ctx.restore();
     }
+    axes();
     dot(0, 0, '#1746a2', 4.5); dot(o.a, o.b, '#7a5a10', 4.5);
     ctx.font = '700 13px Inter, sans-serif'; ctx.textBaseline = 'middle'; ctx.textAlign = 'right';
     ctx.fillStyle = '#1746a2'; ctx.fillText('I', X(0) - 8, Y(0) + 11);
@@ -2234,15 +2270,15 @@
   (function(){
     var host = document.getElementById('tcRows'), scoreEl = document.getElementById('tcScore'), state = [];
     var ROWS = [
-      { q: mm('R = 6') + ', ' + mm('r = 2') + ', ' + mm('d = 9'), opts: ['נחתכים', 'אחד מחוץ לשני', 'משיקים מבחוץ'], answer: 'אחד מחוץ לשני', example: 'הסכום 8, ו-' + mm('9 &gt; 8') + '.' },
+      { q: mm('R = 6') + ', ' + mm('r = 2') + ', ' + mm('d = 9'), opts: ['נחתכים', 'אחד מחוץ לשני', 'משיקים מבחוץ'], answer: 'אחד מחוץ לשני', example: 'הסכום 8, ו-' + mm('9 &gt; 8', '.') },
       { q: mm('R = 8') + ', ' + mm('r = 3') + ', ' + mm('d = 11'), opts: ['משיקים מבחוץ', 'נחתכים', 'משיקים מבפנים'], answer: 'משיקים מבחוץ', why: 'חשבו את סכום הרדיוסים והשוו אותו ל-d.' },
       { q: mm('R = 9') + ', ' + mm('r = 4') + ', ' + mm('d = 5'), opts: ['נחתכים', 'משיקים מבחוץ', 'משיקים מבפנים'], answer: 'משיקים מבפנים', why: 'הסכום 13 גדול מ-d. מהו ההפרש?' },
       { q: mm('R = 7') + ', ' + mm('r = 5') + ', ' + mm('d = 3'), opts: ['משיקים מבפנים', 'אחד בתוך השני', 'נחתכים'], answer: 'נחתכים', why: 'ההפרש 2 והסכום 12. איפה d ביניהם?' },
       { q: mm('x² + y² = 100') + ' ו-' + mm('(x - 1)² + (y - 1)² = 4'), opts: ['אחד בתוך השני', 'משיקים מבפנים', 'נחתכים'], answer: 'אחד בתוך השני', why: 'הרדיוסים 10 ו-2. השוו את d להפרש שלהם.' },
       { q: mm('x² + y² = 4') + ' ו-' + mm('(x - 8)² + (y - 6)² = 36'), opts: ['משיקים מבחוץ', 'אחד מחוץ לשני', 'נחתכים'], answer: 'אחד מחוץ לשני', why: 'באגף ימין כתוב הרדיוס בריבוע. הרדיוסים 2 ו-6.' },
-      { q: 'המיתר המשותף של ' + mm('x² + y² = 9') + ' ושל ' + mm('(x - 5)² + y² = 16') + ' מונח על ישר אנכי. השלימו:', lead: 'x =', num: 1.8, why: 'פתחו סוגריים וחסרו: ' + mm('10x - 25 = 9 - 16') + '.' },
-      { q: 'מהו האורך של המיתר המשותף בשורה 7?', lead: 'AB =', num: 4.8, why: 'הציבו את ה-x שמצאתם ב-' + mm('x² + y² = 9') + ', וזכרו שיש שני ערכי y.' },
-      { q: 'המעגלים ' + mm('x² + y² = 1') + ' ו-' + mm('(x - 4)² + (y - 3)² = m²') + ' משיקים מבחוץ, ' + mm('m &gt; 0') + '.', lead: 'm =', num: 4, why: 'המרחק בין המרכזים 5. כתבו את תנאי ההשקה מבחוץ.' }
+      { q: 'המיתר המשותף של ' + mm('x² + y² = 9') + ' ושל ' + mm('(x - 5)² + y² = 16') + ' מונח על ישר אנכי. השלימו:', lead: 'x =', num: 1.8, why: 'פתחו סוגריים וחסרו: ' + mm('10x - 25 = 9 - 16', '.') },
+      { q: 'מהו האורך של המיתר המשותף בשורה 7?', lead: 'AB =', num: 4.8, why: 'הציבו את ה-x שמצאתם ב-' + mm('x² + y² = 9', ',') + ' וזכרו שיש שני ערכי y.' },
+      { q: 'המעגלים ' + mm('x² + y² = 1') + ' ו-' + mm('(x - 4)² + (y - 3)² = m²') + ' משיקים מבחוץ, ' + mm('m &gt; 0', '.'), lead: 'm =', num: 4, why: 'המרחק בין המרכזים 5. כתבו את תנאי ההשקה מבחוץ.' }
     ];
     function el(tag, cls, html){ var e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; }
     /* accepts 1.8, 1,8, x = 1.8 and 9/5 */
@@ -2300,7 +2336,9 @@
   /* ===== Math keyboard ===== */
   var kb = document.getElementById('mathkb');
   var activeField = null;
-  function openKb(){ kb.classList.add('open'); kb.setAttribute('aria-hidden','false'); document.body.style.paddingBottom='300px'; }
+  function openKb(){ kb.classList.add('open'); kb.setAttribute('aria-hidden','false'); document.body.style.paddingBottom=(kb.offsetHeight+20)+'px';
+    /* the field and its check button stay above the keyboard */
+    setTimeout(function(){ var row=activeField && (activeField.closest('.numrow')||activeField); if(!row || !kb.classList.contains('open')) return; var over=row.getBoundingClientRect().bottom-(window.innerHeight-kb.offsetHeight-14); if(over>0) window.scrollBy(0,over); }, 60); }
   function closeKb(){ kb.classList.remove('open'); kb.setAttribute('aria-hidden','true'); document.body.style.paddingBottom=''; }
   function insertAtCaret(inp, text){
     var s = (inp.selectionStart==null)?inp.value.length:inp.selectionStart;
@@ -2423,36 +2461,36 @@
   /* ===== Practice quiz (paginated by sub-topic) ===== */
   var sets = [
     { title:'יסוד - מצב הדדי', qs:[
-      {type:'mc', text:'הרדיוסים של שני מעגלים הם 7 ו-4, והמרחק בין המרכזים 12. מה המצב ההדדי?', options:['נחתכים','משיקים מבחוץ','אחד בתוך השני','אחד מחוץ לשני'], correct:3, explain:'סכום הרדיוסים 11, ו-<span class="math">12 &gt; 11</span>. לכן אין נקודה משותפת, וכל מעגל נמצא מחוץ לאחר.'},
-      {type:'mc', text:'מה המצב ההדדי של המעגלים <span class="math">(x - 2)² + (y + 1)² = 9</span> ו-<span class="math">(x - 14)² + (y - 8)² = 144</span>?', options:['משיקים מבחוץ','משיקים מבפנים','נחתכים','אחד מחוץ לשני'], correct:0, explain:'המרכזים <span class="math">(2, -1)</span> ו-<span class="math">(14, 8)</span>, ולכן <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">12² + 9²</span></span> = 15</span>. סכום הרדיוסים <span class="math">3 + 12 = 15</span>.'},
-      {type:'mc', text:'כמה נקודות משותפות יש למעגלים <span class="math">x² + y² = 36</span> ו-<span class="math">(x - 3)² + (y - 4)² = 16</span>?', options:['אף אחת','אחת','שתיים','אינסוף'], correct:2, explain:'<span class="math">d = 5</span>, סכום הרדיוסים 10 וההפרש 2. <span class="math">2 &lt; 5 &lt; 10</span>, ולכן המעגלים נחתכים בשתי נקודות.'},
-      {type:'mc', text:'מה המצב ההדדי של המעגלים <span class="math">x² + y² = 81</span> ו-<span class="math">(x - 4)² + (y + 3)² = 16</span>?', options:['נחתכים','משיקים מבפנים','משיקים מבחוץ','אחד בתוך השני'], correct:1, explain:'<span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">4² + (-3)²</span></span> = 5</span>, והפרש הרדיוסים <span class="math">9 - 4 = 5</span>. שוויון להפרש פירושו השקה מבפנים.'},
-      {type:'mc', text:'מהו המרחק בין המרכזים של <span class="math">x² + y² = 1</span> ושל <span class="math">x² + y² - 10x + 24y + 160 = 0</span>?', options:['<span class="math">13</span>','<span class="math">17</span>','<span class="math">7</span>','<span class="math">26</span>'], correct:0, explain:'השלמה לריבוע: <span class="math">(x - 5)² + (y + 12)² = -160 + 25 + 144 = 9</span>. המרכז <span class="math">(5, -12)</span>, ו-<span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">25 + 144</span></span> = 13</span>.'},
-      {type:'mc', text:'מה המצב ההדדי של המעגלים <span class="math">(x - 1)² + (y - 1)² = 50</span> ו-<span class="math">(x - 2)² + (y - 3)² = 8</span>?', options:['נחתכים','משיקים מבפנים','אחד בתוך השני','אחד מחוץ לשני'], correct:2, explain:'<span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">1² + 2²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span> ≈ 2.24</span>. הרדיוסים <span class="math">5<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span> ו-<span class="math">2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>, וההפרש <span class="math">3<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span> ≈ 4.24</span>. d קטן מן ההפרש.'}
+      {type:'mc', text:'הרדיוסים של שני מעגלים הם 7 ו-4, והמרחק בין המרכזים 12. מה המצב ההדדי?', options:['נחתכים','משיקים מבחוץ','אחד בתוך השני','אחד מחוץ לשני'], correct:3, explain:'סכום הרדיוסים 11, <span class="mnb">ו-<span class="math">12 &gt; 11</span>.</span> לכן אין נקודה משותפת, וכל מעגל נמצא מחוץ לאחר.'},
+      {type:'mc', text:'מה המצב ההדדי של המעגלים <span class="math long"><span class="mp">(x - 2)² + (y + 1)²</span> <span class="mp">= 9</span></span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 14)² + (y - 8)²</span> <span class="mp">= 144</span></span>?</span>', options:['משיקים מבחוץ','משיקים מבפנים','נחתכים','אחד מחוץ לשני'], correct:0, explain:'המרכזים <span class="math">(2, -1)</span> <span class="mnb">ו-<span class="math">(14, 8)</span>,</span> ולכן <span class="mnb"><span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">12² + 9²</span></span> = 15</span>.</span> סכום הרדיוסים <span class="mnb"><span class="math">3 + 12 = 15</span>.</span>'},
+      {type:'mc', text:'כמה נקודות משותפות יש למעגלים <span class="math">x² + y² = 36</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 3)² + (y - 4)²</span> <span class="mp">= 16</span></span>?</span>', options:['אף אחת','אחת','שתיים','אינסוף'], correct:2, explain:'<span class="mnb"><span class="math">d = 5</span>,</span> סכום הרדיוסים 10 וההפרש 2. <span class="mnb"><span class="math">2 &lt; 5 &lt; 10</span>,</span> ולכן המעגלים נחתכים בשתי נקודות.'},
+      {type:'mc', text:'מה המצב ההדדי של המעגלים <span class="math">x² + y² = 81</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 4)² + (y + 3)²</span> <span class="mp">= 16</span></span>?</span>', options:['נחתכים','משיקים מבפנים','משיקים מבחוץ','אחד בתוך השני'], correct:1, explain:'<span class="mnb"><span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">4² + (-3)²</span></span> = 5</span>,</span> והפרש הרדיוסים <span class="mnb"><span class="math">9 - 4 = 5</span>.</span> שוויון להפרש פירושו השקה מבפנים.'},
+      {type:'mc', text:'מהו המרחק בין המרכזים של <span class="math">x² + y² = 1</span> ושל <span class="mnb"><span class="math long"><span class="mp">x² + y² - 10x + 24y + 160</span> <span class="mp">= 0</span></span>?</span>', options:['<span class="math">13</span>','<span class="math">17</span>','<span class="math">7</span>','<span class="math">26</span>'], correct:0, explain:'השלמה לריבוע: <span class="math mchain"><span class="ln">(x - 5)² + (y + 12)²</span> <span class="ln">= -160 + 25 + 144</span> <span class="ln">= 9.</span></span> המרכז <span class="mnb"><span class="math">(5, -12)</span>,</span> <span class="mnb">ו-<span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">25 + 144</span></span> = 13</span>.</span>'},
+      {type:'mc', text:'מה המצב ההדדי של המעגלים <span class="math long"><span class="mp">(x - 1)² + (y - 1)²</span> <span class="mp">= 50</span></span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 2)² + (y - 3)²</span> <span class="mp">= 8</span></span>?</span>', options:['נחתכים','משיקים מבפנים','אחד בתוך השני','אחד מחוץ לשני'], correct:2, explain:'<span class="math mchain"><span class="ln fit"><span class="mp">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">1² + 2²</span></span></span> <span class="mp">= <span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span> ≈ 2.24.</span></span></span> הרדיוסים <span class="math">5<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span> <span class="mnb">ו-<span class="math">2<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span></span>,</span> וההפרש <span class="mnb"><span class="math">3<span class="rad"><span class="rad-s"></span><span class="rad-b">2</span></span> ≈ 4.24</span>.</span> d קטן מן ההפרש.'}
     ]},
     { title:'יישום - חיסור משוואות ונקודות חיתוך', qs:[
-      {type:'mc', text:'המעגלים <span class="math">x² + y² = 20</span> ו-<span class="math">(x - 6)² + (y - 2)² = 20</span> נחתכים. מהי משוואת הישר שעליו מונח המיתר המשותף?', options:['<span class="math">6x + 2y = 10</span>','<span class="math">3x + y = 10</span>','<span class="math">3x + y = -10</span>','<span class="math">x - 3y = 0</span>'], correct:1, explain:'במעגל השני <span class="math">x² + y² - 12x - 4y + 40 = 20</span>. מחסרים: <span class="math">12x + 4y - 40 = 0</span>, כלומר <span class="math">3x + y = 10</span>. הישר <span class="math">x - 3y = 0</span> הוא ישר המרכזים.'},
-      {type:'mc', text:'מהן נקודות החיתוך של <span class="math">x² + y² = 13</span> ו-<span class="math">(x - 4)² + (y - 4)² = 5</span>?', options:['<span class="math">(-2, -3)</span> ו-<span class="math">(-3, -2)</span>','<span class="math">(1, 4)</span> ו-<span class="math">(4, 1)</span>','<span class="math">(2, -3)</span> ו-<span class="math">(3, -2)</span>','<span class="math">(2, 3)</span> ו-<span class="math">(3, 2)</span>'], correct:3, explain:'חיסור: <span class="math">8x + 8y - 32 = 8</span>, כלומר <span class="math">x + y = 5</span>. הצבה: <span class="math">x² - 5x + 6 = 0</span>, ולכן <span class="math">x = 2</span> או <span class="math">x = 3</span>. הנקודה <span class="math">(1, 4)</span> על הישר, אבל לא על המעגלים.'},
-      {type:'mc', text:'מחסרים את המשוואות <span class="math">x² + y² = 4</span> ו-<span class="math">(x - 10)² + y² = 9</span> ומקבלים <span class="math">x = 4.75</span>. מה המשמעות של הישר הזה?', options:['הוא הישר של המיתר המשותף','הוא המשיק המשותף בנקודת ההשקה','הוא אינו פוגש אף אחד מן המעגלים','הוא ישר המרכזים'], correct:2, explain:'<span class="math">d = 10</span> וסכום הרדיוסים 5, ולכן אין נקודה משותפת. במעגל הראשון x אינו עולה על 2, ובשני הוא לפחות 7.'},
-      {type:'mc', text:'מחסרים את המשוואות <span class="math">x² + y² - 4x = 5</span> ו-<span class="math">x² + y² - 4x = 12</span> ומקבלים <span class="math">0 = -7</span>. מה המסקנה?', options:['למעגלים מרכז משותף ורדיוסים שונים','המעגלים מתלכדים','המעגלים משיקים מבפנים','המעגלים נחתכים על ציר x'], correct:0, explain:'<span class="math">(x - 2)² + y² = 9</span> ו-<span class="math">(x - 2)² + y² = 16</span>: אותו מרכז, ורדיוסים 3 ו-4. אין אף נקודה משותפת.'},
-      {type:'mc', text:'המרכזים של שני מעגלים נחתכים הם <span class="math">(1, 2)</span> ו-<span class="math">(7, 2)</span>, ואחת מנקודות החיתוך היא <span class="math">(3, 5)</span>. מהי נקודת החיתוך השנייה?', options:['<span class="math">(-3, 5)</span>','<span class="math">(3, -5)</span>','<span class="math">(5, 5)</span>','<span class="math">(3, -1)</span>'], correct:3, explain:'ישר המרכזים הוא <span class="math">y = 2</span>. הוא מאונך למיתר המשותף וחוצה אותו. הנקודה 3 מעל הישר, ולכן השנייה 3 מתחתיו: <span class="math">(3, -1)</span>.'},
-      {type:'mc', text:'המיתר המשותף של שני מעגלים מונח על הישר <span class="math">y = x + 1</span>, ואחד המעגלים הוא <span class="math">x² + y² = 25</span>. מהן נקודות החיתוך?', options:['<span class="math">(3, 4)</span> ו-<span class="math">(4, 3)</span>','<span class="math">(3, 4)</span> ו-<span class="math">(-4, -3)</span>','<span class="math">(4, 5)</span> ו-<span class="math">(-3, -2)</span>','<span class="math">(-3, -4)</span> ו-<span class="math">(4, 3)</span>'], correct:1, explain:'<span class="math">x² + (x + 1)² = 25</span>, כלומר <span class="math">x² + x - 12 = 0</span>. <span class="math">x = 3</span> או <span class="math">x = -4</span>, ומציבים בישר: <span class="math">y = 4</span> או <span class="math">y = -3</span>.'}
+      {type:'mc', text:'המעגלים <span class="math">x² + y² = 20</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 6)² + (y - 2)²</span> <span class="mp">= 20</span></span></span> נחתכים. מהי משוואת הישר שעליו מונח המיתר המשותף?', options:['<span class="math">6x + 2y = 10</span>','<span class="math">3x + y = 10</span>','<span class="math">3x + y = -10</span>','<span class="math">x - 3y = 0</span>'], correct:1, explain:'במעגל השני <span class="math mchain"><span class="ln fit"><span class="mp">x² + y² - 12x - 4y + 40</span> <span class="mp">= 20.</span></span></span> מחסרים: <span class="mnb"><span class="math">12x + 4y - 40 = 0</span>,</span> כלומר <span class="mnb"><span class="math">3x + y = 10</span>.</span> הישר <span class="math">x - 3y = 0</span> הוא ישר המרכזים.'},
+      {type:'mc', text:'מהן נקודות החיתוך של <span class="math">x² + y² = 13</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 4)² + (y - 4)²</span> <span class="mp">= 5</span></span>?</span>', options:['<span class="math">(-2, -3)</span> <span class="mnb">ו-<span class="math">(-3, -2)</span></span>','<span class="math">(1, 4)</span> <span class="mnb">ו-<span class="math">(4, 1)</span></span>','<span class="math">(2, -3)</span> <span class="mnb">ו-<span class="math">(3, -2)</span></span>','<span class="math">(2, 3)</span> <span class="mnb">ו-<span class="math">(3, 2)</span></span>'], correct:3, explain:'חיסור: <span class="mnb"><span class="math">8x + 8y - 32 = 8</span>,</span> כלומר <span class="mnb"><span class="math">x + y = 5</span>.</span> הצבה: <span class="mnb"><span class="math">x² - 5x + 6 = 0</span>,</span> ולכן <span class="math">x = 2</span> או <span class="mnb"><span class="math">x = 3</span>.</span> הנקודה <span class="math">(1, 4)</span> על הישר, אבל לא על המעגלים.'},
+      {type:'mc', text:'מחסרים את המשוואות <span class="math">x² + y² = 4</span> <span class="mnb">ו-<span class="math">(x - 10)² + y² = 9</span></span> ומקבלים <span class="mnb"><span class="math">x = 4.75</span>.</span> מה המשמעות של הישר הזה?', options:['הוא הישר של המיתר המשותף','הוא המשיק המשותף בנקודת ההשקה','הוא אינו פוגש אף אחד מן המעגלים','הוא ישר המרכזים'], correct:2, explain:'<span class="math">d = 10</span> וסכום הרדיוסים 5, ולכן אין נקודה משותפת. במעגל הראשון x אינו עולה על 2, ובשני הוא לפחות 7.'},
+      {type:'mc', text:'מחסרים את המשוואות <span class="math">x² + y² - 4x = 5</span> <span class="mnb">ו-<span class="math">x² + y² - 4x = 12</span></span> ומקבלים <span class="mnb"><span class="math">0 = -7</span>.</span> מה המסקנה?', options:['למעגלים מרכז משותף ורדיוסים שונים','המעגלים מתלכדים','המעגלים משיקים מבפנים','המעגלים נחתכים על ציר x'], correct:0, explain:'<span class="math">(x - 2)² + y² = 9</span> <span class="mnb">ו-<span class="math">(x - 2)² + y² = 16</span>:</span> אותו מרכז, ורדיוסים 3 ו-4. אין אף נקודה משותפת.'},
+      {type:'mc', text:'המרכזים של שני מעגלים נחתכים הם <span class="math">(1, 2)</span> <span class="mnb">ו-<span class="math">(7, 2)</span>,</span> ואחת מנקודות החיתוך היא <span class="mnb"><span class="math">(3, 5)</span>.</span> מהי נקודת החיתוך השנייה?', options:['<span class="math">(-3, 5)</span>','<span class="math">(3, -5)</span>','<span class="math">(5, 5)</span>','<span class="math">(3, -1)</span>'], correct:3, explain:'ישר המרכזים הוא <span class="mnb"><span class="math">y = 2</span>.</span> הוא מאונך למיתר המשותף וחוצה אותו. הנקודה 3 מעל הישר, ולכן השנייה 3 מתחתיו: <span class="mnb"><span class="math">(3, -1)</span>.</span>'},
+      {type:'mc', text:'המיתר המשותף של שני מעגלים מונח על הישר <span class="mnb"><span class="math">y = x + 1</span>,</span> ואחד המעגלים הוא <span class="mnb"><span class="math">x² + y² = 25</span>.</span> מהן נקודות החיתוך?', options:['<span class="math">(3, 4)</span> <span class="mnb">ו-<span class="math">(4, 3)</span></span>','<span class="math">(3, 4)</span> <span class="mnb">ו-<span class="math">(-4, -3)</span></span>','<span class="math">(4, 5)</span> <span class="mnb">ו-<span class="math">(-3, -2)</span></span>','<span class="math">(-3, -4)</span> <span class="mnb">ו-<span class="math">(4, 3)</span></span>'], correct:1, explain:'<span class="mnb"><span class="math">x² + (x + 1)² = 25</span>,</span> כלומר <span class="math">x² + x - 12 = 0</span>. <span class="math">x = 3</span> או <span class="mnb"><span class="math">x = -4</span>,</span> ומציבים בישר: <span class="math">y = 4</span> או <span class="mnb"><span class="math">y = -3</span>.</span>'}
     ]},
     { title:'ביסוס - השקה, ניצבות ואורך המיתר', qs:[
-      {type:'mc', text:'המרכזים של שני מעגלים נחתכים הם <span class="math">(-2, 1)</span> ו-<span class="math">(4, 4)</span>. מהו שיפוע המיתר המשותף?', options:['<span class="math">2</span>','<span class="math">0.5</span>','<span class="math">-2</span>','<span class="math">-0.5</span>'], correct:2, explain:'שיפוע ישר המרכזים <span class="math"><span class="frac"><span class="fn">4 - 1</span><span class="fd">4 - (-2)</span></span> = <span class="frac"><span class="fn">3</span><span class="fd">6</span></span> = 0.5</span>. המיתר מאונך לו, ולכן שיפועו <span class="math">-2</span>.'},
-      {type:'mc', text:'המעגלים <span class="math">x² + y² = 25</span> ו-<span class="math">(x - 9)² + (y - 12)² = 100</span> משיקים מבחוץ. מהי נקודת ההשקה?', options:['<span class="math">(3, 4)</span>','<span class="math">(6, 8)</span>','<span class="math">(4.5, 6)</span>','<span class="math">(4, 3)</span>'], correct:0, explain:'<span class="math">d = 15</span>, והרדיוס בראשית 5. מתקדמים <span class="math"><span class="frac"><span class="fn">5</span><span class="fd">15</span></span> = <span class="frac"><span class="fn">1</span><span class="fd">3</span></span></span> מן הדרך: <span class="math">(3, 4)</span>. הנקודה <span class="math">(6, 8)</span> נמצאת במרחק 10 מן הראשית.'},
-      {type:'mc', text:'המעגלים <span class="math">x² + y² = 225</span> ו-<span class="math">(x - 3)² + (y - 4)² = 100</span> משיקים מבפנים. מהי נקודת ההשקה?', options:['<span class="math">(1.5, 2)</span>','<span class="math">(6, 8)</span>','<span class="math">(-9, -12)</span>','<span class="math">(9, 12)</span>'], correct:3, explain:'<span class="math">d = 5</span>. מתקדמים מן הראשית 15 בכיוון <span class="math">(3, 4)</span>, כלומר פי 3: <span class="math">(9, 12)</span>. הנקודה <span class="math">(-9, -12)</span> על המעגל הגדול, אבל בכיוון ההפוך.'},
-      {type:'mc', text:'רדיוס של אחד משני מעגלים נחתכים הוא 10, והמרחק ממרכזו אל המיתר המשותף הוא 6. מהו אורך המיתר?', options:['<span class="math">8</span>','<span class="math">16</span>','<span class="math">12</span>','<span class="math">4</span>'], correct:1, explain:'חצי המיתר הוא <span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">10² - 6²</span></span> = 8</span>, ולכן המיתר כולו <span class="math">16</span>.'},
-      {type:'mc', text:'המיתר המשותף של שני מעגלים מונח על הישר <span class="math">3x + 4y = 20</span>, ואחד המעגלים הוא <span class="math">x² + y² = 36</span>. מהו אורך המיתר?', options:['<span class="math">2<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>','<span class="math">4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>','<span class="math">8</span>','<span class="math">4<span class="rad"><span class="rad-s"></span><span class="rad-b">13</span></span></span>'], correct:1, explain:'<span class="math">h = <span class="frac"><span class="fn">|-20|</span><span class="fd"><span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16</span></span></span></span> = 4</span>, ולכן <span class="math">2<span class="rad"><span class="rad-s"></span><span class="rad-b">36 - 16</span></span> = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">20</span></span> = 4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>.'},
-      {type:'mc', text:'המעגלים <span class="math">x² + y² = 20</span> ו-<span class="math">(x - 6)² + (y - 3)² = 5</span> משיקים מבחוץ. מהי משוואת המשיק המשותף בנקודת ההשקה?', options:['<span class="math">2x + y = 10</span>','<span class="math">2x - y = 6</span>','<span class="math">x + 2y = 8</span>','<span class="math">x - 2y = 0</span>'], correct:0, explain:'מחסרים: <span class="math">12x + 6y - 45 = 15</span>, כלומר <span class="math">2x + y = 10</span>. נקודת ההשקה <span class="math">(4, 2)</span> מקיימת גם את שאר המשוואות, אבל רק ישר זה מאונך לישר המרכזים <span class="math">x - 2y = 0</span>.'},
-      {type:'mc', text:'שני מעגלים שונים, שהרדיוס של כל אחד מהם 5, נחתכים. אורך המיתר המשותף 8. מהו המרחק בין המרכזים?', options:['<span class="math">3</span>','<span class="math">8</span>','<span class="math">6</span>','<span class="math">10</span>'], correct:2, explain:'המרחק מכל מרכז אל המיתר הוא <span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">5² - 4²</span></span> = 3</span>. הרדיוסים שווים, ולכן המרכזים משני צדי המיתר והמרחק ביניהם <span class="math">3 + 3 = 6</span>.'}
+      {type:'mc', text:'המרכזים של שני מעגלים נחתכים הם <span class="math">(-2, 1)</span> <span class="mnb">ו-<span class="math">(4, 4)</span>.</span> מהו שיפוע המיתר המשותף?', options:['<span class="math">2</span>','<span class="math">0.5</span>','<span class="math">-2</span>','<span class="math">-0.5</span>'], correct:2, explain:'שיפוע ישר המרכזים <span class="mnb"><span class="math long"><span class="mp"><span class="frac"><span class="fn">4 - 1</span><span class="fd">4 - (-2)</span></span></span> <span class="mp">= <span class="frac"><span class="fn">3</span><span class="fd">6</span></span></span> <span class="mp">= 0.5</span></span>.</span> המיתר מאונך לו, ולכן שיפועו <span class="mnb"><span class="math">-2</span>.</span>'},
+      {type:'mc', text:'המעגלים <span class="math">x² + y² = 25</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 9)² + (y - 12)²</span> <span class="mp">= 100</span></span></span> משיקים מבחוץ. מהי נקודת ההשקה?', options:['<span class="math">(3, 4)</span>','<span class="math">(6, 8)</span>','<span class="math">(4.5, 6)</span>','<span class="math">(4, 3)</span>'], correct:0, explain:'<span class="mnb"><span class="math">d = 15</span>,</span> והרדיוס בראשית 5. מתקדמים <span class="math"><span class="frac"><span class="fn">5</span><span class="fd">15</span></span> = <span class="frac"><span class="fn">1</span><span class="fd">3</span></span></span> מן הדרך: <span class="mnb"><span class="math">(3, 4)</span>.</span> הנקודה <span class="math">(6, 8)</span> נמצאת במרחק 10 מן הראשית.'},
+      {type:'mc', text:'המעגלים <span class="math">x² + y² = 225</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 3)² + (y - 4)²</span> <span class="mp">= 100</span></span></span> משיקים מבפנים. מהי נקודת ההשקה?', options:['<span class="math">(1.5, 2)</span>','<span class="math">(6, 8)</span>','<span class="math">(-9, -12)</span>','<span class="math">(9, 12)</span>'], correct:3, explain:'<span class="mnb"><span class="math">d = 5</span>.</span> מתקדמים מן הראשית 15 בכיוון <span class="mnb"><span class="math">(3, 4)</span>,</span> כלומר פי 3: <span class="mnb"><span class="math">(9, 12)</span>.</span> הנקודה <span class="math">(-9, -12)</span> על המעגל הגדול, אבל בכיוון ההפוך.'},
+      {type:'mc', text:'רדיוס של אחד משני מעגלים נחתכים הוא 10, והמרחק ממרכזו אל המיתר המשותף הוא 6. מהו אורך המיתר?', options:['<span class="math">8</span>','<span class="math">16</span>','<span class="math">12</span>','<span class="math">4</span>'], correct:1, explain:'חצי המיתר הוא <span class="mnb"><span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">10² - 6²</span></span> = 8</span>,</span> ולכן המיתר כולו <span class="mnb"><span class="math">16</span>.</span>'},
+      {type:'mc', text:'המיתר המשותף של שני מעגלים מונח על הישר <span class="mnb"><span class="math">3x + 4y = 20</span>,</span> ואחד המעגלים הוא <span class="mnb"><span class="math">x² + y² = 36</span>.</span> מהו אורך המיתר?', options:['<span class="math">2<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>','<span class="math">4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>','<span class="math">8</span>','<span class="math">4<span class="rad"><span class="rad-s"></span><span class="rad-b">13</span></span></span>'], correct:1, explain:'<span class="mnb"><span class="math">h = <span class="frac"><span class="fn">|-20|</span><span class="fd"><span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16</span></span></span></span> = 4</span>,</span> ולכן <span class="mnb"><span class="math">2<span class="rad"><span class="rad-s"></span><span class="rad-b">36 - 16</span></span> = 2<span class="rad"><span class="rad-s"></span><span class="rad-b">20</span></span> = 4<span class="rad"><span class="rad-s"></span><span class="rad-b">5</span></span></span>.</span>'},
+      {type:'mc', text:'המעגלים <span class="math">x² + y² = 20</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 6)² + (y - 3)²</span> <span class="mp">= 5</span></span></span> משיקים מבחוץ. מהי משוואת המשיק המשותף בנקודת ההשקה?', options:['<span class="math">2x + y = 10</span>','<span class="math">2x - y = 6</span>','<span class="math">x + 2y = 8</span>','<span class="math">x - 2y = 0</span>'], correct:0, explain:'מחסרים: <span class="mnb"><span class="math">12x + 6y - 45 = 15</span>,</span> כלומר <span class="mnb"><span class="math">2x + y = 10</span>.</span> נקודת ההשקה <span class="math">(4, 2)</span> מקיימת גם את שאר המשוואות, אבל רק ישר זה מאונך לישר המרכזים <span class="mnb"><span class="math">x - 2y = 0</span>.</span>'},
+      {type:'mc', text:'שני מעגלים שונים, שהרדיוס של כל אחד מהם 5, נחתכים. אורך המיתר המשותף 8. מהו המרחק בין המרכזים?', options:['<span class="math">3</span>','<span class="math">8</span>','<span class="math">6</span>','<span class="math">10</span>'], correct:2, explain:'המרחק מכל מרכז אל המיתר הוא <span class="mnb"><span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">5² - 4²</span></span> = 3</span>.</span> הרדיוסים שווים, ולכן המרכזים משני צדי המיתר והמרחק ביניהם <span class="mnb"><span class="math">3 + 3 = 6</span>.</span>'}
     ]},
     { title:'מתקדם - שאלות עם פרמטר', qs:[
-      {type:'mc', text:'נתון <span class="math">m &gt; 0</span>. לאילו ערכי m המעגלים <span class="math">x² + y² = 9</span> ו-<span class="math">(x - 6)² + (y - 8)² = m²</span> משיקים?', options:['<span class="math">m = 7</span> בלבד','<span class="math">m = 13</span> בלבד','<span class="math">m = 3</span> או <span class="math">m = 10</span>','<span class="math">m = 7</span> או <span class="math">m = 13</span>'], correct:3, explain:'<span class="math">d = 10</span>. מבחוץ: <span class="math">3 + m = 10</span>, ולכן <span class="math">m = 7</span>. מבפנים: <span class="math">m - 3 = 10</span>, ולכן <span class="math">m = 13</span>.'},
-      {type:'mc', text:'נתון <span class="math">m &gt; 0</span>. לאילו ערכי m יש למערכת <span class="math">x² + y² = 16</span> ו-<span class="math">(x - 5)² + (y - 12)² = m²</span> שני פתרונות?', options:['<span class="math">9 &lt; m &lt; 17</span>','<span class="math">m &gt; 9</span>','<span class="math">0 &lt; m &lt; 17</span>','<span class="math">4 &lt; m &lt; 13</span>'], correct:0, explain:'<span class="math">d = 13</span>. צריך <span class="math">|4 - m| &lt; 13 &lt; 4 + m</span>, כלומר <span class="math">m &gt; 9</span> וגם <span class="math">m &lt; 17</span>.'},
-      {type:'mc', text:'לאילו ערכי k המעגלים <span class="math">x² + y² = 25</span> ו-<span class="math">(x - k)² + y² = 4</span> משיקים מבפנים?', options:['<span class="math">k = 7</span> או <span class="math">k = -7</span>','<span class="math">k = 3</span> או <span class="math">k = -3</span>','<span class="math">k = 3</span> בלבד','<span class="math">k = 21</span> בלבד'], correct:1, explain:'המרכזים <span class="math">(0, 0)</span> ו-<span class="math">(k, 0)</span>, ולכן <span class="math">d = |k|</span>. בהשקה מבפנים <span class="math">|k| = 5 - 2 = 3</span>. הערכים <span class="math">k = 7</span> ו-<span class="math">k = -7</span> נותנים השקה מבחוץ.'},
-      {type:'mc', text:'נתון <span class="math">m &gt; 0</span>. לאיזה m המיתר המשותף של <span class="math">x² + y² = 25</span> ו-<span class="math">(x - 12)² + y² = m²</span> הוא קוטר של המעגל הראשון?', options:['<span class="math">m = 7</span>','<span class="math">m = 17</span>','<span class="math">m = 13</span>','<span class="math">m = <span class="rad"><span class="rad-s"></span><span class="rad-b">119</span></span></span>'], correct:2, explain:'חיסור: <span class="math">24x - 144 = 25 - m²</span>. הישר צריך לעבור בראשית, ולכן <span class="math">-144 = 25 - m²</span>, <span class="math">m² = 169</span> ו-<span class="math">m = 13</span>. ב-7 וב-17 המעגלים רק משיקים.'},
-      {type:'mc', text:'המעגלים <span class="math">x² + y² = 100</span> ו-<span class="math">(x - 21)² + y² = 289</span> נחתכים בנקודות A ו-B. המרכזים הם <span class="math">M₁</span> ו-<span class="math">M₂</span>. מהו שטח המרובע <span class="math">M₁AM₂B</span>?', options:['<span class="math">84</span>','<span class="math">336</span>','<span class="math">160</span>','<span class="math">168</span>'], correct:3, explain:'חיסור: <span class="math">42x - 441 = -189</span>, ולכן <span class="math">x = 6</span>, <span class="math">y = 8</span> או <span class="math">y = -8</span>, ו-<span class="math">AB = 16</span>. המרובע הוא דלתון עם אלכסונים מאונכים: <span class="math"><span class="frac"><span class="fn">21 · 16</span><span class="fd">2</span></span> = 168</span>.'}
+      {type:'mc', text:'נתון <span class="mnb"><span class="math">m &gt; 0</span>.</span> לאילו ערכי m המעגלים <span class="math">x² + y² = 9</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 6)² + (y - 8)²</span> <span class="mp">= m²</span></span></span> משיקים?', options:['<span class="math">m = 7</span> בלבד','<span class="math">m = 13</span> בלבד','<span class="math">m = 3</span> או <span class="math">m = 10</span>','<span class="math">m = 7</span> או <span class="math">m = 13</span>'], correct:3, explain:'<span class="mnb"><span class="math">d = 10</span>.</span> מבחוץ: <span class="mnb"><span class="math">3 + m = 10</span>,</span> ולכן <span class="mnb"><span class="math">m = 7</span>.</span> מבפנים: <span class="mnb"><span class="math">m - 3 = 10</span>,</span> ולכן <span class="mnb"><span class="math">m = 13</span>.</span>'},
+      {type:'mc', text:'נתון <span class="mnb"><span class="math">m &gt; 0</span>.</span> לאילו ערכי m יש למערכת <span class="math">x² + y² = 16</span> <span class="mnb">ו-<span class="math long"><span class="mp">(x - 5)² + (y - 12)²</span> <span class="mp">= m²</span></span></span> שני פתרונות?', options:['<span class="math">9 &lt; m &lt; 17</span>','<span class="math">m &gt; 9</span>','<span class="math">0 &lt; m &lt; 17</span>','<span class="math">4 &lt; m &lt; 13</span>'], correct:0, explain:'<span class="mnb"><span class="math">d = 13</span>.</span> צריך <span class="mnb"><span class="math">|4 - m| &lt; 13 &lt; 4 + m</span>,</span> כלומר <span class="math">m &gt; 9</span> וגם <span class="mnb"><span class="math">m &lt; 17</span>.</span>'},
+      {type:'mc', text:'לאילו ערכי k המעגלים <span class="math">x² + y² = 25</span> <span class="mnb">ו-<span class="math">(x - k)² + y² = 4</span></span> משיקים מבפנים?', options:['<span class="math">k = 7</span> או <span class="math">k = -7</span>','<span class="math">k = 3</span> או <span class="math">k = -3</span>','<span class="math">k = 3</span> בלבד','<span class="math">k = 21</span> בלבד'], correct:1, explain:'המרכזים <span class="math">(0, 0)</span> <span class="mnb">ו-<span class="math">(k, 0)</span>,</span> ולכן <span class="mnb"><span class="math">d = |k|</span>.</span> בהשקה מבפנים <span class="mnb"><span class="math">|k| = 5 - 2 = 3</span>.</span> הערכים <span class="math">k = 7</span> <span class="mnb">ו-<span class="math">k = -7</span></span> נותנים השקה מבחוץ.'},
+      {type:'mc', text:'נתון <span class="mnb"><span class="math">m &gt; 0</span>.</span> לאיזה m המיתר המשותף של <span class="math">x² + y² = 25</span> <span class="mnb">ו-<span class="math">(x - 12)² + y² = m²</span></span> הוא קוטר של המעגל הראשון?', options:['<span class="math">m = 7</span>','<span class="math">m = 17</span>','<span class="math">m = 13</span>','<span class="math">m = <span class="rad"><span class="rad-s"></span><span class="rad-b">119</span></span></span>'], correct:2, explain:'חיסור: <span class="mnb"><span class="math">24x - 144 = 25 - m²</span>.</span> הישר צריך לעבור בראשית, ולכן <span class="math">-144 = 25 - m²</span>, <span class="math">m² = 169</span> <span class="mnb">ו-<span class="math">m = 13</span>.</span> ב-7 וב-17 המעגלים רק משיקים.'},
+      {type:'mc', text:'המעגלים <span class="math">x² + y² = 100</span> <span class="mnb">ו-<span class="math">(x - 21)² + y² = 289</span></span> נחתכים בנקודות A ו-B. המרכזים הם <span class="math">M₁</span> <span class="mnb">ו-<span class="math">M₂</span>.</span> מהו שטח המרובע <span class="mnb"><span class="math">M₁AM₂B</span>?</span>', options:['<span class="math">84</span>','<span class="math">336</span>','<span class="math">160</span>','<span class="math">168</span>'], correct:3, explain:'חיסור: <span class="mnb"><span class="math">42x - 441 = -189</span>,</span> ולכן <span class="math">x = 6</span>, <span class="math">y = 8</span> או <span class="mnb"><span class="math">y = -8</span>,</span> <span class="mnb">ו-<span class="math">AB = 16</span>.</span> המרובע הוא דלתון עם אלכסונים מאונכים: <span class="mnb"><span class="math"><span class="frac"><span class="fn">21 · 16</span><span class="fd">2</span></span> = 168</span>.</span>'}
     ]}
   ];
 
@@ -2641,7 +2679,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
@@ -3841,8 +3879,10 @@
   document.getElementById('tcSolve').addEventListener('click', function(){
     var v=[1,2,3,4,5,6].map(function(i){ return parseFloat((document.getElementById('tcI'+i).value||'').replace(',','.')); });
     var out=document.getElementById('tcOut'); out.className='eqn-out show';
-    if(v.some(isNaN)){ out.innerHTML='<div class="eqn-note">נא למלא את ששת המספרים.</div>'; return; }
-    if(v[2]<=0||v[5]<=0){ out.innerHTML='<div class="eqn-note">רדיוס הוא מספר חיובי.</div>'; return; }
+    // the results open under the button: bring them into the panel
+    function put(h){ out.innerHTML=h; if(typeof out.scrollIntoView==='function') out.scrollIntoView({block:'nearest'}); }
+    if(v.some(isNaN)){ put('<div class="eqn-note">נא למלא את ששת המספרים.</div>'); return; }
+    if(v[2]<=0||v[5]<=0){ put('<div class="eqn-note">רדיוס הוא מספר חיובי.</div>'); return; }
     var a=v[3]-v[0], b=v[4]-v[1], R1=v[2], R2=v[5], d=Math.sqrt(a*a+b*b), s=R1+R2, f=Math.abs(R1-R2), e=1e-6, st, n=0;
     if(d<e){ st=f<e?'מתלכדים':'מרכז משותף'; }
     else if(Math.abs(d-s)<e){ st='משיקים מבחוץ'; n=1; }
@@ -3860,7 +3900,7 @@
       if(n===2){ var k=Math.sqrt(R1*R1-h*h);
         html+=line('נקודות החיתוך',tcM('('+tcR(x-k*b/d)+', '+tcR(y+k*a/d)+')')+' '+tcM('('+tcR(x+k*b/d)+', '+tcR(y-k*a/d)+')'))+line('אורך המיתר',tcM(tcR(2*k))); }
     }
-    out.innerHTML=html;
+    put(html);
   });
 
   (function(){

@@ -371,7 +371,7 @@
   /* Practice */
   .practice-head{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:22px;}
   .score{display:inline-flex; align-items:center; gap:11px; background:var(--surface); border:1px solid var(--line-strong); border-radius:999px; padding:10px 20px; font-family:var(--disp); font-size:1.05rem; box-shadow:var(--shadow-soft);}
-  .score .s-num{font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
+  .score .s-num{direction:ltr; unicode-bidi:isolate; font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
   .pcard{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow-soft); margin-bottom:16px; transition:border-color .2s, box-shadow .2s;}
   .pcard.correct{border-color:#bfe6cd; box-shadow:0 0 0 3px rgba(27,158,90,.13);}
   .pcard .p-top{display:flex; gap:14px; align-items:flex-start; margin-bottom:14px;}
@@ -1224,6 +1224,12 @@
     .sw-stage{min-height:112px;}
   }
 
+  /* ===== phone check, 22.12.2026 ===== */
+  /* a heading stands over its column: right over the Hebrew columns */
+  .sw-words th:nth-child(2), .sw-trick th:nth-child(2), .sw-trick th:nth-child(3), .sw-twins th:nth-child(3){text-align:right;}
+  /* the English answer of a worked example has its own line, from left to right */
+  .result .en-block{margin-top:4px; color:inherit; line-height:1.6;}
+
   /* ===== fix: custom step numbers fully inside the example card (no clipping) ===== */
   .steps{list-style:none; counter-reset:stepc; direction:rtl; padding:12px 28px 22px;}
   .steps li{list-style:none;}
@@ -1851,7 +1857,7 @@
         <ol class="steps">
           <li><span class="he">על מי מדברים? על סבתא, ולכן צריך "היא".</span></li>
           <li><span class="he">זהירות: <b class="en">he</b> נשמעת כמו "היא", אבל פירושה "הוא".</span></li>
-          <li class="result"><span class="res-lbl">התשובה</span> <span class="en"><b>She</b> is my grandmother.</span> ✓</li>
+          <li class="result"><span class="res-lbl">התשובה</span> <span class="en-block" dir="ltr"><b>She</b> is my grandmother. ✓</span></li>
         </ol>
       </div>
       <div class="example glass-hover reveal">
@@ -1859,7 +1865,7 @@
         <ol class="steps">
           <li><span class="he">קוראים את התשובה: מתחת למיטה. זה מקום.</span></li>
           <li><span class="he">על מקום שואלים "איפה", ולא "מתי".</span></li>
-          <li class="result"><span class="res-lbl">התשובה</span> <span class="en"><b>Where</b> is my bag?</span> ✓</li>
+          <li class="result"><span class="res-lbl">התשובה</span> <span class="en-block" dir="ltr"><b>Where</b> is my bag? ✓</span></li>
         </ol>
       </div>
       <div class="example glass-hover reveal">
@@ -2439,7 +2445,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }

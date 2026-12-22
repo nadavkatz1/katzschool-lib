@@ -369,7 +369,7 @@
   /* Practice */
   .practice-head{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:22px;}
   .score{display:inline-flex; align-items:center; gap:11px; background:var(--surface); border:1px solid var(--line-strong); border-radius:999px; padding:10px 20px; font-family:var(--disp); font-size:1.05rem; box-shadow:var(--shadow-soft);}
-  .score .s-num{font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
+  .score .s-num{direction:ltr; unicode-bidi:isolate; font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
   .pcard{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow-soft); margin-bottom:16px; transition:border-color .2s, box-shadow .2s;}
   .pcard.correct{border-color:#bfe6cd; box-shadow:0 0 0 3px rgba(27,158,90,.13);}
   .pcard .p-top{display:flex; gap:14px; align-items:flex-start; margin-bottom:14px;}
@@ -1139,6 +1139,44 @@
   html[data-view="sheet"] #anatomy .diagram-card{break-inside:auto; overflow:visible;}
   .kw-h3{break-after:avoid;}
 
+  /* ===== phone check, 22.12.2026 ===== */
+  /* lab: one column. the built sentence and its explanation stand together inside the builder, apart from the quiz */
+  #lab .grapher-body{grid-template-columns:1fr;}
+  .vo-stage .vo-readout{margin:12px 0 16px; padding:12px 16px;}
+  .vo-foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 14px; padding:2px 0 14px;}
+  .vo-foot .reset-btn{align-self:auto;}
+  @media (min-width:900px){ #kwRows{display:grid; grid-template-columns:1fr 1fr; gap:0 26px; align-items:start;} }
+  /* quiz: a choice is gold until it is checked; green only when it is right, red when it is wrong */
+  .kw-opt.on{border-color:var(--gold-strong); background:rgba(201,150,46,.16); color:#7a5712;}
+  .kw-row.ok .kw-opt.on{border-color:var(--blue-deep); background:rgba(15,157,88,.16); color:var(--blue-deep);}
+  .kw-row.no .kw-opt.on{border-color:#c0392b; background:#fbdcd5; color:#9c2f1b;}
+  /* phone: the sentence stays on the screen while the choices under it are pressed */
+  @media screen and (max-width:700px){
+    #lab .grapher{overflow:visible; overflow:clip;}
+    .vo-result{position:sticky; top:0; z-index:6; background:#fff; margin:0 -10px; padding:8px 10px 10px; border-bottom:1px solid var(--line); box-shadow:0 6px 12px -8px rgba(10,27,46,.35);}
+    .vo-result .vo-view{min-height:58px; margin:0 0 8px;}
+    .vo-result .vo-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;}
+    .vo-result .vo-cell{padding:6px 6px 7px;}
+    .vo-result .vo-cell .vo-lbl{margin-bottom:2px;}
+    .vo-result .vo-cell .vo-val{font-size:1rem; line-height:1.4;}
+    .vo-stage{padding-top:0;}
+    .vo-word-row{margin-bottom:12px;}
+  }
+  /* tables: 18px or more between columns, and every cell starts at the top of its row */
+  .kw-table td{vertical-align:top;}
+  .kw-table th, .kw-table td{padding-inline:10px;}
+  .kw-table th:first-child, .kw-table td:first-child{padding-inline-start:4px;}
+  .kw-table th:last-child, .kw-table td:last-child{padding-inline-end:4px;}
+  /* phone: the three opening tiles stay in one row, without the signs between them */
+  @media (max-width:640px){
+    .vohook-row{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; align-items:stretch;}
+    .vohook-op{display:none;}
+    .vohook-part{min-width:0; padding:12px 6px; gap:4px;}
+    .vohook-word{font-size:1.22rem;}
+    .vohook-tag{padding:2px 9px;}
+    .vohook-sub{font-size:.84rem; line-height:1.4;}
+  }
+
   /* ===== fix: custom step numbers fully inside the example card (no clipping) ===== */
   .steps{list-style:none; counter-reset:stepc; direction:rtl; padding:12px 28px 22px;}
   .steps li{list-style:none;}
@@ -1541,7 +1579,7 @@
             <tr><td class="kw-he"><b>חזרתי, חזרנו</b></td><td class="dr-a">رجعت<span class="dr-t">רג׳עת</span></td><td class="dr-a">رجعنا<span class="dr-t">רג׳ענא</span></td></tr>
           </tbody></table>
         </div>
-        <p class="kw-foot">כשפונים לבן, הצורה זהה לצורה של "אני": <b>رحت</b>. כשפונים לבת מוסיפים ي: <b>رحتي</b> ("רחתי"). כשפונים לכמה אנשים הסיומת היא توا: <b>رحتوا</b> ("רחתו"). הוא: <b>راح</b> ("ראח"), היא: <b>راحت</b> ("ראחת"). לשלילה שמים ما לפני הפועל: <b>ما رحت</b> ("מא רחת"), לא הלכתי.</p>
+        <p class="kw-foot">כשפונים לבן, הצורה זהה לצורה של "אני": <b>رحت</b>. כשפונים לבת מוסיפים <b>ـي</b> ("י"): <b>رحتي</b> ("רחתי"). כשפונים לכמה אנשים הסיומת היא <b>ـتوا</b> ("תו"): <b>رحتوا</b> ("רחתו"). הוא: <b>راح</b> ("ראח"), היא: <b>راحت</b> ("ראחת"). לשלילה שמים ما לפני הפועל: <b>ما رحت</b> ("מא רחת"), לא הלכתי.</p>
         <h3 class="kw-h3">5. לספר על הטיול: שאלות ותשובות</h3>
         <div class="kw-scroll">
           <table class="gl-table kw-table"><thead><tr><th>השאלה</th><th>תשובה לדוגמה</th></tr></thead><tbody>
@@ -1669,7 +1707,7 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>שלוש שיחות קצרות</h2>
-    <p class="body">קראו בקול, פעם בתפקיד א ופעם בתפקיד ב. השיחה הראשונה מספרת על העבר, השנייה על העתיד, והשלישית עוברת מן ההווה אל התוכניות. שימו לב לפנייה: לבן <b>كنت</b>, ולבת <b>تعملي</b> ו-<b>تصيري</b>, עם ي בסוף.</p>
+    <p class="body">קראו בקול, פעם בתפקיד א ופעם בתפקיד ב. השיחה הראשונה מספרת על העבר, השנייה על העתיד, והשלישית עוברת מן ההווה אל התוכניות. שימו לב לפנייה: לבן <b>كنت</b>, ולבת <b>تعملي</b> ו-<b>تصيري</b>, עם <b>ـي</b> ("י") בסוף.</p>
 
     <div class="diagram-card reveal">
       <div class="cap">טיול שהיה, טיול מתוכנן, ומקצועות</div>
@@ -1720,7 +1758,7 @@
       <div class="card glass-hover reveal">
         <span class="step">1</span>
         <h3>עבר: הסיומת מספרת מי</h3>
-        <p>בעבר מסתכלים על סוף הפועל. ת היא "אני" או "אתה": <span class="vo-w">رحت</span> ("רחת"). נא היא "אנחנו": <span class="vo-w">رحنا</span> ("רחנא"). תי היא "את": <span class="vo-w">رحتي</span> ("רחתי"). זה דומה לעברית: הלכתי, הלכנו, אבל שימו לב ש-ת לבדה היא גם "אני".</p>
+        <p>בעבר מסתכלים על סוף הפועל. <span class="vo-w">ـت</span> ("ת") היא "אני" או "אתה": <span class="vo-w">رحت</span> ("רחת"). <span class="vo-w">ـنا</span> ("נא") היא "אנחנו": <span class="vo-w">رحنا</span> ("רחנא"). <span class="vo-w">ـتي</span> ("תי") היא "את": <span class="vo-w">رحتي</span> ("רחתי"). זה דומה לעברית: הלכתי, הלכנו, אבל שימו לב: <span class="vo-w">ـت</span> ("ת") לבדה היא גם "אני".</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">2</span>
@@ -1730,7 +1768,7 @@
       <div class="card glass-hover reveal">
         <span class="step">3</span>
         <h3>הוא עובד, היא עובדת</h3>
-        <p>בהווה מסתכלים על התחלת הפועל. אבא: <span class="vo-w">بيشتغل</span> ("בישתע׳ל"). אימא: <span class="vo-w">بتشتغل</span> ("בתשתע׳ל"). אני: <span class="vo-w">بشتغل</span> ("בשתע׳ל"), וזה זהה לבן ולבת. לבת שמולכם מוסיפים י בסוף: <span class="vo-w">بتشتغلي</span> ("בתשתע׳לי").</p>
+        <p>בהווה מסתכלים על התחלת הפועל. אבא: <span class="vo-w">بيشتغل</span> ("בישתע׳ל"). אימא: <span class="vo-w">بتشتغل</span> ("בתשתע׳ל"). אני: <span class="vo-w">بشتغل</span> ("בשתע׳ל"), וזה זהה לבן ולבת. לבת שמולכם מוסיפים <span class="vo-w">ـي</span> ("י") בסוף: <span class="vo-w">بتشتغلي</span> ("בתשתע׳לי").</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
@@ -1758,9 +1796,9 @@
             <tr><td class="dr-bad">أمّي بيشتغل بمستشفى<span class="dr-t">אמי בישתע׳ל במסתשפא</span></td><td class="dr-a">أمّي بتشتغل بمستشفى<span class="dr-t">אמי בתשתע׳ל במסתשפא</span></td><td class="gl-t">אימא היא נקבה, ולכן הפועל מתחיל ב-بتـ.</td></tr>
             <tr><td class="dr-bad">بدّي أصير مهندس<span class="dr-t">בדי אסיר מהנדס, כשבת מדברת</span></td><td class="dr-a">بدّي أصير مهندسة<span class="dr-t">בדי אסיר מהנדסה</span></td><td class="gl-t">בת אומרת את המקצוע בצורת הנקבה.</td></tr>
             <tr><td class="dr-bad">الرحلة كان حلو<span class="dr-t">א(ל)רחלה כאן חלו</span></td><td class="dr-a">الرحلة كانت حلوة<span class="dr-t">א(ל)רחלה כאנת חלוה</span></td><td class="gl-t">טיול הוא זכר בעברית, אבל رحلة היא נקבה.</td></tr>
-            <tr><td class="dr-bad">أنا رحنا مع عيلتي<span class="dr-t">אנא רחנא מע עילתי</span></td><td class="dr-a">أنا رحت مع عيلتي<span class="dr-t">אנא רחת מע עילתי</span></td><td class="gl-t">אני: סיומת ت. אנחנו: סיומת نا.</td></tr>
+            <tr><td class="dr-bad">أنا رحنا مع عيلتي<span class="dr-t">אנא רחנא מע עילתי</span></td><td class="dr-a">أنا رحت مع عيلتي<span class="dr-t">אנא רחת מע עילתי</span></td><td class="gl-t">אני: סיומת ـت ("ת"). אנחנו: סיומת ـنا ("נא").</td></tr>
             <tr><td class="dr-bad">مش سافرت<span class="dr-t">מש סאפרת</span></td><td class="dr-a">ما سافرت<span class="dr-t">מא סאפרת</span></td><td class="gl-t">לפני פועל בעבר אומרים ما, ולא مش.</td></tr>
-            <tr><td class="dr-bad">شو بدّك تصير، يا ليلى؟<span class="dr-t">שו בדֶכ תסיר, יא לילא?</span></td><td class="dr-a">شو بدّك تصيري، يا ليلى؟<span class="dr-t">שו בדֶכ תסירי, יא לילא?</span></td><td class="gl-t">כשפונים לבת מוסיפים ي בסוף הפועל.</td></tr>
+            <tr><td class="dr-bad">شو بدّك تصير، يا ليلى؟<span class="dr-t">שו בדֶכ תסיר, יא לילא?</span></td><td class="dr-a">شو بدّك تصيري، يا ليلى؟<span class="dr-t">שו בדֶכ תסירי, יא לילא?</span></td><td class="gl-t">כשפונים לבת מוסיפים ـي ("י") בסוף הפועל.</td></tr>
           </tbody></table>
         </div>
     </div>
@@ -1788,14 +1826,28 @@
       <div class="grapher-body">
         <div class="canvas-pane">
           <div class="vo-stage">
+            <div class="vo-result">
+              <div class="vo-view" id="voView" dir="rtl"><span class="vo-ph">בחרו מתי, מי ומה עושים</span></div>
+              <div class="vo-grid" id="voGrid"></div>
+            </div>
+            <div class="readout vo-readout">
+              <div class="s-eq" id="voEq">בונים משפט על טיול או על תוכנית</div>
+              <div class="s-hint" id="voHint">בעבר הסיומת מגלה מי עשה. בעתיד וברצון ההתחלה מגלה</div>
+            </div>
             <div class="dr-lbl">1. מתי?</div>
             <div class="vo-word-row" id="tjWhen"></div>
             <div class="dr-lbl">2. מי?</div>
             <div class="vo-word-row" id="tjWho"></div>
             <div class="dr-lbl">3. מה עושים?</div>
             <div class="vo-word-row" id="tjWhat"></div>
-            <div class="vo-view" id="voView" dir="rtl"><span class="vo-ph">בחרו מתי, מי ומה עושים</span></div>
-            <div class="vo-grid" id="voGrid"></div>
+            <div class="vo-foot">
+              <div class="vo-legend">
+                <span class="vo-chip c-home">היה: הפועל בעבר</span>
+                <span class="vo-chip c-family">יהיה: رح</span>
+                <span class="vo-chip c-body">רוצה: بدّ</span>
+              </div>
+              <button class="reset-btn" id="voReset">איפוס</button>
+            </div>
           </div>
           <div class="kw-check" dir="rtl">
             <h3 class="kw-h3">בדקו את עצמכם</h3>
@@ -1803,18 +1855,6 @@
             <div id="kwRows"></div>
             <div class="kw-acts"><button type="button" class="kw-btn" id="kwCheck">בדיקה</button><span class="kw-score" id="kwScore" aria-live="polite"></span></div>
           </div>
-        </div>
-        <div class="controls">
-          <div class="readout vo-readout">
-            <div class="s-eq" id="voEq">בונים משפט על טיול או על תוכנית</div>
-            <div class="s-hint" id="voHint">בעבר הסיומת מגלה מי עשה. בעתיד וברצון ההתחלה מגלה</div>
-          </div>
-          <div class="vo-legend">
-            <span class="vo-chip c-home">היה: הפועל בעבר</span>
-            <span class="vo-chip c-family">יהיה: رح</span>
-            <span class="vo-chip c-body">רוצה: بدّ</span>
-          </div>
-          <button class="reset-btn" id="voReset">איפוס</button>
         </div>
       </div>
     </div>
@@ -1829,7 +1869,7 @@
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">איך אומרים "ביקרנו במוזיאון בשבוע שעבר"?</span></div>
         <ol class="steps">
           <li><b>הפועל:</b> ביקרתי הוא <span class="vo-w">زرت</span> ("זרת").</li>
-          <li><b>מי:</b> אנחנו, ולכן הסיומת נא: <span class="vo-w">زرنا</span> ("זרנא").</li>
+          <li><b>מי:</b> אנחנו, ולכן הסיומת <span class="vo-w">ـنا</span> ("נא"): <span class="vo-w">زرنا</span> ("זרנא").</li>
           <li><b>איפה:</b> מוזיאון הוא <span class="vo-w">متحف</span> ("מתחף"). אחרי הפועל הזה אין צורך במילה ל"ב".</li>
           <li><b>מתי:</b> בשבוע שעבר הוא <span class="vo-w">الأسبوع الماضي</span> ("אלאסבוע (א)למאדי"). שמים אותו בהתחלה, כדי שלא יישמע כחלק מן המילה מוזיאון.</li>
           <li class="result"><span class="res-lbl">התשובה</span> الأسبوع الماضي زرنا متحف ✓</li>
@@ -1850,7 +1890,7 @@
           <li><b>מה כתוב:</b> "רחנא עלא אילאת ונמנא באותיל", נסענו לאילת וישנו במלון.</li>
           <li><b>הסימן לעתיד:</b> מוסיפים <span class="vo-w">رح</span> ("רח") פעם אחת, והיא מספיקה לשני הפעלים.</li>
           <li><b>הפעלים:</b> בעתיד "אנחנו" מתחיל ב-ن: <span class="vo-w">نروح</span> ("נרוח") ו-<span class="vo-w">ننام</span> ("ננאם").</li>
-          <li><b>לא לשכוח:</b> הסיומת نا של העבר נעלמת.</li>
+          <li><b>לא לשכוח:</b> הסיומת <span class="vo-w">ـنا</span> ("נא") של העבר נעלמת.</li>
           <li class="result"><span class="res-lbl">התשובה</span> رح نروح على إيلات وننام بأوتيل ✓</li>
         </ol>
       </div>
@@ -2164,8 +2204,8 @@
       grid.appendChild(cell('בעברית', he, true));
       eqEl.textContent = ti === 0 ? 'עבר: הפועל בלי תוספת לפניו' : ti === 1 ? 'עתיד: رح ואחריה הפועל בלי ב' : 'רצון: بدّ עם סיומת, ואחריה הפועל בלי ב';
       hintEl.textContent = ti === 0
-        ? ['הסיומת ت היא "אני".', 'לבן: אותה צורה כמו "אני".', 'לבת מוסיפים ي אחרי ה-ت.', 'הוא: בעבר אין סיומת.', 'היא: בסוף ת, ולפניה נשמעת התנועה "אַ".', 'הסיומת نا היא "אנחנו".'][wi]
-        : ['אני: הפועל מתחיל ב-أ.', 'אתה: הפועל מתחיל ב-ت.', 'את: ت בהתחלה ו-ي בסוף.', 'הוא: הפועל מתחיל ב-ي.', 'היא: הפועל מתחיל ב-ت, כמו "אתה".', 'אנחנו: הפועל מתחיל ב-ن.'][wi];
+        ? ['הסיומת ـت ("ת") היא "אני".', 'לבן: אותה צורה כמו "אני".', 'לבת הסיומת היא ـتي ("תי").', 'הוא: בעבר אין סיומת.', 'היא: בסוף ـت ("ת"), ולפניה נשמעת התנועה "אַ".', 'הסיומת ـنا ("נא") היא "אנחנו".'][wi]
+        : ['אני: הפועל מתחיל ב-أ.', 'אתה: הפועל מתחיל ב-ت.', 'את: ت בהתחלה ו-ـي ("י") בסוף.', 'הוא: הפועל מתחיל ב-ي.', 'היא: הפועל מתחיל ב-ت, כמו "אתה".', 'אנחנו: הפועל מתחיל ב-ن.'][wi];
     }
 
     function buildRows(){
@@ -2231,11 +2271,11 @@
       {type:'mc', text:'השלימו: أمّي ___ بمستشفى', options:['بيشتغل', 'بتشتغل', 'بشتغل', 'بيشتغلوا'], correct:1, explain:'أمّي היא נקבה, ולכן הפועל מתחיל ב-بتـ: بتشتغل ("בתשתע׳ל").', src:['ערבית י״ב · ערבית מדוברת']},
       {type:'mc', text:'איך בת אומרת "אני רוצה להיות רופאה"?', options:['بدّي أصير دكتورة', 'بدّي أصير دكتور', 'بدّك تصيري دكتورة', 'بدّه يصير دكتور'], correct:0, explain:'אני רוצה = بدّي, והמקצוע בצורת הנקבה: دكتورة.', src:['ערבית י״ב · ערבית מדוברת']},
       {type:'mc', text:'השלימו: الصيف الجاي رح ___ لبلاد برّا.', options:['سافرت', 'بسافر', 'أسافر', 'سافر'], correct:2, explain:'אחרי رح הפועל בא בלי ب: رح أسافر ("רח אסאפר"), אסע.', src:['ערבית י״ב · ערבית מדוברת']},
-      {type:'mc', text:'אתם שואלים את ליילה מה היא תעשה. איך אומרים?', options:['شو رح تعمل؟', 'شو عملت؟', 'شو رح يعمل؟', 'شو رح تعملي؟'], correct:3, explain:'כשפונים לבת מוסיפים ي בסוף הפועל: تعملي ("תעמלי").', src:['ערבית י״ב · ערבית מדוברת']},
+      {type:'mc', text:'אתם שואלים את ליילה מה היא תעשה. איך אומרים?', options:['شو رح تعمل؟', 'شو عملت؟', 'شو رح يعمل؟', 'شو رح تعملي؟'], correct:3, explain:'כשפונים לבת מוסיפים ـي ("י") בסוף הפועל: تعملي ("תעמלי").', src:['ערבית י״ב · ערבית מדוברת']},
       {type:'mc', text:'השלימו: الرحلة ___ كتير حلوة.', options:['كان', 'كنت', 'كنّا', 'كانت'], correct:3, explain:'رحلة היא נקבה, ולכן كانت ("כאנת").', src:['ערבית י״ב · ערבית מדוברת']},
       {type:'mc', text:'איך אומרים "לא נסעתי"?', options:['ما سافرت', 'مش سافرت', 'لا سافرت', 'ما رح أسافر'], correct:0, explain:'לפני פועל בעבר שמים ما: ما سافرت ("מא סאפרת").', src:['ערבית י״ב · ערבית מדוברת']},
       {type:'mc', text:'באיזו אפשרות המילים בסדר הנכון: נסעתי עם המשפחה שלי לאילת?', options:['عيلتي رحت إيلات مع على', 'رحت مع عيلتي على إيلات', 'مع رحت على عيلتي إيلات', 'على مع إيلات رحت عيلتي'], correct:1, explain:'קודם הפועל, אחר כך עם מי ואז לאן: رحت مع عيلتي على إيلات.', src:['ערבית י״ב · ערבית מדוברת']},
-      {type:'mc', text:'איך אומרים "ביקרנו במוזיאון"?', options:['زرت متحف', 'زار متحف', 'زرنا متحف', 'رح نزور متحف'], correct:2, explain:'הסיומת نا היא "אנחנו" בעבר: زرنا ("זרנא").', src:['ערבית י״ב · ערבית מדוברת']}
+      {type:'mc', text:'איך אומרים "ביקרנו במוזיאון"?', options:['زرت متحف', 'زار متحف', 'زرنا متحف', 'رح نزور متحف'], correct:2, explain:'הסיומת ـنا ("נא") היא "אנחנו" בעבר: زرنا ("זרנא").', src:['ערבית י״ב · ערבית מדוברת']}
     ]},
     { title:'מצבים ושיחות (רמת אתגר)', qs:[
       {type:'mc', text:'שאלו אתכם وين كانت الرحلة؟ איזו תשובה מתאימה?', options:['يومين.', 'بالباص.', 'مع أصحابي.', 'بإيلات.'], correct:3, explain:'وين = איפה, ולכן עונים במקום: بإيلات ("באילאת").', src:['ערבית י״ב · ערבית מדוברת']},
@@ -2434,7 +2474,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }

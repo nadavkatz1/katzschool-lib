@@ -369,7 +369,7 @@
   /* Practice */
   .practice-head{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:22px;}
   .score{display:inline-flex; align-items:center; gap:11px; background:var(--surface); border:1px solid var(--line-strong); border-radius:999px; padding:10px 20px; font-family:var(--disp); font-size:1.05rem; box-shadow:var(--shadow-soft);}
-  .score .s-num{font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
+  .score .s-num{direction:ltr; unicode-bidi:isolate; font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
   .pcard{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow-soft); margin-bottom:16px; transition:border-color .2s, box-shadow .2s;}
   .pcard.correct{border-color:#bfe6cd; box-shadow:0 0 0 3px rgba(27,158,90,.13);}
   .pcard .p-top{display:flex; gap:14px; align-items:flex-start; margin-bottom:14px;}
@@ -1140,6 +1140,44 @@
   .hm-model .body{margin:0 4px 6px;}
   .hm-model > .kw-scroll{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:8px 10px;}
 
+  /* ===== phone check, 22.12.2026 ===== */
+  /* lab: one column. the built sentence and its explanation stand together inside the builder, apart from the quiz */
+  #lab .grapher-body{grid-template-columns:1fr;}
+  .vo-stage .vo-readout{margin:12px 0 16px; padding:12px 16px;}
+  .vo-foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 14px; padding:2px 0 14px;}
+  .vo-foot .reset-btn{align-self:auto;}
+  @media (min-width:900px){ #kwRows{display:grid; grid-template-columns:1fr 1fr; gap:0 26px; align-items:start;} }
+  /* quiz: a choice is gold until it is checked; green only when it is right, red when it is wrong */
+  .kw-opt.on{border-color:var(--gold-strong); background:rgba(201,150,46,.16); color:#7a5712;}
+  .kw-row.ok .kw-opt.on{border-color:var(--blue-deep); background:rgba(15,157,88,.16); color:var(--blue-deep);}
+  .kw-row.no .kw-opt.on{border-color:#c0392b; background:#fbdcd5; color:#9c2f1b;}
+  /* phone: the sentence stays on the screen while the choices under it are pressed */
+  @media screen and (max-width:700px){
+    #lab .grapher{overflow:visible; overflow:clip;}
+    .vo-result{position:sticky; top:0; z-index:6; background:#fff; margin:0 -10px; padding:8px 10px 10px; border-bottom:1px solid var(--line); box-shadow:0 6px 12px -8px rgba(10,27,46,.35);}
+    .vo-result .vo-view{min-height:58px; margin:0 0 8px;}
+    .vo-result .vo-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;}
+    .vo-result .vo-cell{padding:6px 6px 7px;}
+    .vo-result .vo-cell .vo-lbl{margin-bottom:2px;}
+    .vo-result .vo-cell .vo-val{font-size:1rem; line-height:1.4;}
+    .vo-stage{padding-top:0;}
+    .vo-word-row{margin-bottom:12px;}
+  }
+  /* tables: 18px or more between columns, and every cell starts at the top of its row */
+  .kw-table td{vertical-align:top;}
+  .kw-table th, .kw-table td{padding-inline:10px;}
+  .kw-table th:first-child, .kw-table td:first-child{padding-inline-start:4px;}
+  .kw-table th:last-child, .kw-table td:last-child{padding-inline-end:4px;}
+  /* phone: the three opening tiles stay in one row */
+  @media (max-width:640px){
+    .vohook-row{display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap:8px; align-items:stretch;}
+    .vohook-op{font-size:1.1rem;}
+    .vohook-part{min-width:0; padding:12px 6px; gap:4px;}
+    .vohook-word{font-size:1.22rem;}
+    .vohook-tag{padding:2px 9px;}
+    .vohook-sub{font-size:.84rem; line-height:1.4;}
+  }
+
   /* ===== fix: custom step numbers fully inside the example card (no clipping) ===== */
   .steps{list-style:none; counter-reset:stepc; direction:rtl; padding:12px 28px 22px;}
   .steps li{list-style:none;}
@@ -1529,7 +1567,7 @@
             <tr><td class="dr-a">بعمل<span class="dr-t">בעמל</span><span class="dr-t">אני עושה</span></td><td class="dr-a">بتعمل<span class="dr-t">בתעמל</span></td><td class="dr-a">بتعملي<span class="dr-t">בתעמלי</span></td></tr>
           </tbody></table>
         </div>
-        <p class="kw-foot">בגוף ראשון אין הבדל בין בן לבת: שניהם אומרים <b>برسم</b>. ההבדל נשמע רק כשפונים: לבת מוסיפים י בסוף.</p>
+        <p class="kw-foot">בגוף ראשון אין הבדל בין בן לבת: שניהם אומרים <b>برسم</b>. ההבדל נשמע רק כשפונים: לבת מוסיפים <b>ـي</b> ("י") בסוף.</p>
         <h3 class="kw-h3">4. כמה אני אוהב, וכמה לא</h3>
         <div class="kw-scroll">
           <table class="gl-table kw-table"><thead><tr><th>בעברית</th><th>בערבית</th></tr></thead><tbody>
@@ -1785,12 +1823,12 @@
       <div class="card glass-hover reveal">
         <span class="step">1</span>
         <h3>אוהב לעשות: بحب ופועל</h3>
-        <p>אחרי <span class="vo-w">بحب</span> ("בחב") אפשר לומר שם של תחביב עם ال: <span class="vo-w">بحب السباحة</span> ("בחב (אל)סבאחה"). אפשר גם לומר פועל, ואז הוא בא בלי ב בתחילתו: <span class="vo-w">بحب أسبح</span> ("בחב אסבח"), אני אוהב לשחות.</p>
+        <p>אחרי <span class="vo-w">بحب</span> ("בחב") אפשר לומר שם של תחביב עם ال: <span class="vo-w">بحب السباحة</span> ("בחב (אל)סבאחה"). אפשר גם לומר פועל, ואז הוא בא בלי <span class="vo-w">ب</span> ("ב") בתחילתו: <span class="vo-w">بحب أسبح</span> ("בחב אסבח"), אני אוהב לשחות.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">2</span>
-        <h3>מה אני עושה: ב בהתחלה</h3>
-        <p>כשמספרים מה עושים בדרך כלל, הפועל מתחיל ב-ב: <span class="vo-w">بسبح</span> ("בסבח"), אני שוחה. כשפונים לבן הוא מתחיל ב-<span class="vo-w">بتـ</span>: <span class="vo-w">بتسبح</span> ("בתסבח"). כשפונים לבת מוסיפים גם י בסוף: <span class="vo-w">بتسبحي</span> ("בתסבחי").</p>
+        <h3>מה אני עושה: ب בהתחלה</h3>
+        <p>כשמספרים מה עושים בדרך כלל, הפועל מתחיל ב-<span class="vo-w">ب</span> ("ב"): <span class="vo-w">بسبح</span> ("בסבח"), אני שוחה. כשפונים לבן הוא מתחיל ב-<span class="vo-w">بتـ</span>: <span class="vo-w">بتسبح</span> ("בתסבח"). כשפונים לבת מוסיפים גם <span class="vo-w">ـي</span> ("י") בסוף: <span class="vo-w">بتسبحي</span> ("בתסבחי").</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
@@ -1820,7 +1858,7 @@
         <div class="kw-scroll">
           <table class="gl-table kw-table"><thead><tr><th>לא כך</th><th>כך</th><th>למה</th></tr></thead><tbody>
             <tr><td class="dr-bad">بحب بلعب<span class="dr-t">בחב בלעב</span></td><td class="dr-a">بحب ألعب<span class="dr-t">בחב אלעב</span></td><td class="gl-t">אחרי بحب הפועל השני בא בלי ה-ب שבתחילתו.</td></tr>
-            <tr><td class="dr-bad">شو بتحبي تعمل؟<span class="dr-t">שו בתחבי תעמל?</span></td><td class="dr-a">شو بتحبي تعملي؟<span class="dr-t">שו בתחבי תעמלי?</span></td><td class="gl-t">כשפונים לבת, י מופיעה בסוף שני הפעלים.</td></tr>
+            <tr><td class="dr-bad">شو بتحبي تعمل؟<span class="dr-t">שו בתחבי תעמל?</span></td><td class="dr-a">شو بتحبي تعملي؟<span class="dr-t">שו בתחבי תעמלי?</span></td><td class="gl-t">כשפונים לבת, ـي ("י") מופיעה בסוף שני הפעלים.</td></tr>
             <tr><td class="dr-bad">أنا مبسوط<span class="dr-t">אנא מבסוט, כשבת מדברת</span></td><td class="dr-a">أنا مبسوطة<span class="dr-t">אנא מבסוטה</span></td><td class="gl-t">בת מוסיפה ة לתואר, גם כשהיא מדברת על עצמה.</td></tr>
             <tr><td class="dr-bad">عجبني القصة<span class="dr-t">עג׳בני (א)לקסה</span></td><td class="dr-a">عجبتني القصة<span class="dr-t">עג׳בתני (א)לקסה</span></td><td class="gl-t">قصة היא נקבה, ולכן הפועל בנקבה.</td></tr>
             <tr><td class="dr-bad">مسلسل حلوة<span class="dr-t">מסלסל חלוה</span></td><td class="dr-a">مسلسل حلو<span class="dr-t">מסלסל חלו</span></td><td class="gl-t">בעברית סדרה היא נקבה, אבל مسلسل הוא זכר.</td></tr>
@@ -1852,14 +1890,28 @@
       <div class="grapher-body">
         <div class="canvas-pane">
           <div class="vo-stage" dir="rtl">
+            <div class="vo-result">
+              <div class="vo-view" id="voView" dir="rtl"></div>
+              <div class="vo-grid" id="voGrid"></div>
+            </div>
+            <div class="readout vo-readout">
+              <div class="s-eq" id="voEq"></div>
+              <div class="s-hint" id="voHint"></div>
+            </div>
             <div class="dr-lbl">1. מי מדבר, ואל מי?</div>
             <div class="vo-word-row" id="hmWho"></div>
             <div class="dr-lbl">2. מה עושים?</div>
             <div class="vo-word-row" id="hmDo"></div>
             <div class="dr-lbl">3. כל כמה זמן?</div>
             <div class="vo-word-row" id="hmFreq"></div>
-            <div class="vo-view" id="voView" dir="rtl"></div>
-            <div class="vo-grid" id="voGrid"></div>
+            <div class="vo-foot">
+              <div class="vo-legend">
+                <span class="vo-chip c-family">מי מדבר</span>
+                <span class="vo-chip c-body">מה עושים</span>
+                <span class="vo-chip c-home">כל כמה זמן</span>
+              </div>
+              <button class="reset-btn" id="voReset">איפוס</button>
+            </div>
           </div>
           <div class="kw-check" dir="rtl">
             <h3 class="kw-h3">בדקו את עצמכם</h3>
@@ -1867,18 +1919,6 @@
             <div id="kwRows"></div>
             <div class="kw-acts"><button type="button" class="kw-btn" id="kwCheck">בדיקה</button><span class="kw-score" id="kwScore" aria-live="polite"></span></div>
           </div>
-        </div>
-        <div class="controls">
-          <div class="readout vo-readout">
-            <div class="s-eq" id="voEq"></div>
-            <div class="s-hint" id="voHint"></div>
-          </div>
-          <div class="vo-legend">
-            <span class="vo-chip c-family">מי מדבר</span>
-            <span class="vo-chip c-body">מה עושים</span>
-            <span class="vo-chip c-home">כל כמה זמן</span>
-          </div>
-          <button class="reset-btn" id="voReset">איפוס</button>
         </div>
       </div>
     </div>
@@ -1893,8 +1933,8 @@
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">איך אומרים "אני אוהב לקרוא, ואני קורא כל יום"?</span></div>
         <ol class="steps">
           <li><b>אני אוהב:</b> <span class="vo-w">بحب</span> ("בחב").</li>
-          <li><b>לקרוא:</b> אחרי <span class="vo-w">بحب</span> הפועל בא בלי ב: <span class="vo-w">أقرا</span> ("אקרא").</li>
-          <li><b>ואני קורא:</b> עכשיו מספרים מה עושים, ולכן ה-ב חוזרת: <span class="vo-w">وبقرا</span> ("ובקרא").</li>
+          <li><b>לקרוא:</b> אחרי <span class="vo-w">بحب</span> הפועל בא בלי <span class="vo-w">ب</span> ("ב"): <span class="vo-w">أقرا</span> ("אקרא").</li>
+          <li><b>ואני קורא:</b> עכשיו מספרים מה עושים, ולכן ה-<span class="vo-w">ب</span> חוזרת: <span class="vo-w">وبقرا</span> ("ובקרא").</li>
           <li><b>כל יום:</b> <span class="vo-w">كل يوم</span> ("כל יום"), בסוף המשפט.</li>
           <li class="result"><span class="res-lbl">התשובה</span> بحب أقرا، وبقرا كل يوم ✓</li>
         </ol>
@@ -1904,8 +1944,8 @@
         <ol class="steps">
           <li><b>מה כתוב:</b> "שו בתחב תעמל?", מה אתה אוהב לעשות?</li>
           <li><b>מה לא משתנה:</b> מילת השאלה <span class="vo-w">شو</span> ("שו").</li>
-          <li><b>הפועל הראשון:</b> מוסיפים י בסוף: <span class="vo-w">بتحبي</span> ("בתחבי").</li>
-          <li><b>הפועל השני:</b> גם הוא פונה אליה, ולכן גם הוא מקבל י: <span class="vo-w">تعملي</span> ("תעמלי").</li>
+          <li><b>הפועל הראשון:</b> מוסיפים <span class="vo-w">ـي</span> ("י") בסוף: <span class="vo-w">بتحبي</span> ("בתחבי").</li>
+          <li><b>הפועל השני:</b> גם הוא פונה אליה, ולכן גם הוא מקבל <span class="vo-w">ـي</span> ("י"): <span class="vo-w">تعملي</span> ("תעמלי").</li>
           <li class="result"><span class="res-lbl">התשובה</span> شو بتحبي تعملي؟ ✓</li>
         </ol>
       </div>
@@ -1993,7 +2033,7 @@
       <ul>
         <li><span class="tick">1</span><span><b>אוהב לעשות:</b> بحب ואחריה פועל בלי ب: بحب ألعب, بحب أرسم.</span></li>
         <li><span class="tick">2</span><span><b>כל כמה זמן:</b> كل يوم כל יום, مرة بالأسبوع פעם בשבוע, مرّات לפעמים.</span></li>
-        <li><span class="tick">3</span><span><b>אל בת:</b> מוסיפים י בסוף כל פועל: شو بتحبي تعملي؟</span></li>
+        <li><span class="tick">3</span><span><b>אל בת:</b> מוסיפים ـي ("י") בסוף כל פועל: شو بتحبي تعملي؟</span></li>
         <li><span class="tick">4</span><span><b>אהבתי:</b> عجبني الفيلم, דבר בזכר. عجبتني القصة, דבר בנקבה.</span></li>
         <li><span class="tick">5</span><span><b>דעה:</b> برأيي, מה חושבים, ואז لأنه וסיבה.</span></li>
       </ul>
@@ -2201,8 +2241,8 @@
       viewEl.appendChild(big);
       grid.appendChild(cell('תעתיק', tr));
       grid.appendChild(cell('בעברית', he, true));
-      eqEl.textContent = ar;
-      hintEl.textContent = w === 0 ? 'בגוף ראשון הפועל מתחיל ב-ب, והוא זהה לבן ולבת.' : w === 1 ? 'בת אומרת את הפועל בדיוק כמו בן.' : w === 2 ? 'כשפונים לבן, הפועל מתחיל ב-بتـ.' : 'כשפונים לבת, הפועל מתחיל ב-بتـ ונגמר ב-ي.';
+      eqEl.textContent = w < 2 ? 'מספרים על עצמנו' : w === 2 ? 'פונים לבן' : 'פונים לבת';
+      hintEl.textContent = w === 0 ? 'בגוף ראשון הפועל מתחיל ב-ب, והוא זהה לבן ולבת.' : w === 1 ? 'בת אומרת את הפועל בדיוק כמו בן.' : w === 2 ? 'כשפונים לבן, הפועל מתחיל ב-بتـ.' : 'כשפונים לבת, הפועל מתחיל ב-بتـ ונגמר ב-ـي ("י").';
     }
 
     function buildRows(){
@@ -2266,7 +2306,7 @@
     ]},
     { title:'בונים משפט (רמת יישום)', qs:[
       {type:'mc', text:'השלימו את המשפט "אני אוהב לצייר": بحب ___', options:['برسم', 'ترسمي', 'أرسم', 'ترسم'], correct:2, explain:'אחרי بحب הפועל בא בלי ب, ובגוף אני: أرسم ("ארסם").', src:['ערבית י״א · ערבית מדוברת']},
-      {type:'mc', text:'השלימו את השאלה לבת: شو بتحبي ___ بوقت الفراغ؟', options:['تعملي', 'تعمل', 'بعمل', 'أعمل'], correct:0, explain:'פונים לבת, ולכן تعملي ("תעמלי"), עם י בסוף ובלי ب בהתחלה.', src:['ערבית י״א · ערבית מדוברת']},
+      {type:'mc', text:'השלימו את השאלה לבת: شو بتحبي ___ بوقت الفراغ؟', options:['تعملي', 'تعمل', 'بعمل', 'أعمل'], correct:0, explain:'פונים לבת, ולכן تعملي ("תעמלי"), עם ـي ("י") בסוף ובלי ب בהתחלה.', src:['ערבית י״א · ערבית מדוברת']},
       {type:'mc', text:'השלימו: القصة ___', options:['حلو', 'حزين', 'ممل', 'حلوة'], correct:3, explain:'قصة היא נקבה, ולכן حلوة. שאר התארים כאן בזכר.', src:['ערבית י״א · ערבית מדוברת']},
       {type:'mc', text:'איך אומרים "אהבתי את הסיפור"?', options:['عجبني القصة', 'عجبتني القصة', 'عجبك القصة', 'ما عجبتني القصة'], correct:1, explain:'הסיפור, قصة, הוא הנושא בנקבה, ולכן عجبتني ("עג׳בתני").', src:['ערבית י״א · ערבית מדוברת']},
       {type:'mc', text:'בת מספרת על עצמה. השלימו: أنا ___ لما برسم', options:['مبسوط', 'حزين', 'مبسوطة', 'متأكد'], correct:2, explain:'مبسوطة ("מבסוטה") היא צורת הנקבה: אני שמחה כשאני מציירת.', src:['ערבית י״א · ערבית מדוברת']},
@@ -2315,7 +2355,7 @@
     13:'מה האות האחרונה בתואר בנקבה?',
     14:'מילת השלילה באה מיד לפני "אוהב".',
     15:'חפשו משפט שיש בו גם מילת שלילה.',
-    16:'צריך צורת עבר, בלי י בסוף.',
+    16:'צריך צורת עבר, בלי ـي ("י") בסוף.',
     17:'מה שואלות המילים كم مرة?',
     18:'מילת היחס שבשאלה חוזרת בתשובה.',
     19:'כך נגמרת השיחה השנייה בדף.',
@@ -2471,7 +2511,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }

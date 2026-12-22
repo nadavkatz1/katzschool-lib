@@ -369,7 +369,7 @@
   /* Practice */
   .practice-head{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:22px;}
   .score{display:inline-flex; align-items:center; gap:11px; background:var(--surface); border:1px solid var(--line-strong); border-radius:999px; padding:10px 20px; font-family:var(--disp); font-size:1.05rem; box-shadow:var(--shadow-soft);}
-  .score .s-num{font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
+  .score .s-num{direction:ltr; unicode-bidi:isolate; font-family:'Inter',sans-serif; color:var(--blue); font-size:1.3rem; font-weight:700;}
   .pcard{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow-soft); margin-bottom:16px; transition:border-color .2s, box-shadow .2s;}
   .pcard.correct{border-color:#bfe6cd; box-shadow:0 0 0 3px rgba(27,158,90,.13);}
   .pcard .p-top{display:flex; gap:14px; align-items:flex-start; margin-bottom:14px;}
@@ -1149,6 +1149,27 @@
     .vb-who small{font-size:.9rem;}
   }
 
+  /* ===== phone check, 22.12.2026 ===== */
+  /* lab: one column. the built sentence and its explanation stand together inside the builder, apart from the quiz */
+  #lab .grapher-body{grid-template-columns:1fr;}
+  .vo-stage .vo-readout{margin:12px 0 16px; padding:12px 16px;}
+  .vo-foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 14px; padding:2px 0 14px;}
+  .vo-foot .reset-btn{align-self:auto;}
+  @media (min-width:900px){ #kwRows{display:grid; grid-template-columns:1fr 1fr; gap:0 26px; align-items:start;} }
+  /* quiz: a choice is gold until it is checked; green only when it is right, red when it is wrong */
+  .kw-opt.on{border-color:var(--gold-strong); background:rgba(201,150,46,.16); color:#7a5712;}
+  .kw-row.ok .kw-opt.on{border-color:var(--blue-deep); background:rgba(15,157,88,.16); color:var(--blue-deep);}
+  .kw-row.no .kw-opt.on{border-color:#c0392b; background:#fbdcd5; color:#9c2f1b;}
+  /* phone: the three opening tiles stay in one row, without the signs between them */
+  @media (max-width:640px){
+    .vohook-row{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; align-items:stretch;}
+    .vohook-op{display:none;}
+    .vohook-part{min-width:0; padding:12px 6px; gap:4px;}
+    .vohook-word{font-size:1.22rem;}
+    .vohook-tag{padding:2px 9px;}
+    .vohook-sub{font-size:.84rem; line-height:1.4;}
+  }
+
   /* ===== fix: custom step numbers fully inside the example card (no clipping) ===== */
   .steps{list-style:none; counter-reset:stepc; direction:rtl; padding:12px 28px 22px;}
   .steps li{list-style:none;}
@@ -1760,8 +1781,22 @@
             <div class="vo-word-row" id="vbWho"></div>
             <div class="dr-lbl">3. מה רוצים לומר?</div>
             <div class="vo-word-row" id="vbTime"></div>
-            <div class="vo-view" id="voView" dir="rtl"></div>
-            <div class="vo-grid" id="voGrid"></div>
+            <div class="vo-result">
+              <div class="vo-view" id="voView" dir="rtl"></div>
+              <div class="vo-grid" id="voGrid"></div>
+            </div>
+            <div class="readout vo-readout">
+              <div class="s-eq" id="voEq"></div>
+              <div class="s-hint" id="voHint"></div>
+            </div>
+            <div class="vo-foot">
+              <div class="vo-legend">
+                <span class="vo-chip c-family">הפועל</span>
+                <span class="vo-chip c-body">מי</span>
+                <span class="vo-chip c-home">הזמן</span>
+              </div>
+              <button class="reset-btn" id="voReset">איפוס</button>
+            </div>
           </div>
           <div class="kw-check" dir="rtl">
             <h3 class="kw-h3">בדקו את עצמכם</h3>
@@ -1769,18 +1804,6 @@
             <div id="kwRows"></div>
             <div class="kw-acts"><button type="button" class="kw-btn" id="kwCheck">בדיקה</button><span class="kw-score" id="kwScore" aria-live="polite"></span></div>
           </div>
-        </div>
-        <div class="controls">
-          <div class="readout vo-readout">
-            <div class="s-eq" id="voEq"></div>
-            <div class="s-hint" id="voHint"></div>
-          </div>
-          <div class="vo-legend">
-            <span class="vo-chip c-family">הפועל</span>
-            <span class="vo-chip c-body">מי</span>
-            <span class="vo-chip c-home">הזמן</span>
-          </div>
-          <button class="reset-btn" id="voReset">איפוס</button>
         </div>
       </div>
     </div>
@@ -2399,7 +2422,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
