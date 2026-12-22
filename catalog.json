@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-21T18:13:50.744Z",
+ "generated": "2026-12-21T22:24:09.330Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2261,
- "free": 1680,
+ "total": 2282,
+ "free": 1701,
  "paid": 581,
  "items": [
   {
@@ -16269,6 +16269,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g11-summary-verbs.html"
   },
   {
+   "slug": "math-g1-summary-add-sub-20",
+   "title": "סיכום: חיבור וחיסור עד 20",
+   "subject": "math",
+   "grade": "1",
+   "gradeTrack": "g1",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g1-summary-add-sub-20.html"
+  },
+  {
    "slug": "math-g1-summary-end-of-year",
    "title": "סיכום כיתה א׳ במתמטיקה",
    "subject": "math",
@@ -16279,6 +16291,42 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g1-summary-end-of-year.html"
+  },
+  {
+   "slug": "math-g10-4u-summary-algebra-equations",
+   "title": "סיכום: טכניקה אלגברית, משוואות ואי-שוויונות",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g10-4u-summary-algebra-equations.html"
+  },
+  {
+   "slug": "math-g10-4u-summary-analytic-geometry",
+   "title": "סיכום: גאומטריה אנליטית, ישרים ומרובעים",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g10-4u-summary-analytic-geometry.html"
+  },
+  {
+   "slug": "math-g10-4u-summary-derivative-investigation",
+   "title": "סיכום: הנגזרת, המשיק וחקירת פולינום",
+   "subject": "math",
+   "grade": "10",
+   "gradeTrack": "g10-4u",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g10-4u-summary-derivative-investigation.html"
   },
   {
    "slug": "math-g11-3u-summary-371",
@@ -16437,6 +16485,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g12-5u-summary-572.html"
   },
   {
+   "slug": "math-g2-summary-add-sub-100",
+   "title": "סיכום: חיבור וחיסור עד 100",
+   "subject": "math",
+   "grade": "2",
+   "gradeTrack": "g2",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g2-summary-add-sub-100.html"
+  },
+  {
    "slug": "math-g2-summary-end-of-year",
    "title": "סיכום שנה",
    "subject": "math",
@@ -16461,6 +16521,18 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g3-summary-end-of-year.html"
   },
   {
+   "slug": "math-g3-summary-times-tables",
+   "title": "סיכום: לוח הכפל וחילוק",
+   "subject": "math",
+   "grade": "3",
+   "gradeTrack": "g3",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g3-summary-times-tables.html"
+  },
+  {
    "slug": "math-g4-summary-end-of-year",
    "title": "סיכום כיתה ד׳ במתמטיקה",
    "subject": "math",
@@ -16473,6 +16545,42 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g4-summary-end-of-year.html"
   },
   {
+   "slug": "math-g4-summary-fractions",
+   "title": "סיכום: השבר הפשוט",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g4-summary-fractions.html"
+  },
+  {
+   "slug": "math-g4-summary-multiplication-division",
+   "title": "סיכום: כפל וחילוק",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g4-summary-multiplication-division.html"
+  },
+  {
+   "slug": "math-g5-summary-decimals",
+   "title": "סיכום: שברים עשרוניים",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g5-summary-decimals.html"
+  },
+  {
    "slug": "math-g5-summary-end-of-year",
    "title": "סיכום כיתה ה׳ במתמטיקה",
    "subject": "math",
@@ -16483,6 +16591,30 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g5-summary-end-of-year.html"
+  },
+  {
+   "slug": "math-g5-summary-fractions",
+   "title": "סיכום: שברים: משמעות, השוואה, חיבור וחיסור",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g5-summary-fractions.html"
+  },
+  {
+   "slug": "math-g6-summary-decimals",
+   "title": "סיכום: שברים עשרוניים: כפל וחילוק",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-summary-decimals.html"
   },
   {
    "slug": "math-g6-summary-end-of-year",
@@ -16509,6 +16641,42 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-summary-fractions.html"
   },
   {
+   "slug": "math-g6-summary-percent-ratio-scale",
+   "title": "סיכום: אחוזים, יחס וקנה מידה",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-summary-percent-ratio-scale.html"
+  },
+  {
+   "slug": "math-g7-summary-angles-triangles-pythagoras",
+   "title": "סיכום: זוויות, משולשים ומשפט פיתגורס",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g7-summary-angles-triangles-pythagoras.html"
+  },
+  {
+   "slug": "math-g7-summary-area-volume",
+   "title": "סיכום: היקף, שטח ונפח",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g7-summary-area-volume.html"
+  },
+  {
    "slug": "math-g7-summary-expressions-equations",
    "title": "סיכום: ביטויים אלגבריים ומשוואות",
    "subject": "math",
@@ -16519,6 +16687,54 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g7-summary-expressions-equations.html"
+  },
+  {
+   "slug": "math-g7-summary-signed-numbers-powers",
+   "title": "סיכום: מספרים מכוונים, חזקות ומערכת צירים",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g7-summary-signed-numbers-powers.html"
+  },
+  {
+   "slug": "math-g8-summary-circle-solids",
+   "title": "סיכום: מעגל, גליל וחרוט",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-summary-circle-solids.html"
+  },
+  {
+   "slug": "math-g8-summary-congruence-similarity",
+   "title": "סיכום: חפיפת משולשים, משולש שווה שוקיים ודמיון",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-summary-congruence-similarity.html"
+  },
+  {
+   "slug": "math-g8-summary-equations-systems",
+   "title": "סיכום: אי-שוויונות ומערכת של שתי משוואות",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-summary-equations-systems.html"
   },
   {
    "slug": "math-g8-summary-linear-function",
@@ -16545,6 +16761,30 @@
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-summary-ratio-percent.html"
   },
   {
+   "slug": "math-g9-summary-algebra-technique",
+   "title": "סיכום: טכניקה אלגברית",
+   "subject": "math",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-summary-algebra-technique.html"
+  },
+  {
+   "slug": "math-g9-summary-probability-similarity",
+   "title": "סיכום: הסתברות ודמיון משולשים",
+   "subject": "math",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-summary-probability-similarity.html"
+  },
+  {
    "slug": "math-g9-summary-quadratic",
    "title": "סיכום: הפונקציה הריבועית והמשוואה הריבועית",
    "subject": "math",
@@ -16555,6 +16795,18 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-summary-quadratic.html"
+  },
+  {
+   "slug": "math-g9-summary-quadrilaterals",
+   "title": "סיכום: המרובעים",
+   "subject": "math",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-summary-quadrilaterals.html"
   },
   {
    "slug": "arabic-g10-exam-quarter-a",

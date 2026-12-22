@@ -1368,7 +1368,7 @@
      שורות התיקון נבנות ב-lab.js. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g2-simaney-pisuk-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g2-simaney-pisuk-practice"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g2-simaney-pisuk-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g2-simaney-pisuk-practice"><!--/katz-export:head--></head><style>html:not([data-view="sheet"]) #concepts h2::after,html:not([data-view="sheet"]) #examples h2::after{content:"הַחְלִיקוּ הַצִּדָּה לַכַּרְטִיס הַבָּא"}</style>
 <body>
 
 <div id="progress"><span></span></div>
@@ -2072,7 +2072,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נָכוֹן. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לֹא מְדֻיָּק, נַסּוּ שׁוּב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לֹא מְדֻיָּק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2130,7 +2130,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נָכוֹן. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לֹא מְדֻיָּק, נַסּוּ שׁוּב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לֹא מְדֻיָּק, נסו שוב.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2194,10 +2194,10 @@
   render();
   window.__gm = {
     tierNames:['חָדָשׁ','בְּלִמּוּד','בַּחֲזָרָה','שׁוֹלֵט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
-    matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השְׁלִיטָה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למִיּוּן.',
+    right:'נכון', wrong:'לֹא מְדֻיָּק', combo:'רֶצֶף %d',
+    matchPrompt:'בִּחְרוּ שְׁאֵלָה, וְאָז אֶת הַתְּשׁוּבָה שֶׁמַּתְאִימָה לָהּ.', sortPrompt:'לְאֵיזֶה נוֹשֵׂא שַׁיֶּכֶת הַשְּׁאֵלָה הַזֹּאת??',
+    doneAll:'הַסִּבּוּב הֻשְׁלַם', doneRun:'סוֹף הַסִּבּוּב', gained:'הַשְּׁלִיטָה עָלְתָה ב-%d אֲחוּזִים',
+    nothingNew:'הַכֹּל בִּמְנוּחָה כָּרֶגַע. חִזְרוּ מְאֻחָר יוֹתֵר.', tooFew:'אֵין מַסְפִּיק נוֹשְׂאִים בַּדַּף הַזֶּה לְמִיּוּן.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
