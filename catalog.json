@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-21T22:24:09.330Z",
+ "generated": "2026-12-22T20:15:53.000Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2282,
- "free": 1701,
+ "total": 2288,
+ "free": 1707,
  "paid": 581,
  "items": [
   {
@@ -26809,6 +26809,78 @@
    "topic": "שאלון 18371",
    "access": "paid",
    "track": "arabic"
+  },
+  {
+   "slug": "arabic-g7-vocab-known-words",
+   "title": "מילים בערבית שאתם כבר מכירים",
+   "subject": "arabic",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "vocab",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g7-vocab-known-words.html"
+  },
+  {
+   "slug": "english-g10-summary-all-tenses",
+   "title": "All 12 English Tenses in One Table",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-summary-all-tenses.html"
+  },
+  {
+   "slug": "english-g10-summary-passive-tenses",
+   "title": "Passive Voice in All Tenses: the full table",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-summary-passive-tenses.html"
+  },
+  {
+   "slug": "english-g8-summary-irregular-verbs",
+   "title": "Irregular Verbs: V1, V2, V3 table (פעלים חריגים באנגלית)",
+   "subject": "english",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g8-summary-irregular-verbs.html"
+  },
+  {
+   "slug": "english-g9-agree-disagree-politely",
+   "title": "How to Agree and Disagree Politely in English",
+   "subject": "english",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "lesson",
+   "topic": "How to Agree and Disagree Politely in English",
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g9-agree-disagree-politely.html"
+  },
+  {
+   "slug": "english-g9-vocab-false-friends",
+   "title": "False Friends and Confusing Words in English",
+   "subject": "english",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "vocab",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g9-vocab-false-friends.html"
   }
  ]
 }
