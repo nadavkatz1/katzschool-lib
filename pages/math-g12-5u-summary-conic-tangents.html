@@ -2080,7 +2080,7 @@
   <div class="calc-pane hidden" id="paneEqn">
     <div class="eqn-note">משיקים מנקודה: בוחרים עקומה, מזינים את המספרים שבמשוואה ואת הנקודה, ומקבלים את כל המשיקים ואת נקודות ההשקה.</div>
     <div style="margin-top:14px;">
-      <div class="eqn-row"><label for="ctS0">העקומה</label><select id="ctS0" style="font:inherit; padding:8px 10px; border-radius:10px; min-height:42px;"><option value="0">פרבולה y² = 2px</option><option value="1">אליפסה</option><option value="2">היפרבולה</option></select></div>
+      <div class="eqn-row"><label for="ctS0">העקומה</label><select id="ctS0" style="font:inherit; padding:8px 10px; border-radius:10px; min-height:42px; margin-inline-start:10px;"><option value="0">פרבולה y² = 2px</option><option value="1">אליפסה</option><option value="2">היפרבולה</option></select></div>
       <div class="eqn-row" id="ctRa"><label id="ctLa">2p =</label><input type="text" inputmode="decimal" id="ctS1" placeholder="8"></div>
       <div class="eqn-row" id="ctRb" style="display:none;"><label>b² =</label><input type="text" inputmode="decimal" id="ctS2" placeholder="4"></div>
       <div class="eqn-row"><label>x₁ =</label><input type="text" inputmode="decimal" id="ctS3" placeholder="8"></div>
@@ -3889,7 +3889,9 @@
   }
   (function(){
     var sel=document.getElementById('ctS0');
-    sel.addEventListener('change',function(){ var p=sel.value==='0'; document.getElementById('ctLa').textContent=p?'2p =':'a² ='; document.getElementById('ctRb').style.display=p?'none':''; });
+    sel.addEventListener('change',function(){ var p=sel.value==='0'; document.getElementById('ctLa').textContent=p?'2p =':'a² ='; document.getElementById('ctRb').style.display=p?'none':'';
+      /* עקומה אחרת: התוצאה והמספרים של הקודמת נמחקים */
+      ['ctS1','ctS2'].forEach(function(i){ document.getElementById(i).value=''; }); var o=document.getElementById('ctOut'); o.innerHTML=''; o.className='eqn-out'; });
     document.getElementById('ctSolve').addEventListener('click', function(){
       var k=parseInt(sel.value,10), v=[1,2,3,4].map(function(i){ return parseFloat((document.getElementById('ctS'+i).value||'').replace(',','.').replace(/[\u2212]/g,'-')); });
       var out=document.getElementById('ctOut'); out.className='eqn-out show';

@@ -1096,6 +1096,8 @@
     .dp-block{padding:14px 12px;}
   }
 
+  @media (max-width:640px){ .grapher-head{flex-wrap:wrap; gap:4px 12px;} .grapher-head .title{flex:1 1 100%;} }
+
   /* ===== fix: custom step numbers fully inside the example card (no clipping) ===== */
   .steps{list-style:none; counter-reset:stepc; direction:rtl; padding:12px 28px 22px;}
   .steps li{list-style:none;}
@@ -1475,9 +1477,9 @@
         <div class="dp-scroll"><table class="dp-table">
           <thead><tr><th>הבניינים</th><th>מה משתנה</th><th>פעיל ← סביל</th></tr></thead>
           <tbody>
-            <tr><td><b><bdi>II</bdi>, <bdi>III</bdi>, <bdi>IV</bdi></b></td><td>רק התנועה לפני האות האחרונה. התחילית כבר <span class="dp-a">يُـ</span> גם בפעיל.</td><td class="c-ar">يُرْسِلُ ← يُرْسَلُ</td></tr>
-            <tr><td><b><bdi>V</bdi>, <bdi>VI</bdi></b></td><td>רק תנועת התחילית. לפני האות האחרונה יש <span class="dp-a">فَتْحة</span> גם בפעיל.</td><td class="c-ar">يَتَسَلَّمُ ← يُتَسَلَّمُ</td></tr>
-            <tr><td><b><bdi>VIII</bdi>, <bdi>X</bdi></b></td><td>שתיהן: גם התחילית וגם התנועה לפני האות האחרונה.</td><td class="c-ar">يَسْتَعْمِلُ ← يُسْتَعْمَلُ</td></tr>
+            <tr><td><b><bdi>II</bdi>, <bdi>III</bdi>, <bdi>IV</bdi></b></td><td>רק התנועה לפני האות האחרונה. התחילית כבר <span class="dp-a">يُـ</span> גם בפעיל.</td><td class="c-ar"><span class="act">يُرْسِلُ</span><span class="pas">يُرْسَلُ</span></td></tr>
+            <tr><td><b><bdi>V</bdi>, <bdi>VI</bdi></b></td><td>רק תנועת התחילית. לפני האות האחרונה יש <span class="dp-a">فَتْحة</span> גם בפעיל.</td><td class="c-ar"><span class="act">يَتَسَلَّمُ</span><span class="pas">يُتَسَلَّمُ</span></td></tr>
+            <tr><td><b><bdi>VIII</bdi>, <bdi>X</bdi></b></td><td>שתיהן: גם התחילית וגם התנועה לפני האות האחרונה.</td><td class="c-ar"><span class="act">يَسْتَعْمِلُ</span><span class="pas">يُسْتَعْمَلُ</span></td></tr>
           </tbody>
         </table></div>
 

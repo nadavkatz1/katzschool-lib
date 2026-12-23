@@ -1133,6 +1133,8 @@
   html[data-view="sheet"] .dn-block{box-shadow:none;}
   html[data-view="sheet"] .dn-paper li, html[data-view="sheet"] .dn-list li{break-inside:avoid;}
 
+  @media (max-width:700px){ .dnhook-row{display:flex; flex-direction:column; align-items:center; gap:6px;} .dnhook-part{width:100%; max-width:320px;} .dnhook-op{transform:rotate(-90deg);} }
+
   /* ===== fix: custom step numbers fully inside the example card (no clipping) ===== */
   .steps{list-style:none; counter-reset:stepc; direction:rtl; padding:12px 28px 22px;}
   .steps li{list-style:none;}

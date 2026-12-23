@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-23T00:14:20.000Z",
+ "generated": "2026-12-23T01:04:06.000Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2308,
- "free": 1727,
+ "total": 2314,
+ "free": 1733,
  "paid": 581,
  "items": [
   {
@@ -27121,6 +27121,78 @@
    "access": "free",
    "track": "math",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-worksheet-maker.html"
+  },
+  {
+   "slug": "math-g1-summary-directions",
+   "title": "ימין ושמאל, למעלה ולמטה: כיוונים לכיתה א׳",
+   "subject": "math",
+   "grade": "1",
+   "gradeTrack": "g1",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g1-summary-directions.html"
+  },
+  {
+   "slug": "math-g12-5u-summary-conic-tangents",
+   "title": "משיק לפרבולה, לאליפסה ולהיפרבולה: נוסחאות ותנאי השקה",
+   "subject": "math",
+   "grade": "12",
+   "gradeTrack": "g12",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g12-5u-summary-conic-tangents.html"
+  },
+  {
+   "slug": "english-g10-writing-report",
+   "title": "How to Write a Report in English",
+   "subject": "english",
+   "grade": "10",
+   "gradeTrack": "g10",
+   "kind": "lesson",
+   "topic": null,
+   "access": "free",
+   "track": "english",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/english-g10-writing-report.html"
+  },
+  {
+   "slug": "hebrew-g8-summary-discussion",
+   "title": "איך מנהלים דיון בכיתה ומשתתפים בו",
+   "subject": "hebrew",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "hebrew",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/hebrew-g8-summary-discussion.html"
+  },
+  {
+   "slug": "arabic-g12-summary-conditionals",
+   "title": "משפטי תנאי בערבית (إنْ, إذا, لَوْ)",
+   "subject": "arabic",
+   "grade": "12",
+   "gradeTrack": "g12",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g12-summary-conditionals.html"
+  },
+  {
+   "slug": "arabic-g11-summary-passive-derived",
+   "title": "סביל בבניינים בערבית: הטבלה המלאה, II עד X",
+   "subject": "arabic",
+   "grade": "11",
+   "gradeTrack": "g11",
+   "kind": "summary",
+   "topic": null,
+   "access": "free",
+   "track": "arabic",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g11-summary-passive-derived.html"
   }
  ]
 }
