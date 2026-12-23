@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>דפי עבודה בחשבון לכיתה ד׳ להדפסה, עם תשובות: מחולל חינמי | נדב כץ</title>
+<meta name="description" content="מכינים דף עבודה בחשבון לכיתה ד׳: כפל במאונך, חילוק ארוך, שברים, חיבור וחיסור עד מיליון וסדר פעולות החשבון. בוחרים נושאים, מדפיסים, ומקבלים גם דף תשובות. בחינם ובלי הרשמה.">
+<meta name="author" content="נדב כץ">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="נדב כץ">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="דפי עבודה בחשבון לכיתה ד׳ להדפסה, עם תשובות: מחולל חינמי | נדב כץ">
+<meta property="og:description" content="מכינים דף עבודה בחשבון לכיתה ד׳: כפל במאונך, חילוק ארוך, שברים, חיבור וחיסור עד מיליון וסדר פעולות החשבון. בוחרים נושאים, מדפיסים, ומקבלים גם דף תשובות. בחינם ובלי הרשמה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&family=Secular+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F7F7;--ink:#0A1B2E;--soft:#3c4d66;--faint:#5d6c83;--line:rgba(10,27,46,.14);--navy:#06172F;--blue:#1f57d6;--blue2:#2B73FF;--gold:#C9962E;--disp:'Secular One','Heebo',sans-serif;--body:'Heebo','Inter',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{font-size:17px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.65;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.top img{width:46px;height:46px}
+.top b{font-weight:800;font-size:1.12rem;line-height:1.15}.top small{display:block;font-family:var(--disp);font-weight:400;font-size:.8rem;color:#8a6414}
+.badge{margin-inline-start:auto;font-family:var(--disp);font-size:.95rem;border:1px solid var(--line);border-radius:999px;padding:7px 15px;background:#fff;white-space:nowrap}
+.hero{padding:40px 0 22px}
+.eyebrow{font-family:var(--disp);color:#8a6414;font-size:1.05rem}
+h1{font-size:clamp(2.1rem,6.6vw,3.6rem);line-height:1.08;font-weight:900;margin:.2em 0 .3em;letter-spacing:-.8px}
+h1 span{color:var(--blue2)}
+.lede{font-size:1.18rem;color:var(--soft);max-width:46ch;margin:0;font-weight:500}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 22px rgba(10,27,46,.06)}
+.row+.row{margin-top:18px}
+.row h2{font-size:1.05rem;font-weight:800;margin:0 0 9px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid rgba(10,27,46,.22);background:#fff;font-weight:600;cursor:pointer;text-align:start;line-height:1.3}
+.chip.nb{min-width:46px;text-align:center;padding:8px 10px}
+.chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip[aria-pressed="true"]:not(.nb)::before{content:"✓";margin-inline-end:8px;font-weight:800}
+.chip:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8db4ff;outline-offset:2px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
+.btn{min-height:50px;padding:10px 22px;border-radius:14px;border:1.5px solid var(--navy);background:#fff;font-weight:800;cursor:pointer}
+.btn.main{background:var(--navy);color:#fff}
+.btn:hover{filter:brightness(1.06)}
+.ck{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:12px;font-weight:600;cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:var(--blue);flex:0 0 auto}
+#say{min-height:1.65em;margin:8px 0 0;color:var(--soft);font-weight:600}
+#out{margin:26px 0 0}
+#key{display:none}#out.show-key #key{display:block}
+.paper{background:#fff;border:1px solid var(--line);border-radius:8px;padding:30px 34px;box-shadow:0 14px 40px rgba(10,27,46,.09);margin:0 auto 24px;max-width:840px;font-size:1.1rem}
+.sh{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;border-bottom:2.5px solid var(--navy);padding-bottom:10px}
+.sht{display:block;font-size:1.35rem;font-weight:900;line-height:1.25}.shs{display:block;color:var(--soft);font-size:.92rem;line-height:1.4}.shn{color:var(--faint);font-size:.88rem;white-space:nowrap;padding-top:6px}
+.who{display:flex;gap:26px;margin:16px 0 4px;font-weight:600}
+.who span{display:flex;flex:1;align-items:flex-end;gap:8px}.who span+span{flex:.6}.who i{flex:1;border-bottom:1.5px solid #7b8798;height:1.4em}
+.blk{margin-top:20px}
+.blk h3{font-size:1.14rem;font-weight:800;margin:0}
+.ins{margin:0 0 12px;color:var(--soft);font-size:1rem}
+.gr,.gk{list-style:none;margin:0;padding:0;display:grid}
+.g3{grid-template-columns:repeat(3,1fr);gap:20px 22px}
+.g2{grid-template-columns:repeat(2,1fr);gap:22px 26px}
+.gv{grid-template-columns:repeat(4,1fr);gap:22px 14px}
+.gw{grid-template-columns:repeat(2,1fr);gap:14px 26px}
+.gr li{display:flex;align-items:center;gap:9px;break-inside:avoid;min-width:0}
+.gv li,.gw li{align-items:flex-start}
+.gw li{min-height:190px}
+.no{color:var(--faint);font-size:.86rem;font-weight:600;min-width:1.7em;flex:0 0 auto}
+.ex,.m{font-family:'Inter','Heebo',sans-serif;font-weight:600;white-space:nowrap}
+.ex{display:inline-flex;align-items:center;gap:.36em;font-size:1.12rem}
+.m{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.he{font-family:var(--body);font-weight:500}
+.ln{display:inline-block;width:3.1em;border-bottom:1.6px solid #55647a;height:1.25em}.ln.sm{width:2em}
+.ring{display:inline-block;width:1.75em;height:1.75em;border:1.6px solid #55647a;border-radius:50%;margin:0 .15em}
+.mx{display:inline-flex;align-items:center;gap:.2em}
+.fr{display:inline-flex;flex-direction:column;text-align:center;line-height:1.22;font-size:.98em}
+.fr>span{padding:0 .28em;min-width:1.35em;display:flex;justify-content:center;align-items:center}
+.fr>span:first-child{border-bottom:1.8px solid var(--ink);padding-bottom:.06em}.fr>span:last-child{padding-top:.08em}
+.bx{display:inline-block;width:1.7em;height:1.45em;border:1.5px solid #55647a;border-radius:4px;margin:.1em 0}
+.vert{display:inline-flex;flex-direction:column;align-items:flex-end;font-family:'Inter',monospace;font-variant-numeric:tabular-nums;font-weight:600;font-size:1.22rem;letter-spacing:.14em;line-height:1.4;padding-inline-start:.2em}
+.vert b{font-weight:600;margin-right:.45em}
+.vl{align-self:stretch;border-top:2px solid var(--ink);height:2em;margin-top:2px}.vert.tall .vl{height:6.4em}
+.gk{grid-template-columns:repeat(4,1fr);gap:9px 16px;margin-top:8px}.gk li{display:flex;align-items:center;gap:6px;min-width:0}
+.sf{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:26px;padding-top:9px;color:var(--soft);font-size:.9rem}
+.more{margin:46px 0 0}.more h2{font-size:1.5rem;font-weight:900;margin:0 0 6px}.more>p{margin:0 0 14px;color:var(--soft)}
+.links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.links a{display:block;height:100%;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 16px;color:var(--blue);font-weight:700;text-decoration:none}
+.links a:hover{border-color:var(--blue)}
+.faq h3{font-size:1.1rem;font-weight:800;margin:18px 0 2px}.faq p{margin:0;color:var(--soft);max-width:70ch}
+main{padding-bottom:40px}
+@media (max-width:720px){
+  html{font-size:16px}.hero{padding:26px 0 18px}.panel{padding:17px 15px;border-radius:16px}
+  .paper{padding:18px 14px;font-size:1rem}.sh{gap:10px}.shn{font-size:.8rem}
+  .g3{grid-template-columns:repeat(2,1fr);gap:18px 8px}.g2{grid-template-columns:1fr;gap:18px}
+  .gv{grid-template-columns:repeat(2,1fr)}.gw{grid-template-columns:1fr}.gw li{min-height:150px}
+  .gk{grid-template-columns:repeat(2,1fr)}.ex{font-size:1.04rem;gap:.3em}.ln{width:2.5em}.no{min-width:1.5em}
+  .acts .btn{flex:1 1 100%}.who{gap:14px;font-size:.95rem}
+}
+@media all{
+  body{width:184mm;margin:0 auto}
+  html{font-size:12.5pt}body{background:#fff}
+  .top,.hero,.panel,.more,.no-print{display:none!important}
+  .wrap{max-width:none;padding:0}#out{margin:0}
+  .paper{border:0;box-shadow:none;border-radius:0;padding:0;margin:0;max-width:none;font-size:1rem}
+  .g3{grid-template-columns:repeat(3,1fr);gap:20px 18px}.g2{grid-template-columns:repeat(2,1fr);gap:22px 20px}
+  .gv{grid-template-columns:repeat(4,1fr);gap:20px 12px}.gw{grid-template-columns:repeat(2,1fr)}.gw li{min-height:62mm}
+  .gk{grid-template-columns:repeat(4,1fr)}
+  .blk h3,.ins{break-after:avoid}.gk li{break-inside:avoid}
+  #key,#out.show-key #key{display:none}#out.print-key #key{display:block;break-before:page}
+  main{padding:0}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><img src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ"><b>נדב כץ<small>למידה ברמה אחרת</small></b><span class="badge">מתמטיקה · כיתה ד׳</span></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">דפי עבודה להדפסה</div>
+<h1>מחולל דפי עבודה בחשבון <span>לכיתה ד׳</span></h1>
+<p class="lede">בוחרים נושאים, ומקבלים דף עבודה חדש ודף תשובות. בחינם ובלי הרשמה.</p></section>
+<section class="panel" aria-label="בחירת הדף">
+<div class="row"><h2>מה מתרגלים? אפשר לבחור כמה נושאים</h2><div class="chips"><button type="button" class="chip" data-topic="vmul1" aria-pressed="true">כפל במאונך במספר חד ספרתי</button><button type="button" class="chip" data-topic="vmul2" aria-pressed="false">כפל במאונך במספר דו ספרתי</button><button type="button" class="chip" data-topic="ldiv1" aria-pressed="false">חילוק ארוך במחלק חד ספרתי</button><button type="button" class="chip" data-topic="vadd6" aria-pressed="false">חיבור במאונך עד מיליון</button><button type="button" class="chip" data-topic="vsub6" aria-pressed="false">חיסור במאונך עד מיליון</button><button type="button" class="chip" data-topic="fadd4" aria-pressed="true">חיבור וחיסור שברים עם מכנה שווה</button><button type="button" class="chip" data-topic="fmulti4" aria-pressed="false">חיבור וחיסור שברים, מכנה אחד כפולה של השני</button><button type="button" class="chip" data-topic="ord4" aria-pressed="false">סדר פעולות החשבון</button><button type="button" class="chip" data-topic="mul" aria-pressed="false">לוח הכפל</button><button type="button" class="chip" data-topic="div" aria-pressed="false">חילוק לפי לוח הכפל</button></div></div>
+<div class="row" id="tabs-row" hidden><h2>באילו מספרים בלוח הכפל?</h2><div class="chips"><button type="button" class="chip nb" data-table="1" aria-pressed="false">1</button><button type="button" class="chip nb" data-table="2" aria-pressed="true">2</button><button type="button" class="chip nb" data-table="3" aria-pressed="true">3</button><button type="button" class="chip nb" data-table="4" aria-pressed="true">4</button><button type="button" class="chip nb" data-table="5" aria-pressed="true">5</button><button type="button" class="chip nb" data-table="6" aria-pressed="true">6</button><button type="button" class="chip nb" data-table="7" aria-pressed="true">7</button><button type="button" class="chip nb" data-table="8" aria-pressed="true">8</button><button type="button" class="chip nb" data-table="9" aria-pressed="true">9</button><button type="button" class="chip nb" data-table="10" aria-pressed="true">10</button></div></div>
+<div class="row"><h2>כמה תרגילים?</h2><div class="chips"><button type="button" class="chip nb" data-count="12" aria-pressed="true">12</button><button type="button" class="chip nb" data-count="24" aria-pressed="false">24</button><button type="button" class="chip nb" data-count="36" aria-pressed="false">36</button></div></div>
+<div class="acts"><button type="button" class="btn main" id="b-print">הדפסה או שמירה כ-PDF</button><button type="button" class="btn" id="b-new">דף חדש</button><button type="button" class="btn" id="b-key" aria-pressed="false">הצגת התשובות</button></div>
+<label class="ck"><input type="checkbox" id="c-key" checked>להדפיס גם את דף התשובות</label>
+<p id="say" role="status"></p>
+</section>
+<div id="out" class="print-key"><section class="paper" id="paper"><header class="sh"><div><b class="sht">דף עבודה בחשבון, כיתה ד׳</b><span class="shs">כפל במאונך במספר חד ספרתי · חיבור וחיסור שברים עם מכנה שווה</span></div><span class="shn">דף מספר 20004</span></header><div class="who"><span>שם: <i></i></span><span>תאריך: <i></i></span></div><section class="blk"><h3>כפל במאונך במספר חד ספרתי</h3><p class="ins">כפלו במאונך.</p><ol class="gr gv"><li><span class="no">1.</span><span class="vert" dir="ltr"><span>1112</span><span><b>×</b>4</span><span class="vl"></span></span></li><li><span class="no">2.</span><span class="vert" dir="ltr"><span>681</span><span><b>×</b>7</span><span class="vl"></span></span></li><li><span class="no">3.</span><span class="vert" dir="ltr"><span>1338</span><span><b>×</b>3</span><span class="vl"></span></span></li><li><span class="no">4.</span><span class="vert" dir="ltr"><span>1816</span><span><b>×</b>8</span><span class="vl"></span></span></li><li><span class="no">5.</span><span class="vert" dir="ltr"><span>2611</span><span><b>×</b>4</span><span class="vl"></span></span></li><li><span class="no">6.</span><span class="vert" dir="ltr"><span>1196</span><span><b>×</b>9</span><span class="vl"></span></span></li></ol></section><section class="blk"><h3>חיבור וחיסור שברים עם מכנה שווה</h3><p class="ins">פתרו. אם התשובה גדולה מ-1, כתבו אותה כמספר מעורב, וצמצמו אם אפשר.</p><ol class="gr g3"><li><span class="no">7.</span><span class="ex" dir="ltr"><span class="mx"><span class="fr"><span>2</span><span>3</span></span></span><span>+</span><span class="mx"><span class="fr"><span>1</span><span>3</span></span></span><span>=</span><i class="ln"></i></span></li><li><span class="no">8.</span><span class="ex" dir="ltr"><span class="mx"><span class="fr"><span>2</span><span>8</span></span></span><span>+</span><span class="mx"><span class="fr"><span>1</span><span>8</span></span></span><span>=</span><i class="ln"></i></span></li><li><span class="no">9.</span><span class="ex" dir="ltr"><span class="mx"><span class="fr"><span>1</span><span>3</span></span></span><span>+</span><span class="mx"><span class="fr"><span>1</span><span>3</span></span></span><span>=</span><i class="ln"></i></span></li><li><span class="no">10.</span><span class="ex" dir="ltr"><span class="mx"><span class="fr"><span>5</span><span>12</span></span></span><span>−</span><span class="mx"><span class="fr"><span>4</span><span>12</span></span></span><span>=</span><i class="ln"></i></span></li><li><span class="no">11.</span><span class="ex" dir="ltr"><span class="mx"><span class="fr"><span>6</span><span>7</span></span></span><span>−</span><span class="mx"><span class="fr"><span>3</span><span>7</span></span></span><span>=</span><i class="ln"></i></span></li><li><span class="no">12.</span><span class="ex" dir="ltr"><span class="mx"><span class="fr"><span>7</span><span>10</span></span></span><span>−</span><span class="mx"><span class="fr"><span>5</span><span>10</span></span></span><span>=</span><i class="ln"></i></span></li></ol></section><footer class="sf"><b>נדב כץ</b><span dir="ltr">nadav-katz.co.il</span></footer></section><section class="paper key" id="key"><header class="sh"><div><b class="sht">תשובות</b><span class="shs">כפל במאונך במספר חד ספרתי · חיבור וחיסור שברים עם מכנה שווה</span></div><span class="shn">דף מספר 20004</span></header><section class="blk"><h3>כפל במאונך במספר חד ספרתי</h3><ol class="gk"><li><span class="no">1.</span><span class="m">4,448</span></li><li><span class="no">2.</span><span class="m">4,767</span></li><li><span class="no">3.</span><span class="m">4,014</span></li><li><span class="no">4.</span><span class="m">14,528</span></li><li><span class="no">5.</span><span class="m">10,444</span></li><li><span class="no">6.</span><span class="m">10,764</span></li></ol></section><section class="blk"><h3>חיבור וחיסור שברים עם מכנה שווה</h3><ol class="gk"><li><span class="no">7.</span><span class="m">1</span></li><li><span class="no">8.</span><span class="m mx"><span class="fr"><span>3</span><span>8</span></span></span></li><li><span class="no">9.</span><span class="m mx"><span class="fr"><span>2</span><span>3</span></span></span></li><li><span class="no">10.</span><span class="m mx"><span class="fr"><span>1</span><span>12</span></span></span></li><li><span class="no">11.</span><span class="m mx"><span class="fr"><span>3</span><span>7</span></span></span></li><li><span class="no">12.</span><span class="m mx"><span class="fr"><span>1</span><span>5</span></span></span></li></ol></section><footer class="sf"><b>נדב כץ</b><span dir="ltr">nadav-katz.co.il</span></footer></section></div>
+<div class="no-print" style="text-align:center"><button type="button" class="btn main" id="b-print2">הדפסה או שמירה כ-PDF</button></div>
+<section class="more"><h2>להסבר ולתרגול על המסך</h2><p>דפים מוכנים לכיתה ד׳, עם בדיקת תשובות מיידית.</p>
+<ul class="links"><li><a href="g4-mult-vertical-practice.html">תרגול כפל במאונך בגורם דו-ספרתי</a></li><li><a href="g4-division-remainder-practice.html">תרגול חילוק עם שארית: מנה ושארית, משמעות ואיסור החילוק ב-0</a></li><li><a href="g4-fractions-add-sub-practice.html">תרגול חיבור וחיסור שברים (מכנה שווה ומכנה שהוא כפולה)</a></li><li><a href="g4-add-sub-million-practice.html">תרגול חיבור וחיסור עד מיליון: יישור בתים, נשא, הלוואה, אומדן והשלמה</a></li><li><a href="g4-word-problems-practice.html">תרגול שאלות כוללות: חד-שלביות ודו-שלביות</a></li><li><a href="math-g4-summary-multiplication-division.html">סיכום: כפל וחילוק</a></li></ul></section>
+<section class="more"><h2>מחולל דפי עבודה לכיתות אחרות</h2>
+<ul class="links"><li><a href="math-g1-worksheet-maker.html">דפי עבודה בחשבון לכיתה א׳</a></li><li><a href="math-g2-worksheet-maker.html">דפי עבודה בחשבון לכיתה ב׳</a></li><li><a href="math-g3-worksheet-maker.html">דפי עבודה בחשבון לכיתה ג׳</a></li><li><a href="math-g5-worksheet-maker.html">דפי עבודה בחשבון לכיתה ה׳</a></li><li><a href="math-g6-worksheet-maker.html">דפי עבודה בחשבון לכיתה ו׳</a></li></ul></section>
+<section class="more faq"><h2>שאלות נפוצות</h2>
+<h3>איך שומרים את הדף כקובץ PDF?</h3><p>לוחצים על "הדפסה או שמירה כ-PDF", ובחלון ההדפסה בוחרים לשמור כ-PDF במקום מדפסת.</p>
+<h3>איך חוזרים לאותו דף?</h3><p>לכל דף יש מספר, והוא מופיע גם על דף התשובות. שומרים את הכתובת שבשורת הכתובות, והיא פותחת בדיוק את אותו הדף.</p>
+<h3>מה יש בדף לכיתה ד׳?</h3><p>כפל במאונך, חילוק ארוך, שברים, חיבור וחיסור עד מיליון וסדר פעולות החשבון. אפשר לתרגל נושא אחד או לערבב כמה נושאים בדף אחד.</p></section>
+</main>
+<script>
+var GRADE=4;
+/* מנוע התרגילים של מחולל דפי העבודה. קוד טהור: רץ בדפדפן ובבדיקות של node.
+   תרגיל: {k:'h'|'v'|'w', t:[חלקים], a:תשובה, id:מפתח לייחודיות}
+   חלק: מספר כתוב (מחרוזת), סימן, {f:[שלם,מונה,מכנה]} או {b:1} למקום ריק. */
+(function(root){
+  'use strict';
+  function rng(seed){ // mulberry32
+    var s=seed>>>0;
+    return function(){ s=(s+0x6D2B79F5)>>>0; var t=s; t=Math.imul(t^(t>>>15),t|1); t^=t+Math.imul(t^(t>>>7),t|61); return ((t^(t>>>14))>>>0)/4294967296; };
+  }
+  function int(r,a,b){ return a+Math.floor(r()*(b-a+1)); }
+  function pick(r,l){ return l[Math.floor(r()*l.length)]; }
+  function gcd(a,b){ while(b){ var t=a%b; a=b; b=t; } return a; }
+  function num(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+  var M='−', X='×', B={b:1};
+  function h(t,a){ return {k:'h',t:t,a:a}; }
+  function w(t,a){ return {k:'w',t:t,a:a}; }
+  function v(a,op,b,res){ return {k:'v',t:[String(a),op,String(b)],a:num(res)}; }
+  function frac(n,d){ return {f:[0,n,d]}; }
+  /* שבר מצומצם, כמספר מעורב אם הוא גדול מ-1, או מספר שלם */
+  function low(n,d){ var g=gcd(n,d); n/=g; d/=g; if(d===1) return num(n); var q=Math.floor(n/d); return {f:[q,n-q*d,d]}; }
+  function carries(a,b){ var c=0,k=0; while(a||b){ c=(a%10+b%10+c)>9?1:0; k+=c; a=Math.floor(a/10); b=Math.floor(b/10); } return k; }
+  function borrows(a,b){ var c=0,k=0; while(a||b){ c=(a%10-c)<(b%10)?1:0; k+=c; a=Math.floor(a/10); b=Math.floor(b/10); } return k; }
+  /* מספר עשרוני: n יחידות של 10 בחזקת מינוס p, בלי אפסים מיותרים בסוף */
+  function dec(n,p){ var s=String(n); while(s.length<=p) s='0'+s; if(!p) return num(n); var i=s.slice(0,-p), f=s.slice(-p).replace(/0+$/,''); return num(i)+(f?'.'+f:''); }
+  function sym(a,b,r){ return r()<0.5?[a,b]:[b,a]; }
+
+  var T={
+    add10:{n:'חיבור עד 10', i:'פתרו את התרגילים.', g:function(r){ var s=int(r,2,10),a=int(r,1,s-1); return h([num(a),'+',num(s-a),'=',B],num(s)); }},
+    sub10:{n:'חיסור עד 10', i:'פתרו את התרגילים.', g:function(r){ var a=int(r,2,10),b=int(r,1,a); return h([num(a),M,num(b),'=',B],num(a-b)); }},
+    tens1:{n:'עשרות שלמות', i:'חברו וחסרו עשרות שלמות.', g:function(r){ var s,a; if(r()<0.5){ s=int(r,2,10); a=int(r,1,s-1); return h([num(a*10),'+',num((s-a)*10),'=',B],num(s*10)); } a=int(r,2,10); s=int(r,1,a-1); return h([num(a*10),M,num(s*10),'=',B],num((a-s)*10)); }},
+    add20:{n:'חיבור עד 20', i:'פתרו את התרגילים.', g:function(r){ var s=int(r,11,20),a=int(r,Math.max(1,s-19),Math.min(19,s-1)); return h([num(a),'+',num(s-a),'=',B],num(s)); }},
+    sub20:{n:'חיסור עד 20', i:'פתרו את התרגילים.', g:function(r){ var a=int(r,11,20),b=int(r,1,a-1); return h([num(a),M,num(b),'=',B],num(a-b)); }},
+    miss20:{n:'מספר חסר עד 20', i:'איזה מספר חסר? כתבו אותו על הקו.', g:function(r){ var a,b,s; if(r()<0.6){ s=int(r,5,20); a=int(r,1,s-1); b=s-a; return r()<0.5?h([num(a),'+',B,'=',num(s)],num(b)):h([B,'+',num(b),'=',num(s)],num(a)); } a=int(r,5,20); b=int(r,1,a-1); return r()<0.6?h([num(a),M,B,'=',num(a-b)],num(b)):h([B,M,num(b),'=',num(a-b)],num(a)); }},
+    cmp20:{n:'השוואה: גדול, קטן או שווה', i:'כתבו בין שני הצדדים את הסימן המתאים: <span dir="ltr" class="m">&lt;</span> או <span dir="ltr" class="m">&gt;</span> או <span dir="ltr" class="m">=</span>', ring:1, g:function(r){ var a=int(r,1,10),b=int(r,1,10),c; if(r()<0.3) c=a+b; else c=int(r,Math.max(2,a+b-4),Math.min(20,a+b+4)); var s=a+b; return h([num(a),'+',num(b),B,num(c)],s<c?'<':s>c?'>':'='); }},
+
+    add100:{n:'חיבור עד 100', i:'פתרו את התרגילים.', g:function(r){ var s=int(r,25,100),a=int(r,10,s-3); var p=sym(a,s-a,r); return h([num(p[0]),'+',num(p[1]),'=',B],num(s)); }},
+    sub100:{n:'חיסור עד 100', i:'פתרו את התרגילים.', g:function(r){ var a=int(r,25,100),b=int(r,3,a-2); return h([num(a),M,num(b),'=',B],num(a-b)); }},
+    vadd2:{n:'חיבור במאונך בלי נשיאה', i:'חברו במאונך. מתחילים מטור האחדות.', g:function(r){ for(;;){ var a=int(r,11,88),b=int(r,11,88); if(a+b<100&&!carries(a,b)) return v(a,'+',b,a+b); } }},
+    vadd2c:{n:'חיבור במאונך עם נשיאה', i:'חברו במאונך. זכרו לשאת עשרת.', g:function(r){ for(;;){ var a=int(r,12,88),b=int(r,12,88); if(a+b<=100&&carries(a,b)) return v(a,'+',b,a+b); } }},
+    vsub2:{n:'חיסור במאונך בלי פריטה', i:'חסרו במאונך. מתחילים מטור האחדות.', g:function(r){ for(;;){ var a=int(r,22,99),b=int(r,11,a-2); if(!borrows(a,b)) return v(a,M,b,a-b); } }},
+    vsub2c:{n:'חיסור במאונך עם פריטה', i:'חסרו במאונך. כשאין מספיק אחדות, פורטים עשרת.', g:function(r){ for(;;){ var a=int(r,30,98),b=int(r,12,a-3); if(borrows(a,b)) return v(a,M,b,a-b); } }},
+    mul2:{n:'כפל ב-2, ב-4, ב-5 וב-10', i:'פתרו את תרגילי הכפל.', g:function(r){ var a=pick(r,[2,4,5,10]),b=int(r,1,10),p=sym(a,b,r); return h([num(p[0]),X,num(p[1]),'=',B],num(a*b)); }},
+    div2:{n:'חילוק ב-2, ב-4, ב-5 וב-10', i:'פתרו את תרגילי החילוק.', g:function(r){ var a=pick(r,[2,4,5,10]),b=int(r,1,10); return h([num(a*b),':',num(a),'=',B],num(b)); }},
+    miss100:{n:'מספר חסר עד 100', i:'איזה מספר חסר? כתבו אותו על הקו.', g:function(r){ var s,a; if(r()<0.6){ s=int(r,20,100); a=int(r,5,s-5); return r()<0.5?h([num(a),'+',B,'=',num(s)],num(s-a)):h([B,'+',num(a),'=',num(s)],num(s-a)); } s=int(r,20,100); a=int(r,5,s-5); return r()<0.6?h([num(s),M,B,'=',num(s-a)],num(a)):h([B,M,num(a),'=',num(s-a)],num(s)); }},
+
+    mul:{n:'לוח הכפל', i:'פתרו את תרגילי הכפל.', tables:1, g:function(r,o){ var a=pick(r,o.tables),b=int(r,1,10),p=sym(a,b,r); return h([num(p[0]),X,num(p[1]),'=',B],num(a*b)); }},
+    div:{n:'חילוק לפי לוח הכפל', i:'פתרו את תרגילי החילוק.', tables:1, g:function(r,o){ var a=pick(r,o.tables),b=int(r,1,10); return h([num(a*b),':',num(a),'=',B],num(b)); }},
+    missmul:{n:'מספר חסר בכפל ובחילוק', i:'איזה מספר חסר? כתבו אותו על הקו.', tables:1, g:function(r,o){ var a=pick(r,o.tables),b=int(r,2,10); var q=r(); if(q<0.35) return h([num(a),X,B,'=',num(a*b)],num(b)); if(q<0.6) return h([B,X,num(b),'=',num(a*b)],num(a)); if(q<0.8) return h([B,':',num(a),'=',num(b)],num(a*b)); return h([num(a*b),':',B,'=',num(b)],num(a)); }},
+    rem:{n:'חילוק עם שארית', i:'פתרו וכתבו גם את השארית.', tables:1, g:function(r,o){ var l=o.tables.filter(function(x){return x>1;}); if(!l.length) l=[2,3,4,5]; var d=pick(r,l),q=int(r,1,9),m=int(r,1,d-1); return h([num(d*q+m),':',num(d),'=',B,'ושארית',B],{q:num(q),r:num(m)}); }},
+    mul10:{n:'כפל בעשרות ובמאות שלמות', i:'פתרו את התרגילים.', g:function(r){ var a=int(r,2,9),b=int(r,2,9),z=pick(r,[10,10,100]),p=sym(a,b*z,r); return h([num(p[0]),X,num(p[1]),'=',B],num(a*b*z)); }},
+    vadd4:{n:'חיבור במאונך עד 10,000', i:'חברו במאונך.', g:function(r){ for(;;){ var a=int(r,120,8500),b=int(r,105,a); if(a+b<=10000&&carries(a,b)) return v(a,'+',b,a+b); } }},
+    vsub4:{n:'חיסור במאונך עד 10,000', i:'חסרו במאונך.', g:function(r){ for(;;){ var a=int(r,320,9999),b=int(r,105,a-20); if(borrows(a,b)) return v(a,M,b,a-b); } }},
+    ord3:{n:'סדר פעולות החשבון', i:'פתרו לפי סדר פעולות החשבון. קודם סוגריים, אחר כך כפל וחילוק, ובסוף חיבור וחיסור.', g:function(r){ return order(r,9,30); }},
+
+    vadd6:{n:'חיבור במאונך עד מיליון', i:'חברו במאונך.', g:function(r){ for(;;){ var a=int(r,12000,850000),b=int(r,3000,a); if(a+b<1000000&&carries(a,b)>1) return v(a,'+',b,a+b); } }},
+    vsub6:{n:'חיסור במאונך עד מיליון', i:'חסרו במאונך.', g:function(r){ for(;;){ var a=int(r,25000,999999),b=int(r,3000,a-900); if(borrows(a,b)>1) return v(a,M,b,a-b); } }},
+    vmul1:{n:'כפל במאונך במספר חד ספרתי', i:'כפלו במאונך.', g:function(r){ var a=int(r,102,2999),b=int(r,3,9); if(a%10===0) a++; return v(a,X,b,a*b); }},
+    vmul2:{n:'כפל במאונך במספר דו ספרתי', i:'כפלו במאונך.', tall:1, g:function(r){ var a=int(r,23,489),b=int(r,12,98); if(a%10===0) a++; if(b%10===0) b++; return v(a,X,b,a*b); }},
+    ldiv1:{n:'חילוק ארוך במחלק חד ספרתי', i:'חלקו. פתרו את החילוק הארוך במקום הריק.', space:1, g:function(r){ var d=int(r,3,9),q=int(r,23,999); return w([num(d*q),':',num(d),'=',B],num(q)); }},
+    fadd4:{n:'חיבור וחיסור שברים עם מכנה שווה', i:'פתרו. אם התשובה גדולה מ-1, כתבו אותה כמספר מעורב, וצמצמו אם אפשר.', g:function(r){ var d=pick(r,[3,4,5,6,7,8,9,10,12]),a,b; if(r()<0.55){ a=int(r,1,d-1); b=int(r,1,d-1); return h([frac(a,d),'+',frac(b,d),'=',B],low(a+b,d)); } a=int(r,2,d-1); b=int(r,1,a-1); return h([frac(a,d),M,frac(b,d),'=',B],low(a-b,d)); }},
+    fmulti4:{n:'חיבור וחיסור שברים, מכנה אחד כפולה של השני', i:'הרחיבו למכנה משותף ופתרו. צמצמו אם אפשר.', g:function(r){ for(;;){ var d=pick(r,[2,3,4,5,6]),k=int(r,2,4),e=d*k; if(e>20) continue; var a=int(r,1,d-1),b=int(r,1,e-1); if(gcd(a,d)>1||gcd(b,e)>1) continue; if(r()<0.55){ return r()<0.5?h([frac(a,d),'+',frac(b,e),'=',B],low(a*k+b,e)):h([frac(b,e),'+',frac(a,d),'=',B],low(a*k+b,e)); } if(a*k>b) return h([frac(a,d),M,frac(b,e),'=',B],low(a*k-b,e)); } }},
+    ord4:{n:'סדר פעולות החשבון', i:'פתרו לפי סדר פעולות החשבון. קודם סוגריים, אחר כך כפל וחילוק, ובסוף חיבור וחיסור.', g:function(r){ return order(r,12,100); }},
+
+    fadd5:{n:'חיבור וחיסור שברים עם מכנים שונים', i:'מצאו מכנה משותף ופתרו. אם התשובה גדולה מ-1, כתבו מספר מעורב, וצמצמו אם אפשר.', g:function(r){ for(;;){ var d=pick(r,[2,3,4,5,6,8,9,10]),e=pick(r,[2,3,4,5,6,8,9,10]); if(d%e===0||e%d===0||d*e/gcd(d,e)>40) continue; var a=int(r,1,d-1),b=int(r,1,e-1); if(gcd(a,d)>1||gcd(b,e)>1) continue; if(r()<0.55) return h([frac(a,d),'+',frac(b,e),'=',B],low(a*e+b*d,d*e)); if(a*e>b*d) return h([frac(a,d),M,frac(b,e),'=',B],low(a*e-b*d,d*e)); } }},
+    simp:{n:'צמצום שברים', i:'צמצמו כל שבר עד הסוף.', g:function(r){ for(;;){ var d=int(r,2,12),n=int(r,1,d-1),k=int(r,2,8); if(gcd(n,d)>1||d*k>72) continue; return h([frac(n*k,d*k),'=',B],{f:[0,n,d]}); } }},
+    expand:{n:'הרחבת שברים', i:'השלימו את המונה או את המכנה החסר.', g:function(r){ for(;;){ var d=int(r,2,10),n=int(r,1,d-1),k=int(r,2,9); if(gcd(n,d)>1||d*k>60) continue; return r()<0.6?h([frac(n,d),'=',{f:[0,'?',d*k]}],num(n*k)):h([frac(n,d),'=',{f:[0,n*k,'?']}],num(d*k)); } }},
+    fcmp:{n:'השוואת שברים', i:'כתבו בין השברים את הסימן המתאים: <span dir="ltr" class="m">&lt;</span> או <span dir="ltr" class="m">&gt;</span> או <span dir="ltr" class="m">=</span>', ring:1, g:function(r){ var d=int(r,2,12),e=int(r,2,12),a=int(r,1,d-1),b=int(r,1,e-1); if(d===e&&a===b){ e=d*2; b=a*2; } if(r()<0.15){ var k=int(r,2,4); e=d*k; b=a*k; } var x=a*e,y=b*d; return h([frac(a,d),B,frac(b,e)],x<y?'<':x>y?'>':'='); }},
+    mixed:{n:'חיבור וחיסור מספרים מעורבים', i:'פתרו. צמצמו אם אפשר.', g:function(r){ for(;;){ var d=pick(r,[2,3,4,5,6,8]),e=pick(r,[2,3,4,5,6,8]),L=d*e/gcd(d,e); if(L>24) continue; var a=int(r,1,d-1),b=int(r,1,e-1); if(gcd(a,d)>1||gcd(b,e)>1) continue; var p=int(r,1,6),q=int(r,1,6),x=(p*d+a)*e,y=(q*e+b)*d; if(r()<0.5) return h([{f:[p,a,d]},'+',{f:[q,b,e]},'=',B],low(x+y,d*e)); if(x>y) return h([{f:[p,a,d]},M,{f:[q,b,e]},'=',B],low(x-y,d*e)); } }},
+    dadd:{n:'חיבור וחיסור שברים עשרוניים', i:'פתרו. שימו נקודה מתחת לנקודה.', g:function(r){ for(;;){ var p=pick(r,[1,2]),q=pick(r,[1,2]),P=Math.max(p,q),a=int(r,11,p===1?299:2999),b=int(r,11,q===1?299:2999); if(a%10===0||b%10===0) continue; var x=a*Math.pow(10,P-p),y=b*Math.pow(10,P-q); if(r()<0.5) return h([dec(a,p),'+',dec(b,q),'=',B],dec(x+y,P)); if(x>y) return h([dec(a,p),M,dec(b,q),'=',B],dec(x-y,P)); } }},
+    ldiv2:{n:'חילוק ארוך במחלק דו ספרתי', i:'חלקו. פתרו את החילוק הארוך במקום הריק.', space:1, g:function(r){ var d=int(r,12,45),q=int(r,12,240); if(d%10===0) d++; return w([num(d*q),':',num(d),'=',B],num(q)); }},
+    ord5:{n:'סדר פעולות החשבון', i:'פתרו לפי סדר פעולות החשבון. קודם סוגריים, אחר כך כפל וחילוק, ובסוף חיבור וחיסור.', g:function(r){ return order(r,20,300); }},
+
+    fmul:{n:'כפל שבר בשבר', i:'כפלו וצמצמו את התשובה.', g:function(r){ for(;;){ var d=int(r,2,10),e=int(r,2,10),a=int(r,1,d-1),b=int(r,1,e-1); if(gcd(a,d)>1||gcd(b,e)>1) continue; return h([frac(a,d),X,frac(b,e),'=',B],low(a*b,d*e)); } }},
+    wfmul:{n:'כפל שלם בשבר', i:'כפלו. אם התשובה גדולה מ-1, כתבו מספר מעורב או מספר שלם, וצמצמו.', g:function(r){ for(;;){ var d=int(r,2,12),a=int(r,1,d-1),n=int(r,2,12); if(gcd(a,d)>1) continue; return r()<0.5?h([num(n),X,frac(a,d),'=',B],low(n*a,d)):h([frac(a,d),X,num(n),'=',B],low(n*a,d)); } }},
+    fdiv:{n:'חילוק שברים', i:'חלקו: כופלים בשבר ההפוך. צמצמו את התשובה.', g:function(r){ for(;;){ var d=int(r,2,9),e=int(r,2,9),a=int(r,1,d-1),b=int(r,1,e-1),n; if(gcd(a,d)>1||gcd(b,e)>1) continue; var q=r(); if(q<0.6) return h([frac(a,d),':',frac(b,e),'=',B],low(a*e,d*b)); n=int(r,2,8); if(q<0.8) return h([num(n),':',frac(a,d),'=',B],low(n*d,a)); return h([frac(a,d),':',num(n),'=',B],low(a,d*n)); } }},
+    part:{n:'חלק של כמות', i:'כמה זה?', g:function(r){ for(;;){ var d=int(r,2,12),a=int(r,1,d-1),k=int(r,2,20); if(gcd(a,d)>1) continue; return h([frac(a,d),'של',num(d*k),'=',B],num(a*k)); } }},
+    pct:{n:'אחוז מכמות', i:'חשבו את האחוז מן הכמות.', g:function(r){ var p=pick(r,[1,5,10,15,20,25,30,40,50,60,70,75,80,90]),g=100/gcd(p,100),n=g*int(r,2,Math.max(3,Math.floor(400/g))); return h([p+'%','של',num(n),'=',B],num(p*n/100)); }},
+    dmul:{n:'כפל שברים עשרוניים', i:'כפלו. שימו לב למקום של הנקודה.', g:function(r){ for(;;){ var p=pick(r,[1,1,2]),q=pick(r,[0,1,1]),a=int(r,2,p===2?125:99),b=int(r,2,q?25:12); if(a%10===0||b%10===0) continue; return h([dec(a,p),X,dec(b,q),'=',B],dec(a*b,p+q)); } }},
+    d10:{n:'כפל וחילוק עשרוני ב-10, ב-100 וב-1,000', i:'פתרו: הנקודה זזה לפי מספר האפסים.', g:function(r){ for(;;){ var p=pick(r,[1,2,3]),a=int(r,3,9999),z=pick(r,[1,2,3]); if(a%10===0) continue; if(r()<0.5) return h([dec(a,p),X,num(Math.pow(10,z)),'=',B],z>=p?num(a*Math.pow(10,z-p)):dec(a,p-z)); if(p+z>5) continue; return h([dec(a,p),':',num(Math.pow(10,z)),'=',B],dec(a,p+z)); } }}
+  };
+
+  /* סדר פעולות: כל תוצאת ביניים שלמה ולא שלילית */
+  function order(r,m,max){
+    for(;;){
+      var a=int(r,2,m),b=int(r,2,Math.min(m,10)),c=int(r,2,Math.min(m,10)),q=int(r,0,6),t,s;
+      if(q===0){ t=[num(a),'+',num(b),X,num(c)]; s=a+b*c; }
+      else if(q===1){ var p=b*c+int(r,1,m); t=[num(p),M,num(b),X,num(c)]; s=p-b*c; }
+      else if(q===2){ t=['(',num(a),'+',num(b),')',X,num(c)]; s=(a+b)*c; }
+      else if(q===3){ if(a<=b) continue; t=['(',num(a),M,num(b),')',X,num(c)]; s=(a-b)*c; }
+      else if(q===4){ var e=b*c; t=[num(a),'+',num(e),':',num(b)]; s=a+c; }
+      else if(q===5){ var e2=b*c,f=c+int(r,1,m); t=[num(f),M,num(e2),':',num(b)]; s=f-c; }
+      else { var y=int(r,1,b*c-1); t=['(',num(b*c-y),'+',num(y),')',':',num(b)]; s=c; }
+      if(s>max) continue;
+      return h(t.concat(['=',B]),num(s));
+    }
+  }
+
+  var GRADES={
+    1:{name:'א׳', topics:['add10','sub10','add20','sub20','miss20','tens1','cmp20'], on:['add10','sub10'], count:24},
+    2:{name:'ב׳', topics:['add100','sub100','vadd2','vadd2c','vsub2','vsub2c','mul2','div2','miss100'], on:['add100','sub100'], count:24},
+    3:{name:'ג׳', topics:['mul','div','missmul','rem','mul10','vadd4','vsub4','ord3'], on:['mul','div'], count:24},
+    4:{name:'ד׳', topics:['vmul1','vmul2','ldiv1','vadd6','vsub6','fadd4','fmulti4','ord4','mul','div'], on:['vmul1','fadd4'], count:12},
+    5:{name:'ה׳', topics:['fadd5','simp','expand','fcmp','mixed','dadd','ldiv2','ord5'], on:['fadd5','simp'], count:12},
+    6:{name:'ו׳', topics:['fmul','wfmul','fdiv','part','pct','dmul','d10'], on:['fmul','pct'], count:12}
+  };
+
+  /* דף: לכל נושא חלק שווה ככל האפשר, בלי תרגיל שחוזר על עצמו באותו נושא כל עוד יש די תרגילים שונים */
+  function sheet(o){
+    var r=rng(o.seed), ids=o.topics.filter(function(x){return T[x];}), n=o.count, out=[], i;
+    for(i=0;i<ids.length;i++){
+      var share=Math.floor(n/ids.length)+(i<n%ids.length?1:0), seen={}, list=[], miss=0;
+      if(!share) continue;
+      while(list.length<share){
+        var e=T[ids[i]].g(r,{tables:o.tables&&o.tables.length?o.tables:[2,3,4,5,6,7,8,9,10]}), key=e.t.map(function(x){return JSON.stringify(x);}).sort().join();
+        if(seen[key]&&miss<400){ miss++; continue; }
+        seen[key]=1; list.push(e);
+      }
+      out.push({id:ids[i],topic:T[ids[i]],items:list});
+    }
+    return out;
+  }
+  root.KatzSheet={T:T,GRADES:GRADES,sheet:sheet,rng:rng};
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+/* ציור הדף ודף התשובות כמחרוזת HTML. טהור: משמש גם את הבנייה וגם את הדפדפן. */
+(function(root){
+  'use strict';
+  var K=root.KatzSheet;
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function fr(f){ return (f[0]?'<span class="wh">'+f[0]+'</span>':'')+'<span class="fr"><span>'+(f[1]==='?'?'<i class="bx"></i>':f[1])+'</span><span>'+(f[2]==='?'?'<i class="bx"></i>':f[2])+'</span></span>'; }
+  function part(x,ring){
+    if(typeof x==='string') return /[֐-׿]/.test(x)?'<span class="he">'+x+'</span>':'<span>'+esc(x)+'</span>';
+    if(x.b) return ring?'<i class="ring"></i>':'<i class="ln"></i>';
+    return '<span class="mx">'+fr(x.f)+'</span>';
+  }
+  function ans(a){ if(typeof a==='string') return '<span class="m">'+esc(a)+'</span>'; if(a.f) return '<span class="m mx">'+fr(a.f)+'</span>'; return '<span class="m">'+a.q+'</span> ושארית <span class="m">'+a.r+'</span>'; }
+  function body(e,topic){
+    if(e.k==='v') return '<span class="vert'+(topic.tall?' tall':'')+'" dir="ltr"><span>'+e.t[0]+'</span><span><b>'+e.t[1]+'</b>'+e.t[2]+'</span><span class="vl"></span></span>';
+    var i=e.t.indexOf('ושארית'), j=e.t.indexOf('של');
+    if(i>0) return '<span class="ex" dir="rtl"><span class="ex" dir="ltr">'+e.t.slice(0,i).map(function(x){return part(x);}).join('')+'</span><span class="he">ושארית</span><i class="ln sm"></i></span>';
+    return '<span class="ex" dir="'+(j>0?'rtl':'ltr')+'">'+e.t.map(function(x){return part(x,topic.ring);}).join('')+'</span>';
+  }
+  function long(s){ return s.items.some(function(e){return e.t.length>5;})||/^(rem|mul10|miss100|missmul|part|pct|d10|dadd|dmul|wfmul)$/.test(s.id); }
+  function head(o,title){
+    return '<header class="sh"><div><b class="sht">'+title+'</b><span class="shs">'+o.sections.map(function(s){return s.topic.n;}).join(' · ')+'</span></div><span class="shn">דף מספר '+o.seed+'</span></header>';
+  }
+  function foot(){ return '<footer class="sf"><b>נדב כץ</b><span dir="ltr">nadav-katz.co.il</span></footer>'; }
+  function sheetHtml(o){
+    var n=0;
+    return '<section class="paper" id="paper">'+head(o,'דף עבודה בחשבון, כיתה '+o.grade)+
+      '<div class="who"><span>שם: <i></i></span><span>תאריך: <i></i></span></div>'+
+      o.sections.map(function(s){
+        var c=s.items[0].k==='v'?'gv':s.items[0].k==='w'?'gw':long(s)?'g2':'g3';
+        return '<section class="blk"><h3>'+s.topic.n+'</h3><p class="ins">'+s.topic.i+'</p><ol class="gr '+c+'">'+
+          s.items.map(function(e){ n++; return '<li><span class="no">'+n+'.</span>'+body(e,s.topic)+'</li>'; }).join('')+'</ol></section>';
+      }).join('')+foot()+'</section>';
+  }
+  function keyHtml(o){
+    var n=0;
+    return '<section class="paper key" id="key">'+head(o,'תשובות')+
+      o.sections.map(function(s){ return '<section class="blk"><h3>'+s.topic.n+'</h3><ol class="gk">'+s.items.map(function(e){ n++; return '<li><span class="no">'+n+'.</span>'+ans(e.a)+'</li>'; }).join('')+'</ol></section>'; }).join('')+foot()+'</section>';
+  }
+  K.sheetHtml=sheetHtml; K.keyHtml=keyHtml;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+(function(){
+  'use strict';
+  var K=KatzSheet, G=K.GRADES[GRADE], TABLES=[1,2,3,4,5,6,7,8,9,10], COUNTS=[12,24,36];
+  var $=function(id){ return document.getElementById(id); };
+  var st={topics:G.on.slice(), count:G.count, tables:[2,3,4,5,6,7,8,9,10], seed:0, key:false, printKey:true};
+  function newSeed(){ var s; do{ s=10000+Math.floor(Math.random()*90000); }while(s===st.seed); return s; }
+  function readHash(){
+    var q={}; location.hash.slice(1).split('&').forEach(function(p){ var i=p.indexOf('='); if(i>0) q[p.slice(0,i)]=p.slice(i+1); });
+    var t=(q.t||'').split('.').filter(function(x){ return G.topics.indexOf(x)>=0; });
+    if(t.length) st.topics=G.topics.filter(function(x){ return t.indexOf(x)>=0; });
+    if(COUNTS.indexOf(+q.n)>=0) st.count=+q.n;
+    var x=(q.x||'').split('.').map(Number).filter(function(v){ return TABLES.indexOf(v)>=0; }); if(x.length) st.tables=x;
+    if(/^\d{5}$/.test(q.s||'')) st.seed=+q.s;
+  }
+  function usesTables(){ return st.topics.some(function(x){ return K.T[x].tables; }); }
+  function draw(){
+    var o={seed:st.seed,topics:st.topics,count:st.count,tables:st.tables,grade:G.name};
+    o.sections=K.sheet(o);
+    $('out').innerHTML=K.sheetHtml(o)+K.keyHtml(o);
+    $('out').className=(st.key?'show-key':'')+(st.printKey?' print-key':'');
+    $('tabs-row').hidden=!usesTables();
+    document.querySelectorAll('[data-topic]').forEach(function(b){ b.setAttribute('aria-pressed',String(st.topics.indexOf(b.dataset.topic)>=0)); });
+    document.querySelectorAll('[data-count]').forEach(function(b){ b.setAttribute('aria-pressed',String(+b.dataset.count===st.count)); });
+    document.querySelectorAll('[data-table]').forEach(function(b){ b.setAttribute('aria-pressed',String(st.tables.indexOf(+b.dataset.table)>=0)); });
+    $('b-key').setAttribute('aria-pressed',String(st.key)); $('b-key').textContent=st.key?'הסתרת התשובות':'הצגת התשובות';
+    $('c-key').checked=st.printKey;
+    try{ history.replaceState(null,'','#t='+st.topics.join('.')+'&n='+st.count+(usesTables()?'&x='+st.tables.join('.'):'')+'&s='+st.seed); }catch(e){}
+  }
+  function toggle(list,v){ var i=list.indexOf(v); if(i<0) list.push(v); else if(list.length>1) list.splice(i,1); else return false; return true; }
+  function say(s){ $('say').textContent=s; }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    if(b.dataset.topic){ if(!toggle(st.topics,b.dataset.topic)){ say('צריך להשאיר לפחות נושא אחד.'); return; } st.topics=G.topics.filter(function(x){return st.topics.indexOf(x)>=0;}); say(''); draw(); }
+    else if(b.dataset.count){ st.count=+b.dataset.count; draw(); }
+    else if(b.dataset.table){ if(!toggle(st.tables,+b.dataset.table)){ say('צריך להשאיר לפחות מספר אחד.'); return; } st.tables.sort(function(a,c){return a-c;}); say(''); draw(); }
+    else if(b.id==='b-new'){ st.seed=newSeed(); draw(); say('דף חדש מוכן. מספר הדף: '+st.seed); }
+    else if(b.id==='b-key'){ st.key=!st.key; draw(); if(st.key) $('key').scrollIntoView({behavior:'smooth',block:'start'}); }
+    else if(b.id==='b-print'||b.id==='b-print2'){ window.print(); }
+  });
+  $('c-key').addEventListener('change',function(){ st.printKey=this.checked; draw(); });
+  readHash(); if(!st.seed) st.seed=newSeed(); draw();
+})();
+</script>
+</body>
+</html>
