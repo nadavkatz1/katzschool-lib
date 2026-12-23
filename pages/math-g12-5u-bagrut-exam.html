@@ -1583,6 +1583,101 @@
     <div id="quiz"></div>
   </section>
 
+
+  <!-- WORKED EXAMPLES -->
+  <section class="reveal" id="examples">
+    <h2>פרק ב - שאלות פתוחות · ענו על 4 מתוך 6 (40 נקודות)</h2>
+    <p class="body">לפניכם שש שאלות פתוחות רב-שלביות. <b>ענו על 4 מתוך 6 השאלות</b> (10 נקודות לשאלה, סך 40 נקודות). בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על לחצו לפתרון המלא כדי לבדוק (פתרון מלא זמין לכל שש השאלות). כל המספרים והכללים מבוססים על אחד עשר דפי הלימוד של כיתה י״ב (5 יח״ל).
+    <div class="exam-open" dir="rtl">
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 1 · מספרים מרוכבים</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">נתונים המספרים המרוכבים <b><span class="math">z = 3 + 4i</span></b> ו-<b><span class="math">w = 2 + i</span></b>. (א) מצאו את הצמוד <span class="math">z̄</span> ואת הערך המוחלט <span class="math">|z|</span>. (ב) חשבו את <span class="math">z·z̄</span>. (ג) חשבו את המכפלה <span class="math">z·w</span> ורשמו אותה בצורה <span class="math">a + bi</span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) הצמוד מחליף את סימן החלק המדומה בלבד: <span class="math">z̄ = 3 - 4i</span>. הערך המוחלט הוא המרחק מהראשית: <span class="math">|z| = <span class="rad"><span class="rad-s"></span><span class="rad-b">3² + 4²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">25</span></span> = 5</span>.<br>
+            (ב) מכפלת מספר בצמודו שווה לריבוע המודול: <span class="math">z·z̄ = |z|² = 3² + 4² = 9 + 16 = 25</span> (וגם ישירות <span class="math">(3 + 4i)(3 - 4i) = 9 + 16 = 25</span>).<br>
+            (ג) פותחים סוגריים ומחליפים <span class="math">i² = -1</span>: <span class="math">z·w = (3 + 4i)(2 + i) = 6 + 3i + 8i + 4i² = 6 + 11i - 4 = 2 + 11i</span>.
+            <div class="eo-final">(א) <span class="math">z̄ = 3 - 4i</span>, <span class="math">|z| = 5</span> · (ב) <span class="math">z·z̄ = 25</span> · (ג) <span class="math">z·w = 2 + 11i</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 2 · סדרה הנדסית של מספרים מרוכבים</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">נתונה סדרה הנדסית <b><span class="math">a₁ = 1</span></b>, <b><span class="math">q = i</span></b>. (א) רשמו את ארבעת האיברים הראשונים, וזהו אילו ממשיים ואילו מדומים טהורים. (ב) הסבירו מדוע הסדרה מחזורית, מהו אורך המחזור, ומהו סכום ארבעת האיברים הראשונים. (ג) חשבו את <span class="math">|q|</span> ואת האיבר <span class="math">a₇</span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) לפי <span class="math">aₙ = a₁·qⁿ⁻¹</span>: <span class="math">a₁ = 1</span>, <span class="math">a₂ = 1·i = i</span>, <span class="math">a₃ = 1·i² = -1</span>, <span class="math">a₄ = 1·i³ = -i</span>. המקומות האי-זוגיים <span class="math">a₁ = 1, a₃ = -1</span> ממשיים <span class="math">±1</span>; הזוגיים <span class="math">a₂ = i, a₄ = -i</span> מדומים טהורים <span class="math">±i</span>.<br>
+            (ב) מכיוון ש-<span class="math">i⁴ = 1</span>, אחרי ארבעה כפולים ב-<span class="math">i</span> חוזרים להתחלה (<span class="math">a₅ = i⁴ = 1 = a₁</span>), ולכן המחזור באורך 4. סכום ארבעת האיברים: <span class="math">1 + i - 1 - i = (1 - 1) + (i - i) = 0</span>.<br>
+            (ג) המודול של המנה: <span class="math">|q| = |i| = <span class="rad"><span class="rad-s"></span><span class="rad-b">0² + 1²</span></span> = 1</span>, ולכן כל האיברים על מעגל היחידה. האיבר השביעי: <span class="math">a₇ = a₁·q⁶ = i⁶ = i⁴·i² = 1·(-1) = -1</span> (איבר ממשי).
+            <div class="eo-final">(א) <span class="math">1, i, -1, -i</span> · (ב) מחזור באורך 4 (<span class="math">i⁴ = 1</span>), סכום <span class="math">0</span> · (ג) <span class="math">|q| = 1</span>, <span class="math">a₇ = -1</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 3 · חוקי הלוגריתמים ומשוואות</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">(א) פשטו: <span class="math">ln(e⁵)</span> ו-<span class="math">e<sup>ln 5</sup></span>. (ב) בעזרת חוק החזקה הביעו את <span class="math">ln 8</span> באמצעות <span class="math">ln 2</span>, ואם <span class="math">ln 2 ≈ 0.693</span> חשבו את ערכו (עד 3 ספרות). (ג) פתרו את המשוואה <span class="math">e<sup>2x</sup> = e⁶</span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) הפונקציות <span class="math">e<sup>x</sup></span> ו-<span class="math">ln x</span> הופכיות: <span class="math">ln(e<sup>x</sup>) = x</span>, ולכן <span class="math">ln(e⁵) = 5</span>; וגם <span class="math">e<sup>ln x</sup> = x</span>, ולכן <span class="math">e<sup>ln 5</sup> = 5</span>.<br>
+            (ב) לפי חוק החזקה <span class="math">ln(xⁿ) = n·ln x</span>: <span class="math">ln 8 = ln(2³) = 3·ln 2</span>. מספרית: <span class="math">3·0.693 = 2.079</span>.<br>
+            (ג) בסיסים שווים ⇐ המעריכים שווים: <span class="math">2x = 6</span>, ולכן <span class="math">x = 3</span> (בדיקה: <span class="math">e<sup>2·3</sup> = e⁶</span>).
+            <div class="eo-final">(א) <span class="math">ln(e⁵) = 5</span>, <span class="math">e<sup>ln 5</sup> = 5</span> · (ב) <span class="math">ln 8 = 3·ln 2 ≈ 2.079</span> · (ג) <span class="math">x = 3</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 4 · נגזרות ומשוואת המשיק בבסיס e</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = e<sup>x</sup></span></b>. (א) מהי הנגזרת של <span class="math">f</span>, ומהו שיפוע המשיק לגרף בנקודה <span class="math">x = 0</span>? (ב) כתבו את משוואת המשיק בנקודה <span class="math">x = 0</span> בצורה <span class="math">y = m·x + n</span>. (ג) בעזרת כלל השרשרת מצאו את הנגזרת של <span class="math">g(x) = e<sup>2x</sup></span>, ובעזרת כלל המכפלה את הנגזרת של <span class="math">h(x) = x·e<sup>x</sup></span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) <span class="math">e<sup>x</sup></span> שווה לנגזרת של עצמה, ולכן הנגזרת של <span class="math">f</span> היא <span class="math">e<sup>x</sup></span>. השיפוע בנקודה הוא ערך הנגזרת שם: <span class="math">e⁰ = 1</span>.<br>
+            (ב) משוואת המשיק: <span class="math">y = f(x₀) + [שיפוע]·(x - x₀)</span>. כאן <span class="math">x₀ = 0</span>, <span class="math">f(0) = e⁰ = 1</span> והשיפוע <span class="math">1</span>: <span class="math">y = 1 + 1·(x - 0) = x + 1</span>. כלומר <span class="math">m = 1</span>, <span class="math">n = 1</span>.<br>
+            (ג) עם <span class="math">u = 2x</span> הנגזרת הפנימית היא <span class="math">2</span>, ולכן הנגזרת של <span class="math">e<sup>2x</sup></span> היא <span class="math">2·e<sup>2x</sup></span>. לפי כלל המכפלה, הנגזרת של <span class="math">x·e<sup>x</sup></span> היא <span class="math">1·e<sup>x</sup> + x·e<sup>x</sup> = (1 + x)e<sup>x</sup></span>.
+            <div class="eo-final">(א) הנגזרת <span class="math">e<sup>x</sup></span>, שיפוע <span class="math">1</span> · (ב) המשיק <span class="math">y = x + 1</span> · (ג) <span class="math">(e<sup>2x</sup>)' = 2e<sup>2x</sup></span>, <span class="math">(x·e<sup>x</sup>)' = (1 + x)e<sup>x</sup></span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 5 · חקירה, אינטגרל ופונקציית הצטברות</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">(א) חקרו את <b><span class="math">f(x) = x/e<sup>x</sup></span></b>: מצאו את התחום, את האסימפטוטה האופקית, את הנגזרת ואת נקודת הקיצון (כולל סוגה). (ב) חשבו את השטחים <span class="math">∫₀¹ e<sup>x</sup> dx</span> ו-<span class="math">∫₁<sup>e</sup> (1/x)dx</span>. (ג) נתונה פונקציית ההצטברות <span class="math">F(x) = ∫₀ˣ (e<sup>t</sup> - 2)dt</span>. מצאו את נקודת הקיצון של <span class="math">F</span> וקבעו את סוגה.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) התחום כל <span class="math">x</span> (כי <span class="math">e<sup>x</sup> ≠ 0</span>), וכאשר <span class="math">x → ∞</span> מתקיים <span class="math">x/e<sup>x</sup> → 0</span> - אסימפטוטה אופקית <span class="math">y = 0</span>. לפי כלל המנה <span class="math">f'(x) = (1 - x)/e<sup>x</sup></span>. מכיוון ש-<span class="math">e<sup>x</sup> &gt; 0</span>, הנגזרת מתאפסת רק כאשר <span class="math">1 - x = 0</span>, כלומר <span class="math">x = 1</span>; היא חיובית לפני ושלילית אחרי - מקסימום ב-<span class="math">(1, 1/e ≈ 0.37)</span>.<br>
+            (ב) הקדומה של <span class="math">e<sup>x</sup></span> היא <span class="math">e<sup>x</sup></span>: <span class="math">∫₀¹ e<sup>x</sup> dx = [e<sup>x</sup>]₀¹ = e¹ - e⁰ = e - 1 ≈ 1.718</span>. הקדומה של <span class="math">1/x</span> היא <span class="math">ln|x|</span>: <span class="math">∫₁<sup>e</sup> (1/x)dx = [ln x]₁<sup>e</sup> = ln e - ln 1 = 1 - 0 = 1</span>.<br>
+            (ג) לפי המשפט היסודי <span class="math">F'(x) = g(x) = e<sup>x</sup> - 2</span>, המתאפסת כאשר <span class="math">e<sup>x</sup> = 2</span>, כלומר <span class="math">x = ln 2 ≈ 0.69</span>. משמאל לנקודה <span class="math">e<sup>x</sup> &lt; 2</span> ו-<span class="math">g</span> שלילית, ומימין לה <span class="math">g</span> חיובית ⇐ <span class="math">F</span> מקבלת מינימום. ערכו: <span class="math">F(ln 2) = [e<sup>t</sup> - 2t]₀<sup>ln 2</sup> = (2 - 2ln 2) - 1 = 1 - 2ln 2 ≈ -0.39</span>. נקודת המינימום: <span class="math">(ln 2, 1 - 2ln 2)</span>.
+            <div class="eo-final">(א) תחום כל <span class="math">x</span>, אסימפטוטה <span class="math">y = 0</span>, מקסימום ב-<span class="math">(1, 1/e)</span> · (ב) <span class="math">e - 1</span> ו-<span class="math">1</span> · (ג) מינימום ב-<span class="math">(ln 2, 1 - 2ln 2)</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 6 · גאומטריה אנליטית - חתכי חרוט, מעגל משיק ווקטורים</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">(א) באליפסה <b><span class="math">x²/25 + y²/16 = 1</span></b> מצאו את <span class="math">a, b, c</span>, את הקודקודים והמוקדים, ואת המרחק בין שני המוקדים. (ב) מעגל שמרכזו <b><span class="math">(3, 4)</span></b>: מצאו את רדיוסו ואת משוואתו אם הוא משיק לציר ה-<span class="math">x</span>, ואז אם הוא משיק לישר <span class="math">3x + 4y = 0</span>. (ג) חשבו את אורך הווקטור <span class="math">(2, 3, 6)</span>, ובדקו אם הווקטורים <span class="math">(1, 2, 2)</span> ו-<span class="math">(2, 1, -2)</span> ניצבים.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) מהמכנים <span class="math">a² = 25, b² = 16</span>, ולכן <span class="math">a = 5, b = 4</span>. באליפסה <span class="math">c² = a² - b² = 25 - 16 = 9</span>, ולכן <span class="math">c = 3</span>. הקודקודים <span class="math">(±5, 0)</span>, המוקדים <span class="math">(±3, 0)</span>, והמרחק בין המוקדים <span class="math">2c = 6</span>.<br>
+            (ב) משיק לציר ה-<span class="math">x</span> פירושו <span class="math">r = |b| = 4</span>, ולכן <span class="math">(x - 3)² + (y - 4)² = 16</span>. משיק לישר: <span class="math">r = d = |3·3 + 4·4|/<span class="rad"><span class="rad-s"></span><span class="rad-b">3² + 4²</span></span> = |9 + 16|/<span class="rad"><span class="rad-s"></span><span class="rad-b">25</span></span> = <span class="frac"><span class="fn">25</span><span class="fd">5</span></span> = 5</span>, ולכן <span class="math">(x - 3)² + (y - 4)² = 25</span>.<br>
+            (ג) האורך: <span class="math">|(2,3,6)| = <span class="rad"><span class="rad-s"></span><span class="rad-b">4 + 9 + 36</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">49</span></span> = 7</span>. המכפלה הסקלרית: <span class="math">(1,2,2)·(2,1,-2) = 2 + 2 - 4 = 0</span>, ולכן הווקטורים ניצבים.
+            <div class="eo-final">(א) <span class="math">a = 5, b = 4, c = 3</span>, מוקדים <span class="math">(±3,0)</span>, מרחק <span class="math">6</span> · (ב) <span class="math">r = 4</span> ו-<span class="math">r = 5</span> · (ג) <span class="math">|(2,3,6)| = 7</span>, ניצבים (<span class="math">u·v = 0</span>).</div>
+          </div>
+        </details>
+      </div>
+    </div></p>
+    <div class="worked">
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== לוח המשחק =====
        נבנה מבנק השאלות של הדף עצמו, ולכן קיים בכל דף ואינו יכול לסתור את מה שהדף מלמד.
        הלב אינו שעון עצר אלא מעקב שליטה: כל שאלה עולה בדרגה כשעונים עליה נכון ברצף,
@@ -1729,100 +1824,6 @@
         <svg viewBox="0 0 200 130"><line x1="20" y1="65" x2="180" y2="65" stroke="#c3ccda" stroke-width="2"/><line x1="100" y1="15" x2="100" y2="115" stroke="#c3ccda" stroke-width="2"/><line x1="100" y1="65" x2="152" y2="30" stroke="#2B73FF" stroke-width="4" stroke-linecap="round"/><line x1="152" y1="30" x2="152" y2="65" stroke="#9aa4b2" stroke-width="1.6" stroke-dasharray="4 4"/><line x1="100" y1="65" x2="152" y2="65" stroke="#9aa4b2" stroke-width="1.6" stroke-dasharray="4 4"/><circle cx="152" cy="30" r="5" fill="#18C8FF"/></svg>
         <div class="t">|z| = <span class="rad"><span class="rad-s"></span><span class="rad-b">a² + b²</span></span></div>
         <div class="s">המודול |z| = <span class="rad"><span class="rad-s"></span><span class="rad-b">a² + b²</span></span> ← המרחק מהראשית</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WORKED EXAMPLES -->
-  <section class="reveal" id="examples">
-    <h2>פרק ב - שאלות פתוחות · ענו על 4 מתוך 6 (40 נקודות)</h2>
-    <p class="body">לפניכם שש שאלות פתוחות רב-שלביות. <b>ענו על 4 מתוך 6 השאלות</b> (10 נקודות לשאלה, סך 40 נקודות). בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על לחצו לפתרון המלא כדי לבדוק (פתרון מלא זמין לכל שש השאלות). כל המספרים והכללים מבוססים על אחד עשר דפי הלימוד של כיתה י״ב (5 יח״ל).
-    <div class="exam-open" dir="rtl">
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 1 · מספרים מרוכבים</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">נתונים המספרים המרוכבים <b><span class="math">z = 3 + 4i</span></b> ו-<b><span class="math">w = 2 + i</span></b>. (א) מצאו את הצמוד <span class="math">z̄</span> ואת הערך המוחלט <span class="math">|z|</span>. (ב) חשבו את <span class="math">z·z̄</span>. (ג) חשבו את המכפלה <span class="math">z·w</span> ורשמו אותה בצורה <span class="math">a + bi</span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) הצמוד מחליף את סימן החלק המדומה בלבד: <span class="math">z̄ = 3 - 4i</span>. הערך המוחלט הוא המרחק מהראשית: <span class="math">|z| = <span class="rad"><span class="rad-s"></span><span class="rad-b">3² + 4²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">25</span></span> = 5</span>.<br>
-            (ב) מכפלת מספר בצמודו שווה לריבוע המודול: <span class="math">z·z̄ = |z|² = 3² + 4² = 9 + 16 = 25</span> (וגם ישירות <span class="math">(3 + 4i)(3 - 4i) = 9 + 16 = 25</span>).<br>
-            (ג) פותחים סוגריים ומחליפים <span class="math">i² = -1</span>: <span class="math">z·w = (3 + 4i)(2 + i) = 6 + 3i + 8i + 4i² = 6 + 11i - 4 = 2 + 11i</span>.
-            <div class="eo-final">(א) <span class="math">z̄ = 3 - 4i</span>, <span class="math">|z| = 5</span> · (ב) <span class="math">z·z̄ = 25</span> · (ג) <span class="math">z·w = 2 + 11i</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 2 · סדרה הנדסית של מספרים מרוכבים</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">נתונה סדרה הנדסית <b><span class="math">a₁ = 1</span></b>, <b><span class="math">q = i</span></b>. (א) רשמו את ארבעת האיברים הראשונים, וזהו אילו ממשיים ואילו מדומים טהורים. (ב) הסבירו מדוע הסדרה מחזורית, מהו אורך המחזור, ומהו סכום ארבעת האיברים הראשונים. (ג) חשבו את <span class="math">|q|</span> ואת האיבר <span class="math">a₇</span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) לפי <span class="math">aₙ = a₁·qⁿ⁻¹</span>: <span class="math">a₁ = 1</span>, <span class="math">a₂ = 1·i = i</span>, <span class="math">a₃ = 1·i² = -1</span>, <span class="math">a₄ = 1·i³ = -i</span>. המקומות האי-זוגיים <span class="math">a₁ = 1, a₃ = -1</span> ממשיים <span class="math">±1</span>; הזוגיים <span class="math">a₂ = i, a₄ = -i</span> מדומים טהורים <span class="math">±i</span>.<br>
-            (ב) מכיוון ש-<span class="math">i⁴ = 1</span>, אחרי ארבעה כפולים ב-<span class="math">i</span> חוזרים להתחלה (<span class="math">a₅ = i⁴ = 1 = a₁</span>), ולכן המחזור באורך 4. סכום ארבעת האיברים: <span class="math">1 + i - 1 - i = (1 - 1) + (i - i) = 0</span>.<br>
-            (ג) המודול של המנה: <span class="math">|q| = |i| = <span class="rad"><span class="rad-s"></span><span class="rad-b">0² + 1²</span></span> = 1</span>, ולכן כל האיברים על מעגל היחידה. האיבר השביעי: <span class="math">a₇ = a₁·q⁶ = i⁶ = i⁴·i² = 1·(-1) = -1</span> (איבר ממשי).
-            <div class="eo-final">(א) <span class="math">1, i, -1, -i</span> · (ב) מחזור באורך 4 (<span class="math">i⁴ = 1</span>), סכום <span class="math">0</span> · (ג) <span class="math">|q| = 1</span>, <span class="math">a₇ = -1</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 3 · חוקי הלוגריתמים ומשוואות</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">(א) פשטו: <span class="math">ln(e⁵)</span> ו-<span class="math">e<sup>ln 5</sup></span>. (ב) בעזרת חוק החזקה הביעו את <span class="math">ln 8</span> באמצעות <span class="math">ln 2</span>, ואם <span class="math">ln 2 ≈ 0.693</span> חשבו את ערכו (עד 3 ספרות). (ג) פתרו את המשוואה <span class="math">e<sup>2x</sup> = e⁶</span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) הפונקציות <span class="math">e<sup>x</sup></span> ו-<span class="math">ln x</span> הופכיות: <span class="math">ln(e<sup>x</sup>) = x</span>, ולכן <span class="math">ln(e⁵) = 5</span>; וגם <span class="math">e<sup>ln x</sup> = x</span>, ולכן <span class="math">e<sup>ln 5</sup> = 5</span>.<br>
-            (ב) לפי חוק החזקה <span class="math">ln(xⁿ) = n·ln x</span>: <span class="math">ln 8 = ln(2³) = 3·ln 2</span>. מספרית: <span class="math">3·0.693 = 2.079</span>.<br>
-            (ג) בסיסים שווים ⇐ המעריכים שווים: <span class="math">2x = 6</span>, ולכן <span class="math">x = 3</span> (בדיקה: <span class="math">e<sup>2·3</sup> = e⁶</span>).
-            <div class="eo-final">(א) <span class="math">ln(e⁵) = 5</span>, <span class="math">e<sup>ln 5</sup> = 5</span> · (ב) <span class="math">ln 8 = 3·ln 2 ≈ 2.079</span> · (ג) <span class="math">x = 3</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 4 · נגזרות ומשוואת המשיק בבסיס e</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = e<sup>x</sup></span></b>. (א) מהי הנגזרת של <span class="math">f</span>, ומהו שיפוע המשיק לגרף בנקודה <span class="math">x = 0</span>? (ב) כתבו את משוואת המשיק בנקודה <span class="math">x = 0</span> בצורה <span class="math">y = m·x + n</span>. (ג) בעזרת כלל השרשרת מצאו את הנגזרת של <span class="math">g(x) = e<sup>2x</sup></span>, ובעזרת כלל המכפלה את הנגזרת של <span class="math">h(x) = x·e<sup>x</sup></span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) <span class="math">e<sup>x</sup></span> שווה לנגזרת של עצמה, ולכן הנגזרת של <span class="math">f</span> היא <span class="math">e<sup>x</sup></span>. השיפוע בנקודה הוא ערך הנגזרת שם: <span class="math">e⁰ = 1</span>.<br>
-            (ב) משוואת המשיק: <span class="math">y = f(x₀) + [שיפוע]·(x - x₀)</span>. כאן <span class="math">x₀ = 0</span>, <span class="math">f(0) = e⁰ = 1</span> והשיפוע <span class="math">1</span>: <span class="math">y = 1 + 1·(x - 0) = x + 1</span>. כלומר <span class="math">m = 1</span>, <span class="math">n = 1</span>.<br>
-            (ג) עם <span class="math">u = 2x</span> הנגזרת הפנימית היא <span class="math">2</span>, ולכן הנגזרת של <span class="math">e<sup>2x</sup></span> היא <span class="math">2·e<sup>2x</sup></span>. לפי כלל המכפלה, הנגזרת של <span class="math">x·e<sup>x</sup></span> היא <span class="math">1·e<sup>x</sup> + x·e<sup>x</sup> = (1 + x)e<sup>x</sup></span>.
-            <div class="eo-final">(א) הנגזרת <span class="math">e<sup>x</sup></span>, שיפוע <span class="math">1</span> · (ב) המשיק <span class="math">y = x + 1</span> · (ג) <span class="math">(e<sup>2x</sup>)' = 2e<sup>2x</sup></span>, <span class="math">(x·e<sup>x</sup>)' = (1 + x)e<sup>x</sup></span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 5 · חקירה, אינטגרל ופונקציית הצטברות</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">(א) חקרו את <b><span class="math">f(x) = x/e<sup>x</sup></span></b>: מצאו את התחום, את האסימפטוטה האופקית, את הנגזרת ואת נקודת הקיצון (כולל סוגה). (ב) חשבו את השטחים <span class="math">∫₀¹ e<sup>x</sup> dx</span> ו-<span class="math">∫₁<sup>e</sup> (1/x)dx</span>. (ג) נתונה פונקציית ההצטברות <span class="math">F(x) = ∫₀ˣ (e<sup>t</sup> - 2)dt</span>. מצאו את נקודת הקיצון של <span class="math">F</span> וקבעו את סוגה.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) התחום כל <span class="math">x</span> (כי <span class="math">e<sup>x</sup> ≠ 0</span>), וכאשר <span class="math">x → ∞</span> מתקיים <span class="math">x/e<sup>x</sup> → 0</span> - אסימפטוטה אופקית <span class="math">y = 0</span>. לפי כלל המנה <span class="math">f'(x) = (1 - x)/e<sup>x</sup></span>. מכיוון ש-<span class="math">e<sup>x</sup> &gt; 0</span>, הנגזרת מתאפסת רק כאשר <span class="math">1 - x = 0</span>, כלומר <span class="math">x = 1</span>; היא חיובית לפני ושלילית אחרי - מקסימום ב-<span class="math">(1, 1/e ≈ 0.37)</span>.<br>
-            (ב) הקדומה של <span class="math">e<sup>x</sup></span> היא <span class="math">e<sup>x</sup></span>: <span class="math">∫₀¹ e<sup>x</sup> dx = [e<sup>x</sup>]₀¹ = e¹ - e⁰ = e - 1 ≈ 1.718</span>. הקדומה של <span class="math">1/x</span> היא <span class="math">ln|x|</span>: <span class="math">∫₁<sup>e</sup> (1/x)dx = [ln x]₁<sup>e</sup> = ln e - ln 1 = 1 - 0 = 1</span>.<br>
-            (ג) לפי המשפט היסודי <span class="math">F'(x) = g(x) = e<sup>x</sup> - 2</span>, המתאפסת כאשר <span class="math">e<sup>x</sup> = 2</span>, כלומר <span class="math">x = ln 2 ≈ 0.69</span>. משמאל לנקודה <span class="math">e<sup>x</sup> &lt; 2</span> ו-<span class="math">g</span> שלילית, ומימין לה <span class="math">g</span> חיובית ⇐ <span class="math">F</span> מקבלת מינימום. ערכו: <span class="math">F(ln 2) = [e<sup>t</sup> - 2t]₀<sup>ln 2</sup> = (2 - 2ln 2) - 1 = 1 - 2ln 2 ≈ -0.39</span>. נקודת המינימום: <span class="math">(ln 2, 1 - 2ln 2)</span>.
-            <div class="eo-final">(א) תחום כל <span class="math">x</span>, אסימפטוטה <span class="math">y = 0</span>, מקסימום ב-<span class="math">(1, 1/e)</span> · (ב) <span class="math">e - 1</span> ו-<span class="math">1</span> · (ג) מינימום ב-<span class="math">(ln 2, 1 - 2ln 2)</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 6 · גאומטריה אנליטית - חתכי חרוט, מעגל משיק ווקטורים</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">(א) באליפסה <b><span class="math">x²/25 + y²/16 = 1</span></b> מצאו את <span class="math">a, b, c</span>, את הקודקודים והמוקדים, ואת המרחק בין שני המוקדים. (ב) מעגל שמרכזו <b><span class="math">(3, 4)</span></b>: מצאו את רדיוסו ואת משוואתו אם הוא משיק לציר ה-<span class="math">x</span>, ואז אם הוא משיק לישר <span class="math">3x + 4y = 0</span>. (ג) חשבו את אורך הווקטור <span class="math">(2, 3, 6)</span>, ובדקו אם הווקטורים <span class="math">(1, 2, 2)</span> ו-<span class="math">(2, 1, -2)</span> ניצבים.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) מהמכנים <span class="math">a² = 25, b² = 16</span>, ולכן <span class="math">a = 5, b = 4</span>. באליפסה <span class="math">c² = a² - b² = 25 - 16 = 9</span>, ולכן <span class="math">c = 3</span>. הקודקודים <span class="math">(±5, 0)</span>, המוקדים <span class="math">(±3, 0)</span>, והמרחק בין המוקדים <span class="math">2c = 6</span>.<br>
-            (ב) משיק לציר ה-<span class="math">x</span> פירושו <span class="math">r = |b| = 4</span>, ולכן <span class="math">(x - 3)² + (y - 4)² = 16</span>. משיק לישר: <span class="math">r = d = |3·3 + 4·4|/<span class="rad"><span class="rad-s"></span><span class="rad-b">3² + 4²</span></span> = |9 + 16|/<span class="rad"><span class="rad-s"></span><span class="rad-b">25</span></span> = <span class="frac"><span class="fn">25</span><span class="fd">5</span></span> = 5</span>, ולכן <span class="math">(x - 3)² + (y - 4)² = 25</span>.<br>
-            (ג) האורך: <span class="math">|(2,3,6)| = <span class="rad"><span class="rad-s"></span><span class="rad-b">4 + 9 + 36</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">49</span></span> = 7</span>. המכפלה הסקלרית: <span class="math">(1,2,2)·(2,1,-2) = 2 + 2 - 4 = 0</span>, ולכן הווקטורים ניצבים.
-            <div class="eo-final">(א) <span class="math">a = 5, b = 4, c = 3</span>, מוקדים <span class="math">(±3,0)</span>, מרחק <span class="math">6</span> · (ב) <span class="math">r = 4</span> ו-<span class="math">r = 5</span> · (ג) <span class="math">|(2,3,6)| = 7</span>, ניצבים (<span class="math">u·v = 0</span>).</div>
-          </div>
-        </details>
-      </div>
-    </div></p>
-    <div class="worked">
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
       </div>
     </div>
   </section>

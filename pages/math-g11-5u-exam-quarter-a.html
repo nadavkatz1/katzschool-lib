@@ -1571,6 +1571,90 @@
     <div id="quiz"></div>
   </section>
 
+
+  <!-- WORKED EXAMPLES -->
+  <section class="reveal" id="examples">
+    <h2>פרק ב - שאלות פתוחות (40 נקודות)</h2>
+    <p class="body">ענו על חמש השאלות. בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על "לחצו לפתרון המלא" כדי לבדוק. כל המספרים והכללים מבוססים על דפי הלימוד של הרבעון בכיתה יא׳ (5 יח״ל).
+    <div class="exam-open" dir="rtl">
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 1 · נוסחת ברנולי</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">(א) מטבע הוגן מוטל <b><span class="math">5</span></b> פעמים. מצאו את ההסתברות לקבל בדיוק <span class="math">3</span> עצים. (ב) ההסתברות להצלחה בניסוי בודד היא <b><span class="math">0.2</span></b>, והניסוי חוזר <b><span class="math">3</span></b> פעמים באופן בלתי תלוי. מצאו את ההסתברות ללפחות הצלחה אחת. (ג) מטבע הוגן מוטל <b><span class="math">6</span></b> פעמים: מצאו את ההסתברות לקבל בדיוק <span class="math">3</span> עצים.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) לפי <span class="math">Pₙ(k) = C(n,k)·pᵏ(1 - p)ⁿ⁻ᵏ</span> עם <span class="math">n = 5, k = 3, p = ½</span>: מקדם הבינום <span class="math">C(5,3) = 5!/(3!·2!) = <span class="frac"><span class="fn">120</span><span class="fd">12</span></span> = 10</span>, וכל מסלול נושא <span class="math">(½)³(½)² = (½)⁵ = <span class="frac"><span class="fn">1</span><span class="fd">32</span></span></span>. לכן <span class="math">P₅(3) = 10·<span class="frac"><span class="fn">1</span><span class="fd">32</span></span> = <span class="frac"><span class="fn">10</span><span class="fd">32</span></span> = 0.3125</span>.<br>
+            (ב) נוח דרך המשלים: "לפחות אחת" הוא ההיפך מ"אף אחת". <span class="math">P₃(0) = C(3,0)·0.2⁰·0.8³ = 0.8³ = 0.512</span>, ולכן <span class="math">P(לפחות אחת) = 1 - 0.512 = 0.488</span>.<br>
+            (ג) <span class="math">C(6,3) = 6!/(3!·3!) = <span class="frac"><span class="fn">720</span><span class="fd">36</span></span> = 20</span>, וכל מסלול נושא <span class="math">(½)⁶ = <span class="frac"><span class="fn">1</span><span class="fd">64</span></span></span>, ולכן <span class="math">P₆(3) = 20·<span class="frac"><span class="fn">1</span><span class="fd">64</span></span> = <span class="frac"><span class="fn">20</span><span class="fd">64</span></span> = 0.3125</span>.
+            <div class="eo-final">(א) <span class="math">0.3125</span> · (ב) <span class="math">0.488</span> · (ג) <span class="math">0.3125</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 2 · סדרה הנדסית וטור מתכנס</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">(א) בסדרה הנדסית <b><span class="math">a₁ = 2</span></b> והיחס <b><span class="math">q = 3</span></b>. מצאו את האבר הרביעי <span class="math">a₄</span> ואת סכום ארבעת האברים הראשונים <span class="math">S₄</span>. (ב) בסדרה הנדסית <b><span class="math">a₁ = 3</span></b>, <b><span class="math">q = 2</span></b>: מצאו את <span class="math">a₅</span> ואת <span class="math">S₅</span>. (ג) בטור הנדסי אינסופי <b><span class="math">a₁ = 8</span></b>, <b><span class="math">q = ¼</span></b>: מצאו את הסכום <span class="math">S</span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) לפי <span class="math">aₙ = a₁qⁿ⁻¹</span>: <span class="math">a₄ = 2·3³ = 2·27 = 54</span>. ולפי <span class="math">Sₙ = a₁(qⁿ - 1)/(q - 1)</span>: <span class="math">S₄ = 2(3⁴ - 1)/(3 - 1) = 2·<span class="frac"><span class="fn">80</span><span class="fd">2</span></span> = 80</span>.<br>
+            (ב) <span class="math">a₅ = 3·2⁴ = 3·16 = 48</span>, ו-<span class="math">S₅ = 3(2⁵ - 1)/(2 - 1) = 3·31 = 93</span>.<br>
+            (ג) היחס <span class="math">q = ¼</span> מקיים <span class="math">|q| &lt; 1</span>, ולכן הטור מתכנס: <span class="math">S = a₁/(1 - q) = 8/(1 - ¼) = 8/(¾) = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.667</span>.
+            <div class="eo-final">(א) <span class="math">a₄ = 54</span>, <span class="math">S₄ = 80</span> · (ב) <span class="math">a₅ = 48</span>, <span class="math">S₅ = 93</span> · (ג) <span class="math">S = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.667</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 3 · הסתברות, עץ וטבלה</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">(א) מטילים מטבע הוגן <b>שלוש</b> פעמים. מצאו את ההסתברות לשלושה עצים ואת ההסתברות לקבל לפחות עץ אחד. (ב) בכד <b><span class="math">5</span></b> כדורים אדומים ו-<b><span class="math">3</span></b> כחולים. שולפים שניים בלי החזרה: מהי ההסתברות ששניהם אדומים? (ג) בקבוצה של <b><span class="math">100</span></b> אנשים <b><span class="math">40</span></b> גברים, ומתוכם <b><span class="math">30</span></b> מרכיבים משקפיים. מהי <span class="math">P(משקפיים | גבר)</span>?</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) שלוש ההטלות בלתי תלויות, ולכן לאורך הענף מכפילים: <span class="math">P(3 עצים) = ½ · ½ · ½ = ⅛ = 0.125</span>. ל"לפחות עץ אחד" נוח להשתמש במשלים ("אף עץ" בהסתברות <span class="math">⅛</span>): <span class="math">P(לפחות עץ) = 1 - ⅛ = ⅞ = 0.875</span>.<br>
+            (ב) שליפה בלי החזרה: בשליפה הראשונה <span class="math"><span class="frac"><span class="fn">5</span><span class="fd">8</span></span></span> אדומים, ובשנייה נותרו <span class="math">7</span> כדורים ובהם <span class="math">4</span> אדומים, ולכן <span class="math">P(שניהם אדומים) = <span class="frac"><span class="fn">5</span><span class="fd">8</span></span> · <span class="frac"><span class="fn">4</span><span class="fd">7</span></span> = <span class="frac"><span class="fn">20</span><span class="fd">56</span></span> = <span class="frac"><span class="fn">5</span><span class="fd">14</span></span> ≈ 0.3571</span>.<br>
+            (ג) הסתברות מותנית מצמצמת את המרחב ל-<span class="math">40</span> הגברים: <span class="math">P(משקפיים | גבר) = <span class="frac"><span class="fn">30</span><span class="fd">40</span></span> = 0.75</span>.
+            <div class="eo-final">(א) <span class="math">P(3 עצים) = ⅛</span>, <span class="math">P(לפחות עץ) = ⅞</span> · (ב) <span class="math"><span class="frac"><span class="fn">5</span><span class="fd">14</span></span> ≈ 0.3571</span> · (ג) <span class="math">0.75</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 4 · משוואה טריגונומטרית בתחום</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">פתרו בתחום <b><span class="math">0° ≤ x &lt; 360°</span></b>: (א) <b><span class="math">sin x = ½</span></b>. (ב) <b><span class="math">2 sin x cos x = ½</span></b> (היעזרו בזהות הזווית הכפולה). (ג) <b><span class="math">cos 2x = 0</span></b>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) על מעגל היחידה <span class="math">sin x = ½</span> בזווית הראשונה <span class="math">30°</span> ובזווית המשלימה <span class="math">150°</span>, ולכן <span class="math">x = 30°, 150°</span>.<br>
+            (ב) לפי <span class="math">sin 2x = 2 sin x cos x</span> המשוואה הופכת ל-<span class="math">sin 2x = ½</span>. הזווית הפנימית <span class="math">2x</span> רצה עד <span class="math">720°</span>, ולכן <span class="math">2x = 30°, 150°, 390°, 510°</span>, ואחרי חלוקה ב-2: <span class="math">x = 15°, 75°, 195°, 255°</span>.<br>
+            (ג) <span class="math">cos 2x = 0</span> נותן <span class="math">2x = 90°, 270°, 450°, 630°</span> (עד <span class="math">720°</span>), ואחרי חלוקה ב-2: <span class="math">x = 45°, 135°, 225°, 315°</span>.
+            <div class="eo-final">(א) <span class="math">x = 30°, 150°</span> · (ב) <span class="math">x = 15°, 75°, 195°, 255°</span> · (ג) <span class="math">x = 45°, 135°, 225°, 315°</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 5 · הוכחה באינדוקציה מתמטית</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">הוכיחו באינדוקציה מתמטית שלכל <span class="math">n</span> טבעי מתקיים <b><span class="math">1 + 2 + … + n = n(n+1)/2</span></b>. בצעו את שני השלבים במלואם: בסיס וצעד.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            <b>בסיס (<span class="math">n = 1</span>):</b> אגף שמאל <span class="math">= 1</span>; אגף ימין <span class="math">= 1·<span class="frac"><span class="fn">2</span><span class="fd">2</span></span> = 1</span>. שני האגפים שווים, ולכן הבסיס מתקיים.<br>
+            <b>הנחת האינדוקציה:</b> נניח שעבור <span class="math">n</span> מסוים מתקיים <span class="math">1 + 2 + … + n = n(n+1)/2</span>.<br>
+            <b>צעד (מ-<span class="math">n</span> ל-<span class="math">n + 1</span>):</b> מוסיפים את האיבר הבא <span class="math">(n + 1)</span> לשני האגפים: <span class="math">1 + 2 + … + n + (n + 1) = n(n+1)/2 + (n + 1)</span>. מוציאים גורם משותף <span class="math">(n + 1)</span>: <span class="math">(n + 1)(n/2 + 1) = (n + 1)(n + 2)/2</span> - וזו בדיוק הנוסחה עבור <span class="math">n + 1</span>.<br>
+            <b>מסקנה:</b> הבסיס והצעד מתקיימים, ולכן לפי עקרון האינדוקציה הטענה <span class="math">1 + 2 + … + n = n(n+1)/2</span> נכונה לכל <span class="math">n</span> טבעי.
+            <div class="eo-final">בסיס <span class="math">1 = 1·<span class="frac"><span class="fn">2</span><span class="fd">2</span></span></span> ✓ · צעד <span class="math">n(n+1)/2 + (n+1) = (n+1)(n+2)/2</span> ✓ · הטענה נכונה לכל <span class="math">n</span> טבעי.</div>
+          </div>
+        </details>
+      </div>
+    </div></p>
+    <div class="worked">
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== לוח המשחק =====
        נבנה מבנק השאלות של הדף עצמו, ולכן קיים בכל דף ואינו יכול לסתור את מה שהדף מלמד.
        הלב אינו שעון עצר אלא מעקב שליטה: כל שאלה עולה בדרגה כשעונים עליה נכון ברצף,
@@ -1730,89 +1814,6 @@
         <div class="s">סדרה הנדסית עם <span class="math">|q| &lt; 1</span> - האברים דועכים, והטור מתכנס ל-<span class="math">S = a₁/(1 - q)</span></div>
       </div>
     </div>  </section>
-
-  <!-- WORKED EXAMPLES -->
-  <section class="reveal" id="examples">
-    <h2>פרק ב - שאלות פתוחות (40 נקודות)</h2>
-    <p class="body">ענו על חמש השאלות. בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על "לחצו לפתרון המלא" כדי לבדוק. כל המספרים והכללים מבוססים על דפי הלימוד של הרבעון בכיתה יא׳ (5 יח״ל).
-    <div class="exam-open" dir="rtl">
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 1 · נוסחת ברנולי</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">(א) מטבע הוגן מוטל <b><span class="math">5</span></b> פעמים. מצאו את ההסתברות לקבל בדיוק <span class="math">3</span> עצים. (ב) ההסתברות להצלחה בניסוי בודד היא <b><span class="math">0.2</span></b>, והניסוי חוזר <b><span class="math">3</span></b> פעמים באופן בלתי תלוי. מצאו את ההסתברות ללפחות הצלחה אחת. (ג) מטבע הוגן מוטל <b><span class="math">6</span></b> פעמים: מצאו את ההסתברות לקבל בדיוק <span class="math">3</span> עצים.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) לפי <span class="math">Pₙ(k) = C(n,k)·pᵏ(1 - p)ⁿ⁻ᵏ</span> עם <span class="math">n = 5, k = 3, p = ½</span>: מקדם הבינום <span class="math">C(5,3) = 5!/(3!·2!) = <span class="frac"><span class="fn">120</span><span class="fd">12</span></span> = 10</span>, וכל מסלול נושא <span class="math">(½)³(½)² = (½)⁵ = <span class="frac"><span class="fn">1</span><span class="fd">32</span></span></span>. לכן <span class="math">P₅(3) = 10·<span class="frac"><span class="fn">1</span><span class="fd">32</span></span> = <span class="frac"><span class="fn">10</span><span class="fd">32</span></span> = 0.3125</span>.<br>
-            (ב) נוח דרך המשלים: "לפחות אחת" הוא ההיפך מ"אף אחת". <span class="math">P₃(0) = C(3,0)·0.2⁰·0.8³ = 0.8³ = 0.512</span>, ולכן <span class="math">P(לפחות אחת) = 1 - 0.512 = 0.488</span>.<br>
-            (ג) <span class="math">C(6,3) = 6!/(3!·3!) = <span class="frac"><span class="fn">720</span><span class="fd">36</span></span> = 20</span>, וכל מסלול נושא <span class="math">(½)⁶ = <span class="frac"><span class="fn">1</span><span class="fd">64</span></span></span>, ולכן <span class="math">P₆(3) = 20·<span class="frac"><span class="fn">1</span><span class="fd">64</span></span> = <span class="frac"><span class="fn">20</span><span class="fd">64</span></span> = 0.3125</span>.
-            <div class="eo-final">(א) <span class="math">0.3125</span> · (ב) <span class="math">0.488</span> · (ג) <span class="math">0.3125</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 2 · סדרה הנדסית וטור מתכנס</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">(א) בסדרה הנדסית <b><span class="math">a₁ = 2</span></b> והיחס <b><span class="math">q = 3</span></b>. מצאו את האבר הרביעי <span class="math">a₄</span> ואת סכום ארבעת האברים הראשונים <span class="math">S₄</span>. (ב) בסדרה הנדסית <b><span class="math">a₁ = 3</span></b>, <b><span class="math">q = 2</span></b>: מצאו את <span class="math">a₅</span> ואת <span class="math">S₅</span>. (ג) בטור הנדסי אינסופי <b><span class="math">a₁ = 8</span></b>, <b><span class="math">q = ¼</span></b>: מצאו את הסכום <span class="math">S</span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) לפי <span class="math">aₙ = a₁qⁿ⁻¹</span>: <span class="math">a₄ = 2·3³ = 2·27 = 54</span>. ולפי <span class="math">Sₙ = a₁(qⁿ - 1)/(q - 1)</span>: <span class="math">S₄ = 2(3⁴ - 1)/(3 - 1) = 2·<span class="frac"><span class="fn">80</span><span class="fd">2</span></span> = 80</span>.<br>
-            (ב) <span class="math">a₅ = 3·2⁴ = 3·16 = 48</span>, ו-<span class="math">S₅ = 3(2⁵ - 1)/(2 - 1) = 3·31 = 93</span>.<br>
-            (ג) היחס <span class="math">q = ¼</span> מקיים <span class="math">|q| &lt; 1</span>, ולכן הטור מתכנס: <span class="math">S = a₁/(1 - q) = 8/(1 - ¼) = 8/(¾) = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.667</span>.
-            <div class="eo-final">(א) <span class="math">a₄ = 54</span>, <span class="math">S₄ = 80</span> · (ב) <span class="math">a₅ = 48</span>, <span class="math">S₅ = 93</span> · (ג) <span class="math">S = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.667</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 3 · הסתברות, עץ וטבלה</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">(א) מטילים מטבע הוגן <b>שלוש</b> פעמים. מצאו את ההסתברות לשלושה עצים ואת ההסתברות לקבל לפחות עץ אחד. (ב) בכד <b><span class="math">5</span></b> כדורים אדומים ו-<b><span class="math">3</span></b> כחולים. שולפים שניים בלי החזרה: מהי ההסתברות ששניהם אדומים? (ג) בקבוצה של <b><span class="math">100</span></b> אנשים <b><span class="math">40</span></b> גברים, ומתוכם <b><span class="math">30</span></b> מרכיבים משקפיים. מהי <span class="math">P(משקפיים | גבר)</span>?</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) שלוש ההטלות בלתי תלויות, ולכן לאורך הענף מכפילים: <span class="math">P(3 עצים) = ½ · ½ · ½ = ⅛ = 0.125</span>. ל"לפחות עץ אחד" נוח להשתמש במשלים ("אף עץ" בהסתברות <span class="math">⅛</span>): <span class="math">P(לפחות עץ) = 1 - ⅛ = ⅞ = 0.875</span>.<br>
-            (ב) שליפה בלי החזרה: בשליפה הראשונה <span class="math"><span class="frac"><span class="fn">5</span><span class="fd">8</span></span></span> אדומים, ובשנייה נותרו <span class="math">7</span> כדורים ובהם <span class="math">4</span> אדומים, ולכן <span class="math">P(שניהם אדומים) = <span class="frac"><span class="fn">5</span><span class="fd">8</span></span> · <span class="frac"><span class="fn">4</span><span class="fd">7</span></span> = <span class="frac"><span class="fn">20</span><span class="fd">56</span></span> = <span class="frac"><span class="fn">5</span><span class="fd">14</span></span> ≈ 0.3571</span>.<br>
-            (ג) הסתברות מותנית מצמצמת את המרחב ל-<span class="math">40</span> הגברים: <span class="math">P(משקפיים | גבר) = <span class="frac"><span class="fn">30</span><span class="fd">40</span></span> = 0.75</span>.
-            <div class="eo-final">(א) <span class="math">P(3 עצים) = ⅛</span>, <span class="math">P(לפחות עץ) = ⅞</span> · (ב) <span class="math"><span class="frac"><span class="fn">5</span><span class="fd">14</span></span> ≈ 0.3571</span> · (ג) <span class="math">0.75</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 4 · משוואה טריגונומטרית בתחום</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">פתרו בתחום <b><span class="math">0° ≤ x &lt; 360°</span></b>: (א) <b><span class="math">sin x = ½</span></b>. (ב) <b><span class="math">2 sin x cos x = ½</span></b> (היעזרו בזהות הזווית הכפולה). (ג) <b><span class="math">cos 2x = 0</span></b>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) על מעגל היחידה <span class="math">sin x = ½</span> בזווית הראשונה <span class="math">30°</span> ובזווית המשלימה <span class="math">150°</span>, ולכן <span class="math">x = 30°, 150°</span>.<br>
-            (ב) לפי <span class="math">sin 2x = 2 sin x cos x</span> המשוואה הופכת ל-<span class="math">sin 2x = ½</span>. הזווית הפנימית <span class="math">2x</span> רצה עד <span class="math">720°</span>, ולכן <span class="math">2x = 30°, 150°, 390°, 510°</span>, ואחרי חלוקה ב-2: <span class="math">x = 15°, 75°, 195°, 255°</span>.<br>
-            (ג) <span class="math">cos 2x = 0</span> נותן <span class="math">2x = 90°, 270°, 450°, 630°</span> (עד <span class="math">720°</span>), ואחרי חלוקה ב-2: <span class="math">x = 45°, 135°, 225°, 315°</span>.
-            <div class="eo-final">(א) <span class="math">x = 30°, 150°</span> · (ב) <span class="math">x = 15°, 75°, 195°, 255°</span> · (ג) <span class="math">x = 45°, 135°, 225°, 315°</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 5 · הוכחה באינדוקציה מתמטית</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">הוכיחו באינדוקציה מתמטית שלכל <span class="math">n</span> טבעי מתקיים <b><span class="math">1 + 2 + … + n = n(n+1)/2</span></b>. בצעו את שני השלבים במלואם: בסיס וצעד.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            <b>בסיס (<span class="math">n = 1</span>):</b> אגף שמאל <span class="math">= 1</span>; אגף ימין <span class="math">= 1·<span class="frac"><span class="fn">2</span><span class="fd">2</span></span> = 1</span>. שני האגפים שווים, ולכן הבסיס מתקיים.<br>
-            <b>הנחת האינדוקציה:</b> נניח שעבור <span class="math">n</span> מסוים מתקיים <span class="math">1 + 2 + … + n = n(n+1)/2</span>.<br>
-            <b>צעד (מ-<span class="math">n</span> ל-<span class="math">n + 1</span>):</b> מוסיפים את האיבר הבא <span class="math">(n + 1)</span> לשני האגפים: <span class="math">1 + 2 + … + n + (n + 1) = n(n+1)/2 + (n + 1)</span>. מוציאים גורם משותף <span class="math">(n + 1)</span>: <span class="math">(n + 1)(n/2 + 1) = (n + 1)(n + 2)/2</span> - וזו בדיוק הנוסחה עבור <span class="math">n + 1</span>.<br>
-            <b>מסקנה:</b> הבסיס והצעד מתקיימים, ולכן לפי עקרון האינדוקציה הטענה <span class="math">1 + 2 + … + n = n(n+1)/2</span> נכונה לכל <span class="math">n</span> טבעי.
-            <div class="eo-final">בסיס <span class="math">1 = 1·<span class="frac"><span class="fn">2</span><span class="fd">2</span></span></span> ✓ · צעד <span class="math">n(n+1)/2 + (n+1) = (n+1)(n+2)/2</span> ✓ · הטענה נכונה לכל <span class="math">n</span> טבעי.</div>
-          </div>
-        </details>
-      </div>
-    </div></p>
-    <div class="worked">
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-    </div>
-  </section>
 
   </details>
 

@@ -1581,6 +1581,88 @@
     <div id="quiz"></div>
   </section>
 
+
+  <!-- WORKED EXAMPLES -->
+  <section class="reveal" id="examples">
+    <h2>פרק ב - שאלות פתוחות (40 נקודות)</h2>
+    <p class="body">ענו על חמש השאלות. בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על לחצו לפתרון המלא כדי לבדוק. כל המספרים והכללים מבוססים על דפי הלימוד של הרבעון בכיתה י״ב (4 יח״ל).
+    <div class="exam-open" dir="rtl">
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 1 · הסדרה החשבונית</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">בסדרה חשבונית נתון <b><span class="math">a₃ = 10</span></b> ו-<b><span class="math">a₇ = 22</span></b>. (א) מצאו את ההפרש <span class="math">d</span> ואת האיבר הראשון <span class="math">a₁</span>. (ב) מצאו את האיבר העשרים <span class="math">a₂₀</span>. (ג) מצאו את סכום עשרים האיברים הראשונים <span class="math">S₂₀</span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) בין <span class="math">a₃</span> ל-<span class="math">a₇</span> יש <span class="math">7 - 3 = 4</span> קפיצות של <span class="math">d</span>, ולכן <span class="math">d = (a₇ - a₃)/(7 - 3) = (22 - 10)/4 = <span class="frac"><span class="fn">12</span><span class="fd">4</span></span> = 3</span>. חוזרים אל האיבר הראשון: <span class="math">a₁ = a₃ - 2d = 10 - 2·3 = 4</span>.<br>
+            (ב) האיבר העשרים לפי נוסחת האיבר הכללי: <span class="math">a₂₀ = a₁ + (20 - 1)d = 4 + 19·3 = 4 + 57 = 61</span>.<br>
+            (ג) הסכום הוא ממוצע הקצוות כפול מספר האיברים: <span class="math">S₂₀ = 20(a₁ + a₂₀)/2 = 20(4 + 61)/2 = 20·<span class="frac"><span class="fn">65</span><span class="fd">2</span></span> = 650</span>.
+            <div class="eo-final">(א) <span class="math">d = 3</span>, <span class="math">a₁ = 4</span> · (ב) <span class="math">a₂₀ = 61</span> · (ג) <span class="math">S₂₀ = 650</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 2 · הסדרה ההנדסית והסכום האינסופי</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">נתונה סדרה הנדסית <b><span class="math">a₁ = 3</span></b>, <b><span class="math">q = 2</span></b>. (א) מצאו את האיבר החמישי <span class="math">a₅</span>. (ב) מצאו את סכום חמשת האיברים הראשונים <span class="math">S₅</span>. (ג) בסדרה הנדסית אינסופית אחר נתון <b><span class="math">a₁ = 8</span></b> ו-<b><span class="math">q = ¼</span></b>: הסבירו מדוע הוא מתכנס, ומצאו את סכומו <span class="math">S</span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) איבר כללי: <span class="math">a₅ = a₁·q⁴ = 3·2⁴ = 3·16 = 48</span>.<br>
+            (ב) סכום סופי: <span class="math">S₅ = a₁(q⁵ - 1)/(q - 1) = 3(2⁵ - 1)/(2 - 1) = 3(32 - 1)/1 = 3·31 = 93</span>.<br>
+            (ג) הסכום מתכנס כי <span class="math">|q| = ¼ &lt; 1</span>, ולכן יש לו סכום סופי: <span class="math">S = a₁/(1 - q) = 8/(1 - ¼) = 8/(¾) = 8·(<span class="frac"><span class="fn">4</span><span class="fd">3</span></span>) = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.
+            <div class="eo-final">(א) <span class="math">a₅ = 48</span> · (ב) <span class="math">S₅ = 93</span> · (ג) מתכנס כי <span class="math">|q| &lt; 1</span>, ו-<span class="math">S = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 3 · גדילה ודעיכה מעריכית</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">(א) אוכלוסייה מונה <b><span class="math">10,000</span></b> וגדלה ב-<b><span class="math">3%</span></b> לשנה. כתבו את המודל <span class="math">כמות = התחלתית · מקדם<sup>זמן</sup></span> וחשבו את גודל האוכלוסייה אחרי <span class="math">5</span> שנים. (ב) שתי משתלות: הראשונה <b><span class="math">100</span></b> צמחים בגדילה <b><span class="math">5%</span></b> לשבוע, השנייה <b><span class="math">80</span></b> צמחים בגדילה <b><span class="math">10%</span></b> לשבוע. כתבו את משוואת ההשוואה, כנסו אותה למקדם אחד, ומצאו אחרי כמה שבועות (מעוגל) הן משתוות.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) גדילה של <span class="math">3%</span> נותנת מקדם <span class="math">1 + <span class="frac"><span class="fn">3</span><span class="fd">100</span></span> = 1.03</span>, ולכן <span class="math">כמות = 10,000 · 1.03ᵗ</span>. מציבים <span class="math">t = 5</span>: <span class="math">10,000 · 1.03⁵ ≈ 10,000 · 1.1593 ≈ 11,593</span>.<br>
+            (ב) משווים את שני המודלים: <span class="math">100 · 1.05ⁿ = 80 · 1.10ⁿ</span>. מכנסים למקדם אחד: <span class="math">(<span class="frac"><span class="fn">1.10</span><span class="fd">1.05</span></span>)ⁿ = <span class="frac"><span class="fn">100</span><span class="fd">80</span></span></span>, כלומר <span class="math">1.0476ⁿ = 1.25</span>. פותרים עם לוגריתם: <span class="math">n = ln(1.25) / ln(1.0476) ≈ 4.8 ≈ 5</span> שבועות.
+            <div class="eo-final">(א) <span class="math">כמות = 10,000 · 1.03ᵗ</span>, ואחרי 5 שנים <span class="math">≈ 11,593</span> · (ב) <span class="math">1.0476ⁿ = 1.25</span> → <span class="math">n ≈ 5</span> שבועות.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 4 · חקירת פונקציה מעריכית</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = x·eˣ</span></b>. ידוע שלפונקציה יש אסימפטוטה אופקית <span class="math">y = 0</span>. (א) מהו תחום ההגדרה? (ב) גזרו את <span class="math">f</span> בכלל המכפלה ומצאו את שיעור ה-<span class="math">x</span> של נקודת הקיצון. (ג) קבעו במבחן סימן אם זו נקודת מקסימום או מינימום, ומצאו את שיעור ה-<span class="math">y</span> שלה.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) הפונקציה המעריכית מוגדרת לכל מספר, ולכן <span class="math">f(x) = x·eˣ</span> מוגדרת לכל <span class="math">x</span>. האסימפטוטה האופקית <span class="math">y = 0</span> נתונה בשאלה, ומשתמשים בה בסקיצה.<br>
+            (ב) גוזרים בכלל המכפלה עם <span class="math">u = x</span>, <span class="math">v = eˣ</span> (וזוכרים ש-<span class="math">eˣ</span> נגזרתו עצמה): הנגזרת היא <span class="math">1·eˣ + x·eˣ = (1 + x)eˣ</span>. מכיוון ש-<span class="math">eˣ &gt; 0</span> תמיד, האיפוס תלוי רק בגורם השני: <span class="math">1 + x = 0</span> נותן <span class="math">x = -1</span>.<br>
+            (ג) מבחן סימן על <span class="math">(1 + x)eˣ</span>: משמאל ל-<span class="math">x = -1</span> הנגזרת שלילית (יורדת), מימין חיובית (עולה) - ירידה ואז עלייה פירושן מינימום. הצבה: <span class="math">f(-1) = -1·e⁻¹ = -1/e ≈ -0.37</span>.
+            <div class="eo-final">(א) תחום כל <span class="math">x</span> · (ב) הנגזרת <span class="math">(1 + x)eˣ</span> מתאפסת ב-<span class="math">x = -1</span> · (ג) מינימום ב-<span class="math">(-1, -1/e ≈ -0.37)</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 5 · חקירת פונקציה לוגריתמית</span><span class="eo-pts">8 נקודות</span></div>
+        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = x - ln x</span></b>. (א) מצאו את תחום ההגדרה ואת האסימפטוטה האנכית. (ב) גזרו בעזרת <span class="math">(ln x)' = 1/x</span> ומצאו את שיעור ה-<span class="math">x</span> של נקודת הקיצון. (ג) הראו במבחן סימן שזהו מינימום, ומצאו את שיעור ה-<span class="math">y</span> שלו.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) ה-<span class="math">ln</span> מוגדר רק על מספר חיובי, ולכן דורשים <span class="math">x &gt; 0</span> - זהו תחום ההגדרה. בקצה התחום, כאשר <span class="math">x</span> שואף ל-<span class="math">0</span> מימין, <span class="math">ln x</span> שואף ל-<span class="math">-∞</span> ולכן <span class="math">-ln x</span> שואף ל-<span class="math">+∞</span>: הפונקציה שואפת ל-<span class="math">+∞</span>, ויש אסימפטוטה אנכית <span class="math">x = 0</span>.<br>
+            (ב) גוזרים עם <span class="math">(x)' = 1</span> ו-<span class="math">(ln x)' = 1/x</span>: הנגזרת היא <span class="math">1 - 1/x</span>. מאפסים: <span class="math">1 - 1/x = 0</span> נותן <span class="math">1/x = 1</span>, כלומר <span class="math">x = 1</span>.<br>
+            (ג) מבחן סימן על <span class="math">1 - 1/x</span>: משמאל (למשל <span class="math">x = 0.5</span>) הנגזרת שלילית, מימין (<span class="math">x = 2</span>) חיובית - יורדת ואז עולה, ולכן מינימום. הצבה: <span class="math">f(1) = 1 - ln 1 = 1 - 0 = 1</span>.
+            <div class="eo-final">(א) תחום <span class="math">x &gt; 0</span>, אסימפטוטה אנכית <span class="math">x = 0</span> · (ב) הנגזרת <span class="math">1 - 1/x</span> מתאפסת ב-<span class="math">x = 1</span> · (ג) מינימום ב-<span class="math">(1, 1)</span>.</div>
+          </div>
+        </details>
+      </div>
+    </div></p>
+    <div class="worked">
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== לוח המשחק =====
        נבנה מבנק השאלות של הדף עצמו, ולכן קיים בכל דף ואינו יכול לסתור את מה שהדף מלמד.
        הלב אינו שעון עצר אלא מעקב שליטה: כל שאלה עולה בדרגה כשעונים עליה נכון ברצף,
@@ -1727,87 +1809,6 @@
         <svg viewBox="0 0 200 130"><line x1="20" y1="110" x2="180" y2="110" stroke="#c3ccda" stroke-width="2"/><rect x="34" y="36" width="20" height="74" rx="3" fill="#18C8FF"/><rect x="70" y="54" width="20" height="56" rx="3" fill="#18C8FF"/><rect x="106" y="72" width="20" height="38" rx="3" fill="#18C8FF"/><rect x="142" y="90" width="20" height="20" rx="3" fill="#18C8FF"/></svg>
         <div class="t">d &lt; 0</div>
         <div class="s"><span class="math">d &lt; 0</span>: הפרש שלילי - הסדרה יורדת והסכום קטן</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WORKED EXAMPLES -->
-  <section class="reveal" id="examples">
-    <h2>פרק ב - שאלות פתוחות (40 נקודות)</h2>
-    <p class="body">ענו על חמש השאלות. בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על לחצו לפתרון המלא כדי לבדוק. כל המספרים והכללים מבוססים על דפי הלימוד של הרבעון בכיתה י״ב (4 יח״ל).
-    <div class="exam-open" dir="rtl">
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 1 · הסדרה החשבונית</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">בסדרה חשבונית נתון <b><span class="math">a₃ = 10</span></b> ו-<b><span class="math">a₇ = 22</span></b>. (א) מצאו את ההפרש <span class="math">d</span> ואת האיבר הראשון <span class="math">a₁</span>. (ב) מצאו את האיבר העשרים <span class="math">a₂₀</span>. (ג) מצאו את סכום עשרים האיברים הראשונים <span class="math">S₂₀</span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) בין <span class="math">a₃</span> ל-<span class="math">a₇</span> יש <span class="math">7 - 3 = 4</span> קפיצות של <span class="math">d</span>, ולכן <span class="math">d = (a₇ - a₃)/(7 - 3) = (22 - 10)/4 = <span class="frac"><span class="fn">12</span><span class="fd">4</span></span> = 3</span>. חוזרים אל האיבר הראשון: <span class="math">a₁ = a₃ - 2d = 10 - 2·3 = 4</span>.<br>
-            (ב) האיבר העשרים לפי נוסחת האיבר הכללי: <span class="math">a₂₀ = a₁ + (20 - 1)d = 4 + 19·3 = 4 + 57 = 61</span>.<br>
-            (ג) הסכום הוא ממוצע הקצוות כפול מספר האיברים: <span class="math">S₂₀ = 20(a₁ + a₂₀)/2 = 20(4 + 61)/2 = 20·<span class="frac"><span class="fn">65</span><span class="fd">2</span></span> = 650</span>.
-            <div class="eo-final">(א) <span class="math">d = 3</span>, <span class="math">a₁ = 4</span> · (ב) <span class="math">a₂₀ = 61</span> · (ג) <span class="math">S₂₀ = 650</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 2 · הסדרה ההנדסית והסכום האינסופי</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">נתונה סדרה הנדסית <b><span class="math">a₁ = 3</span></b>, <b><span class="math">q = 2</span></b>. (א) מצאו את האיבר החמישי <span class="math">a₅</span>. (ב) מצאו את סכום חמשת האיברים הראשונים <span class="math">S₅</span>. (ג) בסדרה הנדסית אינסופית אחר נתון <b><span class="math">a₁ = 8</span></b> ו-<b><span class="math">q = ¼</span></b>: הסבירו מדוע הוא מתכנס, ומצאו את סכומו <span class="math">S</span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) איבר כללי: <span class="math">a₅ = a₁·q⁴ = 3·2⁴ = 3·16 = 48</span>.<br>
-            (ב) סכום סופי: <span class="math">S₅ = a₁(q⁵ - 1)/(q - 1) = 3(2⁵ - 1)/(2 - 1) = 3(32 - 1)/1 = 3·31 = 93</span>.<br>
-            (ג) הסכום מתכנס כי <span class="math">|q| = ¼ &lt; 1</span>, ולכן יש לו סכום סופי: <span class="math">S = a₁/(1 - q) = 8/(1 - ¼) = 8/(¾) = 8·(<span class="frac"><span class="fn">4</span><span class="fd">3</span></span>) = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.
-            <div class="eo-final">(א) <span class="math">a₅ = 48</span> · (ב) <span class="math">S₅ = 93</span> · (ג) מתכנס כי <span class="math">|q| &lt; 1</span>, ו-<span class="math">S = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 3 · גדילה ודעיכה מעריכית</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">(א) אוכלוסייה מונה <b><span class="math">10,000</span></b> וגדלה ב-<b><span class="math">3%</span></b> לשנה. כתבו את המודל <span class="math">כמות = התחלתית · מקדם<sup>זמן</sup></span> וחשבו את גודל האוכלוסייה אחרי <span class="math">5</span> שנים. (ב) שתי משתלות: הראשונה <b><span class="math">100</span></b> צמחים בגדילה <b><span class="math">5%</span></b> לשבוע, השנייה <b><span class="math">80</span></b> צמחים בגדילה <b><span class="math">10%</span></b> לשבוע. כתבו את משוואת ההשוואה, כנסו אותה למקדם אחד, ומצאו אחרי כמה שבועות (מעוגל) הן משתוות.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) גדילה של <span class="math">3%</span> נותנת מקדם <span class="math">1 + <span class="frac"><span class="fn">3</span><span class="fd">100</span></span> = 1.03</span>, ולכן <span class="math">כמות = 10,000 · 1.03ᵗ</span>. מציבים <span class="math">t = 5</span>: <span class="math">10,000 · 1.03⁵ ≈ 10,000 · 1.1593 ≈ 11,593</span>.<br>
-            (ב) משווים את שני המודלים: <span class="math">100 · 1.05ⁿ = 80 · 1.10ⁿ</span>. מכנסים למקדם אחד: <span class="math">(<span class="frac"><span class="fn">1.10</span><span class="fd">1.05</span></span>)ⁿ = <span class="frac"><span class="fn">100</span><span class="fd">80</span></span></span>, כלומר <span class="math">1.0476ⁿ = 1.25</span>. פותרים עם לוגריתם: <span class="math">n = ln(1.25) / ln(1.0476) ≈ 4.8 ≈ 5</span> שבועות.
-            <div class="eo-final">(א) <span class="math">כמות = 10,000 · 1.03ᵗ</span>, ואחרי 5 שנים <span class="math">≈ 11,593</span> · (ב) <span class="math">1.0476ⁿ = 1.25</span> → <span class="math">n ≈ 5</span> שבועות.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 4 · חקירת פונקציה מעריכית</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = x·eˣ</span></b>. ידוע שלפונקציה יש אסימפטוטה אופקית <span class="math">y = 0</span>. (א) מהו תחום ההגדרה? (ב) גזרו את <span class="math">f</span> בכלל המכפלה ומצאו את שיעור ה-<span class="math">x</span> של נקודת הקיצון. (ג) קבעו במבחן סימן אם זו נקודת מקסימום או מינימום, ומצאו את שיעור ה-<span class="math">y</span> שלה.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) הפונקציה המעריכית מוגדרת לכל מספר, ולכן <span class="math">f(x) = x·eˣ</span> מוגדרת לכל <span class="math">x</span>. האסימפטוטה האופקית <span class="math">y = 0</span> נתונה בשאלה, ומשתמשים בה בסקיצה.<br>
-            (ב) גוזרים בכלל המכפלה עם <span class="math">u = x</span>, <span class="math">v = eˣ</span> (וזוכרים ש-<span class="math">eˣ</span> נגזרתו עצמה): הנגזרת היא <span class="math">1·eˣ + x·eˣ = (1 + x)eˣ</span>. מכיוון ש-<span class="math">eˣ &gt; 0</span> תמיד, האיפוס תלוי רק בגורם השני: <span class="math">1 + x = 0</span> נותן <span class="math">x = -1</span>.<br>
-            (ג) מבחן סימן על <span class="math">(1 + x)eˣ</span>: משמאל ל-<span class="math">x = -1</span> הנגזרת שלילית (יורדת), מימין חיובית (עולה) - ירידה ואז עלייה פירושן מינימום. הצבה: <span class="math">f(-1) = -1·e⁻¹ = -1/e ≈ -0.37</span>.
-            <div class="eo-final">(א) תחום כל <span class="math">x</span> · (ב) הנגזרת <span class="math">(1 + x)eˣ</span> מתאפסת ב-<span class="math">x = -1</span> · (ג) מינימום ב-<span class="math">(-1, -1/e ≈ -0.37)</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 5 · חקירת פונקציה לוגריתמית</span><span class="eo-pts">8 נקודות</span></div>
-        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = x - ln x</span></b>. (א) מצאו את תחום ההגדרה ואת האסימפטוטה האנכית. (ב) גזרו בעזרת <span class="math">(ln x)' = 1/x</span> ומצאו את שיעור ה-<span class="math">x</span> של נקודת הקיצון. (ג) הראו במבחן סימן שזהו מינימום, ומצאו את שיעור ה-<span class="math">y</span> שלו.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) ה-<span class="math">ln</span> מוגדר רק על מספר חיובי, ולכן דורשים <span class="math">x &gt; 0</span> - זהו תחום ההגדרה. בקצה התחום, כאשר <span class="math">x</span> שואף ל-<span class="math">0</span> מימין, <span class="math">ln x</span> שואף ל-<span class="math">-∞</span> ולכן <span class="math">-ln x</span> שואף ל-<span class="math">+∞</span>: הפונקציה שואפת ל-<span class="math">+∞</span>, ויש אסימפטוטה אנכית <span class="math">x = 0</span>.<br>
-            (ב) גוזרים עם <span class="math">(x)' = 1</span> ו-<span class="math">(ln x)' = 1/x</span>: הנגזרת היא <span class="math">1 - 1/x</span>. מאפסים: <span class="math">1 - 1/x = 0</span> נותן <span class="math">1/x = 1</span>, כלומר <span class="math">x = 1</span>.<br>
-            (ג) מבחן סימן על <span class="math">1 - 1/x</span>: משמאל (למשל <span class="math">x = 0.5</span>) הנגזרת שלילית, מימין (<span class="math">x = 2</span>) חיובית - יורדת ואז עולה, ולכן מינימום. הצבה: <span class="math">f(1) = 1 - ln 1 = 1 - 0 = 1</span>.
-            <div class="eo-final">(א) תחום <span class="math">x &gt; 0</span>, אסימפטוטה אנכית <span class="math">x = 0</span> · (ב) הנגזרת <span class="math">1 - 1/x</span> מתאפסת ב-<span class="math">x = 1</span> · (ג) מינימום ב-<span class="math">(1, 1)</span>.</div>
-          </div>
-        </details>
-      </div>
-    </div></p>
-    <div class="worked">
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
       </div>
     </div>
   </section>

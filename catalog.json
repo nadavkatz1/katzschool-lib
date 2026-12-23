@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-23T03:39:18.000Z",
+ "generated": "2026-12-23T04:39:43.000Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2314,
- "free": 1739,
+ "total": 2321,
+ "free": 1746,
  "paid": 575,
  "items": [
   {
@@ -27199,6 +27199,90 @@
    "access": "free",
    "track": "arabic",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g11-summary-passive-derived.html"
+  },
+  {
+   "slug": "math-g3-exam-half-year",
+   "title": "מבחן מחצית במתמטיקה לכיתה ג׳, עם תשובות ופתרון מלא",
+   "subject": "math",
+   "grade": "3",
+   "gradeTrack": "g3",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g3-exam-half-year.html"
+  },
+  {
+   "slug": "math-g4-exam-half-year",
+   "title": "מבחן מחצית במתמטיקה לכיתה ד׳, עם תשובות ופתרון מלא",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g4-exam-half-year.html"
+  },
+  {
+   "slug": "math-g5-exam-half-year",
+   "title": "מבחן מחצית במתמטיקה לכיתה ה׳, עם תשובות ופתרון מלא",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g5-exam-half-year.html"
+  },
+  {
+   "slug": "math-g6-exam-half-year",
+   "title": "מבחן מחצית במתמטיקה לכיתה ו׳, עם תשובות ופתרון מלא",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-exam-half-year.html"
+  },
+  {
+   "slug": "math-g7-exam-half-year",
+   "title": "מבחן מחצית במתמטיקה לכיתה ז׳, עם תשובות ופתרון מלא",
+   "subject": "math",
+   "grade": "7",
+   "gradeTrack": "g7",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g7-exam-half-year.html"
+  },
+  {
+   "slug": "math-g8-exam-half-year",
+   "title": "מבחן מחצית במתמטיקה לכיתה ח׳, עם תשובות ופתרון מלא",
+   "subject": "math",
+   "grade": "8",
+   "gradeTrack": "g8",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g8-exam-half-year.html"
+  },
+  {
+   "slug": "math-g9-exam-half-year",
+   "title": "מבחן מחצית במתמטיקה לכיתה ט׳, עם תשובות ופתרון מלא",
+   "subject": "math",
+   "grade": "9",
+   "gradeTrack": "g9",
+   "kind": "exam",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g9-exam-half-year.html"
   }
  ]
 }

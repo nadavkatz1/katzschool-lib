@@ -1581,6 +1581,89 @@
     <div id="quiz"></div>
   </section>
 
+
+  <!-- WORKED EXAMPLES -->
+  <section class="reveal" id="examples">
+    <h2>פרק ב - שאלות פתוחות (40 נקודות)</h2>
+    <p class="body">במבחן הזה ענו על <b>4 מתוך 5</b> השאלות (10 נקודות כל אחת). בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על לחצו לפתרון המלא כדי לבדוק (מוצג פתרון מלא לכל חמש השאלות). כל המספרים והכללים מבוססים על תשעת דפי הלימוד של השנה בכיתה י״ב (4 יח״ל).
+    <div class="exam-open" dir="rtl">
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 1 · סדרות וסכום אינסופי</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">(א) בסדרה חשבונית נתון <b><span class="math">a₃ = 10</span></b> ו-<b><span class="math">a₇ = 22</span></b>. מצאו את ההפרש <span class="math">d</span> ואת האיבר הראשון <span class="math">a₁</span>, ואז את סכום עשרים האיברים הראשונים <span class="math">S₂₀</span>. (ב) בסדרה הנדסית <b><span class="math">a₁ = 3</span></b>, <b><span class="math">q = 2</span></b> מצאו את <span class="math">a₅</span> ואת <span class="math">S₅</span>. (ג) בסדרה הנדסית אינסופית <b><span class="math">a₁ = 8</span></b>, <b><span class="math">q = ¼</span></b> הסבירו מדוע הוא מתכנס ומצאו את סכומו <span class="math">S</span>.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) בין <span class="math">a₃</span> ל-<span class="math">a₇</span> יש <span class="math">7 - 3 = 4</span> קפיצות: <span class="math">d = (22 - 10)/4 = 3</span>, ולכן <span class="math">a₁ = a₃ - 2d = 10 - 6 = 4</span>. אז <span class="math">a₂₀ = 4 + 19·3 = 61</span> ו-<span class="math">S₂₀ = 20(4 + 61)/2 = 20·<span class="frac"><span class="fn">65</span><span class="fd">2</span></span> = 650</span>.<br>
+            (ב) <span class="math">a₅ = a₁·q⁴ = 3·2⁴ = 3·16 = 48</span>, ו-<span class="math">S₅ = a₁(q⁵ - 1)/(q - 1) = 3(32 - 1)/(2 - 1) = 3·31 = 93</span>.<br>
+            (ג) הסכום מתכנס כי <span class="math">|q| = ¼ &lt; 1</span>, ולכן <span class="math">S = a₁/(1 - q) = 8/(1 - ¼) = 8/(¾) = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.
+            <div class="eo-final">(א) <span class="math">d = 3, a₁ = 4, S₂₀ = 650</span> · (ב) <span class="math">a₅ = 48, S₅ = 93</span> · (ג) מתכנס, <span class="math">S = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 2 · גדילה ודעיכה מעריכית</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">(א) אוכלוסייה מונה <b><span class="math">10,000</span></b> וגדלה ב-<b><span class="math">3%</span></b> לשנה. כתבו את המודל <span class="math">כמות = התחלתית · מקדם<sup>זמן</sup></span> וחשבו את הכמות אחרי <span class="math">5</span> שנים ואחרי <span class="math">10</span> שנים (עגלו לשלם). (ב) שתי משתלות: הראשונה <b><span class="math">100</span></b> צמחים בגדילה <b><span class="math">5%</span></b> לשבוע, השנייה <b><span class="math">80</span></b> צמחים בגדילה <b><span class="math">10%</span></b> לשבוע. כתבו את משוואת ההשוואה, כנסו אותה למקדם אחד, ומצאו אחרי כמה שבועות (מעוגל) הן משתוות.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) גדילה של <span class="math">3%</span> נותנת מקדם <span class="math">1 + <span class="frac"><span class="fn">3</span><span class="fd">100</span></span> = 1.03</span>, ולכן <span class="math">כמות = 10,000 · 1.03ᵗ</span>. אחרי <span class="math">5</span> שנים: <span class="math">10,000 · 1.03⁵ ≈ 10,000 · 1.1593 ≈ 11,593</span>. אחרי <span class="math">10</span> שנים: <span class="math">10,000 · 1.03¹⁰ ≈ 10,000 · 1.3439 ≈ 13,439</span>.<br>
+            (ב) משווים: <span class="math">100 · 1.05ⁿ = 80 · 1.10ⁿ</span>. מכנסים למקדם אחד: <span class="math">(<span class="frac"><span class="fn">1.10</span><span class="fd">1.05</span></span>)ⁿ = <span class="frac"><span class="fn">100</span><span class="fd">80</span></span></span>, כלומר <span class="math">1.0476ⁿ = 1.25</span>. פותרים עם לוגריתם: <span class="math">n = ln(1.25) / ln(1.0476) ≈ 4.8 ≈ 5</span> שבועות.
+            <div class="eo-final">(א) <span class="math">כמות = 10,000 · 1.03ᵗ</span>; אחרי 5 שנים <span class="math">≈ 11,593</span>, אחרי 10 שנים <span class="math">≈ 13,439</span> · (ב) <span class="math">1.0476ⁿ = 1.25</span> → <span class="math">n ≈ 5</span> שבועות.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 3 · חקירת פונקציה מעריכית ומשיק</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = x·eˣ</span></b>. ידוע שלפונקציה יש אסימפטוטה אופקית <span class="math">y = 0</span>. (א) מהו תחום ההגדרה? (ב) גזרו את <span class="math">f</span> בכלל המכפלה, מצאו את שיעור ה-<span class="math">x</span> של נקודת הקיצון, וקבעו במבחן סימן אם זו מקסימום או מינימום, ומצאו את שיעור ה-<span class="math">y</span> שלה. (ג) מצאו את שיפוע המשיק ל-<span class="math">f</span> בנקודה <span class="math">x = 0</span> ואת משוואת המשיק.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) הפונקציה המעריכית מוגדרת לכל מספר, ולכן <span class="math">f(x) = x·eˣ</span> מוגדרת לכל <span class="math">x</span>. האסימפטוטה האופקית <span class="math">y = 0</span> נתונה בשאלה, ומשתמשים בה בסקיצה.<br>
+            (ב) בכלל המכפלה עם <span class="math">u = x, v = eˣ</span>: הנגזרת היא <span class="math">1·eˣ + x·eˣ = (1 + x)eˣ</span>. מכיוון ש-<span class="math">eˣ &gt; 0</span> תמיד, <span class="math">1 + x = 0</span> נותן <span class="math">x = -1</span>. מבחן סימן: משמאל ל-<span class="math">-1</span> הנגזרת שלילית (יורדת), מימין חיובית (עולה) - ולכן מינימום, ו-<span class="math">f(-1) = -1·e⁻¹ = -1/e ≈ -0.37</span>.<br>
+            (ג) שיפוע המשיק הוא הנגזרת בנקודה: <span class="math">(1 + 0)e⁰ = 1</span>. הנקודה היא <span class="math">(0, f(0)) = (0, 0)</span>, ולכן המשיק הוא <span class="math">y - 0 = 1·(x - 0)</span>, כלומר <span class="math">y = x</span>.
+            <div class="eo-final">(א) תחום כל <span class="math">x</span> · (ב) מינימום ב-<span class="math">(-1, -1/e ≈ -0.37)</span> · (ג) שיפוע <span class="math">1</span>, משיק <span class="math">y = x</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 4 · אינטגרל, שטח וחקירה לוגריתמית</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">(א) חשבו את <span class="math">∫₀¹ eˣ dx</span> והסבירו מדוע הוא שווה לשטח הכלוא בין הגרף של <span class="math">f(x) = eˣ</span> לציר <span class="math">x</span> (עגלו לשלוש ספרות). (ב) חשבו את <span class="math">∫₀¹ e<sup>2x</sup> dx</span> (עגלו לשלוש ספרות). (ג) נתונה <b><span class="math">g(x) = x - ln x</span></b>: מצאו את תחום ההגדרה ואת האסימפטוטה האנכית, גזרו בעזרת <span class="math">(ln x)' = 1/x</span>, מצאו את נקודת הקיצון והראו במבחן סימן שזהו מינימום.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) הפונקציה הקדומה של <span class="math">eˣ</span> היא <span class="math">eˣ</span>, ולכן <span class="math">∫₀¹ eˣ dx = e¹ - e⁰ = e - 1 ≈ 1.718</span>. מכיוון ש-<span class="math">eˣ &gt; 0</span> תמיד הגרף כולו מעל הציר, ולכן השטח שווה בדיוק לאינטגרל.<br>
+            (ב) עם מקדם בחזקה <span class="math">∫e<sup>2x</sup>dx = e<sup>2x</sup>/2 + c</span>, ולכן <span class="math">∫₀¹ e<sup>2x</sup> dx = e²/2 - e⁰/2 = (e² - 1)/2 ≈ 3.195</span>.<br>
+            (ג) ה-<span class="math">ln</span> מוגדר רק על מספר חיובי, ולכן התחום <span class="math">x &gt; 0</span> ויש אסימפטוטה אנכית <span class="math">x = 0</span>. הנגזרת היא <span class="math">1 - 1/x</span>, ו-<span class="math">1 - 1/x = 0</span> נותן <span class="math">x = 1</span>. מבחן סימן: משמאל (<span class="math">x = 0.5</span>) שלילית, מימין (<span class="math">x = 2</span>) חיובית - מינימום, ו-<span class="math">g(1) = 1 - ln 1 = 1</span>.
+            <div class="eo-final">(א) <span class="math">e - 1 ≈ 1.718</span> (שטח = אינטגרל כי <span class="math">eˣ &gt; 0</span>) · (ב) <span class="math">(e² - 1)/2 ≈ 3.195</span> · (ג) תחום <span class="math">x &gt; 0</span>, אנכית <span class="math">x = 0</span>, מינימום ב-<span class="math">(1, 1)</span>.</div>
+          </div>
+        </details>
+      </div>
+      <div class="eo-item">
+        <div class="eo-head"><span class="eo-num">שאלה 5 · גאומטריה ווקטורים במרחב</span><span class="eo-pts">10 נקודות</span></div>
+        <p class="eo-q">(א) נתונה תיבה שממדיה <b><span class="math">3 × 4 × 5</span></b>: מצאו את נפחה ואת אלכסון התיבה שלה (עגלו לשתי ספרות). (ב) נתונה פירמידה שבסיסה ריבוע צלע <b><span class="math">6</span></b> וגובהה <b><span class="math">10</span></b>: מצאו את נפחה. (ג) נתון הווקטור <b><span class="math">v = (2, 3, 6)</span></b>: מצאו את אורכו <span class="math">|v|</span>. (ד) נתונים <b><span class="math">u = (1, 2, 3)</span></b> ו-<b><span class="math">w = (2, -1, 0)</span></b>: חשבו את המכפלה הסקלרית <span class="math">u·w</span> וקבעו אם הם ניצבים.</p>
+        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
+          <div class="eo-model">
+            (א) נפח תיבה <span class="math">V = a·b·c = 3·4·5 = 60</span>. אלכסון התיבה <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">a² + b² + c²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16 + 25</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">50</span></span> ≈ 7.07</span>.<br>
+            (ב) שטח הבסיס <span class="math">6² = 36</span>, ולכן <span class="math">V = ⅓·36·10 = <span class="frac"><span class="fn">360</span><span class="fd">3</span></span> = 120</span>.<br>
+            (ג) <span class="math">|v| = <span class="rad"><span class="rad-s"></span><span class="rad-b">2² + 3² + 6²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">4 + 9 + 36</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">49</span></span> = 7</span>.<br>
+            (ד) <span class="math">u·w = 1·2 + 2·(-1) + 3·0 = 2 - 2 + 0 = 0</span>. המכפלה הסקלרית מתאפסת, ולכן הווקטורים ניצבים.
+            <div class="eo-final">(א) <span class="math">V = 60</span>, אלכסון <span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">50</span></span> ≈ 7.07</span> · (ב) <span class="math">V = 120</span> · (ג) <span class="math">|v| = 7</span> · (ד) <span class="math">u·w = 0</span> ⟵ ניצבים.</div>
+          </div>
+        </details>
+      </div>
+    </div></p>
+    <div class="worked">
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+      <div class="example glass-hover reveal">
+        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
+        <ol class="steps"></ol>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== לוח המשחק =====
        נבנה מבנק השאלות של הדף עצמו, ולכן קיים בכל דף ואינו יכול לסתור את מה שהדף מלמד.
        הלב אינו שעון עצר אלא מעקב שליטה: כל שאלה עולה בדרגה כשעונים עליה נכון ברצף,
@@ -1731,88 +1814,6 @@
         <svg viewBox="0 0 200 130"><line x1="20" y1="110" x2="180" y2="110" stroke="#c3ccda" stroke-width="2"/><rect x="34" y="36" width="20" height="74" rx="3" fill="#18C8FF"/><rect x="70" y="54" width="20" height="56" rx="3" fill="#18C8FF"/><rect x="106" y="72" width="20" height="38" rx="3" fill="#18C8FF"/><rect x="142" y="90" width="20" height="20" rx="3" fill="#18C8FF"/></svg>
         <div class="t">d &lt; 0</div>
         <div class="s"><span class="math">d &lt; 0</span>: הפרש שלילי - הסדרה יורדת והסכום קטן</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WORKED EXAMPLES -->
-  <section class="reveal" id="examples">
-    <h2>פרק ב - שאלות פתוחות (40 נקודות)</h2>
-    <p class="body">במבחן הזה ענו על <b>4 מתוך 5</b> השאלות (10 נקודות כל אחת). בכל שאלה פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על לחצו לפתרון המלא כדי לבדוק (מוצג פתרון מלא לכל חמש השאלות). כל המספרים והכללים מבוססים על תשעת דפי הלימוד של השנה בכיתה י״ב (4 יח״ל).
-    <div class="exam-open" dir="rtl">
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 1 · סדרות וסכום אינסופי</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">(א) בסדרה חשבונית נתון <b><span class="math">a₃ = 10</span></b> ו-<b><span class="math">a₇ = 22</span></b>. מצאו את ההפרש <span class="math">d</span> ואת האיבר הראשון <span class="math">a₁</span>, ואז את סכום עשרים האיברים הראשונים <span class="math">S₂₀</span>. (ב) בסדרה הנדסית <b><span class="math">a₁ = 3</span></b>, <b><span class="math">q = 2</span></b> מצאו את <span class="math">a₅</span> ואת <span class="math">S₅</span>. (ג) בסדרה הנדסית אינסופית <b><span class="math">a₁ = 8</span></b>, <b><span class="math">q = ¼</span></b> הסבירו מדוע הוא מתכנס ומצאו את סכומו <span class="math">S</span>.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) בין <span class="math">a₃</span> ל-<span class="math">a₇</span> יש <span class="math">7 - 3 = 4</span> קפיצות: <span class="math">d = (22 - 10)/4 = 3</span>, ולכן <span class="math">a₁ = a₃ - 2d = 10 - 6 = 4</span>. אז <span class="math">a₂₀ = 4 + 19·3 = 61</span> ו-<span class="math">S₂₀ = 20(4 + 61)/2 = 20·<span class="frac"><span class="fn">65</span><span class="fd">2</span></span> = 650</span>.<br>
-            (ב) <span class="math">a₅ = a₁·q⁴ = 3·2⁴ = 3·16 = 48</span>, ו-<span class="math">S₅ = a₁(q⁵ - 1)/(q - 1) = 3(32 - 1)/(2 - 1) = 3·31 = 93</span>.<br>
-            (ג) הסכום מתכנס כי <span class="math">|q| = ¼ &lt; 1</span>, ולכן <span class="math">S = a₁/(1 - q) = 8/(1 - ¼) = 8/(¾) = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.
-            <div class="eo-final">(א) <span class="math">d = 3, a₁ = 4, S₂₀ = 650</span> · (ב) <span class="math">a₅ = 48, S₅ = 93</span> · (ג) מתכנס, <span class="math">S = <span class="frac"><span class="fn">32</span><span class="fd">3</span></span> ≈ 10.67</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 2 · גדילה ודעיכה מעריכית</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">(א) אוכלוסייה מונה <b><span class="math">10,000</span></b> וגדלה ב-<b><span class="math">3%</span></b> לשנה. כתבו את המודל <span class="math">כמות = התחלתית · מקדם<sup>זמן</sup></span> וחשבו את הכמות אחרי <span class="math">5</span> שנים ואחרי <span class="math">10</span> שנים (עגלו לשלם). (ב) שתי משתלות: הראשונה <b><span class="math">100</span></b> צמחים בגדילה <b><span class="math">5%</span></b> לשבוע, השנייה <b><span class="math">80</span></b> צמחים בגדילה <b><span class="math">10%</span></b> לשבוע. כתבו את משוואת ההשוואה, כנסו אותה למקדם אחד, ומצאו אחרי כמה שבועות (מעוגל) הן משתוות.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) גדילה של <span class="math">3%</span> נותנת מקדם <span class="math">1 + <span class="frac"><span class="fn">3</span><span class="fd">100</span></span> = 1.03</span>, ולכן <span class="math">כמות = 10,000 · 1.03ᵗ</span>. אחרי <span class="math">5</span> שנים: <span class="math">10,000 · 1.03⁵ ≈ 10,000 · 1.1593 ≈ 11,593</span>. אחרי <span class="math">10</span> שנים: <span class="math">10,000 · 1.03¹⁰ ≈ 10,000 · 1.3439 ≈ 13,439</span>.<br>
-            (ב) משווים: <span class="math">100 · 1.05ⁿ = 80 · 1.10ⁿ</span>. מכנסים למקדם אחד: <span class="math">(<span class="frac"><span class="fn">1.10</span><span class="fd">1.05</span></span>)ⁿ = <span class="frac"><span class="fn">100</span><span class="fd">80</span></span></span>, כלומר <span class="math">1.0476ⁿ = 1.25</span>. פותרים עם לוגריתם: <span class="math">n = ln(1.25) / ln(1.0476) ≈ 4.8 ≈ 5</span> שבועות.
-            <div class="eo-final">(א) <span class="math">כמות = 10,000 · 1.03ᵗ</span>; אחרי 5 שנים <span class="math">≈ 11,593</span>, אחרי 10 שנים <span class="math">≈ 13,439</span> · (ב) <span class="math">1.0476ⁿ = 1.25</span> → <span class="math">n ≈ 5</span> שבועות.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 3 · חקירת פונקציה מעריכית ומשיק</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">נתונה הפונקציה <b><span class="math">f(x) = x·eˣ</span></b>. ידוע שלפונקציה יש אסימפטוטה אופקית <span class="math">y = 0</span>. (א) מהו תחום ההגדרה? (ב) גזרו את <span class="math">f</span> בכלל המכפלה, מצאו את שיעור ה-<span class="math">x</span> של נקודת הקיצון, וקבעו במבחן סימן אם זו מקסימום או מינימום, ומצאו את שיעור ה-<span class="math">y</span> שלה. (ג) מצאו את שיפוע המשיק ל-<span class="math">f</span> בנקודה <span class="math">x = 0</span> ואת משוואת המשיק.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) הפונקציה המעריכית מוגדרת לכל מספר, ולכן <span class="math">f(x) = x·eˣ</span> מוגדרת לכל <span class="math">x</span>. האסימפטוטה האופקית <span class="math">y = 0</span> נתונה בשאלה, ומשתמשים בה בסקיצה.<br>
-            (ב) בכלל המכפלה עם <span class="math">u = x, v = eˣ</span>: הנגזרת היא <span class="math">1·eˣ + x·eˣ = (1 + x)eˣ</span>. מכיוון ש-<span class="math">eˣ &gt; 0</span> תמיד, <span class="math">1 + x = 0</span> נותן <span class="math">x = -1</span>. מבחן סימן: משמאל ל-<span class="math">-1</span> הנגזרת שלילית (יורדת), מימין חיובית (עולה) - ולכן מינימום, ו-<span class="math">f(-1) = -1·e⁻¹ = -1/e ≈ -0.37</span>.<br>
-            (ג) שיפוע המשיק הוא הנגזרת בנקודה: <span class="math">(1 + 0)e⁰ = 1</span>. הנקודה היא <span class="math">(0, f(0)) = (0, 0)</span>, ולכן המשיק הוא <span class="math">y - 0 = 1·(x - 0)</span>, כלומר <span class="math">y = x</span>.
-            <div class="eo-final">(א) תחום כל <span class="math">x</span> · (ב) מינימום ב-<span class="math">(-1, -1/e ≈ -0.37)</span> · (ג) שיפוע <span class="math">1</span>, משיק <span class="math">y = x</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 4 · אינטגרל, שטח וחקירה לוגריתמית</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">(א) חשבו את <span class="math">∫₀¹ eˣ dx</span> והסבירו מדוע הוא שווה לשטח הכלוא בין הגרף של <span class="math">f(x) = eˣ</span> לציר <span class="math">x</span> (עגלו לשלוש ספרות). (ב) חשבו את <span class="math">∫₀¹ e<sup>2x</sup> dx</span> (עגלו לשלוש ספרות). (ג) נתונה <b><span class="math">g(x) = x - ln x</span></b>: מצאו את תחום ההגדרה ואת האסימפטוטה האנכית, גזרו בעזרת <span class="math">(ln x)' = 1/x</span>, מצאו את נקודת הקיצון והראו במבחן סימן שזהו מינימום.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) הפונקציה הקדומה של <span class="math">eˣ</span> היא <span class="math">eˣ</span>, ולכן <span class="math">∫₀¹ eˣ dx = e¹ - e⁰ = e - 1 ≈ 1.718</span>. מכיוון ש-<span class="math">eˣ &gt; 0</span> תמיד הגרף כולו מעל הציר, ולכן השטח שווה בדיוק לאינטגרל.<br>
-            (ב) עם מקדם בחזקה <span class="math">∫e<sup>2x</sup>dx = e<sup>2x</sup>/2 + c</span>, ולכן <span class="math">∫₀¹ e<sup>2x</sup> dx = e²/2 - e⁰/2 = (e² - 1)/2 ≈ 3.195</span>.<br>
-            (ג) ה-<span class="math">ln</span> מוגדר רק על מספר חיובי, ולכן התחום <span class="math">x &gt; 0</span> ויש אסימפטוטה אנכית <span class="math">x = 0</span>. הנגזרת היא <span class="math">1 - 1/x</span>, ו-<span class="math">1 - 1/x = 0</span> נותן <span class="math">x = 1</span>. מבחן סימן: משמאל (<span class="math">x = 0.5</span>) שלילית, מימין (<span class="math">x = 2</span>) חיובית - מינימום, ו-<span class="math">g(1) = 1 - ln 1 = 1</span>.
-            <div class="eo-final">(א) <span class="math">e - 1 ≈ 1.718</span> (שטח = אינטגרל כי <span class="math">eˣ &gt; 0</span>) · (ב) <span class="math">(e² - 1)/2 ≈ 3.195</span> · (ג) תחום <span class="math">x &gt; 0</span>, אנכית <span class="math">x = 0</span>, מינימום ב-<span class="math">(1, 1)</span>.</div>
-          </div>
-        </details>
-      </div>
-      <div class="eo-item">
-        <div class="eo-head"><span class="eo-num">שאלה 5 · גאומטריה ווקטורים במרחב</span><span class="eo-pts">10 נקודות</span></div>
-        <p class="eo-q">(א) נתונה תיבה שממדיה <b><span class="math">3 × 4 × 5</span></b>: מצאו את נפחה ואת אלכסון התיבה שלה (עגלו לשתי ספרות). (ב) נתונה פירמידה שבסיסה ריבוע צלע <b><span class="math">6</span></b> וגובהה <b><span class="math">10</span></b>: מצאו את נפחה. (ג) נתון הווקטור <b><span class="math">v = (2, 3, 6)</span></b>: מצאו את אורכו <span class="math">|v|</span>. (ד) נתונים <b><span class="math">u = (1, 2, 3)</span></b> ו-<b><span class="math">w = (2, -1, 0)</span></b>: חשבו את המכפלה הסקלרית <span class="math">u·w</span> וקבעו אם הם ניצבים.</p>
-        <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
-          <div class="eo-model">
-            (א) נפח תיבה <span class="math">V = a·b·c = 3·4·5 = 60</span>. אלכסון התיבה <span class="math">d = <span class="rad"><span class="rad-s"></span><span class="rad-b">a² + b² + c²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">9 + 16 + 25</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">50</span></span> ≈ 7.07</span>.<br>
-            (ב) שטח הבסיס <span class="math">6² = 36</span>, ולכן <span class="math">V = ⅓·36·10 = <span class="frac"><span class="fn">360</span><span class="fd">3</span></span> = 120</span>.<br>
-            (ג) <span class="math">|v| = <span class="rad"><span class="rad-s"></span><span class="rad-b">2² + 3² + 6²</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">4 + 9 + 36</span></span> = <span class="rad"><span class="rad-s"></span><span class="rad-b">49</span></span> = 7</span>.<br>
-            (ד) <span class="math">u·w = 1·2 + 2·(-1) + 3·0 = 2 - 2 + 0 = 0</span>. המכפלה הסקלרית מתאפסת, ולכן הווקטורים ניצבים.
-            <div class="eo-final">(א) <span class="math">V = 60</span>, אלכסון <span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">50</span></span> ≈ 7.07</span> · (ב) <span class="math">V = 120</span> · (ג) <span class="math">|v| = 7</span> · (ד) <span class="math">u·w = 0</span> ⟵ ניצבים.</div>
-          </div>
-        </details>
-      </div>
-    </div></p>
-    <div class="worked">
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
-      </div>
-      <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula"></span></div>
-        <ol class="steps"></ol>
       </div>
     </div>
   </section>
