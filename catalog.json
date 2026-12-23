@@ -1,10 +1,10 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-22T22:39:30.000Z",
+ "generated": "2026-12-23T00:14:20.000Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
- "total": 2302,
- "free": 1721,
+ "total": 2308,
+ "free": 1727,
  "paid": 581,
  "items": [
   {
@@ -27049,6 +27049,78 @@
    "access": "free",
    "track": "arabic",
    "url": "https://nadavkatz1.github.io/katzschool-lib/pages/arabic-g12-spoken-trips-jobs.html"
+  },
+  {
+   "slug": "math-g1-worksheet-maker",
+   "title": "מחולל דפי עבודה בחשבון לכיתה א׳",
+   "subject": "math",
+   "grade": "1",
+   "gradeTrack": "g1",
+   "kind": "worksheet",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g1-worksheet-maker.html"
+  },
+  {
+   "slug": "math-g2-worksheet-maker",
+   "title": "מחולל דפי עבודה בחשבון לכיתה ב׳",
+   "subject": "math",
+   "grade": "2",
+   "gradeTrack": "g2",
+   "kind": "worksheet",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g2-worksheet-maker.html"
+  },
+  {
+   "slug": "math-g3-worksheet-maker",
+   "title": "מחולל דפי עבודה בחשבון לכיתה ג׳",
+   "subject": "math",
+   "grade": "3",
+   "gradeTrack": "g3",
+   "kind": "worksheet",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g3-worksheet-maker.html"
+  },
+  {
+   "slug": "math-g4-worksheet-maker",
+   "title": "מחולל דפי עבודה בחשבון לכיתה ד׳",
+   "subject": "math",
+   "grade": "4",
+   "gradeTrack": "g4",
+   "kind": "worksheet",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g4-worksheet-maker.html"
+  },
+  {
+   "slug": "math-g5-worksheet-maker",
+   "title": "מחולל דפי עבודה בחשבון לכיתה ה׳",
+   "subject": "math",
+   "grade": "5",
+   "gradeTrack": "g5",
+   "kind": "worksheet",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g5-worksheet-maker.html"
+  },
+  {
+   "slug": "math-g6-worksheet-maker",
+   "title": "מחולל דפי עבודה בחשבון לכיתה ו׳",
+   "subject": "math",
+   "grade": "6",
+   "gradeTrack": "g6",
+   "kind": "worksheet",
+   "topic": null,
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/math-g6-worksheet-maker.html"
   }
  ]
 }
