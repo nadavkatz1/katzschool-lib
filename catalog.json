@@ -1,11 +1,11 @@
 {
  "schema": "katz-catalog-all/1",
- "generated": "2026-12-23T01:04:06.000Z",
+ "generated": "2026-12-23T03:39:18.000Z",
  "libUrl": "https://nadavkatz1.github.io/katzschool-lib/",
  "bagrutUrl": "https://nadavkatz1.github.io/katzschool-bagrut/",
  "total": 2314,
- "free": 1733,
- "paid": 581,
+ "free": 1739,
+ "paid": 575,
  "items": [
   {
    "slug": "english-g11-relative-whole-clause",
@@ -2033,8 +2033,9 @@
    "gradeTrack": "g4",
    "kind": "lesson",
    "topic": "השוואת שברים והנמקה",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-fractions-compare.html"
   },
   {
    "slug": "hebrew-g2-shoresh-mishpachat-milim",
@@ -2479,8 +2480,9 @@
    "gradeTrack": "g5",
    "kind": "lesson",
    "topic": "חיבור וחיסור שברים (מכנים שונים)",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-fraction-add-sub.html"
   },
   {
    "slug": "g5-decimal-add-sub",
@@ -2608,8 +2610,9 @@
    "gradeTrack": "g6",
    "kind": "lesson",
    "topic": "חילוק שברים והשבר ההפוך",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-divide-fractions.html"
   },
   {
    "slug": "hebrew-g3-chipus-bamilon",
@@ -10555,8 +10558,9 @@
    "gradeTrack": "g4",
    "kind": "practice",
    "topic": "השוואת שברים והנמקה",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g4-fractions-compare-practice.html"
   },
   {
    "slug": "hebrew-g2-shoresh-mishpachat-milim-practice",
@@ -10965,8 +10969,9 @@
    "gradeTrack": "g5",
    "kind": "practice",
    "topic": "חיבור וחיסור שברים (מכנים שונים)",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g5-fraction-add-sub-practice.html"
   },
   {
    "slug": "g5-decimal-add-sub-practice",
@@ -11082,8 +11087,9 @@
    "gradeTrack": "g6",
    "kind": "practice",
    "topic": "חילוק שברים והשבר ההפוך",
-   "access": "paid",
-   "track": "math"
+   "access": "free",
+   "track": "math",
+   "url": "https://nadavkatz1.github.io/katzschool-lib/pages/g6-divide-fractions-practice.html"
   },
   {
    "slug": "hebrew-g3-chipus-bamilon-practice",
