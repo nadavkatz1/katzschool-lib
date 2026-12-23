@@ -1848,12 +1848,12 @@
 
     // values differ from the test itself and are checked by half-year/make.js
     var ROWS = [
-      { kind:'choose', pre:'כמה זה', expr:'{1/5} + {3/10}', opts:['{1/2}','{4/15}'], answer:'{1/2}', post:'מכנה משותף עשר', example:true },
-      { kind:'choose', pre:'צמצמו', expr:'{15/35}', opts:['{5/7}','{3/7}'], answer:'{3/7}', post:'מחלקים בחמש' },
+      { kind:'choose', pre:'כמה זה', expr:'1/5 + 3/10', opts:['1/2','4/15'], answer:'1/2', post:'מכנה משותף עשר', example:true },
+      { kind:'choose', pre:'צמצמו', expr:'15/35', opts:['5/7','3/7'], answer:'3/7', post:'מחלקים בחמש' },
       { kind:'choose', pre:'כמה זה', expr:'3.2 + 1.45', opts:['1.77','4.65'], answer:'4.65', post:'נקודה מתחת לנקודה' },
       { kind:'choose', pre:'כמה זה', expr:'672 : 21', opts:['32','302'], answer:'32', post:'21 כפול 30 ועוד 21 כפול 2' },
       { kind:'choose', pre:'מי גדול יותר?', expr:'0.4 ? 0.39', opts:['0.39','0.4'], answer:'0.4', post:'משווים עשיריות' },
-      { kind:'choose', pre:'כתבו כמספר עשרוני', expr:'{7/25}', opts:['0.28','0.7'], answer:'0.28', post:'מרחיבים למאיות' }
+      { kind:'choose', pre:'כתבו כמספר עשרוני', expr:'7/25', opts:['0.28','0.7'], answer:'0.28', post:'מרחיבים למאיות' }
     ];
 
     var norm = function(s){ return String(s||'').trim().toLowerCase().replace(/\s+/g,' ').replace(/’/g,"'").replace(/[.?!]+$/,''); };
