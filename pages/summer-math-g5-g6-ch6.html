@@ -1364,7 +1364,20 @@
   /* chapter 6 lab: one L-shape, two routes to its area. Entrance is handled by the reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch6"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch6"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch6"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch6"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1373,10 +1386,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> חוברת קיץ · מסיימי כיתה ה׳</span>
+      <span class="badge">חוברת קיץ, מסיימי כיתה ה׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1388,13 +1401,13 @@
   <section class="hero" id="top">
     <span class="eyebrow"><a class="kicker-link" href="summer-math-g5-g6.html">חוברת קיץ</a> · פרק 6</span>
     <h1>שטחים, היקפים <span class="accent">ונפח</span></h1>
-    <p class="lede">זהו הפרק האחרון בחוברת, והוא בנוי סביב ארבע נוסחאות קצרות ומלכודת אחת גדולה. ה<b>היקף</b> הוא חיבור של אורכים, וה<b>שטח</b> הוא כפל שלהם - ולכן הם נמדדים ביחידות שונות ואינם עולים ויורדים יחד. במלבן השטח הוא <span class="math" dir="ltr">אורך × רוחב</span>, במקבילית <span class="math" dir="ltr">בסיס × גובה</span>, ובמשולש <span class="math" dir="ltr">בסיס × גובה : 2</span>. וה<b>מלכודת</b>: הגובה הוא תמיד הקו ה<b>מאונך</b>, ואף פעם לא הצלע הנטויה. אחר כך נפרק <b>צורות מורכבות</b> בשתי דרכים שמגיעות לאותה תשובה, ונחזור אל ה<b>נפח</b> של תיבה, שנלמד כבר בכיתה ד׳.<br>בפרק 18 שאלות בשלושה סטים, ועוד ארבע משימות פתוחות שבהן כותבים ומנמקים. לכל שאלה סגורה יש הסבר שנפתח מיד אחרי הבדיקה.<br><a class="booklet-back" href="summer-math-g5-g6.html">חזרה לשער החוברת</a></p>
+    <p class="lede">זהו הפרק האחרון בחוברת, והוא בנוי סביב ארבע נוסחאות קצרות ומלכודת אחת גדולה. ה<b>היקף</b> הוא חיבור של אורכים, וה<b>שטח</b> הוא כפל שלהם, ולכן הם נמדדים ביחידות שונות ואינם עולים ויורדים יחד. במלבן השטח הוא <span class="math" dir="ltr">אורך × רוחב</span>, במקבילית <span class="math" dir="ltr">בסיס × גובה</span>, ובמשולש <span class="math" dir="ltr">בסיס × גובה : 2</span>. וה<b>מלכודת</b>: הגובה הוא תמיד הקו ה<b>מאונך</b>, ואף פעם לא הצלע הנטויה. אחר כך נפרק <b>צורות מורכבות</b> בשתי דרכים שמגיעות לאותה תשובה, ונחזור אל ה<b>נפח</b> של תיבה, שנלמד כבר בכיתה ד׳.<br>בפרק 18 שאלות בשלושה סטים, ועוד ארבע משימות פתוחות שבהן כותבים ומנמקים. לכל שאלה סגורה יש הסבר שנפתח מיד אחרי הבדיקה.<br><a class="booklet-back" href="summer-math-g5-g6.html">חזרה לשער החוברת</a></p>
   </section>
 
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">הצלע הנטויה אינה הגובה.</span> במקבילית שהבסיס שלה <span class="math" dir="ltr">8</span> ס"מ, הצלע הנטויה <span class="math" dir="ltr">6</span> ס"מ והגובה אל הבסיס <span class="math" dir="ltr">5</span> ס"מ, יש בדיוק שני מספרים מפתים להכפיל. מי שלוקח את הצלע הנטויה מקבל <span class="math" dir="ltr">8 × 6 = 48</span>, ומי שלוקח את הגובה מקבל <span class="math" dir="ltr">8 × 5 = 40</span>. רק <span class="math" dir="ltr">40</span> נכון. הצלע הנטויה תמיד <b>ארוכה</b> מן הגובה, ולכן הטעות הזאת תמיד מנפחת את התשובה כלפי מעלה - וזה גם הסימן שמסגיר אותה.</p>
+      <p><span class="big">הצלע הנטויה אינה הגובה.</span> במקבילית שהבסיס שלה <span class="math" dir="ltr">8</span> ס"מ, הצלע הנטויה <span class="math" dir="ltr">6</span> ס"מ והגובה אל הבסיס <span class="math" dir="ltr">5</span> ס"מ, יש בדיוק שני מספרים מפתים להכפיל. מי שלוקח את הצלע הנטויה מקבל <span class="math" dir="ltr">8 × 6 = 48</span>, ומי שלוקח את הגובה מקבל <span class="math" dir="ltr">8 × 5 = 40</span>. רק <span class="math" dir="ltr">40</span> נכון. הצלע הנטויה תמיד <b>ארוכה</b> מן הגובה, ולכן הטעות הזאת תמיד מנפחת את התשובה כלפי מעלה, וזה גם הסימן שמסגיר אותה.</p>
     </div>
     <div class="arhook" id="arhook" aria-hidden="true">
       <div class="arhook-stage" dir="ltr">
@@ -1489,7 +1502,7 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>ארבע נוסחאות, שתי דרכים ויחידה אחת שצריך לשים לב אליה</h2>
-    <p class="body"><b>היקף</b> הוא אורך הקו שסוגר את הצורה, ולכן פשוט מחברים את כל הצלעות; במלבן קיצור הדרך הוא <span class="math" dir="ltr">2 × (אורך + רוחב)</span>. <b>שטח</b> הוא כמה משבצות יחידה נכנסות בפנים, ולכן <b>כופלים</b>: מלבן <span class="math" dir="ltr">אורך × רוחב</span>, מקבילית <span class="math" dir="ltr">בסיס × גובה</span>, ומשולש <span class="math" dir="ltr">בסיס × גובה : 2</span> - כי כל משולש הוא בדיוק חצי ממקבילית שיש לה אותו בסיס ואותו גובה. שתי הנוסחאות האחרונות מדברות על ה<b>גובה</b>, שהוא הקו המאונך לבסיס, ולא על הצלע הנטויה. את הנוסחאות אפשר גם להפוך: אם ידוע השטח ואחד המספרים, מחלקים ומוצאים את השני. ב<b>צורה מורכבת</b> יש שתי דרכים - <b>פירוק וחיבור</b>, שבה חותכים לצורות מוכרות ומחברים, ו<b>השלמה וחיסור</b>, שבה משלימים למלבן גדול ומחסרים את מה שהוספנו. שתיהן חייבות לתת אותה תשובה, ואם לא - יש טעות. ולבסוף <b>נפח</b>, שהוא כמה קוביות יחידה נכנסות בתוך גוף: בתיבה <span class="math" dir="ltr">אורך × רוחב × גובה</span>. שימו לב ליחידות: אורך בס"מ, שטח בסמ"ר, ונפח בסמ"ק.</p>
+    <p class="body"><b>היקף</b> הוא אורך הקו שסוגר את הצורה, ולכן פשוט מחברים את כל הצלעות; במלבן קיצור הדרך הוא <span class="math" dir="ltr">2 × (אורך + רוחב)</span>. <b>שטח</b> הוא כמה משבצות יחידה נכנסות בפנים, ולכן <b>כופלים</b>: מלבן <span class="math" dir="ltr">אורך × רוחב</span>, מקבילית <span class="math" dir="ltr">בסיס × גובה</span>, ומשולש <span class="math" dir="ltr">בסיס × גובה : 2</span>, כי כל משולש הוא בדיוק חצי ממקבילית שיש לה אותו בסיס ואותו גובה. שתי הנוסחאות האחרונות מדברות על ה<b>גובה</b>, שהוא הקו המאונך לבסיס, ולא על הצלע הנטויה. את הנוסחאות אפשר גם להפוך: אם ידוע השטח ואחד המספרים, מחלקים ומוצאים את השני. ב<b>צורה מורכבת</b> יש שתי דרכים - <b>פירוק וחיבור</b>, שבה חותכים לצורות מוכרות ומחברים, ו<b>השלמה וחיסור</b>, שבה משלימים למלבן גדול ומחסרים את מה שהוספנו. שתיהן חייבות לתת אותה תשובה, ואם לא - יש טעות. ולבסוף <b>נפח</b>, שהוא כמה קוביות יחידה נכנסות בתוך גוף: בתיבה <span class="math" dir="ltr">אורך × רוחב × גובה</span>. שימו לב ליחידות: אורך בס"מ, שטח בסמ"ר, ונפח בסמ"ק.</p>
 
     <div class="diagram-card reveal">
       <div class="cap">היקף מחבר, שטח כופל, ונפח כופל שלוש פעמים</div>
@@ -1674,16 +1687,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1786,8 +1799,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -1954,10 +1967,10 @@
       {type:'mc', text:'קופסה בצורת תיבה, ומידותיה 5 ס"מ, 4 ס"מ ו-3 ס"מ. מהו הנפח שלה?', options:['12 סמ"ק','20 סמ"ק','94 סמ"ק','60 סמ"ק'], correct:3, explain:'<span class="math" dir="ltr">5 × 4 × 3 = 60</span> סמ"ק. <span class="math" dir="ltr">94</span> הוא שטח הפנים של אותה תיבה, כלומר סכום ששת המלבנים שעוטפים אותה, וזה גודל אחר לגמרי.'},
       {type:'mc', text:'נפח תיבה הוא 72 סמ"ק, ושטח הבסיס שלה 24 סמ"ר. מה גובהה?', options:['48 ס"מ','24 ס"מ','3 ס"מ','1,728 ס"מ'], correct:2, explain:'<span class="math" dir="ltr">נפח = שטח הבסיס × גובה</span>, ולכן <span class="math" dir="ltr">72 : 24 = 3</span> ס"מ. <span class="math" dir="ltr">1,728</span> מתקבל מכפל במקום חילוק.'},
       {type:'mc', text:'קובייה שאורך כל מקצוע שלה 4 ס"מ. מהו הנפח שלה?', options:['16 סמ"ק','64 סמ"ק','12 סמ"ק','96 סמ"ק'], correct:1, explain:'בקובייה כל שלוש המידות שוות: <span class="math" dir="ltr">4 × 4 × 4 = 64</span> סמ"ק. <span class="math" dir="ltr">16</span> הוא שטח פאה אחת, ו-<span class="math" dir="ltr">96</span> הוא שטח הפנים של כל שש הפאות.'},
-      {type:'mc', text:'את שטחה של אותה צורה מורכבת אפשר לחשב בפירוק וחיבור או בהשלמה וחיסור. מה נכון?', options:['הפירוק מדויק יותר','ההשלמה מדויקת יותר','שתי הדרכים נותנות בדיוק אותה תוצאה, ולכן בוחרים את הנוחה יותר וגם בודקים באחת את השנייה','כל דרך מתאימה לצורה אחרת, ואי אפשר להחליף ביניהן'], correct:2, explain:'השטח של הצורה אינו תלוי בדרך שבה חישבנו אותו. לכן אם שתי הדרכים נותנות שתי תשובות שונות, יש טעות באחת מהן - וזו בדיקה חינם.'}
+      {type:'mc', text:'את שטחה של אותה צורה מורכבת אפשר לחשב בפירוק וחיבור או בהשלמה וחיסור. מה נכון?', options:['הפירוק מדויק יותר','ההשלמה מדויקת יותר','שתי הדרכים נותנות בדיוק אותה תוצאה, ולכן בוחרים את הנוחה יותר וגם בודקים באחת את השנייה','כל דרך מתאימה לצורה אחרת, ואי אפשר להחליף ביניהן'], correct:2, explain:'השטח של הצורה אינו תלוי בדרך שבה חישבנו אותו. לכן אם שתי הדרכים נותנות שתי תשובות שונות, יש טעות באחת מהן, וזו בדיקה חינם.'}
     ]},
     { title:'משימות פתוחות · כותבים ומנמקים', qs:[
-      {type:'open', text:'בחרו מידות למלבן ששטחו בדיוק 48 סמ"ר, וכתבו את ההיקף שלו. עכשיו בחרו מלבן <b>אחר</b> ששטחו גם הוא 48 סמ"ר, וכתבו את ההיקף שלו. מה יצא, ומה זה מלמד על הקשר בין שטח להיקף?', model:'למשל מלבן <span class="math" dir="ltr">8 × 6</span>: השטח <span class="math" dir="ltr">48</span> סמ"ר וההיקף <span class="math" dir="ltr">2 × (8 + 6) = 28</span> ס"מ. ומלבן <span class="math" dir="ltr">24 × 2</span>: גם כאן השטח <span class="math" dir="ltr">48</span> סמ"ר, אבל ההיקף <span class="math" dir="ltr">2 × (24 + 2) = 52</span> ס"מ. אותו שטח בדיוק, וההיקף כמעט כפול. המסקנה: שטח שווה אינו מבטיח היקף שווה. ככל שהמלבן נמתח ונעשה צר וארוך, ההיקף שלו גדל אף שהשטח לא זז - כי ההיקף מחבר אורכים והשטח כופל אותם.', criteria:['שני המלבנים באמת בעלי שטח 48 סמ"ר (בדקתם בכפל).','חישבתם את שני ההיקפים נכון.','אמרתם במפורש ששטח שווה אינו גורר היקף שווה, ולמה.'], explain:'כל זוג מספרים שמכפלתם 48 נותן מלבן מתאים, ולכל זוג כזה היקף משלו.'},
+      {type:'open', text:'בחרו מידות למלבן ששטחו בדיוק 48 סמ"ר, וכתבו את ההיקף שלו. עכשיו בחרו מלבן <b>אחר</b> ששטחו גם הוא 48 סמ"ר, וכתבו את ההיקף שלו. מה יצא, ומה זה מלמד על הקשר בין שטח להיקף?', model:'למשל מלבן <span class="math" dir="ltr">8 × 6</span>: השטח <span class="math" dir="ltr">48</span> סמ"ר וההיקף <span class="math" dir="ltr">2 × (8 + 6) = 28</span> ס"מ. ומלבן <span class="math" dir="ltr">24 × 2</span>: גם כאן השטח <span class="math" dir="ltr">48</span> סמ"ר, אבל ההיקף <span class="math" dir="ltr">2 × (24 + 2) = 52</span> ס"מ. אותו שטח בדיוק, וההיקף כמעט כפול. המסקנה: שטח שווה אינו מבטיח היקף שווה. ככל שהמלבן נמתח ונעשה צר וארוך, ההיקף שלו גדל אף שהשטח לא זז, כי ההיקף מחבר אורכים והשטח כופל אותם.', criteria:['שני המלבנים באמת בעלי שטח 48 סמ"ר (בדקתם בכפל).','חישבתם את שני ההיקפים נכון.','אמרתם במפורש ששטח שווה אינו גורר היקף שווה, ולמה.'], explain:'כל זוג מספרים שמכפלתם 48 נותן מלבן מתאים, ולכל זוג כזה היקף משלו.'},
       {type:'open', text:'ציירו או תארו במילים משולש ששטחו בדיוק 24 סמ"ר. מצאו <b>שלוש</b> אפשרויות שונות למידות הבסיס והגובה, והסבירו איך חיפשתם.', model:'<span class="math" dir="ltr">בסיס × גובה : 2 = 24</span>, ולכן <span class="math" dir="ltr">בסיס × גובה = 48</span>. מכאן החיפוש הוא פשוט: כל זוג מספרים שמכפלתם 48. שלוש אפשרויות: בסיס <span class="math" dir="ltr">8</span> וגובה <span class="math" dir="ltr">6</span>; בסיס <span class="math" dir="ltr">12</span> וגובה <span class="math" dir="ltr">4</span>; בסיס <span class="math" dir="ltr">16</span> וגובה <span class="math" dir="ltr">3</span>. בכל אחת מהן <span class="math" dir="ltr">48 : 2 = 24</span> סמ"ר. שימו לב שהמשולשים האלה נראים שונים מאוד זה מזה, ובכל זאת שטחם זהה.', criteria:['הכפלתם קודם את השטח ב-2 והגעתם למכפלה 48.','שלוש האפשרויות שונות באמת, ובכל אחת המכפלה היא 48.','הסברתם את השיטה, ולא רק רשמתם שלוש תשובות.'], explain:'החילוק ב-2 שבנוסחה הופך את החיפוש לחיפוש של זוג מספרים שמכפלתם <span class="math" dir="ltr">24 × 2 = 48</span>.'},
       {type:'open', text:'יוסי חישב שטח של מקבילית שהבסיס שלה 7 ס"מ, הגובה 4 ס"מ והצלע הנטויה 5 ס"מ, וקיבל 35 סמ"ר. איפה הוא טעה? הסבירו, ואמרו איך אפשר היה לדעת שהתשובה שלו גדולה מדי עוד לפני שבודקים את החישוב.', model:'יוסי הכפיל את הבסיס ב<b>צלע הנטויה</b> במקום בגובה: <span class="math" dir="ltr">7 × 5 = 35</span>. התשובה הנכונה היא <span class="math" dir="ltr">7 × 4 = 28</span> סמ"ר. איך אפשר היה לדעת מראש שהוא טעה כלפי מעלה? הצלע הנטויה תמיד ארוכה מן הגובה, כי הגובה הוא המרחק הישר והקצר ביותר בין שתי הצלעות המקבילות, והצלע הנטויה נוטה הצדה. לכן כל מי שמכפיל בצלע הנטויה מקבל בהכרח מספר גדול מן השטח האמיתי, ולעולם לא קטן ממנו.', criteria:['זיהיתם שהוא הכפיל בצלע הנטויה ולא בגובה.','כתבתם את התשובה הנכונה, 28 סמ"ר.','הסברתם שהצלע הנטויה ארוכה מן הגובה, ולכן הטעות תמיד מגדילה.'], explain:'הגובה הוא המרחק המאונך, והוא תמיד קצר מן הצלע הנטויה. לכן טעות כזאת מזוהה מיד לפי הכיוון שלה.'},
       {type:'open', text:'תיבה שנפחה 36 סמ"ק. כתבו שלוש אפשרויות שונות למידות שלה במספרים שלמים, ואז ענו: האם לכל שלוש האפשרויות יש גם אותו שטח פנים? נמקו.', model:'שלוש אפשרויות: <span class="math" dir="ltr">6 × 3 × 2</span>, <span class="math" dir="ltr">9 × 2 × 2</span> ו-<span class="math" dir="ltr">36 × 1 × 1</span> - בכל אחת המכפלה היא <span class="math" dir="ltr">36</span> סמ"ק. שטח הפנים שונה בהן לגמרי. הראשונה: <span class="math" dir="ltr">2 × (18 + 12 + 6) = 72</span> סמ"ר. השנייה: <span class="math" dir="ltr">2 × (18 + 18 + 4) = 80</span> סמ"ר. השלישית: <span class="math" dir="ltr">2 × (36 + 36 + 1) = 146</span> סמ"ר. המסקנה: נפח שווה אינו גורר שטח פנים שווה. ככל שהתיבה מתארכת ונעשית צרה, שטח הפנים גדל, ממש כפי שקורה להיקף של מלבן.', criteria:['בשלוש האפשרויות מכפלת שלוש המידות היא 36.','עניתם שלא, שטח הפנים אינו שווה.','הבאתם לפחות שני חישובים של שטח פנים שמראים את ההבדל.'], explain:'נפח כופל את שלוש המידות, ושטח פנים מחבר שישה מלבנים. אלה שני גדלים שונים, והם אינם נעים יחד.'}
@@ -2093,7 +2106,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2151,7 +2164,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2215,17 +2228,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2552,7 +2565,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3257,7 +3270,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

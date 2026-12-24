@@ -1356,7 +1356,20 @@
   /* chapter 4 lab: a dot plot the reader builds by clicking. Entrance is handled by the reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch4"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch4"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch4"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g5-g6-ch4"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1365,10 +1378,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> חוברת קיץ · מסיימי כיתה ה׳</span>
+      <span class="badge">חוברת קיץ, מסיימי כיתה ה׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1386,7 +1399,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">ממוצע 6, ואף אחד לא קיבל 6.</span> לשלושה ילדים יש <span class="math" dir="ltr">4</span> סוכריות לכל אחד, ולשלושה אחרים יש <span class="math" dir="ltr">8</span> לכל אחד. הכול יחד: <span class="math" dir="ltr">12 + 24 = 36</span> סוכריות בין שישה ילדים, כלומר <span class="math" dir="ltr">36 : 6 = 6</span>. הממוצע הוא <b>שש</b> - אבל אין בקבוצה אף ילד אחד שיש לו שש. הממוצע אינו מספר שמישהו קיבל; הוא הגובה שכולם היו מגיעים אליו אילו חילקו הכול מחדש בשווה.</p>
+      <p><span class="big">ממוצע 6, ואף אחד לא קיבל 6.</span> לשלושה ילדים יש <span class="math" dir="ltr">4</span> סוכריות לכל אחד, ולשלושה אחרים יש <span class="math" dir="ltr">8</span> לכל אחד. הכול יחד: <span class="math" dir="ltr">12 + 24 = 36</span> סוכריות בין שישה ילדים, כלומר <span class="math" dir="ltr">36 : 6 = 6</span>. הממוצע הוא <b>שש</b>, אבל אין בקבוצה אף ילד אחד שיש לו שש. הממוצע אינו מספר שמישהו קיבל; הוא הגובה שכולם היו מגיעים אליו אילו חילקו הכול מחדש בשווה.</p>
     </div>
     <div class="avhook" id="avhook" aria-hidden="true">
       <div class="avhook-stage" dir="ltr">
@@ -1666,16 +1679,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1778,8 +1791,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -2003,7 +2016,7 @@
       {type:'open', text:'בקבוצת כדורסל שיחקו חמישה שחקנים, והממוצע היה 12 נקודות לשחקן. כתבו חמש תוצאות אפשריות שבהן הקולע הטוב ביותר קלע בדיוק 20 נקודות, והסבירו איך בניתם אותן בלי לנסות ולנחש.', model:'למשל 20, 12, 10, 10 ו-8. בדיקה: <span class="math" dir="ltr">20 + 12 + 10 + 10 + 8 = 60</span>, ו-<span class="math" dir="ltr">60 : 5 = 12</span>. הדרך שבה בניתי: הממוצע קובע קודם כול את הסכום, <span class="math" dir="ltr">12 × 5 = 60</span> נקודות לכל הקבוצה יחד. מורידים את 20 הנקודות של הקולע הטוב, ונשארות <span class="math" dir="ltr">60 − 20 = 40</span> נקודות לארבעת השחקנים האחרים, כלומר <span class="math" dir="ltr">40 : 4 = 10</span> בממוצע לכל אחד מהם. מכאן קל: מפזרים סביב 10 בזוגות שמאזנים זה את זה, 12 שתיים מעל ו-8 שתיים מתחת, ובאמצע 10 ו-10. בסוף בודקים שאף אחד לא עבר את 20, כדי ש-20 באמת יישאר הגבוה ביותר.', criteria:['חמש התוצאות מסתכמות בדיוק ב-60.','אחת מהן היא 20, ואף אחת מהן אינה גדולה מ-20.','ההסבר עובר דרך הסכום 60, או דרך 40 הנקודות שנשארו לארבעת השחקנים, ולא דרך ניסוי וטעייה.'], explain:'הממוצע קובע רק את הסכום: <span class="math" dir="ltr">12 × 5 = 60</span>. אחרי שמקבעים 20 לשחקן אחד נשארות <span class="math" dir="ltr">40</span> נקודות לחלוקה חופשית בין ארבעה, ולכן יש כאן הרבה תשובות נכונות.'},
       {type:'open', text:'בטבלת שכיחויות של 24 נשאלים יש שלושה ערכים בלבד. כתבו שלוש שכיחויות אפשריות, ולצד כל אחת את השכיחות היחסית שלה. יש יותר מתשובה אחת נכונה.', model:'למשל 6, 8 ו-10. הסכום הוא 24, כפי שנדרש. השכיחויות היחסיות: <span class="frac"><span class="fn">6</span><span class="fd">24</span></span> שהוא <span class="frac"><span class="fn">1</span><span class="fd">4</span></span>, <span class="frac"><span class="fn">8</span><span class="fd">24</span></span> שהוא <span class="frac"><span class="fn">1</span><span class="fd">3</span></span>, ו-<span class="frac"><span class="fn">10</span><span class="fd">24</span></span> שהוא <span class="frac"><span class="fn">5</span><span class="fd">12</span></span>. אפשרות אחרת לגמרי: 12, 8 ו-4, ואז <span class="frac"><span class="fn">1</span><span class="fd">2</span></span>, <span class="frac"><span class="fn">1</span><span class="fd">3</span></span> ו-<span class="frac"><span class="fn">1</span><span class="fd">6</span></span>. שימו לב שבשני המקרים סכום השכיחויות היחסיות הוא שלם אחד.', criteria:['שלוש השכיחויות מסתכמות בדיוק ב-24.','לכל שכיחות כתבתם שבר של אותה שכיחות חלקי 24.','אם צמצמתם, הצמצום נכון - <span class="frac"><span class="fn">6</span><span class="fd">24</span></span> הוא <span class="frac"><span class="fn">1</span><span class="fd">4</span></span> ולא <span class="frac"><span class="fn">1</span><span class="fd">3</span></span>.'], explain:'סכום השכיחויות חייב להיות 24, וסכום השכיחויות היחסיות יוצא תמיד שלם אחד.'},
       {type:'open', text:'כתבו שתי קבוצות מספרים שונות לגמרי שבשתיהן אותו ממוצע בדיוק, אבל באחת המספרים קרובים זה לזה מאוד ובשנייה רחוקים מאוד. מה זה מלמד על מה שהממוצע <b>אינו</b> מספר לנו?', model:'הקבוצה הראשונה: 19, 20, 21. הסכום 60 והממוצע <span class="math" dir="ltr">60 : 3 = 20</span>. הקבוצה השנייה: 2, 20, 38. גם כאן הסכום 60 והממוצע 20. אותו ממוצע בדיוק, אבל בקבוצה הראשונה כולם צמודים זה לזה ובשנייה יש פער עצום בין הקטן לגדול. מכאן: הממוצע מספר לנו איפה מרכז הכובד של הנתונים, ולא מספר לנו כלום על הפיזור - כמה הנתונים רחוקים זה מזה.', criteria:['שתי הקבוצות באמת בעלות אותו ממוצע (בדקתם בחישוב).','באחת הפער בין הקטן לגדול קטן, ובשנייה הוא גדול.','אמרתם במפורש שהממוצע אינו מספר על הפיזור.'], explain:'שתי קבוצות עם אותו סכום ואותו מספר איברים יקבלו אותו ממוצע, גם אם הן נראות שונות לגמרי.'},
-      {type:'open', text:'רץ עבר את 6 הקילומטרים הראשונים בקצב של 5 דקות לקילומטר, ואת 6 הקילומטרים הבאים בקצב של 7 דקות לקילומטר. חבר טוען שהקצב הממוצע שלו הוא 6 דקות לקילומטר. האם הוא צודק? נמקו. ואז בדקו: מה היה קורה אילו רץ 6 ק"מ בקצב 5 ואחר כך 18 ק"מ בקצב 7?', model:'במקרה הראשון החבר צודק. הזמן הוא <span class="math" dir="ltr">6 × 5 = 30</span> דקות ועוד <span class="math" dir="ltr">6 × 7 = 42</span> דקות, יחד 72 דקות ל-12 ק"מ, כלומר <span class="math" dir="ltr">72 : 12 = 6</span> דקות לקילומטר. הוא צודק כאן רק מפני ששני המקטעים באורך שווה. במקרה השני: <span class="math" dir="ltr">6 × 5 = 30</span> דקות ועוד <span class="math" dir="ltr">18 × 7 = 126</span> דקות, יחד 156 דקות ל-24 ק"מ, כלומר <span class="math" dir="ltr">156 : 24 = 6.5</span> דקות לקילומטר - ולא 6. המקטע הארוך מושך את הממוצע לכיוונו.', criteria:['במקרה הראשון עניתם שהוא צודק, וחישבתם 72 דקות ל-12 ק"מ.','הנימוק אומר שזה עובד מפני ששני המקטעים שווים באורכם.','במקרה השני קיבלתם 6.5 דקות לקילומטר, ולא 6.'], explain:'ממוצע של שני קצבים שווה לאמצע שלהם רק כשהחלקים שווים. אחרת מחשבים סכום חלקי סך הכול.'}
+      {type:'open', text:'רץ עבר את 6 הקילומטרים הראשונים בקצב של 5 דקות לקילומטר, ואת 6 הקילומטרים הבאים בקצב של 7 דקות לקילומטר. חבר טוען שהקצב הממוצע שלו הוא 6 דקות לקילומטר. האם הוא צודק? נמקו. ואז בדקו: מה היה קורה אילו רץ 6 ק"מ בקצב 5 ואחר כך 18 ק"מ בקצב 7?', model:'במקרה הראשון החבר צודק. הזמן הוא <span class="math" dir="ltr">6 × 5 = 30</span> דקות ועוד <span class="math" dir="ltr">6 × 7 = 42</span> דקות, יחד 72 דקות ל-12 ק"מ, כלומר <span class="math" dir="ltr">72 : 12 = 6</span> דקות לקילומטר. הוא צודק כאן רק מפני ששני המקטעים באורך שווה. במקרה השני: <span class="math" dir="ltr">6 × 5 = 30</span> דקות ועוד <span class="math" dir="ltr">18 × 7 = 126</span> דקות, יחד 156 דקות ל-24 ק"מ, כלומר <span class="math" dir="ltr">156 : 24 = 6.5</span> דקות לקילומטר, ולא 6. המקטע הארוך מושך את הממוצע לכיוונו.', criteria:['במקרה הראשון עניתם שהוא צודק, וחישבתם 72 דקות ל-12 ק"מ.','הנימוק אומר שזה עובד מפני ששני המקטעים שווים באורכם.','במקרה השני קיבלתם 6.5 דקות לקילומטר, ולא 6.'], explain:'ממוצע של שני קצבים שווה לאמצע שלהם רק כשהחלקים שווים. אחרת מחשבים סכום חלקי סך הכול.'}
     ]}
   ];
 
@@ -2136,7 +2149,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2194,7 +2207,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2258,17 +2271,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2595,7 +2608,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3300,7 +3313,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

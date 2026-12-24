@@ -1384,7 +1384,20 @@
      No head-level choreography needed for the data-set dot-plot with live measures. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g10-4u-statistics"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g10-4u-statistics"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g10-4u-statistics"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g10-4u-statistics"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1393,10 +1406,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> מתמטיקה · י׳ · 4 יח״ל</span>
+      <span class="badge">מתמטיקה, י׳, 4 יח״ל</span>
       <span class="level-pill" title="רמת התכנית">4 יחידות</span>
     </div>
   </div>
@@ -1445,12 +1458,12 @@
   <!-- CONCEPTS -->
   <section class="reveal" id="concepts">
     <h2>מדדי המרכז ומדדי הפיזור</h2>
-    <p class="body">שישה מושגים שנותנים שליטה מלאה בכל טבלת נתונים, בדיוק כפי שהם נדרשים ב-4 יח״ל. חשבו כל אחד מהם על הדוגמה <span class="math">3, 5, 5, 7, 10</span> תוך כדי קריאה, ונסו לשנות נתון במעבדה שלמעלה כדי לראות מה משתנה.</p>
+    <p class="body">מה צריך לדעת בכל טבלת נתונים, לפי מה שנדרש ב-4 יח״ל. חשבו כל אחד מהם על הדוגמה <span class="math">3, 5, 5, 7, 10</span> תוך כדי קריאה, ונסו לשנות נתון במעבדה שלמעלה כדי לראות מה משתנה.</p>
     <div class="concepts">
       <div class="card glass-hover reveal">
         <span class="step">1</span>
         <h3>ממוצע (מרכז)</h3>
-        <p>הממוצע הוא סכום כל הנתונים חלקי כמותם: <span class="math">x̄ = <span class="frac"><span class="fn">Σx</span><span class="fd">n</span></span></span>. לדוגמה <span class="math">(3+5+5+7+10) : 5 = 30 : 5 = 6</span>. מטבלת שכיחויות מחשבים אותו כ<b>ממוצע משוקלל</b>: <span class="math">x̄ = <span class="frac"><span class="fn">Σ(x·f)</span><span class="fd">Σf</span></span></span>. זהו "מרכז הכובד" - והוא רגיש מאוד לערכים חריגים.</p>
+        <p>הממוצע הוא סכום כל הנתונים חלקי כמותם: <span class="math">x̄ = <span class="frac"><span class="fn">Σx</span><span class="fd">n</span></span></span>. לדוגמה <span class="math">(3+5+5+7+10) : 5 = 30 : 5 = 6</span>. מטבלת שכיחויות מחשבים אותו כ<b>ממוצע משוקלל</b>: <span class="math">x̄ = <span class="frac"><span class="fn">Σ(x·f)</span><span class="fd">Σf</span></span></span>. זהו "מרכז הכובד", והוא רגיש מאוד לערכים חריגים.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">2</span>
@@ -1585,7 +1598,7 @@
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">הנתונים: 3, 5, 5, 7, 10</span></div>
         <ol class="steps">
           <li><b>ממוצע:</b> מחברים ומחלקים ב-<span class="math">n = 5</span>: <span class="math">(3+5+5+7+10) : 5 = 30 : 5 = 6</span>.</li>
-          <li><b>שכיח וחציון:</b> הערך <span class="math">5</span> מופיע פעמיים - לכן השכיח הוא <span class="math">5</span>. הרשימה כבר מסודרת, והאמצעי (השלישי) הוא <span class="math">5</span> - זה החציון.</li>
+          <li><b>שכיח וחציון:</b> הערך <span class="math">5</span> מופיע פעמיים, לכן השכיח הוא <span class="math">5</span>. הרשימה כבר מסודרת, והאמצעי (השלישי) הוא <span class="math">5</span> - זה החציון.</li>
           <li><b>טווח:</b> <span class="math">10 − 3 = 7</span>.</li>
           <li><b>שונות:</b> סוטים מהממוצע 6, מעלים בריבוע ומחברים: <span class="math">(-3)² + (-1)² + (-1)² + 1² + 4² = 9+1+1+1+16 = 28</span>, ולכן <span class="math">σ² = <span class="frac"><span class="fn">28</span><span class="fd">5</span></span> = 5.6</span>.</li>
           <li><b>סטיית תקן:</b> שורש השונות: <span class="math">σ = <span class="rad"><span class="rad-s"></span><span class="rad-b">5.6</span></span> ≈ 2.37</span>.</li>
@@ -1609,7 +1622,7 @@
           <li><b>מזהים:</b> זו טבלת שכיחויות - כל ערך <span class="math">x</span> חוזר <span class="math">f</span> פעמים. סך הנתונים <span class="math">Σf = 3+2+5 = 10</span>.</li>
           <li><b>מכפילים ערך בשכיחות:</b> <span class="math">2·3 = 6</span>, <span class="math">4·2 = 8</span>, <span class="math">9·5 = 45</span>. סכום: <span class="math">Σ(x·f) = 6+8+45 = 59</span>.</li>
           <li><b>ממוצע משוקלל:</b> <span class="math">x̄ = <span class="frac"><span class="fn">59</span><span class="fd">10</span></span> = 5.9</span>.</li>
-          <li><b>שכיח:</b> השכיחות הגבוהה ביותר היא 5, אצל הערך <span class="math">9</span> - לכן השכיח הוא <span class="math">9</span>.</li>
+          <li><b>שכיח:</b> השכיחות הגבוהה ביותר היא 5, אצל הערך <span class="math">9</span>, לכן השכיח הוא <span class="math">9</span>.</li>
           <li class="result"><span class="res-lbl">התשובה</span> ממוצע משוקלל <span class="math">5.9</span>, שכיח <span class="math">9</span> (מתוך <span class="math">Σf = 10</span> נתונים).</li>
         </ol>
       </div>
@@ -1620,11 +1633,11 @@
   <section class="reveal" id="practice">
     <div class="practice-head">
       <div>
-        <h2 style="margin:0;">תרגול אינטראקטיבי</h2>
+        <h2 style="margin:0;">תרגול</h2>
       </div>
       <div class="score">ניקוד: <span class="s-num"><span id="scoreNum">0</span> / <span id="scoreTot">0</span></span></div>
     </div>
-    <p class="instr">תרגול מקיף בשלוש רמות: יסוד (חישוב ישיר של מדד בודד), יישום (טבלת שכיחויות, רבעונים והשוואת פיזור), ורמת בגרות (שאלה רב-שלבית שמשלבת מרכז ופיזור). פתרו סט, ועברו לסט הבא עם החצים. בשאלות עם הקלדה אפשר לפתוח מקלדת מתמטית, ובכל שלב את המחשבון של נדב כץ - כולל לשונית "פותר הסטטיסטיקה".</p>
+    <p class="instr">תרגול מקיף בשלוש רמות: יסוד (חישוב ישיר של מדד בודד), יישום (טבלת שכיחויות, רבעונים והשוואת פיזור), ורמת בגרות (שאלה רב-שלבית שמשלבת מרכז ופיזור). פתרו סט, ועברו לסט הבא עם החצים. בשאלות עם הקלדה אפשר לפתוח מקלדת מתמטית, ובכל שלב את המחשבון של נדב כץ, כולל לשונית "פותר הסטטיסטיקה".</p>
     <div id="quiz"></div>
   </section>
 
@@ -1644,16 +1657,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1827,8 +1840,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -2111,7 +2124,7 @@
   var sets = [
     { title:'יסוד - חישוב מדד בודד', qs:[
       {type:'num', text:'לנתונים <span class="math">3, 5, 5, 7, 10</span>: מהו הממוצע?', answer:6, explain:'<span class="math">(3+5+5+7+10) : 5 = 30 : 5 = 6</span>.', src:['דוגמת המאגר']},
-      {type:'num', text:'לנתונים <span class="math">3, 5, 5, 7, 10</span>: מהו השכיח?', answer:5, explain:'הערך <span class="math">5</span> מופיע פעמיים, כל השאר פעם אחת - לכן השכיח הוא 5.', src:['מאגר']},
+      {type:'num', text:'לנתונים <span class="math">3, 5, 5, 7, 10</span>: מהו השכיח?', answer:5, explain:'הערך <span class="math">5</span> מופיע פעמיים, כל השאר פעם אחת, לכן השכיח הוא 5.', src:['מאגר']},
       {type:'num', text:'לנתונים <span class="math">3, 5, 5, 7, 10</span>: מהו החציון?', answer:5, explain:'הרשימה מסודרת ויש 5 נתונים; האמצעי (השלישי) הוא 5.', src:['מאגר']},
       {type:'num', text:'לנתונים <span class="math">3, 5, 5, 7, 10</span>: מהו הטווח?', answer:7, explain:'<span class="math">מקסימום − מינימום = 10 − 3 = 7</span>.', src:['מאגר']},
       {type:'mc', text:'לנתונים <span class="math">3, 5, 5, 7, 10</span> חושב <span class="math">Σ(x − x̄)² = 28</span>. מהי ה<b>שונות</b>?', options:['<span class="math">28 : 5 = 5.6</span>','<span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">28 : 5</span></span> ≈ 2.37</span>','<span class="math">28</span>','<span class="math"><span class="rad"><span class="rad-s"></span><span class="rad-b">28</span></span> ≈ 5.29</span>'], correct:0, explain:'השונות היא ממוצע ריבועי הסטיות: <span class="math">σ² = 28 : 5 = 5.6</span>. סטיית התקן היא השורש שלה, <span class="math">≈ 2.37</span>.', src:['מאגר']},
@@ -2120,7 +2133,7 @@
     { title:'יישום - טבלת שכיחויות ורבעונים', qs:[
       {type:'num', text:'בטבלת שכיחויות: הערך 2 מופיע 3 פעמים, 4 מופיע פעמיים, ו-9 מופיע 5 פעמים. כמה נתונים יש בסך הכול?', answer:10, explain:'<span class="math">Σf = 3+2+5 = 10</span>.'},
       {type:'num', text:'לאותה טבלה (2×3, 4×2, 9×5): מהו הממוצע המשוקלל?', answer:5.9, explain:'<span class="math">Σ(x·f) = 6+8+45 = 59</span>, ולכן <span class="math">x̄ = 59 : 10 = 5.9</span>.'},
-      {type:'num', text:'לאותה טבלה (2×3, 4×2, 9×5): מהו השכיח?', answer:9, explain:'השכיחות הגבוהה ביותר היא 5, אצל הערך 9 - לכן השכיח הוא 9.'},
+      {type:'num', text:'לאותה טבלה (2×3, 4×2, 9×5): מהו השכיח?', answer:9, explain:'השכיחות הגבוהה ביותר היא 5, אצל הערך 9, לכן השכיח הוא 9.'},
       {type:'num', text:'לנתונים המסודרים <span class="math">2, 4, 4, 6, 8, 10, 12, 16</span>: מהו החציון (הרבעון השני)?', answer:7, explain:'כמות זוגית, ולכן ממוצע שני האמצעיים: <span class="math">(6+8) : 2 = 7</span>.'},
       {type:'num', text:'לאותם נתונים: מהו הרבעון התחתון <span class="math">Q<sub>1</sub></span>?', answer:4, explain:'<span class="math">Q<sub>1</sub></span> הוא החציון של המחצית התחתונה <span class="math">2, 4, 4, 6</span>: <span class="math">(4+4) : 2 = 4</span>.'},
       {type:'mc', text:'לשתי קבוצות אותו ממוצע. בקבוצה א׳ סטיית התקן 1.2 ובקבוצה ב׳ 4.5. מה נכון?', options:['לשתיהן אותו פיזור','נתוני ב׳ צפופים יותר סביב הממוצע','נתוני א׳ צפופים יותר סביב הממוצע','לא ניתן לדעת'], correct:2, explain:'סטיית תקן קטנה יותר משמעה פיזור קטן יותר - הנתונים צפופים יותר סביב הממוצע. לכן א׳.'}
@@ -2260,7 +2273,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2318,7 +2331,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2382,17 +2395,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2719,7 +2732,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3717,7 +3730,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

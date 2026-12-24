@@ -1369,7 +1369,20 @@
      (the ps-lab choose-worksheet). No head-level choreography needed. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g5-word-problems-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g5-word-problems-practice"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g5-word-problems-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g5-word-problems-practice"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1378,10 +1391,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> מתמטיקה · כיתה ה׳</span>
+      <span class="badge">מתמטיקה, כיתה ה׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1507,7 +1520,7 @@
       <div class="card glass-hover reveal">
         <span class="step">5</span>
         <h3>מספיק מידע?</h3>
-        <p>לפני שפותרים - בודקים שיש מה שצריך. "כמה שילם על 3 עטים?" - בלי מחיר עֵט <b>אי אפשר</b>. חסר מידע = אין תשובה.</p>
+        <p>לפני שפותרים - בודקים שיש מה שצריך. "כמה שילם על 3 עטים?", בלי מחיר עֵט <b>אי אפשר</b>. חסר מידע = אין תשובה.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
@@ -1614,7 +1627,7 @@
   <section class="reveal" id="lab">
     <div class="grapher">
       <div class="grapher-head">
-        <span class="title">מעבדת התרגול - בחרו את התשובה</span>
+        <span class="title">בחרו את התשובה</span>
         <span class="hint">בכל שורה זהו את הכלי הנכון (מאזניים, פי כמה, שאלה בכמה שלבים), חשבו, ובחרו את התשובה הנכונה - השורה הראשונה היא דוגמה פתורה</span>
       </div>
       <div class="grapher-body">
@@ -1648,16 +1661,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1760,8 +1773,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -1892,18 +1905,18 @@
       {type:'mc', text:'מאזניים מאוזנים: כדור גדול מול כדור קטן ומשקולת 400 גרם. הקטן שוקל 250 גרם. כמה שוקל הגדול?', options:['150 גרם','400 גרם','650 גרם','250 גרם'], correct:2, explain:'הכף מול הגדול נושאת כדור קטן ומשקולת: 250 + 400 = 650 גרם.'}
     ]},
     { title:'מתקדם - השוואה, מספיק מידע וחשיבה הפוכה', qs:[
-      {type:'mc', text:'בלי לחשב: מי גדול יותר, 30 × 7 או 30 × 8?', options:['30 × 7','הם שווים','אי אפשר לדעת בלי לחשב','30 × 8'], correct:3, explain:'אותו 30 מוכפל ביותר (8 > 7), אז 30 × 8 גדול יותר - בלי לכפול בכלל.'},
+      {type:'mc', text:'בלי לחשב: מי גדול יותר, 30 × 7 או 30 × 8?', options:['30 × 7','הם שווים','אי אפשר לדעת בלי לחשב','30 × 8'], correct:3, explain:'אותו 30 מוכפל ביותר (8 > 7), אז 30 × 8 גדול יותר, בלי לכפול בכלל.'},
       {type:'mc', text:'"רותם קנה 4 עפרונות. כמה שילם בסך הכול?" האם יש מספיק מידע כדי לפתור?', options:['כן - מספר העפרונות מספיק','לא - חסר מחיר עיפרון אחד','כן - לפי צבע העיפרון','כן - לפי שם החנות'], correct:1, explain:'מספר העפרונות ידוע (4), אבל בלי מחיר עיפרון אחד אי אפשר לחשב את הסכום - אין מספיק מידע.', src:['מאגר - שאלת מספיק מידע']},
-      {type:'mc', text:'בלי לחשב: מי גדול יותר, 12 × 5 או 12 × 5 + 12?', options:['12 × 5','12 × 5 + 12','הם שווים','אי אפשר לדעת'], correct:1, explain:'הימני הוא 12 × 5 ועוד עוד 12, אז הוא גדול יותר - בלי לחשב.'},
+      {type:'mc', text:'בלי לחשב: מי גדול יותר, 12 × 5 או 12 × 5 + 12?', options:['12 × 5','12 × 5 + 12','הם שווים','אי אפשר לדעת'], correct:1, explain:'הימני הוא 12 × 5 ועוד עוד 12, אז הוא גדול יותר, בלי לחשב.'},
       {type:'mc', text:'עץ גדל פי 4 והגיע לגובה 20 מ׳. מה היה גובהו קודם? (חשיבה הפוכה)', options:['5 מ׳','80 מ׳','24 מ׳','16 מ׳'], correct:0, explain:'חשיבה הפוכה: אם פי 4 נתן 20, אז המקורי = 20 : 4 = 5 מ׳.'},
       {type:'mc', text:'בכיתה 32 תלמידים, וכל תלמיד קנה כרטיס אחד להצגה. מה עוד צריך לדעת כדי למצוא כמה שילמה הכיתה בסך הכול?', options:['את שם ההצגה','את מספר הבנות בכיתה','את מחיר כרטיס אחד','אין צורך בעוד מידע'], correct:2, explain:'הסכום הוא מספר הכרטיסים כפול מחיר כרטיס אחד. בלי המחיר אי אפשר לחשב - חסר מידע.', src:['מאגר - מספיק מידע']},
       {type:'mc', text:'מאזניים מאוזנים: 2 כדורים גדולים שווים מול 8 קטנים שווים. פי כמה כבד גדול מקטן?', options:['פי 2','פי 8','פי 6','פי 4'], correct:3, explain:'2 גדולים = 8 קטנים, אז כדור גדול אחד = 4 קטנים → פי 4.'}
     ]},
     { title:'אתגר - הנמקה וזיהוי טעויות', qs:[
-      {type:'mc', text:'בלי לחשב: מי גדול יותר, 8 × 25 או 7 × 25?', options:['8 × 25','7 × 25','הם שווים','אי אפשר לדעת'], correct:0, explain:'אותו 25 מוכפל ביותר (8 > 7), אז 8 × 25 גדול יותר - בלי לכפול.'},
+      {type:'mc', text:'בלי לחשב: מי גדול יותר, 8 × 25 או 7 × 25?', options:['8 × 25','7 × 25','הם שווים','אי אפשר לדעת'], correct:0, explain:'אותו 25 מוכפל ביותר (8 > 7), אז 8 × 25 גדול יותר, בלי לכפול.'},
       {type:'mc', text:'משקל חתלתול גדל מ-200 גרם ל-1,000 גרם. דנה אמרה שהוא גדל "פי 800" כי 1,000 - 200 = 800. מה הטעות?', options:['אין טעות, פי 800 נכון','היא צריכה לחבר: 1,000 + 200','"פי כמה" זו חלוקה ולא חיסור: 1,000 : 200 = 5, כלומר פי 5','היא צריכה לכפול: 1,000 × 200'], correct:2, explain:'"פי כמה" זו חלוקה: 1,000 : 200 = 5, גדל פי 5. חיסור (1,000 - 200) עונה על "כמה יותר", לא "פי כמה". (זיהוי טעות - פעולה שגויה)'},
       {type:'mc', text:'לטיול הביאו 7 ארגזים, ובכל ארגז 6 בקבוקים, ועוד 2 ארגזים, ובכל ארגז 9 בקבוקים. גיל חישב 7 × 6 = 42 בקבוקים ועצר. מה הטעות?', options:['אין טעות, 42 נכון','הוא צריך לחבר את כל המספרים: 7 + 6 + 2 + 9','הוא צריך לכפול את כל המספרים: 7 × 6 × 2 × 9','הוא שכח את 2 הארגזים של 9: 42 + 2 × 9 = 42 + 18 = 60'], correct:3, explain:'צריך לספור גם את הארגזים השניים: 2 × 9 = 18, ובסך הכול 42 + 18 = 60 בקבוקים. גיל עצר אחרי שלב אחד. (זיהוי טעות - עצירה אחרי שלב אחד)'},
-      {type:'mc', text:'בלי לחשב: מי גדול יותר, 100 × 6 או 99 × 6 + 6?', options:['100 × 6 גדול יותר','הם שווים','99 × 6 + 6 גדול יותר','אי אפשר לדעת בלי לחשב'], correct:1, explain:'99 × 6 + 6 הוא 99 שישיות ועוד שישית = 100 שישיות = 100 × 6. אז הם שווים בדיוק - בלי לחשב.'},
+      {type:'mc', text:'בלי לחשב: מי גדול יותר, 100 × 6 או 99 × 6 + 6?', options:['100 × 6 גדול יותר','הם שווים','99 × 6 + 6 גדול יותר','אי אפשר לדעת בלי לחשב'], correct:1, explain:'99 × 6 + 6 הוא 99 שישיות ועוד שישית = 100 שישיות = 100 × 6. אז הם שווים בדיוק, בלי לחשב.'},
       {type:'mc', text:'מאזניים מאוזנים: 3 כדורים גדולים שווים מול 9 כדורים קטנים שווים. כל קטן 100 גרם. כמה שוקל כדור גדול אחד?', options:['100 גרם','900 גרם','300 גרם','150 גרם'], correct:2, explain:'3 גדולים = 9 קטנים, אז כדור גדול אחד = 3 קטנים. 3 × 100 = 300 גרם.'},
       {type:'mc', text:'רוצים לדעת פי כמה גדל משקלו של ילד מאז הלידה. איזה מידע דרוש?', options:['רק המשקל היום','גם משקל הלידה וגם המשקל היום','רק גובהו של הילד','שם בית החולים'], correct:1, explain:'"פי כמה" זו חלוקה של המשקל היום במשקל הלידה - צריך את שני המשקלים. חסר אחד מהם = אין מספיק מידע.', src:['מאגר - מספיק מידע']}
     ]}
@@ -2040,7 +2053,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2098,7 +2111,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2162,17 +2175,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2499,7 +2512,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3204,7 +3217,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

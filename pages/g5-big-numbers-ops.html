@@ -1354,7 +1354,20 @@
   /* grade-5 expression comparator: entrance handled by the reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g5-big-numbers-ops"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g5-big-numbers-ops"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g5-big-numbers-ops"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g5-big-numbers-ops"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1363,10 +1376,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> מתמטיקה · כיתה ה׳</span>
+      <span class="badge">מתמטיקה, כיתה ה׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1378,13 +1391,13 @@
   <section class="hero" id="top">
     <span class="eyebrow">דף לימוד</span>
     <h1>מספרים גדולים, <span class="accent">סדר פעולות</span> ואומדן</h1>
-    <p class="lede">לא כל שאלה צריך לפתור עד הסוף. לפעמים אפשר <b>להשוות שני ביטויים בלי לחשב</b> - למשל <span class="math" dir="ltr">45,890×6</span> מול <span class="math" dir="ltr">45,890×12 : 2</span> (שווים, כי <span class="math" dir="ltr">12 : 2 = 6</span>). לפעמים מספיק <b>אומדן</b>: <span class="math" dir="ltr">6,120×48</span> זה בערך <span class="math" dir="ltr">6,000×50 = 300,000</span>. וכשכן מחשבים - הולכים לפי <b>סדר הפעולות</b>: קודם כפל וחילוק, אחר כך חיבור וחיסור.</p>
+    <p class="lede">לא כל שאלה צריך לפתור עד הסוף. לפעמים אפשר <b>להשוות שני ביטויים בלי לחשב</b>, למשל <span class="math" dir="ltr">45,890×6</span> מול <span class="math" dir="ltr">45,890×12 : 2</span> (שווים, כי <span class="math" dir="ltr">12 : 2 = 6</span>). לפעמים מספיק <b>אומדן</b>: <span class="math" dir="ltr">6,120×48</span> זה בערך <span class="math" dir="ltr">6,000×50 = 300,000</span>. וכשכן מחשבים - הולכים לפי <b>סדר הפעולות</b>: קודם כפל וחילוק, אחר כך חיבור וחיסור.</p>
   </section>
 
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">להשוות - בלי לחשב.</span> מה גדול יותר: <span class="math" dir="ltr">45,890×6</span> או <span class="math" dir="ltr">45,890×12 : 2</span>? נראה ענק, אבל אין צורך במכפלה. שני הביטויים מתחילים מ<b>אותו מספר</b> - <span class="math" dir="ltr">45,890</span> - וב<b>ימין</b> <span class="math" dir="ltr">12 : 2</span> זה בדיוק <span class="math" dir="ltr">6</span>. אז שני הצדדים הם <b>אותה מכפלה בדיוק</b>: <span class="math" dir="ltr">45,890×6</span>. הסימן הוא <b>=</b>. חשבנו על <b>המבנה</b>, לא על התוצאה.</p>
+      <p><span class="big">להשוות, בלי לחשב.</span> מה גדול יותר: <span class="math" dir="ltr">45,890×6</span> או <span class="math" dir="ltr">45,890×12 : 2</span>? נראה ענק, אבל אין צורך במכפלה. שני הביטויים מתחילים מ<b>אותו מספר</b> - <span class="math" dir="ltr">45,890</span> - וב<b>ימין</b> <span class="math" dir="ltr">12 : 2</span> זה בדיוק <span class="math" dir="ltr">6</span>. אז שני הצדדים הם <b>אותה מכפלה בדיוק</b>: <span class="math" dir="ltr">45,890×6</span>. הסימן הוא <b>=</b>. חשבנו על <b>המבנה</b>, לא על התוצאה.</p>
     </div>
     <div class="xchook" id="xchook" aria-hidden="true">
       <div class="xchook-row" dir="ltr">
@@ -1408,7 +1421,7 @@
   <!-- CONCEPTS -->
   <section class="reveal" id="concepts">
     <h2>מה חשוב לדעת</h2>
-    <p class="body">שישה כלים קטנים שיהפכו אתכם לאלופי מספרים גדולים, סדר פעולות ואומדן.</p>
+    <p class="body">מה כדאי לזכור על מספרים גדולים, סדר פעולות ואומדן.</p>
     <div class="concepts">
       <div class="card glass-hover reveal">
         <span class="step">1</span>
@@ -1452,7 +1465,7 @@
           </div>
           <div class="cm-xwhy">12 : 2 = 6</div>
         </div>
-        <div class="t">שווים - בלי לחשב</div>
+        <div class="t">שווים, בלי לחשב</div>
         <div class="s"><span class="math" dir="ltr">45,890×6</span> מול <span class="math" dir="ltr">45,890×12 : 2</span> - שווים, כי <span class="math" dir="ltr">12 : 2 = 6</span></div>
       </div>
       <div class="mini">
@@ -1464,7 +1477,7 @@
           </div>
           <div class="cm-xwhy">8 &gt; 4</div>
         </div>
-        <div class="t">שמאל גדול - בלי לחשב</div>
+        <div class="t">שמאל גדול, בלי לחשב</div>
         <div class="s"><span class="math" dir="ltr">7,900×8</span> מול <span class="math" dir="ltr">7,900×4</span> - שמאל גדול, כי <span class="math" dir="ltr">8 &gt; 4</span> (אותו מספר מתחיל)</div>
       </div>
     </div>
@@ -1556,11 +1569,11 @@
     <p class="body">שלוש דוגמאות. שימו לב איך חושבים בכל אחת - מבנה, סדר, ואומדן.</p>
     <div class="worked">
       <div class="example glass-hover reveal">
-        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">איזה סימן יחס בין <span class="math" dir="ltr">45,890×6</span> לבין <span class="math" dir="ltr">45,890×12 : 2</span> - בלי לחשב?</span></div>
+        <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">איזה סימן יחס בין <span class="math" dir="ltr">45,890×6</span> לבין <span class="math" dir="ltr">45,890×12 : 2</span>, בלי לחשב?</span></div>
         <ol class="steps">
           <li>לא מחשבים את המכפלה הענקית - מסתכלים על <b>המבנה</b>.</li>
           <li>שני הביטויים מתחילים מאותו מספר: <span class="math" dir="ltr">45,890</span>.</li>
-          <li>בצד ימין: <span class="math" dir="ltr">12 : 2 = 6</span> - בדיוק כמו הגורם השני משמאל.</li>
+          <li>בצד ימין: <span class="math" dir="ltr">12 : 2 = 6</span>, בדיוק כמו הגורם השני משמאל.</li>
           <li>אז שני הצדדים הם <span class="math" dir="ltr">45,890×6</span> - אותה מכפלה בדיוק.</li>
           <li class="result"><span class="res-lbl">התשובה</span> <span class="math" dir="ltr">45,890×6 = 45,890×12 : 2</span>.</li>
         </ol>
@@ -1616,16 +1629,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1728,8 +1741,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -1869,7 +1882,7 @@
       {type:'mc', text:'לפי סדר הפעולות, כמה זה 8 + 12 : 4?', options:['5','11','20','44'], correct:1, explain:'קודם חילוק: 12 : 4=3, אחר כך 8+3=11.', src:['מאגר']},
       {type:'mc', text:'בביטוי 8 + 12 : 4 - איזו פעולה מחשבים ראשונה?', options:['את החיבור 8+12','משמאל לימין תמיד','את החילוק 12 : 4','לא משנה הסדר'], correct:2, explain:'כפל וחילוק קודמים לחיבור וחיסור, אז 12 : 4 קודם.', src:['מאגר']},
       {type:'mc', text:'כמה זה 20 − 6×3 לפי סדר הפעולות?', options:['42','2','14','54'], correct:1, explain:'קודם כפל: 6×3=18, אחר כך 20−18=2.'},
-      {type:'mc', text:'איזה סימן נכון בין 45,890×6 לבין 45,890×12 : 2 - בלי לחשב?', options:['גדול מ (>)','קטן מ (<)','אי אפשר לדעת','שווה (=)'], correct:3, explain:'12 : 2=6, אז שני הצדדים הם 45,890×6 - שווים בדיוק.', src:['מאגר']},
+      {type:'mc', text:'איזה סימן נכון בין 45,890×6 לבין 45,890×12 : 2, בלי לחשב?', options:['גדול מ (>)','קטן מ (<)','אי אפשר לדעת','שווה (=)'], correct:3, explain:'12 : 2=6, אז שני הצדדים הם 45,890×6 - שווים בדיוק.', src:['מאגר']},
       {type:'mc', text:'כמה זה 5×4 + 3 לפי סדר הפעולות?', options:['60','35','23','27'], correct:2, explain:'קודם כפל: 5×4=20, אחר כך 20+3=23.'},
       {type:'mc', text:'מה גובר על כל שאר הפעולות בביטוי?', options:['מה שבתוך הסוגריים','החיסור','החיבור','המספר הגדול ביותר'], correct:0, explain:'סוגריים תמיד קודם - מחשבים אותם לפני הכול.'}
     ]},
@@ -1882,12 +1895,12 @@
       {type:'mc', text:'חנות מכרה 3 טלפונים ב-2,990 ₪ כל אחד. אומדן להכנסה?', options:['בערך 900 ₪','בערך 90,000 ₪','בערך 9,000 ₪','בערך 900,000 ₪'], correct:2, explain:'2,990≈3,000, אז 3,000×3=9,000 ₪ בערך.'}
     ]},
     { title:'אתגר - השוואה והנמקה בלי לחשב', qs:[
-      {type:'mc', text:'איזה סימן בין 7,900×8 לבין 7,900×4 - בלי לחשב?', options:['אי אפשר לדעת','שמאל קטן (<)','שווה (=)','שמאל גדול (>)'], correct:3, explain:'אותו מספר מתחיל (7,900), ו-8>4, אז השמאל גדול יותר.'},
-      {type:'mc', text:'איזה סימן בין 3,200×10 לבין 3,200×5×2 - בלי לחשב?', options:['גדול מ (>)','שווה (=)','קטן מ (<)','אי אפשר לדעת'], correct:1, explain:'5×2=10, אז שני הצדדים הם 3,200×10 - שווים.'},
+      {type:'mc', text:'איזה סימן בין 7,900×8 לבין 7,900×4, בלי לחשב?', options:['אי אפשר לדעת','שמאל קטן (<)','שווה (=)','שמאל גדול (>)'], correct:3, explain:'אותו מספר מתחיל (7,900), ו-8>4, אז השמאל גדול יותר.'},
+      {type:'mc', text:'איזה סימן בין 3,200×10 לבין 3,200×5×2, בלי לחשב?', options:['גדול מ (>)','שווה (=)','קטן מ (<)','אי אפשר לדעת'], correct:1, explain:'5×2=10, אז שני הצדדים הם 3,200×10 - שווים.'},
       {type:'mc', text:'תלמיד כתב 6 + 10 : 2 = 8. איפה הטעות?', options:['אין טעות, 8 נכון','חילק לפני שחיבר - צריך 6+5=11','חיבר קודם 6+10 ואז חילק','כפל במקום לחלק'], correct:2, explain:'6+10 : 2: קודם 10 : 2=5, אחר כך 6+5=11. הוא חיבר קודם וקיבל 16 : 2=8 - שגוי.'},
       {type:'mc', text:'חישבת 6,120×48 וקיבלת 29,376. האומדן היה 300,000. מה זה אומר?', options:['כנראה נפלה טעות - רחוק מהאומדן','התשובה סבירה','האומדן שגוי','אי אפשר לבדוק'], correct:0, explain:'29,376 רחוק מאוד מ-300,000 (פי כ-10), אז כנראה נשמט אפס בחישוב. בדיקת היגיון תופסת את הטעות.'},
-      {type:'mc', text:'איזה סימן בין 500×12 לבין 500×6×2 - בלי לחשב?', options:['שווה (=)','קטן מ (<)','גדול מ (>)','אי אפשר לדעת'], correct:0, explain:'6×2=12, אז שני הצדדים הם 500×12 - שווים.'},
-      {type:'mc', text:'איזה סימן בין 8,400×9 לבין 8,400×18 : 2 - בלי לחשב?', options:['גדול מ (>)','קטן מ (<)','שווה (=)','אי אפשר לדעת'], correct:2, explain:'18 : 2=9, אז שני הצדדים הם 8,400×9 - שווים בדיוק.'}
+      {type:'mc', text:'איזה סימן בין 500×12 לבין 500×6×2, בלי לחשב?', options:['שווה (=)','קטן מ (<)','גדול מ (>)','אי אפשר לדעת'], correct:0, explain:'6×2=12, אז שני הצדדים הם 500×12 - שווים.'},
+      {type:'mc', text:'איזה סימן בין 8,400×9 לבין 8,400×18 : 2, בלי לחשב?', options:['גדול מ (>)','קטן מ (<)','שווה (=)','אי אפשר לדעת'], correct:2, explain:'18 : 2=9, אז שני הצדדים הם 8,400×9 - שווים בדיוק.'}
     ]}
   ];
 
@@ -2016,7 +2029,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2074,7 +2087,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2138,17 +2151,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2475,7 +2488,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3083,7 +3096,7 @@
   var charEl=document.getElementById('mascotChar');
   var closeBtn=document.getElementById('mascotClose');
   var tips={
-    top:'היי! בחרו שני ביטויים, גלגלו את הגורמים ואמדו את המכפלה - בלי לפתור עד הסוף.',
+    top:'היי! בחרו שני ביטויים, גלגלו את הגורמים ואמדו את המכפלה, בלי לפתור עד הסוף.',
     hook:'להשוות בלי לחשב: אותו מספר מתחיל, ו-12 : 2=6 - אז שני הצדדים שווים.',
     anatomy:'טיפ: קודם כפל וחילוק, אחר כך חיבור וחיסור. הסדר מבטיח תשובה אחת לכולם.',
     concepts:'זכרו: מבנה לפני תוצאה, ועיגול לפני מכפלה - האומדן שומר עליכם מטעויות.',
@@ -3180,7 +3193,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

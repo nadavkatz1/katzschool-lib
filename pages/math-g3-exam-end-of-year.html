@@ -1418,7 +1418,20 @@
   /* grade-3 end-of-year warm-up worksheet: entrance handled by the reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/math-g3-exam-end-of-year"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/math-g3-exam-end-of-year"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/math-g3-exam-end-of-year"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/math-g3-exam-end-of-year"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1427,10 +1440,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> מתמטיקה · כיתה ג׳</span>
+      <span class="badge">מתמטיקה, כיתה ג׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1542,7 +1555,7 @@
   <!-- WORKED EXAMPLES -->
   <section class="reveal" id="examples">
     <h2>פרק ב - שאלות פתוחות מכל נושאי השנה (40 נקודות)</h2>
-    <p class="body">ענו על חמש השאלות. כל שאלה נוגעת בנושא אחר מהשנה. פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן - ורק אז לחצו על "לחצו לפתרון המלא" כדי לבדוק. כל המספרים והכללים מבוססים על דפי הלימוד של כיתה ג׳.
+    <p class="body">ענו על חמש השאלות. כל שאלה נוגעת בנושא אחר מהשנה. פתרו בעצמכם על דף - צעד אחר צעד, בדיוק כמו במבחן, ורק אז לחצו על "לחצו לפתרון המלא" כדי לבדוק. כל המספרים והכללים מבוססים על דפי הלימוד של כיתה ג׳.
     <div class="exam-open" dir="rtl">
       <div class="eo-item">
         <div class="eo-head"><span class="eo-num">שאלה 1 · חילוק עם שארית</span><span class="eo-pts">8 נקודות</span></div>
@@ -1573,7 +1586,7 @@
         <p class="eo-q">חשבו וכתבו את שלבי הפתרון: (א) <b><span class="math">7 + 3 × 5</span></b> (ב) <b><span class="math">(7 + 3) × 5</span></b> (ג) <b><span class="math">24 : (2 + 4)</span></b>. מה למדנו מהשוואת (א) ל-(ב)?</p>
         <details class="ex-model"><summary>לחצו לפתרון המלא</summary>
           <div class="eo-model">
-            (א) סורקים את התור: אין סוגריים, אבל יש כפל - והוא קודם. <span class="math">3 × 5 = 15</span>, ואז <span class="math">7 + 15 = 22</span>.<br>
+            (א) סורקים את התור: אין סוגריים, אבל יש כפל, והוא קודם. <span class="math">3 × 5 = 15</span>, ואז <span class="math">7 + 15 = 22</span>.<br>
             (ב) עכשיו יש סוגריים, והם ראש הסדר. <span class="math">7 + 3 = 10</span>, ואז <span class="math">10 × 5 = 50</span>.<br>
             (ג) גם כאן הסוגריים ראשונים: <span class="math">2 + 4 = 6</span>, ואז <span class="math">24 : 6 = 4</span>.<br>
             המסקנה: אותם מספרים בדיוק, אבל הסוגריים שינו את התשובה מ-<span class="math">22</span> ל-<span class="math">50</span>. הסוגריים אינם קישוט - הם קובעים מי קודם.
@@ -1638,16 +1651,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1728,7 +1741,7 @@
   <!-- CONCEPTS -->
   <section class="reveal" id="concepts">
     <h2>שש כרטיסיות תזכורת לפני המבחן</h2>
-    <p class="body">תזכורת קצרה לכל נושאי המבחן - מספרים גדולים, חישוב במאונך, כפל וחילוק, סדר פעולות וסוגריים, מדידה וגאומטריה - בדיוק לפי דפי הלימוד של כיתה ג׳, לפני שניגשים לפרקי המבחן.</p>
+    <p class="body">תזכורת קצרה לכל נושאי המבחן - מספרים גדולים, חישוב במאונך, כפל וחילוק, סדר פעולות וסוגריים, מדידה וגאומטריה, לפי דפי הלימוד של כיתה ג׳, לפני שניגשים לפרקי המבחן.</p>
     <div class="concepts">
       <div class="card glass-hover reveal">
         <span class="step">1</span>
@@ -1873,8 +1886,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -2006,7 +2019,7 @@
       {type:'mc', text:'מחלקים <span class="math">29</span> ב-<span class="math">5</span> ומקבלים מנה ושארית. מהי השארית?', options:['<span class="math">4</span>','<span class="math">5</span>','<span class="math">9</span>','<span class="math">3</span>'], correct:0, explain:'הכפולה הגדולה ביותר של <span class="math">5</span> שלא עוברת את <span class="math">29</span> היא <span class="math">5 × 5 = 25</span>. המנה <span class="math">5</span>, והשארית <span class="math">29 - 25 = 4</span>. היא קטנה מהמחלק, אז עצרנו נכון.', src:['מאגר, כיתה ג - חילוק עם שארית']}
     ]},
     { title:'פרק א · סדר פעולות, אריזה בעשרות, סדרות, בעיות ונתונים', qs:[
-      {type:'mc', text:'כמה שווה <span class="math">20 - 12 : 4</span>?', options:['<span class="math">2</span>','<span class="math">3</span>','<span class="math">17</span>','<span class="math">18</span>'], correct:2, explain:'סורקים את התור: אין סוגריים, אבל יש חילוק - והוא קודם לחיסור. <span class="math">12 : 4 = 3</span>, ואז <span class="math">20 - 3 = 17</span>.', src:['מאגר, כיתה ג - סדר הפעולות']},
+      {type:'mc', text:'כמה שווה <span class="math">20 - 12 : 4</span>?', options:['<span class="math">2</span>','<span class="math">3</span>','<span class="math">17</span>','<span class="math">18</span>'], correct:2, explain:'סורקים את התור: אין סוגריים, אבל יש חילוק, והוא קודם לחיסור. <span class="math">12 : 4 = 3</span>, ואז <span class="math">20 - 3 = 17</span>.', src:['מאגר, כיתה ג - סדר הפעולות']},
       {type:'mc', text:'איפה צריך לשים סוגריים כדי שהתרגיל <span class="math">2 + 4 × 3</span> ייתן <span class="math">18</span>?', options:['<span class="math">(2 + 4) × 3</span>','<span class="math">2 + (4 × 3)</span>','לא צריך סוגריים כלל','אי אפשר לקבל <span class="math">18</span> מהמספרים האלה'], correct:0, explain:'עם סוגריים סביב החיבור: <span class="math">(2 + 4) × 3 = 6 × 3 = 18</span>. בלי סוגריים הכפל קודם ומתקבל <span class="math">2 + 12 = 14</span>, וסוגריים סביב הכפל לא משנים כלום.', src:['מאגר, כיתה ג - סוגריים משנים תשובה']},
       {type:'mc', text:'בחנות ארזו <span class="math">347</span> בלונים בשקיות שבכל אחת <span class="math">10</span> בלונים. כמה שקיות מלאות התקבלו?', options:['<span class="math">35</span>','<span class="math">34</span>','<span class="math">7</span>','<span class="math">340</span>'], correct:1, explain:'כל שקית בולעת עשרה בלונים בדיוק, אז השאלה היא כמה עשרות שלמות יש ב-<span class="math">347</span>. יש בו <span class="math">34</span> עשרות שלמות, כלומר <span class="math">34 × 10 = 340</span> בלונים ארוזים, ועוד <span class="math">7</span> בלונים שלא הספיקו לשקית נוספת.', src:['מאגר, כיתה ג - חילוק ב-10 וחילוק עם שארית']},
       {type:'mc', text:'השלימו את הסדרה: <span class="math">12, 14, 17, 21, ___</span>.', options:['<span class="math">25</span>','<span class="math">27</span>','<span class="math">24</span>','<span class="math">26</span>'], correct:3, explain:'בודקים את הקפיצות: <span class="math">+2</span>, אחר כך <span class="math">+3</span>, אחר כך <span class="math">+4</span>. כל קפיצה גדולה באחד מקודמתה, אז הבאה היא <span class="math">+5</span>: <span class="math">21 + 5 = 26</span>.', src:['מאגר, כיתה ג - סדרות עם קפיצות משתנות']},
@@ -2154,7 +2167,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2212,7 +2225,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2276,17 +2289,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2613,7 +2626,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3318,7 +3331,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

@@ -1384,7 +1384,20 @@
   /* hebrew claim-evaluator lab: entrance is handled by the standard reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g10-reading-evaluation"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g10-reading-evaluation"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g10-reading-evaluation"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g10-reading-evaluation"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1393,11 +1406,11 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> לשון · כיתה י׳</span>
-      <span class="level-pill" title="רמת התכנית">שלב ב · חטיבה עליונה</span>
+      <span class="badge">לשון, כיתה י׳</span>
+      <span class="level-pill" title="רמת התכנית">שלב ב, חטיבה עליונה</span>
     </div>
   </div>
 </header>
@@ -1451,7 +1464,7 @@
   <!-- CONCEPTS -->
   <section class="reveal" id="concepts">
     <h2>הערכה, ביסוס וטקסט בלתי-רציף</h2>
-    <p class="body">שישה מושגים שייתנו לכם שליטה בסוגי השאלה של ממד ההערכה ובקריאת טקסט בלתי-רציף - בדיוק לפי דרישות הבגרות בעברית בהבנה, הבעה ולשון.</p>
+    <p class="body">מה צריך לדעת בסוגי השאלה של ממד ההערכה ובקריאת טקסט בלתי-רציף, לפי דרישות הבגרות בעברית בהבנה, הבעה ולשון.</p>
     <div class="concepts">
       <div class="card glass-hover reveal">
         <span class="step">1</span>
@@ -1552,7 +1565,7 @@
       <div class="example glass-hover reveal">
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">טענה: "השביל לבדו גרם לעלייה במספר הרוכבים"</span></div>
         <ol class="steps">
-          <li><b>מה נאמר בכתוב?</b> פסקה א׳ והטבלה מראות שמספר הרוכבים <b>גדל משנה לשנה</b> מאז נסלל השביל - כלומר <b>מתאם בזמן</b>.</li>
+          <li><b>מה נאמר בכתוב?</b> פסקה א׳ והטבלה מראות שמספר הרוכבים <b>גדל משנה לשנה</b> מאז נסלל השביל, כלומר <b>מתאם בזמן</b>.</li>
           <li><b>מה הטענה מוסיפה?</b> היא קובעת קשר <b>סיבתי</b> בלעדי ("לבדו גרם"). אין במאמר מחקר שבודק זאת.</li>
           <li><b>ביסוס:</b> פסקה ג׳ עצמה מזכירה גורם נוסף, <b>העלאת תעריפי החניה</b> בשנה השלישית. הכותב משיב שהמספר עלה גם לפני כן, וזה מראה לכל היותר שהשביל תרם לעלייה, לא שהוא הגורם היחיד.</li>
           <li class="result"><span class="res-lbl">התשובה</span> הטענה <b>אינה מוצדקת</b> על סמך הכתוב - המאמר מציג מתאם וגורם נוסף, לא סיבה בלעדית.</li>
@@ -1583,7 +1596,7 @@
   <section class="reveal" id="practice">
     <div class="practice-head">
       <div>
-        <h2 style="margin:0;">תרגול אינטראקטיבי</h2>
+        <h2 style="margin:0;">תרגול</h2>
       </div>
       <div class="score">ניקוד: <span class="s-num"><span id="scoreNum">0</span> / <span id="scoreTot">0</span></span></div>
     </div>
@@ -1607,16 +1620,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1688,7 +1701,7 @@
     <button class="mascot-close" id="mascotClose" aria-label="הסתר">&times;</button>
     <p id="mascotTip"></p>
   </div>
-  <div class="mascot-char" id="mascotChar" role="img" aria-label="המורה למתמטיקה" title="נדב כץ">
+  <div class="mascot-char" id="mascotChar" role="img" aria-label="המורה ללשון" title="נדב כץ">
     <img class="mascot-photo" src="https://nadavkatz1.github.io/katzschool-lib/assets/8e916ef61b7da637.webp">
   </div>
 </div>
@@ -1722,8 +1735,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -1900,20 +1913,20 @@
       {type:'mc', text:'מה בודקת שאלת "האם הטענה מוצדקת? בססו על הכתוב"?', options:['אם הטענה נתמכת במה שכתוב בטקסט', 'אם הטענה ארוכה מספיק', 'אם הכותב מפורסם', 'אם הטענה כתובה יפה'], correct:0, explain:'שאלת הערכה בודקת אם הטענה נתמכת בכתוב - ודורשת ביסוס.', src:['מאגר §237']}
     ]},
     { title:'ניתוח והערכת טיעון (רמת ניתוח)', qs:[
-      {type:'mc', text:'בפסקה ג׳ כותב הכותב: "ברור לי שהשביל הוא שהביא את הרוכבים". האם המסקנה מוצדקת על סמך הכתוב?', options:['לא - כי אין במאמר עלייה כלל', 'כן - המאמר מביא מחקר שמוכיח שהשביל לבדו גרם לעלייה', 'לא במלואה - המאמר מראה עלייה במקביל לשביל ואף מזכיר גורם נוסף (העלאת תעריפי החניה), אך אינו מוכיח שהשביל לבדו גרם לה', 'כן - כי העלייה גדולה מאוד'], correct:2, explain:'הנתונים מראים מתאם בזמן. המאמר עצמו מזכיר את העלאת תעריפי החניה, ואין בו מחקר שמבודד את השפעת השביל. המסקנה חורגת מן הכתוב.', src:['מאגר §237 - הערכת טיעון']},
+      {type:'mc', text:'בפסקה ג׳ כותב הכותב: "ברור לי שהשביל הוא שהביא את הרוכבים". האם המסקנה מוצדקת על סמך הכתוב?', options:['לא, כי אין במאמר עלייה כלל', 'כן - המאמר מביא מחקר שמוכיח שהשביל לבדו גרם לעלייה', 'לא במלואה - המאמר מראה עלייה במקביל לשביל ואף מזכיר גורם נוסף (העלאת תעריפי החניה), אך אינו מוכיח שהשביל לבדו גרם לה', 'כן, כי העלייה גדולה מאוד'], correct:2, explain:'הנתונים מראים מתאם בזמן. המאמר עצמו מזכיר את העלאת תעריפי החניה, ואין בו מחקר שמבודד את השפעת השביל. המסקנה חורגת מן הכתוב.', src:['מאגר §237 - הערכת טיעון']},
       {type:'mc', text:'טענה: "העלייה במספר הרוכבים נמשכה לאורך כל חמש השנים". האם היא מוצדקת על סמך הכתוב?', options:['לא - המאמר לא מזכיר משך זמן', 'כן - בטבלה המספר בכל שנה גבוה מזה שבשנה שלפניה, בכל חמש השנים', 'לא - העלייה נעצרה בשנה השלישית', 'כן - אך רק בשנתיים האחרונות'], correct:1, explain:'500, 700, 900, 1,150, 1,400: בכל שנה יותר מבקודמתה. הטענה נתמכת בטבלה ובפסקה א׳.', src:['מאגר §237']},
       {type:'mc', text:'מדוע לא די לענות "הטענה מוצדקת" בלי דבר נוסף?', options:['כי חובה לבסס - להפנות למשפט או לנתון בטקסט', 'כי התשובה חייבת להיות ארוכה', 'כי אסור להסכים עם טענות', 'כי צריך לכתוב בכתב יד יפה'], correct:0, explain:'כל הערכה דורשת ביסוס: הפניה למשפט או לנתון בכתוב.', src:['מאגר §237']},
       {type:'mc', text:'ההבחנה בין "מתאם" ל"סיבתיות" קובעת שאם שני דברים קורים יחד...', options:['אי אפשר לתאר אותם בתרשים', 'בהכרח אחד גרם לשני', 'לא בהכרח אחד גרם לשני', 'הם אינם קשורים כלל'], correct:2, explain:'מתאם (קורים יחד) אינו מוכיח סיבתיות (אחד גרם לשני).', src:['מאגר §237']},
-      {type:'mc', text:'טענה: "כל תושבי העיר תומכים בסלילת שביל דרומי" (פסקה ה׳). האם היא מוצדקת על סמך הכתוב?', options:['לא - כי אין בעיר רוכבי אופניים', 'כן - כך כתוב במפורש, ולכן היא מבוססת', 'לא - אין במאמר סקר או נתון על עמדת התושבים, ובפסקה ד׳ אף מוזכרים מתנגדים', 'כן - כי העירייה מהססת'], correct:2, explain:'"כתוב במאמר" אינו "מבוסס": הקביעה על "כל התושבים" אינה נשענת על שום נתון, ופסקה ד׳ עצמה מביאה את מתנגדי השביל הדרומי.', src:['מאגר §237']},
+      {type:'mc', text:'טענה: "כל תושבי העיר תומכים בסלילת שביל דרומי" (פסקה ה׳). האם היא מוצדקת על סמך הכתוב?', options:['לא, כי אין בעיר רוכבי אופניים', 'כן - כך כתוב במפורש, ולכן היא מבוססת', 'לא - אין במאמר סקר או נתון על עמדת התושבים, ובפסקה ד׳ אף מוזכרים מתנגדים', 'כן, כי העירייה מהססת'], correct:2, explain:'"כתוב במאמר" אינו "מבוסס": הקביעה על "כל התושבים" אינה נשענת על שום נתון, ופסקה ד׳ עצמה מביאה את מתנגדי השביל הדרומי.', src:['מאגר §237']},
       {type:'mc', text:'התאימו: הטבלה, שבה כל מספר גדול מקודמו, מתאימה לתופעה...', options:['עלייה מתמדת במספר הרוכבים', 'מספר רוכבים קבוע', 'העדר רוכבים', 'ירידה במספר הרוכבים'], correct:0, explain:'מספרים עולים = עלייה מתמדת, התופעה שבפסקה א׳. הנימוק: מגמת המספרים.', src:['מאגר §238 - התאמת טבלה ותרשים']},
       {type:'mc', text:'איזו תשובה היא הסקה חוקית (נובעת מן הכתוב) ולא קפיצה מעבר לו?', options:['"הרוכבים החדשים צעירים מן הוותיקים"', '"השביל הפך את העיר לירוקה יותר"', '"לפחות חלק מן הרוכבים החדשים נסעו קודם ברכב פרטי"', '"בעוד שנה לא יישארו בעיר מכוניות"'], correct:2, explain:'מ"כ-40% סיפרו שעד אז נסעו... ברכב פרטי" נובע ש"לפחות חלק" נסעו קודם ברכב. השאר אינם מעוגנים בכתוב.', src:['מאגר §237']}
     ]},
     { title:'רמת בגרות (יישום ואתגר)', qs:[
-      {type:'mc', text:'תלמיד כתב: "המאמר מוכיח שהשביל הדרומי יפחית את מספר התאונות בעיר". הערכה נכונה של טענתו היא:', options:['מוצדקת - במאמר יש נתוני תאונות', 'אינה מוצדקת - אין במאמר שום נתון על תאונות; הכותב רק שואל שאלה רטורית ("האם נחכה לתאונה הראשונה?")', 'מוצדקת - כי ילדים רוכבים על הכביש', 'אינה מוצדקת - כי אין בעיר ילדים'], correct:1, explain:'שאלה רטורית היא אמצעי שכנוע ולא ראיה. אין במאמר נתון על תאונות, ולכן הטענה חורגת מן הכתוב.', src:['מאגר §237 - הערכת טיעון']},
+      {type:'mc', text:'תלמיד כתב: "המאמר מוכיח שהשביל הדרומי יפחית את מספר התאונות בעיר". הערכה נכונה של טענתו היא:', options:['מוצדקת - במאמר יש נתוני תאונות', 'אינה מוצדקת - אין במאמר שום נתון על תאונות; הכותב רק שואל שאלה רטורית ("האם נחכה לתאונה הראשונה?")', 'מוצדקת, כי ילדים רוכבים על הכביש', 'אינה מוצדקת, כי אין בעיר ילדים'], correct:1, explain:'שאלה רטורית היא אמצעי שכנוע ולא ראיה. אין במאמר נתון על תאונות, ולכן הטענה חורגת מן הכתוב.', src:['מאגר §237 - הערכת טיעון']},
       {type:'mc', text:'לפי הטבלה, איזו קביעה מבוססת?', options:['מספר הרוכבים נשאר קבוע', 'בשנה 3 היו פחות רוכבים מאשר בשנה 1', 'מספר הרוכבים ירד בין שנה 1 לשנה 5', 'מספר הרוכבים בשנה 5 גדול ביותר מפי שניים מזה שבשנה 1'], correct:3, explain:'פי שניים מ-500 הם 1,000, ו-1,400 גדול מ-1,000. הנתונים בטבלה מבססים זאת.', src:['מאגר §238 - קריאת טבלה']},
       {type:'mc', text:'איזו מן הטענות הבאות מוצדקת על סמך הכתוב בלבד?', options:['"האופניים מהירים מן הרכב בעיר"', '"מועצת העיר תאשר את השביל הדרומי"', '"רוב תושבי העיר רוכבים על אופניים"', '"מספר הרוכבים בשביל הצפוני גדל מאז נסלל"'], correct:3, explain:'רק "מספר הרוכבים בשביל הצפוני גדל מאז נסלל" נאמר בכתוב ונתמך בטבלה; השאר אינם מעוגנים במאמר.', src:['מאגר §237']},
       {type:'mc', text:'בשאלת "התאימו כל תרשים לתופעה והסבירו", מהו החלק שאסור להשמיט?', options:['לצייר מחדש את התרשים', 'ההסבר/הנימוק - מדוע מגמת הנתונים מתאימה לתופעה', 'לצבוע את העמודות', 'לספור את מספר המילים בטקסט'], correct:1, explain:'ההתאמה חייבת נימוק: להסביר מדוע מגמת הנתונים מתאימה לתופעה.', src:['מאגר §238']},
-      {type:'mc', text:'בפסקה ד׳ כותב הכותב: "רוכב אופניים שעוצר ליד חנות קונה בה בדיוק כמו נהג". מהי ההערכה הנכונה של הטענה?', options:['מבוססת - היא נשענת על הסקר שבפסקה ב׳', 'אינה מבוססת - המאמר אינו מביא שום נתון על קניות של רוכבים או של נהגים', 'מבוססת - כי הטבלה מראה עלייה', 'אינה רלוונטית לוויכוח'], correct:1, explain:'הסקר שבפסקה ב׳ עוסק באמצעי הנסיעה, והטבלה במספר הרוכבים. על קניות אין במאמר נתון, ולכן הטענה אינה מבוססת.', src:['מאגר §237']},
+      {type:'mc', text:'בפסקה ד׳ כותב הכותב: "רוכב אופניים שעוצר ליד חנות קונה בה בדיוק כמו נהג". מהי ההערכה הנכונה של הטענה?', options:['מבוססת - היא נשענת על הסקר שבפסקה ב׳', 'אינה מבוססת - המאמר אינו מביא שום נתון על קניות של רוכבים או של נהגים', 'מבוססת, כי הטבלה מראה עלייה', 'אינה רלוונטית לוויכוח'], correct:1, explain:'הסקר שבפסקה ב׳ עוסק באמצעי הנסיעה, והטבלה במספר הרוכבים. על קניות אין במאמר נתון, ולכן הטענה אינה מבוססת.', src:['מאגר §237']},
       {type:'mc', text:'איזו קביעה מבחינה נכון בין המידע המפורש למידע המוסק במאמר?', options:['"המספר גדל משנה לשנה" - מפורש; "לפחות חלק מן הרוכבים החדשים נסעו קודם ברכב" - מוסק', 'שניהם מוסקים', 'שניהם מפורשים, ואין במאמר מידע מוסק', '"המספר גדל משנה לשנה" - מוסק; "40% נסעו קודם ברכב" - מפורש'], correct:0, explain:'"גדל משנה לשנה" ו"כ-40%" כתובים במפורש; "לפחות חלק נסעו קודם ברכב" מוסק מן ה-40%.', src:['מאגר §237']}
     ]}
   ];
@@ -1935,7 +1948,7 @@
     1:'פסקה א׳ והטבלה - מה קרה למספר?',
     2:'פסקה א׳ - "המחבר את..."',
     3:'הנתון חל על מי? על הרוכבים החדשים.',
-    4:'לא רצף שורות - אלא תרשים/טבלה/גרף.',
+    4:'לא רצף שורות, אלא תרשים/טבלה/גרף.',
     5:'כל מספר גדול מקודמו = ?',
     6:'הערכה = נתמך בכתוב, לא "נכון בעולם".',
     7:'מתאם בזמן - ואיזה גורם נוסף מוזכר בפסקה ג׳?',
@@ -2044,7 +2057,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2102,7 +2115,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2166,17 +2179,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2503,7 +2516,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3111,7 +3124,7 @@
   var charEl=document.getElementById('mascotChar');
   var closeBtn=document.getElementById('mascotClose');
   var tips={
-    top:'היי! בחרו טענה וראו אם היא מבוססת על הכתוב - ואז התאימו את התרשים לתופעה.',
+    top:'היי! בחרו טענה וראו אם היא מבוססת על הכתוב, ואז התאימו את התרשים לתופעה.',
     hook:'זכרו: להבין זה לא מספיק - צריך להעריך אם הטענה נתמכת בכתוב.',
     anatomy:'טיפ: כל הערכה דורשת ביסוס - הצביעו על המשפט או הנתון בטקסט.',
     concepts:'שלושה מפתחות: הערכת טענה · הבחנה מתאם/סיבתיות · קריאת תרשים והתאמתו לתופעה.',
@@ -3208,7 +3221,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

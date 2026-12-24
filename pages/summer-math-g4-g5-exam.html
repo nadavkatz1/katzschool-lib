@@ -1376,7 +1376,20 @@
   /* בדיקה עצמית לפני המבדק: אין אנימציית כניסה נפרדת. האתחול כולו ב-lab.js. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g4-g5-exam"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g4-g5-exam"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g4-g5-exam"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g4-g5-exam"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1385,10 +1398,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> חוברת קיץ · מתמטיקה · ד׳ ← ה׳</span>
+      <span class="badge">חוברת קיץ, מתמטיקה, ד׳ ← ה׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1510,16 +1523,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1663,7 +1676,7 @@
         <div class="example-head"><span class="tag">דוגמה 3</span><span class="formula" dir="rtl">בלי לחשב עד הסוף: מה גדול יותר, <span class="frac"><span class="fn">3</span><span class="fd">4</span></span> מ-<span class="math" dir="ltr">80</span> או <span class="frac"><span class="fn">2</span><span class="fd">3</span></span> מ-<span class="math" dir="ltr">90</span>?</span></div>
         <ol class="steps">
           <li>קודם מסתכלים על השברים לבד: <span class="frac"><span class="fn">3</span><span class="fd">4</span></span> גדול מ-<span class="frac"><span class="fn">2</span><span class="fd">3</span></span>, אבל הכמות השנייה גדולה יותר.</li>
-          <li>כשגורם אחד גדל והשני קטן, אומדן לבדו אינו מכריע - וזה בדיוק המקרה שבו כדאי לחשב.</li>
+          <li>כשגורם אחד גדל והשני קטן, אומדן לבדו אינו מכריע, וזה בדיוק המקרה שבו כדאי לחשב.</li>
           <li><span class="frac"><span class="fn">3</span><span class="fd">4</span></span> מ-80: <span class="math" dir="ltr">80 : 4 = 20</span>, ואז <span class="math" dir="ltr">20 × 3 = 60</span>.</li>
           <li><span class="frac"><span class="fn">2</span><span class="fd">3</span></span> מ-90: <span class="math" dir="ltr">90 : 3 = 30</span>, ואז <span class="math" dir="ltr">30 × 2 = 60</span>.</li>
           <li class="result"><span class="res-lbl">התשובה</span> שניהם <span class="math" dir="ltr">60</span> בדיוק. שווים. אומדן הוא כלי מצוין, אבל צריך לדעת מתי הוא לא מספיק.</li>
@@ -1764,8 +1777,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -1854,7 +1867,7 @@
   var sets = [
     { title:'מקטע א · מספרים גדולים, ישר המספרים וחיבור וחיסור', qs:[
       {type:'mc', text:'במספר <span class="math" dir="ltr">407,265</span>, מהי ספרת <b>עשרות האלפים</b>?', options:['<span class="math" dir="ltr">4</span>','<span class="math" dir="ltr">0</span>','<span class="math" dir="ltr">7</span>','<span class="math" dir="ltr">2</span>'], correct:1, explain:'קוראים את הבתים מימין: 5 יחידות, 6 עשרות, 2 מאות, 7 אלפים, 0 עשרות אלפים, 4 מאות אלפים. <span class="math" dir="ltr">7</span> הוא ספרת האלפים, ו-<span class="math" dir="ltr">2</span> ספרת המאות.'},
-      {type:'mc', text:'איזה מהמספרים האלה הוא הגדול ביותר?', options:['<span class="math" dir="ltr">540,900</span>','<span class="math" dir="ltr">504,990</span>','<span class="math" dir="ltr">540,090</span>','<span class="math" dir="ltr">509,400</span>'], correct:0, explain:'לכולם שש ספרות, ולכן משווים משמאל. ספרת מאות האלפים 5 בכולם. בספרת עשרות האלפים: 4, 0, 4, 0 - ולכן שניים נופלים. בין <span class="math" dir="ltr">540,900</span> ל-<span class="math" dir="ltr">540,090</span> מכריעה ספרת המאות, 9 מול 0.'},
+      {type:'mc', text:'איזה מהמספרים האלה הוא הגדול ביותר?', options:['<span class="math" dir="ltr">540,900</span>','<span class="math" dir="ltr">504,990</span>','<span class="math" dir="ltr">540,090</span>','<span class="math" dir="ltr">509,400</span>'], correct:0, explain:'לכולם שש ספרות, ולכן משווים משמאל. ספרת מאות האלפים 5 בכולם. בספרת עשרות האלפים: 4, 0, 4, 0, ולכן שניים נופלים. בין <span class="math" dir="ltr">540,900</span> ל-<span class="math" dir="ltr">540,090</span> מכריעה ספרת המאות, 9 מול 0.'},
       {type:'mc', text:'על ישר המספרים סומנו <span class="math" dir="ltr">0</span> ו-<span class="math" dir="ltr">1,000,000</span>, והקטע ביניהם חולק לעשרה חלקים שווים. איזה מספר מסומן בסימון <b>השלישי</b> מן ההתחלה?', options:['<span class="math" dir="ltr">30,000</span>','<span class="math" dir="ltr">3,000</span>','<span class="math" dir="ltr">300,000</span>','<span class="math" dir="ltr">333,333</span>'], correct:2, explain:'כל חלק שווה ל-<span class="math" dir="ltr">1,000,000 : 10 = 100,000</span>, ולכן הסימון השלישי הוא <span class="math" dir="ltr">3 × 100,000 = 300,000</span>. <span class="math" dir="ltr">333,333</span> מתאים לחלוקה לשלושה חלקים ולא לעשרה.'},
       {type:'mc', text:'מהו הערך המספרי של המילה <b>שלום</b> לפי שיטת האלף-בית העברי?', options:['<span class="math" dir="ltr">346</span>','<span class="math" dir="ltr">370</span>','<span class="math" dir="ltr">336</span>','<span class="math" dir="ltr">376</span>'], correct:3, explain:'בשיטה הזאת אין ערך מקום, פשוט מחברים ערכי אותיות: <span class="math" dir="ltr">ש = 300</span>, <span class="math" dir="ltr">ל = 30</span>, <span class="math" dir="ltr">ו = 6</span>, <span class="math" dir="ltr">ם = 40</span>. יחד <span class="math" dir="ltr">300 + 30 + 6 + 40 = 376</span>. שימו לב שלמ״ם סופית אותו ערך כמו למ״ם רגילה.'},
       {type:'mc', text:'כמה זה <span class="math" dir="ltr">405,000 − 128,600</span>?', options:['<span class="math" dir="ltr">286,400</span>','<span class="math" dir="ltr">276,400</span>','<span class="math" dir="ltr">277,400</span>','<span class="math" dir="ltr">276,600</span>'], correct:1, explain:'מיישרים בתים ומחסרים עם הלוואה. בדיקה בחיבור, שהיא הדרך הבטוחה: <span class="math" dir="ltr">276,400 + 128,600 = 405,000</span>. מתאים בדיוק לנתון.'},
@@ -1889,7 +1902,7 @@
       {type:'open', text:'לדני <span class="math" dir="ltr">60</span> מדבקות ולתמר <span class="math" dir="ltr">45</span> מדבקות. דני נתן <span class="frac"><span class="fn">3</span><span class="fd">4</span></span> מן המדבקות שלו, ותמר נתנה <span class="frac"><span class="fn">4</span><span class="fd">5</span></span> משלה. מי מהם נתן יותר מדבקות? נסו קודם להכריע באומדן ונמקו, ורק אחר כך חשבו ובדקו.', model:'קודם האומדן, ושני הכיוונים מושכים בו. תמר נתנה שבר גדול יותר: ל-<span class="frac"><span class="fn">4</span><span class="fd">5</span></span> חסרה חמישית אחת כדי להיות שלם, ול-<span class="frac"><span class="fn">3</span><span class="fd">4</span></span> חסר רבע, והחמישית קטנה מן הרבע. אבל לדני יש מלכתחילה יותר מדבקות. שבר גדול יותר מתוך כמות קטנה יותר, ולכן האומדן לבדו אינו מכריע כאן, וזו כבר תשובה שווה משהו. בחישוב: דני נתן <span class="math" dir="ltr">60 : 4 = 15</span> ואז <span class="math" dir="ltr">15 × 3 = 45</span> מדבקות, ותמר נתנה <span class="math" dir="ltr">45 : 5 = 9</span> ואז <span class="math" dir="ltr">9 × 4 = 36</span> מדבקות. <span class="math" dir="ltr">45</span> גדול מ-<span class="math" dir="ltr">36</span>, ולכן דני נתן יותר. הלקח: אומדן טוב יודע גם לומר "כאן אני לא מספיק".', criteria:['לפני החישוב אמרתם משהו על שני הגורמים, גודל השבר וגודל הכמות.','חישבתם את שני החלקים נכון, וקיבלתם 45 מול 36.','ההכרעה הסופית שלכם היא שדני נתן יותר מדבקות.'], explain:'<span class="frac"><span class="fn">3</span><span class="fd">4</span></span> מ-60 הם 45, ו-<span class="frac"><span class="fn">4</span><span class="fd">5</span></span> מ-45 הם 36. דני נתן יותר, אף שהשבר שלו הוא הקטן מבין השניים.'},
       {type:'open', text:'בחרו מספר תלת-ספרתי משלכם. כתבו אותו במילים, כתבו אותו בשיטת האלף-בית העברי, ובדקו אם הוא מתחלק ב-3 ואם הוא מתחלק ב-9. הראו את הבדיקה.', model:'נניח שבחרתם <span class="math" dir="ltr">372</span>. במילים: שלוש מאות שבעים ושתיים. באותיות: <span class="math" dir="ltr">ש</span> היא 300, <span class="math" dir="ltr">ע</span> היא 70 ו-<span class="math" dir="ltr">ב</span> היא 2, ולכן שע״ב. הבדיקה: סכום הספרות <span class="math" dir="ltr">3 + 7 + 2 = 12</span>. <span class="math" dir="ltr">12</span> מתחלק ב-3, ולכן <span class="math" dir="ltr">372</span> מתחלק ב-3, ואכן <span class="math" dir="ltr">372 : 3 = 124</span>. <span class="math" dir="ltr">12</span> אינו מתחלק ב-9, ולכן <span class="math" dir="ltr">372</span> אינו מתחלק ב-9. כל מספר תלת-ספרתי אחר יעבוד בדיוק באותה דרך.', criteria:['הכתיבה במילים מתאימה למספר שבחרתם.','באותיות העבריות מחברתם ערכים, ולא השתמשתם בערך מקום.','חישבתם את סכום הספרות, ומכוחו הכרעתם על 3 ועל 9.'], explain:'שתי שיטות הכתיבה אינן מתחרות: בשיטה שלנו המקום קובע ערך, ובאלף-בית העברי לכל אות ערך קבוע ומחברים.'},
       {type:'open', text:'בלי לחשב במדויק, אמדו כמה זה <span class="math" dir="ltr">612 × 19</span> והסבירו איך הגעתם לאומדן. אחר כך חשבו במדויק, והשוו את השניים.', model:'אומדן: <span class="math" dir="ltr">612</span> קרוב ל-<span class="math" dir="ltr">600</span> ו-<span class="math" dir="ltr">19</span> קרוב ל-<span class="math" dir="ltr">20</span>, ולכן <span class="math" dir="ltr">600 × 20 = 12,000</span>. אפשר גם לומר לאיזה כיוון האומדן טועה: הקטנּו מעט את הגורם הראשון והגדלנו מעט את השני, ולכן הוא קרוב מאוד. את החישוב המדויק נוח לעשות דרך <span class="math" dir="ltr">612 × 20 = 12,240</span> ואז להוריד <span class="math" dir="ltr">612</span> אחד: <span class="math" dir="ltr">12,240 − 612 = 11,628</span>. הפער בין האומדן לתוצאה הוא <span class="math" dir="ltr">12,000 − 11,628 = 372</span>, והוא קטן מאוד ביחס לתוצאה עצמה, שהיא יותר מאחד עשר אלף. תפקיד האומדן אינו לדייק, אלא לתפוס תשובה מופרכת: מי שהיה מקבל <span class="math" dir="ltr">1,162</span> או <span class="math" dir="ltr">116,280</span> היה יודע מיד שמשהו לא בסדר.', criteria:['עיגלתם את שני הגורמים למספרים נוחים, ואמרתם לאילו.','האומדן שקיבלתם הוא בסביבות 12,000.','חישבתם במדויק וקיבלתם 11,628.','אמרתם משהו על הפער, ולא רק רשמתם שני מספרים.'], explain:'<span class="math" dir="ltr">600 × 20 = 12,000</span> מול <span class="math" dir="ltr">612 × 19 = 11,628</span>. האומדן קרוב, כי שני העיגולים היו קטנים.'},
-      {type:'open', text:'בשקית <span class="math" dir="ltr">8</span> גולות כחולות, <span class="math" dir="ltr">5</span> צהובות וגולה ירוקה אחת. דנה אומרת: "להוציא ירוקה זה בלתי אפשרי, כי יש רק אחת." האם היא צודקת? נמקו, והשתמשו במונחים <b>ודאי</b>, <b>אפשרי</b> ו<b>בלתי אפשרי</b>.', model:'דנה טועה, והטעות שלה היא בערבוב בין "בלתי אפשרי" לבין "פחות סביר". להוציא ירוקה הוא אירוע <b>אפשרי</b>: יש בשקית גולה ירוקה אחת, ולכן יש דרך אחת שזה יקרה, ודרך אחת מספיקה. הוא אמנם <b>פחות סביר</b> מלהוציא כחולה, כי יש 8 כחולות מול ירוקה אחת, אבל פחות סביר אינו בלתי אפשרי. אירוע בלתי אפשרי בשקית הזאת היה, למשל, להוציא גולה אדומה - כי אין בה אף אדומה. ואירוע ודאי בשקית הזאת הוא להוציא גולה כלשהי.', criteria:['הכרעתם שדנה טועה.','הסברתם שבלתי אפשרי פירושו שאין שום דרך, ולא "יש מעט".','הבאתם דוגמה לאירוע בלתי אפשרי ולאירוע ודאי מאותה שקית.'], explain:'"פחות סביר" ו"בלתי אפשרי" הם שני דברים שונים לגמרי, וזו הטעות הנפוצה ביותר בנושא הסיכויים.'}
+      {type:'open', text:'בשקית <span class="math" dir="ltr">8</span> גולות כחולות, <span class="math" dir="ltr">5</span> צהובות וגולה ירוקה אחת. דנה אומרת: "להוציא ירוקה זה בלתי אפשרי, כי יש רק אחת." האם היא צודקת? נמקו, והשתמשו במונחים <b>ודאי</b>, <b>אפשרי</b> ו<b>בלתי אפשרי</b>.', model:'דנה טועה, והטעות שלה היא בערבוב בין "בלתי אפשרי" לבין "פחות סביר". להוציא ירוקה הוא אירוע <b>אפשרי</b>: יש בשקית גולה ירוקה אחת, ולכן יש דרך אחת שזה יקרה, ודרך אחת מספיקה. הוא אמנם <b>פחות סביר</b> מלהוציא כחולה, כי יש 8 כחולות מול ירוקה אחת, אבל פחות סביר אינו בלתי אפשרי. אירוע בלתי אפשרי בשקית הזאת היה, למשל, להוציא גולה אדומה, כי אין בה אף אדומה. ואירוע ודאי בשקית הזאת הוא להוציא גולה כלשהי.', criteria:['הכרעתם שדנה טועה.','הסברתם שבלתי אפשרי פירושו שאין שום דרך, ולא "יש מעט".','הבאתם דוגמה לאירוע בלתי אפשרי ולאירוע ודאי מאותה שקית.'], explain:'"פחות סביר" ו"בלתי אפשרי" הם שני דברים שונים לגמרי, וזו הטעות הנפוצה ביותר בנושא הסיכויים.'}
     ]}
   ];
 
@@ -2029,7 +2042,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2087,7 +2100,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2151,17 +2164,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2488,7 +2501,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3193,7 +3206,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

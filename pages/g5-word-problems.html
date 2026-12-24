@@ -1335,7 +1335,20 @@
   /* grade-5 balance-scale reasoning: entrance handled by the reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g5-word-problems"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g5-word-problems"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g5-word-problems"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g5-word-problems"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1344,10 +1357,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> מתמטיקה · כיתה ה׳</span>
+      <span class="badge">מתמטיקה, כיתה ה׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1421,7 +1434,7 @@
       <div class="card glass-hover reveal">
         <span class="step">5</span>
         <h3>מספיק מידע?</h3>
-        <p>לפני שפותרים - בודקים אם יש מה שצריך. "כמה שילם על 3 עטים?" - בלי מחיר עֵט <b>אי אפשר</b>. חסר מידע = אין תשובה.</p>
+        <p>לפני שפותרים - בודקים אם יש מה שצריך. "כמה שילם על 3 עטים?", בלי מחיר עֵט <b>אי אפשר</b>. חסר מידע = אין תשובה.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">6</span>
@@ -1633,16 +1646,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שליטה</div>
+          <div class="gm-ring-lbl">כבר יודעים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חדש</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בלימוד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בחזרה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שולט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לומדים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוזרים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יודעים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -1676,7 +1689,7 @@
       <ul>
         <li><span class="tick">1</span><span><b>מאזניים מאוזנים:</b> שתי הכפות שוות - אפשר להסיק משקל נעלם בלי לשקול.</span></li>
         <li><span class="tick">2</span><span><b>פי כמה:</b> מחלקים חדש בישן. "יותר" זה חיסור, "פי" זה חלוקה.</span></li>
-        <li><span class="tick">3</span><span><b>שאלה רב-שלבית:</b> מפרקים לצעדים - מה מחשבים קודם ומה אחר כך - ובסוף בודקים שהתשובה מתאימה לכל הנתונים.</span></li>
+        <li><span class="tick">3</span><span><b>שאלה רב-שלבית:</b> מפרקים לצעדים - מה מחשבים קודם ומה אחר כך, ובסוף בודקים שהתשובה מתאימה לכל הנתונים.</span></li>
         <li><span class="tick">4</span><span><b>השוואה בלי לחשב:</b> לפעמים ההיגיון מספיק כדי לדעת מי גדול.</span></li>
         <li><span class="tick">5</span><span><b>מספיק מידע ואומדן:</b> בודקים שיש מה שצריך, אומדים לפני ובודקים היגיון אחרי.</span></li>
       </ul>
@@ -1745,8 +1758,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -1865,9 +1878,9 @@
       {type:'mc', text:'לטיול יצאו 30 תלמידים, 2 מורות ו-3 מלווים. הכניסה לפארק עלתה 15 שקלים לכל אחד. כמה עלו כל הכניסות?', options:['525 שקלים','450 שקלים','50 שקלים','480 שקלים'], correct:0, explain:'כל המשתתפים: 30 + 2 + 3 = 35. הכניסות: 35 × 15 = 525 שקלים.', src:['ציוני דרך, כיתה ה: שאלות רב-שלביות']}
     ]},
     { title:'אתגר - השוואה, מספיק מידע וחשיבה הפוכה', qs:[
-      {type:'mc', text:'בלי לחשב: מי גדול יותר, 25 × 8 או 25 × 9?', options:['25 × 8','25 × 9','הם שווים','אי אפשר לדעת בלי לחשב'], correct:1, explain:'אותו 25 מוכפל ביותר (9 > 8), אז 25 × 9 גדול - בלי לכפול בכלל.'},
+      {type:'mc', text:'בלי לחשב: מי גדול יותר, 25 × 8 או 25 × 9?', options:['25 × 8','25 × 9','הם שווים','אי אפשר לדעת בלי לחשב'], correct:1, explain:'אותו 25 מוכפל ביותר (9 > 8), אז 25 × 9 גדול, בלי לכפול בכלל.'},
       {type:'mc', text:'"דני קנה 3 מחברות. כמה שילם בסך הכול?" האם יש מספיק מידע כדי לפתור?', options:['כן - מספר המחברות מספיק','כן - לפי צבע המחברת','כן - לפי שם החנות','לא - חסר מחיר מחברת אחת'], correct:3, explain:'מספר המחברות ידוע (3), אבל בלי מחיר מחברת אחת אי אפשר לחשב את הסכום - אין מספיק מידע.', src:['מאגר - שאלת מספיק מידע']},
-      {type:'mc', text:'בלי לחשב: מי גדול יותר, 14 × 6 או 14 × 6 + 14?', options:['14 × 6','14 × 6 + 14','הם שווים','אי אפשר לדעת'], correct:1, explain:'הביטוי הימני הוא הראשון ועוד 14, אז הוא גדול יותר - בלי לחשב.'},
+      {type:'mc', text:'בלי לחשב: מי גדול יותר, 14 × 6 או 14 × 6 + 14?', options:['14 × 6','14 × 6 + 14','הם שווים','אי אפשר לדעת'], correct:1, explain:'הביטוי הימני הוא הראשון ועוד 14, אז הוא גדול יותר, בלי לחשב.'},
       {type:'mc', text:'גדי גדל פי 3 והגיע ל-30 ק"ג. כמה שקל קודם? (חשיבה הפוכה)', options:['10 ק"ג','27 ק"ג','33 ק"ג','90 ק"ג'], correct:0, explain:'אם פי 3 נתן 30, אז המקורי = 30 : 3 = 10 ק"ג.'},
       {type:'mc', text:'מאזניים מאוזנים: 2 כדורים גדולים שווים מול 6 קטנים שווים. פי כמה כבד גדול מקטן?', options:['אי אפשר לדעת','פי 2','פי 3','פי 6'], correct:2, explain:'2 גדולים = 6 קטנים, אז כדור גדול אחד = 3 קטנים → פי 3.'},
       {type:'mc', text:'32 תלמידים נוסעים לטיול באוטובוסים. מה עוד צריך לדעת כדי למצוא כמה אוטובוסים צריך?', options:['את צבע האוטובוסים','כמה מקומות יש בכל אוטובוס','את שם הנהג','אין צורך בעוד מידע'], correct:1, explain:'כדי לדעת כמה אוטובוסים צריך, חייבים לדעת כמה מקומות יש באוטובוס אחד. בלי זה חסר מידע.', src:['מאגר - מספיק מידע']}
@@ -1999,7 +2012,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2057,7 +2070,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לא מדויק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לא, נסו עוד פעם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2121,17 +2134,17 @@
   render();
   window.__gm = {
     tierNames:['חדש','בלימוד','בחזרה','שולט'],
-    right:'נכון', wrong:'לא מדויק', combo:'רצף %d',
+    right:'נכון', wrong:'לא נכון', combo:'רצף %d',
     matchPrompt:'בחרו שאלה, ואז את התשובה שמתאימה לה.', sortPrompt:'לאיזה נושא שייכת השאלה הזאת?',
-    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'השליטה עלתה ב-%d אחוזים',
-    nothingNew:'הכול במנוחה כרגע. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
+    doneAll:'הסיבוב הושלם', doneRun:'סוף הסיבוב', gained:'עליתם ב-%d אחוזים',
+    nothingNew:'עניתם על הכול בינתיים. חזרו מאוחר יותר.', tooFew:'אין מספיק נושאים בדף הזה למיון.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רמז של ארבע אפשרויות.',
     mMatch:'התאמה', mMatchD:'לחברו כל שאלה לתשובה שלה. חמישה זוגות בסיבוב.',
     mSort:'מיון', mSortD:'לשייך כל שאלה לנושא שאליו היא שייכת.',
-    mRun:'מסלול השליטה', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
+    mRun:'שאלות מעורבבות', mRunD:'שמונה שאלות, ומה שפחות יושב מגיע קודם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2458,7 +2471,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3163,7 +3176,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

@@ -1387,7 +1387,20 @@
   /* מפת החוברת: הכניסה מטופלת במערכת ה-reveal ובאתחול של lab.js. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g1-g2"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g1-g2"><!--/katz-export:head--></head><style>html:not([data-view="sheet"]) #concepts h2::after,html:not([data-view="sheet"]) #examples h2::after{content:"הַחְלִיקוּ הַצִּדָּה לַכַּרְטִיס הַבָּא"}</style>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g1-g2"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g1-g2"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head><style>html:not([data-view="sheet"]) #concepts h2::after,html:not([data-view="sheet"]) #examples h2::after{content:"הַחְלִיקוּ הַצִּדָּה לַכַּרְטִיס הַבָּא"}</style>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1396,10 +1409,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>לְמִידָה בְּרָמָה אַחֶרֶת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> מתמטיקה · חוברת קיץ</span>
+      <span class="badge">מתמטיקה, חוברת קיץ</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1759,8 +1772,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -3148,7 +3161,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {
