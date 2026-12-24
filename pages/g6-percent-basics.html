@@ -1330,7 +1330,20 @@
   /* grade-6 100-square percent grid: entrance handled by the reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g6-percent-basics"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g6-percent-basics"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g6-percent-basics"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g6-percent-basics"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1339,10 +1352,10 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> מתמטיקה · כיתה ו׳</span>
+      <span class="badge">מתמטיקה, כיתה ו׳</span>
       <span class="level-pill" title="רמת התכנית">יסודי</span>
     </div>
   </div>
@@ -1360,7 +1373,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">אחוז = מאית. תמיד.</span> חלקו כמות ל-<b>מאה חלקים שווים</b>: כל חלק כזה הוא <b>אחוז אחד</b> ממנה. אם צובעים <span class="math" dir="ltr">25</span> משבצות מתוך <span class="math" dir="ltr">100</span>, צבענו <span class="math" dir="ltr">25%</span> - וזה בדיוק <span class="math" dir="ltr">0.25</span> מהשלם. הכמות <span class="math" dir="ltr">80</span> פרוסה על <span class="math" dir="ltr">100</span> המשבצות, אז כל משבצת שווה <span class="math" dir="ltr">0.8</span>, ו-<span class="math" dir="ltr">25</span> משבצות שוות <span class="math" dir="ltr">25 × 0.8 = 20</span>.</p>
+      <p><span class="big">אחוז = מאית. תמיד.</span> חלקו כמות ל-<b>מאה חלקים שווים</b>: כל חלק כזה הוא <b>אחוז אחד</b> ממנה. אם צובעים <span class="math" dir="ltr">25</span> משבצות מתוך <span class="math" dir="ltr">100</span>, צבענו <span class="math" dir="ltr">25%</span>, וזה בדיוק <span class="math" dir="ltr">0.25</span> מהשלם. הכמות <span class="math" dir="ltr">80</span> פרוסה על <span class="math" dir="ltr">100</span> המשבצות, אז כל משבצת שווה <span class="math" dir="ltr">0.8</span>, ו-<span class="math" dir="ltr">25</span> משבצות שוות <span class="math" dir="ltr">25 × 0.8 = 20</span>.</p>
     </div>
     <div class="pchook" id="pchook" aria-hidden="true">
       <div class="pchook-stage" dir="ltr">
@@ -1378,7 +1391,7 @@
   <!-- CONCEPTS -->
   <section class="reveal" id="concepts">
     <h2>מה חשוב לדעת</h2>
-    <p class="body">שישה כלים קטנים שיהפכו אתכם לאלופי אחוז מכמות - כולל הערכים שכדאי לדעת בעל פה.</p>
+    <p class="body">מה כדאי לזכור על אחוז מכמות, כולל הערכים שכדאי לדעת בעל פה.</p>
     <div class="concepts">
       <div class="card glass-hover reveal">
         <span class="step">1</span>
@@ -1517,7 +1530,7 @@
   <!-- WORKED EXAMPLES -->
   <section class="reveal" id="examples">
     <h2>דוגמאות פתורות</h2>
-    <p class="body">שלוש דוגמאות מהבנק. שימו לב לשתי הדרכים - עשרוני × כמות, או חלק מוכר של השלם - הן תמיד נותנות אותה תשובה.</p>
+    <p class="body">שלוש דוגמאות לחימום. שימו לב לשתי הדרכים - עשרוני × כמות, או חלק מוכר של השלם - הן תמיד נותנות אותה תשובה.</p>
     <div class="worked">
       <div class="example glass-hover reveal">
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">כמה זה <span class="math" dir="ltr">25%</span> מ-<span class="math" dir="ltr">80</span>?</span></div>
@@ -1689,8 +1702,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -3098,7 +3111,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {

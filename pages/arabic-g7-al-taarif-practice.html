@@ -1418,7 +1418,20 @@
   /* arabic al-taarif lab: entrance is handled by the standard reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/arabic-g7-al-taarif-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/arabic-g7-al-taarif-practice"><!--/katz-export:head--></head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/arabic-g7-al-taarif-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/arabic-g7-al-taarif-practice"><!--/katz-export:head--><style id="ksPlain">
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
+  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
+  p .math, li .math, td .math{display:inline-block; max-width:100%;}
+</style>
+</head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1427,11 +1440,11 @@
   <div class="topbar-in">
     <div class="brand">
       <img class="logo" src="https://nadavkatz1.github.io/katzschool-lib/assets/caa8d263f13248ef.png" alt="נדב כץ">
-      <div class="brand-name">נדב כץ<small>למידה ברמה אחרת</small></div>
+      <div class="brand-name">נדב כץ</div>
     </div>
     <div class="badge-group">
-      <span class="badge"><span class="dot"></span> ערבית · כיתה ז׳</span>
-      <span class="level-pill" title="רמת התכנית">ערבית · A1</span>
+      <span class="badge">ערבית, כיתה ז׳</span>
+      <span class="level-pill" title="רמת התכנית">ערבית, A1</span>
     </div>
   </div>
 </header>
@@ -1448,7 +1461,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">שתי אותיות, ומילה מסוימת - ותרגול.</span> ל<b>قَمَر</b> (ירח) מוסיפים ال ומקבלים <b>الْقَمَر</b> (הירח). ל<b>بَيْت</b> (בית) מוסיפים ال ומקבלים <b>الْبَيْت</b> (הבית). ול<b>مَدْرَسَة</b> (בית ספר) מוסיפים ال ומקבלים <b>الْمَدْرَسَة</b> (בית הספר). בדף הזה נחזור על הכללים במהירות - ואז נצלול לתרגול.</p>
+      <p><span class="big">שתי אותיות, ומילה מסוימת - ותרגול.</span> ל<b>قَمَر</b> (ירח) מוסיפים ال ומקבלים <b>الْقَمَر</b> (הירח). ל<b>بَيْت</b> (בית) מוסיפים ال ומקבלים <b>الْبَيْت</b> (הבית). ול<b>مَدْرَسَة</b> (בית ספר) מוסיפים ال ומקבלים <b>الْمَدْرَسَة</b> (בית הספר). בדף הזה נחזור על הכללים במהירות, ואז עוברים לתרגול.</p>
     </div>
     <div class="athook" id="athook" aria-hidden="true">
       <div class="athook-row" dir="rtl">
@@ -1759,8 +1772,8 @@
 <!-- סרגל מצב דף העבודה. נסתר לגמרי עד שנכנסים למצב הזה. -->
 <div id="sheetBar" role="status">
   <b>תצוגת דף עבודה</b>
-  <span>כל השאלות פתוחות, בלי מענה אינטראקטיבי</span>
-  <button type="button" id="btnSheetExit">חזרה לדף האינטראקטיבי</button>
+  <span>כל השאלות פתוחות לפתרון על הדף</span>
+  <button type="button" id="btnSheetExit">חזרה לדף הרגיל</button>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -3208,7 +3221,7 @@
     if(on){
       root.setAttribute('data-view','sheet');
       _reopenSheet=[]; openDetails(_reopenSheet);
-      if(sheetLbl) sheetLbl.textContent='חזרה לדף האינטראקטיבי';
+      if(sheetLbl) sheetLbl.textContent='חזרה לדף הרגיל';
       if(sheetBtn) sheetBtn.setAttribute('aria-pressed','true');
       toast('תצוגת דף עבודה. אותה תצוגה בדיוק יוצאת ב-PDF');
     } else {
