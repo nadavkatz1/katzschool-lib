@@ -1422,8 +1422,6 @@
   h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
   .hook{border-inline-start:1px solid var(--line);}
   @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-  /* ביטוי קצר עובר לשורה הבאה בשלמותו */
-  p .math, li .math, td .math{display:inline-block; max-width:100%;}
 </style>
 </head>
 <body>
@@ -4779,6 +4777,16 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
+})();
+</script>
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){
