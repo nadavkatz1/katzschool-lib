@@ -374,9 +374,10 @@
   .pcard.correct{border-color:#bfe6cd; box-shadow:0 0 0 3px rgba(27,158,90,.13);}
   .pcard .p-top{display:flex; gap:14px; align-items:flex-start; margin-bottom:14px;}
   .pcard .pq-no{flex:0 0 auto; width:38px; height:38px; border-radius:11px; background:var(--grad-blue); color:#fff; font-family:'Inter',sans-serif; font-weight:800; font-size:1.1rem; display:flex; align-items:center; justify-content:center; box-shadow:0 5px 12px rgba(43,115,255,.3);}
-  .pcard .pq-text{font-weight:600; font-size:1.18rem; padding-top:3px;}
+  .pcard .pq-text{min-width:0; font-weight:600; font-size:1.18rem; padding-top:3px;}
   .opts{display:grid; grid-template-columns:repeat(2,1fr); gap:11px;}
   .opt{font-family:var(--body); font-size:1.1rem; text-align:start; background:var(--surface-2); border:1.5px solid var(--line-strong); border-radius:13px; padding:13px 16px; cursor:pointer; transition:.15s; color:var(--ink); display:flex; align-items:center; gap:10px;}
+  .opt .opt-t{flex:1 1 auto; min-width:0; overflow-wrap:break-word;}
   .opt .mk{font-family:'Heebo',sans-serif; direction:rtl; font-weight:800; color:var(--ink-faint);}
   .opt:hover{border-color:var(--blue); background:#fff; transform:translateY(-1px);}
   .opt.sel{border-color:var(--blue); background:#eef3ff;}
@@ -1278,7 +1279,18 @@
     .steps{padding:10px 18px 18px;}
     .pcard{padding:18px 16px;}
     .glossary .gl-table td{font-size:1.02rem;}
+    /* טבלה רחבה בטלפון (24.12.2026): היא נגללת בתוך עצמה, ולא מזיזה את הדף כולו הצידה */
+    .glossary, .sm-sumtable, #summary div:has(> table), #concepts div:has(> table), #examples div:has(> table){overflow-x:auto; -webkit-overflow-scrolling:touch;}
+    .sm-sumtable th, .sm-sumtable td{padding:8px 7px;}
     .reminder{padding:0 16px;}
+  }
+
+  /* מילון של שני זוגות בשורה (מילה, תרגום, מילה, תרגום): בטלפון זוג אחד בכל שורה, כדי שהתרגום האחרון לא ייחתך */
+  @media screen and (max-width:480px){
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))),
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))) tbody{display:block;}
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))) tr{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);}
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))) td{width:auto; overflow-wrap:break-word;}
   }
 
   /* --- דף עבודה והדפסה: המעבדה, התזכורת והפתרון שנפתח אינם עולים לנייר --- */
@@ -1861,6 +1873,7 @@
       });
   }
 
+  ;(function(){ try { (function(){
   /* ===== Interactive regression lab: scatter cloud + least-squares line + Pearson r ===== */
   var canvas = document.getElementById('graph');
   var ctx = canvas.getContext('2d');
@@ -2020,6 +2033,7 @@
   window.addEventListener('resize', resize);
   window.addEventListener('load', function(){ resize(); readout(); });
   resize(); readout();
+  })(); } catch(e){ setTimeout(function(){ throw e; }, 0); } })();
   /* ===== Math keyboard ===== */
   var kb = document.getElementById('mathkb');
   var activeField = null;
@@ -2284,7 +2298,8 @@
       var marks=['א','ב','ג','ד']; var chosen={v:-1};
       q.options.forEach(function(opt,j){
         var b=document.createElement('button'); b.className='opt'; b.type='button';
-        b.innerHTML='<span class="mk">'+marks[j]+'.</span> '+opt;
+        // תוכן האפשרות בתיבה אחת: בלעדיה כל קטע מתמטיקה הוא עמודה נפרדת, והשורה לא נשברת ויוצאת מן המסך.
+        b.innerHTML='<span class="mk">'+marks[j]+'.</span> <span class="opt-t">'+opt+'</span>';
         b.addEventListener('click', function(){ if(done.v)return; chosen.v=j; opts.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel');}); b.classList.add('sel'); });
         opts.appendChild(b);
       });
@@ -2755,7 +2770,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3544,6 +3559,7 @@
     if(handled){ ev.preventDefault(); }
   });
 
+  ;(function(){ try { (function(){
   function rgpf(id){ return parseFloat((document.getElementById(id).value||'').replace(',','.')); }
   function rgInterp(r){
     if(r>1 || r<-1) return 'ערך לא חוקי - חייב להיות בין -1 ל-1.';
@@ -3570,6 +3586,7 @@
     }
     out.className='eqn-out show'; out.innerHTML=html;
   });
+  })(); } catch(e){ setTimeout(function(){ throw e; }, 0); } })();
 
   (function(){
     var dragEl=document.getElementById('calcDrag'); var down=false, sx, sy, ox, oy;
@@ -3631,7 +3648,9 @@
 <script>
 (function(){
   function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap';
+    // ביטוי ארוך בטלפון חייב להישבר, גם כשהעיצוב של הנושא אוסר שבירה: אחרת הדף כולו נגלל הצידה (24.12.2026)
+    else if(window.innerWidth <= 640 && !m.closest('table')) m.style.whiteSpace='normal'; }); }
   keep();
   var q=document.getElementById('quiz');
   if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});

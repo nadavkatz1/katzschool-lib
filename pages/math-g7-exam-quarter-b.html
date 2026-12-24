@@ -374,9 +374,10 @@
   .pcard.correct{border-color:#bfe6cd; box-shadow:0 0 0 3px rgba(27,158,90,.13);}
   .pcard .p-top{display:flex; gap:14px; align-items:flex-start; margin-bottom:14px;}
   .pcard .pq-no{flex:0 0 auto; width:38px; height:38px; border-radius:11px; background:var(--grad-blue); color:#fff; font-family:'Inter',sans-serif; font-weight:800; font-size:1.1rem; display:flex; align-items:center; justify-content:center; box-shadow:0 5px 12px rgba(43,115,255,.3);}
-  .pcard .pq-text{font-weight:600; font-size:1.18rem; padding-top:3px;}
+  .pcard .pq-text{min-width:0; font-weight:600; font-size:1.18rem; padding-top:3px;}
   .opts{display:grid; grid-template-columns:repeat(2,1fr); gap:11px;}
   .opt{font-family:var(--body); font-size:1.1rem; text-align:start; background:var(--surface-2); border:1.5px solid var(--line-strong); border-radius:13px; padding:13px 16px; cursor:pointer; transition:.15s; color:var(--ink); display:flex; align-items:center; gap:10px;}
+  .opt .opt-t{flex:1 1 auto; min-width:0; overflow-wrap:break-word;}
   .opt .mk{font-family:'Heebo',sans-serif; direction:rtl; font-weight:800; color:var(--ink-faint);}
   .opt:hover{border-color:var(--blue); background:#fff; transform:translateY(-1px);}
   .opt.sel{border-color:var(--blue); background:#eef3ff;}
@@ -1063,7 +1064,7 @@
   @media (prefers-reduced-motion: reduce){ .mascot-char, .m-eyes{animation:none !important;} }
 
 
-  /* ===== topic visuals: signed numbers (number-line walker, hook, minis) ===== */
+  /* ===== topic visuals: grade 7 quarter B exam (hook: adjacent angles; the walker lab) ===== */
   /* interactive walker lab */
   .walk-svg{width:100%; height:auto; display:block;}
   .wl-axis{stroke:var(--line-strong); stroke-width:2.5;}
@@ -1093,23 +1094,24 @@
   .sign-cell .res.pos{color:var(--good);}
   .sign-cell .res.neg{color:var(--blue);}
 
-  /* hook: a walker that slides right when the section scrolls into view */
-  .lhook-scene{margin:28px auto 4px; max-width:600px;}
-  .lhook-svg{display:block; width:100%; height:auto;}
-  .lhook-axis{stroke:var(--line-strong); stroke-width:2.5;}
-  .lhook-tick{stroke:var(--ink-faint); stroke-width:1.6;}
-  .lhook-zero{stroke:var(--navy); stroke-width:2.5;}
-  .lhook-num{fill:var(--ink-soft); font-family:'Inter',sans-serif; font-size:15px;}
-  .lhook-num.neg{fill:var(--blue);} .lhook-num.pos{fill:var(--good);}
-  .lhook-walker{transform:translateX(0); transition:transform 1.2s cubic-bezier(.2,.8,.2,1);}
-  .lhook-scene.played .lhook-walker{transform:translateX(160px);}
-  .lhook-walker-body{fill:var(--navy);}
-  .lhook-walker-head{fill:var(--gold);}
-  .lhook-arc{fill:none; stroke:var(--gold); stroke-width:2.5; stroke-linecap:round; opacity:0; transition:opacity .5s ease .7s;}
-  .lhook-scene.played .lhook-arc{opacity:1;}
-  .lhook-label{font-family:var(--disp),'Secular One',sans-serif; font-size:18px; fill:var(--ink-soft);}
-  @media (prefers-reduced-motion:reduce){ .lhook-walker{transition:none; transform:translateX(160px);} .lhook-arc{transition:none; opacity:1;} }
-  @media print{ .lhook-walker{transform:translateX(160px) !important;} .lhook-arc{opacity:1 !important;} }
+  /* hook: a ray drops onto a straight line, splitting it into two adjacent angles */
+  .ahook-scene{margin:28px auto 4px; max-width:600px;}
+  .ahook-svg{display:block; width:100%; height:auto;}
+  .ahook-base{stroke:var(--line-strong); stroke-width:2; stroke-dasharray:5 9; opacity:.55;}
+  .ahook-vertex{fill:var(--navy);}
+  .ahook-ray{stroke-width:4; stroke-linecap:round; transform:rotate(-42deg); transform-origin:320px 196px; transition:transform 1.1s cubic-bezier(.2,.8,.2,1);}
+  .ahook-scene.played .ahook-ray{transform:rotate(0deg);}
+  .ahook-wedge{opacity:0; transition:opacity .6s ease .7s;}
+  .ahook-wedge-l{fill:rgba(217,174,84,0.22);}
+  .ahook-wedge-r{fill:rgba(43,115,255,0.18);}
+  .ahook-scene.played .ahook-wedge{opacity:1;}
+  .ahook-a{fill:var(--ink-soft); font-family:'Inter',sans-serif; font-weight:700; font-size:18px; opacity:0; transition:opacity .5s ease .9s;}
+  .ahook-scene.played .ahook-a{opacity:1;}
+  .ahook-sum{fill:var(--good); font-family:'Inter',sans-serif; font-weight:800; font-size:26px; opacity:0; transition:opacity .5s ease 1.1s;}
+  .ahook-scene.played .ahook-sum{opacity:1;}
+  .ahook-label{font-family:var(--disp),'Secular One',sans-serif; font-size:18px; fill:var(--ink-soft);}
+  @media (prefers-reduced-motion:reduce){ .ahook-ray{transition:none; transform:rotate(0deg);} .ahook-wedge, .ahook-a, .ahook-sum{transition:none; opacity:1;} }
+  @media print{ .ahook-ray{transform:rotate(0deg) !important;} .ahook-wedge, .ahook-a, .ahook-sum{opacity:1 !important;} }
 
   /* ===== interactive choose-worksheet (ps-lab) - math palette (blue), BIDI-safe expressions ===== */
   .ps-lab{padding:6px 4px 4px;}
@@ -1383,7 +1385,18 @@
     .steps{padding:10px 18px 18px;}
     .pcard{padding:18px 16px;}
     .glossary .gl-table td{font-size:1.02rem;}
+    /* טבלה רחבה בטלפון (24.12.2026): היא נגללת בתוך עצמה, ולא מזיזה את הדף כולו הצידה */
+    .glossary, .sm-sumtable, #summary div:has(> table), #concepts div:has(> table), #examples div:has(> table){overflow-x:auto; -webkit-overflow-scrolling:touch;}
+    .sm-sumtable th, .sm-sumtable td{padding:8px 7px;}
     .reminder{padding:0 16px;}
+  }
+
+  /* מילון של שני זוגות בשורה (מילה, תרגום, מילה, תרגום): בטלפון זוג אחד בכל שורה, כדי שהתרגום האחרון לא ייחתך */
+  @media screen and (max-width:480px){
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))),
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))) tbody{display:block;}
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))) tr{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);}
+    .gl-table:has(tr > .gl-w:nth-child(3):nth-last-child(2)):not(:has(tr > :nth-child(5))) td{width:auto; overflow-wrap:break-word;}
   }
 
   /* --- דף עבודה והדפסה: המעבדה, התזכורת והפתרון שנפתח אינם עולים לנייר --- */
@@ -1534,30 +1547,25 @@
     <div class="hook">
       <p><span class="big">כל המבחן בשאלה אחת.</span> במבחן נחשב זוויות (זווית צמודה ל-<span class="math">130°</span> היא <span class="math">50°</span>, וסכום זוויות משולש <span class="math">180°</span>), נמצא צלע חסרה במשולש ישר-זווית (<span class="math">9² + 12² = 225</span> ⟵ יתר <span class="math">15</span>), נמצא היקף ושטח של מצולעים ונפח של גופים (<span class="math">V = א·ר·ג</span>), נקרא נקודות ורביעים במערכת הצירים ונשלים קדקוד חסר למלבן, נביע היקף ושטח ב-<span class="math">x</span> (<span class="math">2(x + x - 3) = 4x - 6</span>) ונתרגם בעיה מילולית למשוואה (<span class="math">3x + 5 = 20</span> ⟵ <span class="math">x = 5</span>). כל אלה נבדקים במבחן.</p>
     </div>
-    <div class="lhook-scene" id="lhookScene" aria-hidden="true">
-      <svg class="lhook-svg" viewBox="0 0 640 300" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
-        <line class="lhook-axis" x1="60" y1="200" x2="580" y2="200"/>
-        <line class="lhook-tick" x1="140" y1="194" x2="140" y2="206"/>
-        <line class="lhook-tick" x1="220" y1="194" x2="220" y2="206"/>
-        <line class="lhook-zero" x1="320" y1="188" x2="320" y2="212"/>
-        <line class="lhook-tick" x1="400" y1="194" x2="400" y2="206"/>
-        <line class="lhook-tick" x1="480" y1="194" x2="480" y2="206"/>
-        <text class="lhook-num neg" x="140" y="230" text-anchor="middle">-4</text>
-        <text class="lhook-num neg" x="220" y="230" text-anchor="middle">-2</text>
-        <text class="lhook-num" x="320" y="230" text-anchor="middle">0</text>
-        <text class="lhook-num pos" x="400" y="230" text-anchor="middle">2</text>
-        <text class="lhook-num pos" x="480" y="230" text-anchor="middle">4</text>
-        <path class="lhook-arc" d="M140 190 A 90 60 0 0 1 300 190" marker-end="url(#lhookArrow)"/>
+    <div class="ahook-scene" id="ahookScene" aria-hidden="true">
+      <svg class="ahook-svg" viewBox="0 0 640 300" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <marker id="lhookArrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
-            <path d="M0,0 L6,3 L0,6 Z" fill="var(--gold)"/>
-          </marker>
+          <linearGradient id="ahookRay" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#2B73FF"/><stop offset="1" stop-color="#18C8FF"/>
+          </linearGradient>
         </defs>
-        <g class="lhook-walker" id="lhookWalker" transform="translate(140 200)">
-          <rect class="lhook-walker-body" x="-9" y="-40" width="18" height="30" rx="6"/>
-          <circle class="lhook-walker-head" cx="0" cy="-48" r="9"/>
-        </g>
-        <text class="lhook-label" x="320" y="286" text-anchor="middle">זוג צמוד: יחד 180° · סכום זוויות משולש 180°</text>
+        <!-- straight base line -->
+        <line class="ahook-base" x1="90" y1="196" x2="550" y2="196"/>
+        <!-- the two adjacent wedges -->
+        <path class="ahook-wedge ahook-wedge-l" id="ahookL" d="M320 196 L320 108 A88 88 0 0 0 232 196 Z"/>
+        <path class="ahook-wedge ahook-wedge-r" id="ahookR" d="M320 196 L408 196 A88 88 0 0 0 320 108 Z"/>
+        <!-- the dividing ray drops into place -->
+        <line class="ahook-ray" id="ahookRayLine" x1="320" y1="196" x2="320" y2="108" stroke="url(#ahookRay)"/>
+        <circle class="ahook-vertex" cx="320" cy="196" r="6"/>
+        <text class="ahook-a" id="ahookAL" x="270" y="176" text-anchor="middle">?°</text>
+        <text class="ahook-a" id="ahookAR" x="372" y="176" text-anchor="middle">?°</text>
+        <text class="ahook-sum" x="320" y="70" text-anchor="middle">= 180°</text>
+        <text class="ahook-label" x="320" y="284" text-anchor="middle">זוג צמוד: יחד 180° · סכום זוויות משולש 180°</text>
       </svg>
     </div>
   </section>
@@ -1569,36 +1577,32 @@
 
     <div class="diagram-card reveal">
       <div class="cap">זווית וצמודתה - בסיס חישובי המבחן</div>
-      <svg viewBox="0 0 720 300" role="img" aria-label="דיאגרמת אנטומיה של ציר המספרים המכוונים עם תוויות">
-  <line x1="70" y1="170" x2="650" y2="170" stroke="#0A1B2E" stroke-width="2.5"/>
-  <polygon points="70,170 84,163 84,177" fill="#2B73FF"/>
-  <polygon points="650,170 636,163 636,177" fill="#1b9e5a"/>
+      <svg viewBox="0 0 720 320" role="img" aria-label="דיאגרמת צומת של שני ישרים עם ארבע זוויות: שני זוגות קודקודיים">
+  <!-- two crossing lines through the center (360,160) -->
+  <line x1="150" y1="266" x2="570" y2="54" stroke="#0A1B2E" stroke-width="2.4"/>
+  <line x1="150" y1="54" x2="570" y2="266" stroke="#0A1B2E" stroke-width="2.4"/>
 
-  <line x1="170" y1="164" x2="170" y2="176" stroke="#5d6c83" stroke-width="1.8"/>
-  <line x1="260" y1="164" x2="260" y2="176" stroke="#5d6c83" stroke-width="1.8"/>
-  <line x1="360" y1="156" x2="360" y2="184" stroke="#0A1B2E" stroke-width="2.6"/>
-  <line x1="460" y1="164" x2="460" y2="176" stroke="#5d6c83" stroke-width="1.8"/>
-  <line x1="550" y1="164" x2="550" y2="176" stroke="#5d6c83" stroke-width="1.8"/>
+  <!-- four wedges (approximate fills) -->
+  <path d="M360 160 L470 116 A118 118 0 0 0 470 204 Z" fill="rgba(43,115,255,0.10)"/>
+  <path d="M360 160 L250 204 A118 118 0 0 0 250 116 Z" fill="rgba(43,115,255,0.10)"/>
+  <path d="M360 160 L307 62 A118 118 0 0 0 413 62 Z" fill="rgba(217,174,84,0.14)"/>
+  <path d="M360 160 L413 258 A118 118 0 0 0 307 258 Z" fill="rgba(217,174,84,0.14)"/>
 
-  <text x="170" y="200" font-family="Inter" font-size="26" font-weight="700" fill="#2B73FF" text-anchor="middle">-4</text>
-  <text x="260" y="200" font-family="Inter" font-size="26" font-weight="700" fill="#2B73FF" text-anchor="middle">-2</text>
-  <text x="360" y="200" font-family="Inter" font-size="26" font-weight="700" fill="#0A1B2E" text-anchor="middle">0</text>
-  <text x="460" y="200" font-family="Inter" font-size="26" font-weight="700" fill="#1b9e5a" text-anchor="middle">2</text>
-  <text x="550" y="200" font-family="Inter" font-size="26" font-weight="700" fill="#1b9e5a" text-anchor="middle">4</text>
+  <circle cx="360" cy="160" r="6" fill="#0A1B2E"/>
 
-  <line x1="215" y1="150" x2="215" y2="96" stroke="#2B73FF" stroke-width="1.6"/>
-  <text x="215" y="84" font-family="Heebo" font-weight="700" font-size="19" fill="#2563eb" text-anchor="middle">מספרים שליליים</text>
-  <text x="215" y="62" font-family="Heebo" font-size="15" fill="#5d6c83" text-anchor="middle">(משמאל לאפס)</text>
+  <!-- angle names -->
+  <text x="446" y="167" font-family="Heebo" font-weight="700" font-size="20" fill="#2563eb" text-anchor="middle">a</text>
+  <text x="274" y="167" font-family="Heebo" font-weight="700" font-size="20" fill="#2563eb" text-anchor="middle">a</text>
+  <text x="360" y="98" font-family="Heebo" font-weight="700" font-size="20" fill="#b07d1f" text-anchor="middle">b</text>
+  <text x="360" y="238" font-family="Heebo" font-weight="700" font-size="20" fill="#b07d1f" text-anchor="middle">b</text>
 
-  <line x1="360" y1="150" x2="360" y2="96" stroke="#5d6c83" stroke-width="1.6"/>
-  <text x="360" y="84" font-family="Heebo" font-weight="700" font-size="19" fill="#0A1B2E" text-anchor="middle">אפס</text>
+  <!-- callouts -->
+  <line x1="446" y1="150" x2="500" y2="96" stroke="#2B73FF" stroke-width="1.6"/>
+  <text x="560" y="90" font-family="Heebo" font-weight="700" font-size="18" fill="#2563eb" text-anchor="middle">קודקודיות</text>
+  <text x="560" y="112" font-family="Heebo" font-weight="700" font-size="15" fill="#5d6c83" text-anchor="middle">a = a</text>
 
-  <line x1="505" y1="150" x2="505" y2="96" stroke="#1aa6a3" stroke-width="1.6"/>
-  <text x="505" y="84" font-family="Heebo" font-weight="700" font-size="19" fill="#1aa6a3" text-anchor="middle">מספרים חיוביים</text>
-  <text x="505" y="62" font-family="Heebo" font-size="15" fill="#5d6c83" text-anchor="middle">(מימין לאפס)</text>
-
-  <path d="M260 226 L260 236 L360 236 L360 226" fill="none" stroke="#C9962E" stroke-width="1.8"/>
-  <text x="310" y="264" font-family="Heebo" font-weight="700" font-size="17" fill="#b07d1f" text-anchor="middle">ערך מוחלט = מרחק מהאפס</text>
+  <line x1="360" y1="224" x2="360" y2="286" stroke="#5d6c83" stroke-width="1.6"/>
+  <text x="360" y="306" font-family="Heebo" font-weight="700" font-size="18" fill="#b07d1f" text-anchor="middle">a + b = 180°  (צמודות)</text>
 </svg>
     </div>
   </section>
@@ -2061,6 +2065,7 @@
       });
   }
 
+  ;(function(){ try { (function(){
   /* ===== Warm-up worksheet (רבעוני א׳ · מתמטיקה ז - מספרים מכוונים ואלגברה) - 6 items ===== */
   (function(){
     var host = document.getElementById('psRows');
@@ -2136,6 +2141,7 @@
     resetBtn.addEventListener('click', build);
     build();
   })();
+  })(); } catch(e){ setTimeout(function(){ throw e; }, 0); } })();
   /* ===== Math keyboard ===== */
   var kb = document.getElementById('mathkb');
   var activeField = null;
@@ -2416,7 +2422,8 @@
       var marks=['א','ב','ג','ד']; var chosen={v:-1};
       q.options.forEach(function(opt,j){
         var b=document.createElement('button'); b.className='opt'; b.type='button';
-        b.innerHTML='<span class="mk">'+marks[j]+'.</span> '+opt;
+        // תוכן האפשרות בתיבה אחת: בלעדיה כל קטע מתמטיקה הוא עמודה נפרדת, והשורה לא נשברת ויוצאת מן המסך.
+        b.innerHTML='<span class="mk">'+marks[j]+'.</span> <span class="opt-t">'+opt+'</span>';
         b.addEventListener('click', function(){ if(done.v)return; chosen.v=j; opts.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel');}); b.classList.add('sel'); });
         opts.appendChild(b);
       });
@@ -2887,7 +2894,7 @@
       step();
     }
 
-    // ================= מצב 3: מסלול השליטה =================
+    // ================= מצב 3: שאלות מעורבבות =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3676,6 +3683,7 @@
     if(handled){ ev.preventDefault(); }
   });
 
+  ;(function(){ try { (function(){
   function sgPf(id){ return parseFloat((document.getElementById(id).value||'').replace(',','.')); }
   document.getElementById('sgSolve').addEventListener('click', function(){
     var a=sgPf('sgA'), b=sgPf('sgB'), op=document.getElementById('sgOp').value, out=document.getElementById('sgOut');
@@ -3702,6 +3710,7 @@
     }
     out.className='eqn-out show'; out.innerHTML=html;
   });
+  })(); } catch(e){ setTimeout(function(){ throw e; }, 0); } })();
 
   (function(){
     var dragEl=document.getElementById('calcDrag'); var down=false, sx, sy, ox, oy;
@@ -3763,7 +3772,9 @@
 <script>
 (function(){
   function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap';
+    // ביטוי ארוך בטלפון חייב להישבר, גם כשהעיצוב של הנושא אוסר שבירה: אחרת הדף כולו נגלל הצידה (24.12.2026)
+    else if(window.innerWidth <= 640 && !m.closest('table')) m.style.whiteSpace='normal'; }); }
   keep();
   var q=document.getElementById('quiz');
   if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
@@ -3818,7 +3829,7 @@
 </script>
 <script>
 (function(){
-  var scene = document.getElementById('lhookScene');
+  var scene = document.getElementById('ahookScene');
   if(!scene) return;
   function play(){ scene.classList.add('played'); }
   if('IntersectionObserver' in window){

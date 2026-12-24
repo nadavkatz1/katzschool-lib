@@ -245,7 +245,7 @@ body {
     .bgd-t { flex: 1; }
     .bgd-pbreak { height: 13px; }
     /* answer blanks + writing lines */
-    .bgd-blank { display: inline-block; min-width: 300px; border-bottom: 1.2px dotted #000; }
+    .bgd-blank { display: inline-block; min-width: min(300px, 100%); border-bottom: 1.2px dotted #000; }
     .bgd-pts { text-align: right; font-size: .9rem; margin-top: 4px; }
     .bgd-box { display: inline-block; width: .95em; height: .95em; border: 1.5px solid #000; vertical-align: -.12em; margin-right: 10px; }
     .bgd-check li { margin: 5px 0; list-style: none; }
@@ -365,7 +365,7 @@ body {
       <div class="bg-qhead"><span class="bg-qnum">4.</span><span>According to Professor Lang, what can old films show us? Give ONE answer from paragraph III.</span></div>
       <div class="bg-qbody">
         <br>
-        ANSWER: <span class="bgd-blank" style="min-width:420px"></span> .
+        ANSWER: <span class="bgd-blank" style="min-width:min(420px, 100%)"></span> .
         <div class="bgd-pts">(8 points)</div>
         <button class="bg-reveal">Show answer</button>
         <div class="bg-solution"><span class="bg-sol-label">Answer</span>
