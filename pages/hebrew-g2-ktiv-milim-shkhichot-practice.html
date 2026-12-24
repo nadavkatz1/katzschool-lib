@@ -805,6 +805,7 @@
   .nav-btn:hover:not(:disabled){transform:translateY(-2px); border-color:var(--blue); color:var(--blue);}
   .nav-btn:disabled{opacity:.38; cursor:default;}
   .nav-btn svg{width:18px; height:18px;}
+  html[dir="ltr"] .nav-btn svg{transform:scaleX(-1);}
   .kb-btn svg{width:21px; height:21px;}
 
   /* calculator floating panel */
@@ -1361,6 +1362,16 @@
     /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
     .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   }
+
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1381,18 +1392,7 @@
   /* hebrew-g2-ktiv-milim-shkhichot-practice: המעבדה נכנסת עם מערכת ה-reveal הרגילה; הכרטיסים נבנים ב-lab.js. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g2-ktiv-milim-shkhichot-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g2-ktiv-milim-shkhichot-practice"><!--/katz-export:head--><style id="ksPlain">
-  /* ===== כותרת ופתיח נקיים ===== */
-  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
-  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
-  .badge-group{gap:4px 14px;}
-  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
-  .eyebrow::before{display:none;}
-  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
-  .hook{border-inline-start:1px solid var(--line);}
-  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-</style>
-</head><style>html:not([data-view="sheet"]) #concepts h2::after,html:not([data-view="sheet"]) #examples h2::after{content:"הַחְלִיקוּ הַצִּדָּה לַכַּרְטִיס הַבָּא"}</style>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g2-ktiv-milim-shkhichot-practice"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g2-ktiv-milim-shkhichot-practice"><!--/katz-export:head--></head><style>html:not([data-view="sheet"]) #concepts h2::after,html:not([data-view="sheet"]) #examples h2::after{content:"הַחְלִיקוּ הַצִּדָּה לַכַּרְטִיס הַבָּא"}</style>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1513,7 +1513,7 @@
       <div class="card glass-hover reveal">
         <span class="step">6</span>
         <h3>הַבְּדִיקָה שֶׁאַתֶּם עוֹשִׂים לְעַצְמְכֶם</h3>
-        <p>אַחֲרֵי שֶׁכָּתַבְתֶּם, <b>קִרְאוּ שׁוּב</b>. עִבְרוּ מִלָּה מִלָּה, עִצְרוּ בְּכָל אַחַת מִתֵּשַׁע הַמִּלִּים, וּבִדְקוּ אוֹתָהּ מוּל הַטַּבְלָה שֶׁבְּסוֹף הַדַּף. אִם מָצָאתֶם שְׁגִיאָה, תַּקְּנוּ אוֹתָהּ. זֶה נִקְרָא בַּקָּרָה עַצְמִית, וְזֶה בְּדִיּוּק מָה שֶׁהַמַּעְבָּדָה שֶׁלְּמַעְלָה מְאַמֶּנֶת.</p>
+        <p>אַחֲרֵי שֶׁכָּתַבְתֶּם, <b>קִרְאוּ שׁוּב</b>. עִבְרוּ מִלָּה מִלָּה, עִצְרוּ בְּכָל אַחַת מִתֵּשַׁע הַמִּלִּים, וּבִדְקוּ אוֹתָהּ מוּל הַטַּבְלָה שֶׁבְּסוֹף הַדַּף. אִם מָצָאתֶם שְׁגִיאָה, תַּקְּנוּ אוֹתָהּ. זֶה נִקְרָא בַּקָּרָה עַצְמִית, וְזֶה בְּדִיּוּק מָה שֶׁהַמַּעְבָּדָה שֶׁבְּהֶמְשֵׁךְ הַדַּף מְאַמֶּנֶת.</p>
       </div>
     </div>
 
@@ -1634,7 +1634,7 @@
 
   <!-- ===== לוּחַ הַמִּשְׂחָק =====
        נבנה מבנק השאלות של הדף עצמו, ולכן קיים בכל דף ואינו יכול לסתור את מה שהדף מלמד.
-       הלב אינו שעון עצר אלא מעקב שְׁלִיטָה: כל שאלה עולה בדרגה כשעונים עליה נכון ברצף,
+       הלב אינו שעון עצר אלא מעקב שליטה: כל שאלה עולה בדרגה כשעונים עליה נכון ברצף,
        ויורדת בטעות. המצב נשמר במכשיר בלבד. -->
   <section class="reveal" id="challenge">
     <div class="gm">
@@ -1652,7 +1652,7 @@
         </div>
       </header>
 
-      <!-- שלוש דרגות השְׁלִיטָה, כפי שהן מתמלאות -->
+      <!-- שלוש דרגות השליטה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חָדָשׁ</span></div>
         <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לוֹמְדִים</span></div>
@@ -2119,7 +2119,7 @@
       };
     } else if(q.type==='open'){
       // משימה פתוחה: "כתבו דֻּגְמָה משלכם", "מצאו יותר מתשובה אחת", "נמקו".
-      // זהו הסוג ששׁוֹלֵט בדפי הקיץ הרשמיים של משרד החינוך ליסודי, ועד עכשיו
+      // זהו הסוג ששולט בדפי הקיץ הרשמיים של משרד החינוך ליסודי, ועד עכשיו
       // לא היה לנו איך להציג אותו. אי אפשר לבדוק אותו אוטומטית, ולכן הדף
       // אינו מעמיד פנים שהוא בודק: הוא נותן תְּשׁוּבָה לְדֻגְמָה ואמות מידה,
       // והילד משווה. q.model הוא התְּשׁוּבָה לְדֻגְמָה, q.criteria רשימת אמות המידה.
@@ -2162,7 +2162,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נָכוֹן. '+q.explain); if(score%3===0){ launchRocket(); } }
@@ -2241,7 +2241,7 @@
     mMatch:'הַתְאָמָה', mMatchD:'לְחַבְּרוּ כָּל שְׁאֵלָה לַתְּשׁוּבָה שֶׁלָּהּ. חֲמִשָּׁה זוּגוֹת בְּסִבּוּב.',
     mSort:'מִיּוּן', mSortD:'לְשַׁיֵּךְ כָּל שְׁאֵלָה לַנּוֹשֵׂא שֶׁאֵלָיו הִיא שַׁיֶּכֶת.',
     mRun:'שְׁאֵלוֹת מְעֹרְבָּבוֹת', mRunD:'שְׁמוֹנֶה שְׁאֵלוֹת, וּמָה שֶׁפָּחוֹת יוֹשֵׁב מַגִּיעַ קֹדֶם.',
-    mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובַּחֲזָרָה.',
+    mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובחזרה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
     mSpell:'איות', mSpellD:'רואים את העברית וכותבים את המילה באנגלית, אות אחר אות.',
@@ -2262,8 +2262,8 @@
   };
   /* ===== לוּחַ הַמִּשְׂחָק =====
      ההבדל בין חידון למשחק לימודי הוא לא שעון עצר אלא מה שנשאר אחרי שסוגרים את הדף.
-     המנוע כאן עוקב אחרי שְׁלִיטָה לכל שאלה בנפרד: שאלה עולה דרגה כשעונים עליה נכון,
-     יורדת שתי דרגות בטעות, ומגיעה ל"שׁוֹלֵט" רק אחרי שלוש הצלחות. שאלה ששׁוֹלֵטים בה
+     המנוע כאן עוקב אחרי שליטה לכל שאלה בנפרד: שאלה עולה דרגה כשעונים עליה נכון,
+     יורדת שתי דרגות בטעות, ומגיעה ל"שולט" רק אחרי שלוש הצלחות. שאלה ששולטים בה
      יוצאת מהמאגר הפעיל לזמן מה וחוזרת בהמשך, כדי שהחזרה תהיה מרווחת ולא אקראית.
      המצב נשמר במכשיר של התלמיד בלבד. */
   (function(){
@@ -2343,19 +2343,19 @@
     var SETTITLES = [];
     POOL.forEach(function(it){ if(it.setTitle && SETTITLES.indexOf(it.setTitle) < 0) SETTITLES.push(it.setTitle); });
 
-    // ---- מצב השְׁלִיטָה, נשמר במכשיר ----
+    // ---- מצב השליטה, נשמר במכשיר ----
     var KEY = 'katz-mastery-' + (document.title||'p').slice(0,70);
     var state = {};
     try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
     function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
-    function tierOf(id){ var s = state[id]; return s && s.t ? s.t : 0; }   // 0 חָדָשׁ .. 3 שׁוֹלֵט
+    function tierOf(id){ var s = state[id]; return s && s.t ? s.t : 0; }   // 0 חָדָשׁ .. 3 שולט
     function bump(id, ok){
       var s = state[id] || { t:0, n:0 };
       if(ok){ s.t = Math.min(3, s.t + 1); s.n = (s.n||0) + 1; if(s.t === 3) s.rest = 2; }
       else  { s.t = Math.max(0, s.t - 2); s.rest = 0; }
       state[id] = s;
     }
-    // שאלה ששׁוֹלֵטים בה נחה כמה סבבים לפני שהיא חוזרת: חזרה מרווחת, לא אקראית
+    // שאלה ששולטים בה נחה כמה סבבים לפני שהיא חוזרת: חזרה מרווחת, לא אקראית
     function tick(){ Object.keys(state).forEach(function(k){ if(state[k].rest) state[k].rest--; }); }
 
     // The ring must count everything the player can actually be asked, or a page whose
@@ -2365,7 +2365,7 @@
       POOL.forEach(function(it){ if(!seen[it.id]){ seen[it.id] = 1; list.push(it.id); } });
       NUMQ.forEach(function(it){ if(!seen[it.id]){ seen[it.id] = 1; list.push(it.id); } });
       // מילות המילון נספרות גם הן: הן פריט שאפשר להישאל עליו, ולכן הן חלק
-      // מן השְׁלִיטָה בדף ולא נספח לה.
+      // מן השליטה בדף ולא נספח לה.
       PAIRS.forEach(function(it){ if(!seen[it.id]){ seen[it.id] = 1; list.push(it.id); } });
       return list;
     }
@@ -2376,7 +2376,7 @@
     }
     function paintMastery(){
       var c = counts(), tot = tracked().length || 1;
-      // שְׁלִיטָה = ממוצע משוקלל של הדרגות, לא אחוז תשובות נכונות
+      // שליטה = ממוצע משוקלל של הדרגות, לא אחוז תשובות נכונות
       var pts = c[1]*1 + c[2]*2 + c[3]*3, pct = Math.round(pts / (tot*3) * 100);
       document.getElementById('gmPct').textContent = pct;
       document.getElementById('gmRing').style.strokeDashoffset = String(195 - 195*pct/100);
@@ -2408,7 +2408,7 @@
     }
     function setProg(a, b){ prog.style.width = (b ? Math.round(a/b*100) : 0) + '%'; }
 
-    // בחירה מותאמת: מה שלא יודעים קודם, ומה ששׁוֹלֵטים בו נח
+    // בחירה מותאמת: מה שלא יודעים קודם, ומה ששולטים בו נח
     function pick(n){
       var live = POOL.filter(function(it){ var s = state[it.id]; return !(s && s.rest > 0); });
       if(live.length < n) live = POOL.slice();
@@ -2513,7 +2513,7 @@
             if(found >= roundTotal) setTimeout(function(){ finish(T.doneAll, T.right + ' ' + roundRight + '/' + roundTotal); }, 640);
           } else {
             // טעות נזקפת לשאלה שהתלמיד ניסה לענות עליה, בכל סדר לחיצות: בציון היא נרשמת
-            // על קלף השאלה שנבחר, ובדרגת השְׁלִיטָה על השאלה שהקלף מייצג באותו רגע. קודם הדרגה
+            // על קלף השאלה שנבחר, ובדרגת השליטה על השאלה שהקלף מייצג באותו רגע. קודם הדרגה
             // ירדה לקלף שנלחץ שני: מי שבחר שאלה ואז תשובה שגויה הוריד דרגה לשאלה אחרת,
             // שבציון נספרה כנכונה, והשאלה שטעה בה עלתה דרגה.
             bump(+stem.dataset.id, false);
@@ -2567,7 +2567,7 @@
       step();
     }
 
-    // ================= מצב 3: שְׁאֵלוֹת מְעֹרְבָּבוֹת =================
+    // ================= מצב 3: מסלול השליטה =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -2770,8 +2770,8 @@
         seen[k] = 1; out.push({ en:en, he:he, lat:lat, heb:heb, ara:ara, short:(he.length <= 34) });
       }
       // ערך שהדף עצמו מצהיר עליו כמעל רצועת הכיתה נושא gl-above, והוא נשאר
-      // בדף כאוצר מילים נלמד אבל אינו נכנס לאף משחק: משחק כאן צובר שְׁלִיטָה,
-      // ושְׁלִיטָה היא אמירה על מה שהתלמיד אחראי לו. ערבוב האותיות ביקש מתלמיד
+      // בדף כאוצר מילים נלמד אבל אינו נכנס לאף משחק: משחק כאן צובר שליטה,
+      // ושליטה היא אמירה על מה שהתלמיד אחראי לו. ערבוב האותיות ביקש מתלמיד
       // כיתה ט להרכיב את upload - Band III, כיתות י-יב - וזה מה שחשף את זה.
       var cells = document.querySelectorAll('.gl-table td'), pending = null;
       for(var i = 0; i < cells.length; i++){
@@ -2805,7 +2805,7 @@
     // באנגלית מקבל את הנוסח שהיה עד כה, בלי שינוי. מילון ערבי מתאר מילה בערבית מול
     // המשמעות שלה בעברית. מילון מונחים עברי מתאר מונח מול ההגדרה שלו: אין בו תרגום,
     // ושני הצדדים בעברית. קודם כל דף קיבל את הנוסח של אנגלית, ובדפדפן נמדדו 38 דפים
-    // (31 בערבית, 7 בעברית) שהבטיחו "מאנגלית לעברית ובַּחֲזָרָה" ו"מילה מול התרגום שלה".
+    // (31 בערבית, 7 בעברית) שהבטיחו "מאנגלית לעברית ובחזרה" ו"מילה מול התרגום שלה".
     // מילון שמעורבים בו כמה כתבים מקבל נוסח שאינו נוקב בשם של שפה. כיוון "מה המילה
     // באנגלית" עולה רק לערך לטיני, ולכן במילון ערבי או עברי הוא אינו נשאל כלל.
     var LEXK = PAIRS.every(function(p){ return p.lat; }) ? 'lat'
@@ -3138,6 +3138,7 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
   }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
@@ -3164,6 +3165,17 @@
     });
   }
   fit(); window.addEventListener('resize', fit, {passive:true});
+})();
+</script>
+
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <script>
@@ -4883,16 +4895,6 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסֵט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
-})();
-</script>
-<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
-<script>
-(function(){
-  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
-  keep();
-  var q=document.getElementById('quiz');
-  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){

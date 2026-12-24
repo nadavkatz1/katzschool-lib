@@ -805,6 +805,7 @@
   .nav-btn:hover:not(:disabled){transform:translateY(-2px); border-color:var(--blue); color:var(--blue);}
   .nav-btn:disabled{opacity:.38; cursor:default;}
   .nav-btn svg{width:18px; height:18px;}
+  html[dir="ltr"] .nav-btn svg{transform:scaleX(-1);}
   .kb-btn svg{width:21px; height:21px;}
 
   /* calculator floating panel */
@@ -1373,6 +1374,16 @@
     /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
     .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   }
+
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1393,18 +1404,7 @@
   /* arabic-g12-hollow-defective lab: entrance handled by the standard reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/arabic-g12-hollow-defective"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/arabic-g12-hollow-defective"><!--/katz-export:head--><style id="ksPlain">
-  /* ===== כותרת ופתיח נקיים ===== */
-  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
-  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
-  .badge-group{gap:4px 14px;}
-  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
-  .eyebrow::before{display:none;}
-  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
-  .hook{border-inline-start:1px solid var(--line);}
-  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-</style>
-</head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/arabic-g12-hollow-defective"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/arabic-g12-hollow-defective"><!--/katz-export:head--></head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1428,7 +1428,7 @@
   <section class="hero" id="top">
     <span class="eyebrow">דף לימוד</span>
     <h1>כשהאות החלשה <span class="accent">באמצע או בסוף</span></h1>
-    <p class="lede">בכיתה י"א פגשנו אות חלשה ב<b>ראש</b> השורש. עכשיו נפגוש אותה ב<b>אמצע</b> ובסוף. בגזרת <b>ע״ו־ע״י</b> (الأجوف, "החלולים") האות האמצעית היא <b>و</b> או <b>ي</b>, והיא מופיעה כ<b>תנועה ארוכה</b>: <b>قَالَ</b> ("אמר"), <b>يَقُولُ</b> ("אומר"). אבל ברגע שמצטרפת סיומת שפותחת בעיצור, התנועה הארוכה <b>מתקצרת</b>: <b>قُلْتُ</b> ("אמרתי"), ולא قَالْتُ. בגזרת <b>ל״ו־ל״י</b> (الناقص, "החסרים") האות החלשה היא ה<b>אחרונה</b>, ולכן היא נראית בסוף המילה ומשתנה שם: <b>دَعَا</b> ("קרא") אבל <b>دَعَوْتُ</b> ("קראתי"). שתי הגזרות נלמדות בכיתה י&quot;ב: נטיית העבר והעתיד לידיעה אקטיבית, ויתר הצורות לידיעה פסיבית.</p>
+    <p class="lede">בכיתה י"א פגשנו אות חלשה ב<b>ראש</b> השורש. עכשיו נפגוש אותה ב<b>אמצע</b> ובסוף. בגזרת <b>ע״ו־ע״י</b> (الأجوف, "החלולים") האות האמצעית היא <b>و</b> או <b>ي</b>, והיא מופיעה כ<b>תנועה ארוכה</b>: <b>قَالَ</b> ("אמר"), <b>يَقُولُ</b> ("אומר"). אבל ברגע שמצטרפת סיומת שפותחת בעיצור, התנועה הארוכה <b>מתקצרת</b>: <b>قُلْتُ</b> ("אמרתי"), ולא قَالْتُ. בגזרת <b>ל״ו־ל״י</b> (الناقص, "החסרים") האות החלשה היא ה<b>אחרונה</b>, ולכן היא נראית בסוף המילה ומשתנה שם: <b>دَعَا</b> ("קרא") אבל <b>دَعَوْتُ</b> ("קראתי"). שתי הגזרות נלמדות בכיתה י&quot;ב, ומה בדיוק נדרש בבגרות בכל אחת כתוב בכרטיס השישי.</p>
   </section>
 
   <!-- HOOK -->
@@ -1513,7 +1513,7 @@
           <div class="hd-r r-2"><span class="hd-dlbl">גוף ראשון</span><span class="hd-dtxt"><b>قُلْتُ</b> - לפני <b>ت</b> התנועה הארוכה <b>מתקצרת</b></span></div>
           <div class="hd-r r-4"><span class="hd-dlbl">ההווה והציווי</span><span class="hd-dtxt"><b>يَقُولُ</b> · <b>قُلْ</b>. המצדר <b>قَوْل</b>, בינוני הפועל <b>قَائِل</b></span></div>
         </div>
-        <div class="hd-core">בכיתה י"ב לומדים את שתי הגזרות ל<b>ידיעה אקטיבית בעבר ובעתיד</b>, ואת <b>יתר הצורות</b> לידיעה פסיבית. כלומר: את הנטייה בעבר ובהווה־עתיד צריך לדעת להפיק.</div>
+        <div class="hd-core">בכיתה י"ב לומדים את שתי הגזרות ל<b>ידיעה אקטיבית בעבר ובעתיד</b>, ואת <b>יתר הצורות</b> לידיעה פסיבית. כלומר: את הנטייה בעבר ובהווה־עתיד צריך לדעת להפיק. בבגרות תשפ״ז דורשים בחלולים יותר: כל הצורות, בלי הסביל.</div>
       </div>
     </div>
   </section>
@@ -1657,7 +1657,7 @@
         <li><span class="tick">2</span><span>לפני סיומת שפותחת בעיצור התנועה <b>מתקצרת</b>: <b>قُلْتُ</b>, <b>بِعْتُ</b>.</span></li>
         <li><span class="tick">3</span><span><b>الناقص:</b> האות החלשה <b>בסוף</b>. دَعَا, رَمَى, نَسِيَ.</span></li>
         <li><span class="tick">4</span><span>לפני סיומת האות <b>חוזרת</b>: <b>دَعَوْتُ</b>, <b>رَمَيْتُ</b>.</span></li>
-        <li><span class="tick">5</span><span>רמת הדרישה: <b>העבר והעתיד</b> לידיעה אקטיבית, יתר הצורות לידיעה פסיבית.</span></li>
+        <li><span class="tick">5</span><span>בבגרות תשפ״ז: ב<b>חלולים</b> צריך לדעת את כל הצורות, בלי הסביל. ב<b>חסרים</b> צריך להפיק את <b>העבר והעתיד</b>, ואת השאר רק לזהות בטקסט.</span></li>
       </ul>
     </div>
     <div class="sm-sumtable reveal">
@@ -1895,7 +1895,7 @@
       {type:'mc', text:'מהו המצדר של <b>دَعَا</b>?', options:['دَعْو', 'دُعَاء', 'دَاعٍ', 'مَدْعُو'], correct:1, explain:'دُعَاء.', src:['ערבית י״ב · חלולים וחסרים']},
       {type:'mc', text:'מהו המצדר של <b>بَاعَ</b>?', options:['بَائِع', 'بِيَاعَة', 'بَيْع', 'مَبِيع'], correct:2, explain:'بَيْع.', src:['ערבית י״ב · חלולים וחסרים']},
       {type:'mc', text:'מהו בינוני הפועל של <b>قَالَ</b>?', options:['قَائِل', 'مَقُول', 'قَوَّال', 'قُلْ'], correct:0, explain:'ההַמזַה מחליפה את האות החלשה.', src:['ערבית י״ב · חלולים וחסרים']},
-      {type:'mc', text:'מהי רמת הדרישה של שתי הגזרות בכיתה י"ב?', options:['הכול לידיעה אקטיבית', 'העבר והעתיד לידיעה אקטיבית, יתר הצורות לידיעה פסיבית', 'הכול לידיעה פסיבית', 'ברמה טקסטואלית בלבד'], correct:1, explain:'נטיית העבר והעתיד לידיעה אקטיבית, ויתר הצורות, ובהן הסביל, לידיעה פסיבית.', src:['ערבית י״ב · חלולים וחסרים']}
+      {type:'mc', text:'מהו הציווי של <b>رَمَى</b>?', options:['رَمْي', 'اِرْمِ', 'اُرْمُ', 'رَمْ'], correct:1, explain:'اِرْمِ.', src:['ערבית י״ב · חלולים וחסרים']}
     ]}
   ];
 
@@ -1930,7 +1930,7 @@
     15:'שלוש אותיות.',
     16:'קצר.',
     17:'הַמזַה.',
-    18:'העבר והעתיד מול יתר הצורות.'
+    18:'ציווי של ל״י.'
   };
 
   // ===== מעקב סיום + חגיגות =====
@@ -2078,7 +2078,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
@@ -2483,7 +2483,7 @@
       step();
     }
 
-    // ================= מצב 3: שאלות מעורבבות =================
+    // ================= מצב 3: מסלול השליטה =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3054,6 +3054,7 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
   }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
@@ -3080,6 +3081,17 @@
     });
   }
   fit(); window.addEventListener('resize', fit, {passive:true});
+})();
+</script>
+
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <script>
@@ -4780,16 +4792,6 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
-})();
-</script>
-<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
-<script>
-(function(){
-  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
-  keep();
-  var q=document.getElementById('quiz');
-  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){

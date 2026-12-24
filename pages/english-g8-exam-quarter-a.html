@@ -1439,6 +1439,16 @@
     /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
     .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   }
+
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1459,18 +1469,7 @@
   /* english g7 present-simple lab: entrance handled by the standard reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/english-g8-exam-quarter-a"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/english-g8-exam-quarter-a"><!--/katz-export:head--><style id="ksPlain">
-  /* ===== כותרת ופתיח נקיים ===== */
-  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
-  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
-  .badge-group{gap:4px 14px;}
-  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
-  .eyebrow::before{display:none;}
-  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
-  .hook{border-inline-start:1px solid var(--line);}
-  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-</style>
-</head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/english-g8-exam-quarter-a"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/english-g8-exam-quarter-a"><!--/katz-export:head--></head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1561,7 +1560,6 @@
     <div id="quiz"></div>
   </section>
 
-
   <!-- WORKED EXAMPLES -->
   <section class="reveal" id="examples">
     <h2>פרק ב - שאלות פתוחות (40 נקודות)</h2>
@@ -1586,7 +1584,7 @@
         <details class="ex-model"><summary>Show model answer / לחצו לתשובה לדוגמה</summary>
           <div class="eo-model">
             <span class="en-block">(a) English <b>is spoken</b> here.<br>(b) The room <b>is cleaned</b> every day.</span>
-            <div class="eo-final">Present simple passive = am / is / are + the passive form. The receiver of the action becomes the subject, and the doer can be left out.</div>
+            <div class="eo-final">Present simple passive = am / is / are + V3 (past participle). The receiver of the action becomes the subject, and the doer can be left out.</div>
           </div>
         </details>
       </div>
@@ -1702,7 +1700,7 @@
       <h2>Self-check</h2>
       <ul>
         <li><span class="tick">1</span><span class="he"><b>עבר ממושך:</b> <b class="en">was/were</b> + פועל <b class="en">-ing</b>; בשלילה <b class="en">wasn't/weren't</b>, בלי <b class="en">did</b>.</span></li>
-        <li><span class="tick">2</span><span class="he"><b>סביל בהווה פשוט:</b> <b class="en">am/is/are + the passive form</b>; הנושא הוא מי שמקבל את הפעולה.</span></li>
+        <li><span class="tick">2</span><span class="he"><b>סביל בהווה פשוט:</b> <b class="en">am/is/are + V3 (past participle)</b>; הנושא הוא מי שמקבל את הפעולה.</span></li>
         <li><span class="tick">3</span><span class="he"><b>המבצע:</b> מוסיפים אותו עם <b class="en">by</b>, ורק אם הוא חשוב.</span></li>
         <li><span class="tick">4</span><span class="he"><b>מודאלים:</b> <b class="en">can/should/must</b> + בסיס; <b class="en">mustn't</b> = אסור, <b class="en">don't have to</b> = לא חייבים.</span></li>
         <li><span class="tick">5</span><span class="he"><b>שם עצם כלוואי:</b> <b class="en">a school bus</b> (הראשון ביחיד, הרבים על השני); בהבנת הנקרא - קראו בין השורות.</span></li>
@@ -1712,8 +1710,8 @@
       <table class="gl-table"><tbody>
         <tr><td class="gl-w">was / were + V-ing</td><td class="gl-t">עבר ממושך</td><td class="gl-w">wasn't / weren't + V-ing</td><td class="gl-t">עבר ממושך בשלילה</td></tr>
         <tr><td class="gl-w">while · when · at 8 pm</td><td class="gl-t">מילות סימן</td><td class="gl-w">run → running</td><td class="gl-t">הכפלת עיצור לפני -ing</td></tr>
-        <tr><td class="gl-w">is / are + the passive form</td><td class="gl-t">סביל בהווה פשוט</td><td class="gl-w">by + the doer</td><td class="gl-t">הוספת המבצע</td></tr>
-        <tr><td class="gl-w">Are the rooms cleaned?</td><td class="gl-t">שאלה בסביל</td><td class="gl-w">isn't / aren't + the passive form</td><td class="gl-t">שלילה בסביל</td></tr>
+        <tr><td class="gl-w">is / are + V3</td><td class="gl-t">סביל בהווה פשוט</td><td class="gl-w">by + the doer</td><td class="gl-t">הוספת המבצע</td></tr>
+        <tr><td class="gl-w">Are the rooms cleaned?</td><td class="gl-t">שאלה בסביל</td><td class="gl-w">isn't / aren't + V3</td><td class="gl-t">שלילה בסביל</td></tr>
         <tr><td class="gl-w">must / mustn't</td><td class="gl-t">חובה / אסור</td><td class="gl-w">don't have to</td><td class="gl-t">לא חייבים</td></tr>
         <tr><td class="gl-w">a school bus</td><td class="gl-t">שם עצם כלוואי</td><td class="gl-w">two school buses</td><td class="gl-t">הרבים על השם השני</td></tr>
       </tbody></table>
@@ -1749,7 +1747,7 @@
         <span class="step">3</span>
         <h3>The Passive (present simple)</h3>
         <p class="en-block">English <b>is spoken</b> · These cars <b>are made</b> in Japan</p>
-        <p class="he">am/is/are + צורת הסביל. הנושא הוא מי שמקבל את הפעולה, ולא מי שמבצע אותה.</p>
+        <p class="he">am/is/are + V3 (הצורה השלישית של הפועל). הנושא הוא מי שמקבל את הפעולה, ולא מי שמבצע אותה.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
@@ -1912,7 +1910,7 @@
     var ROWS = [
       { kind:'choose', pre:'At 8, she', opts:['was eating','were eating'], answer:'was eating', post:'dinner.  - past progressive', example:true },
       { kind:'choose', pre:'They', opts:['was playing','were playing'], answer:'were playing', post:'football.  - past progressive (plural)' },
-      { kind:'choose', pre:'English', opts:['are spoken','is spoken'], answer:'is spoken', post:'here.  - passive (is/are + the passive form)' },
+      { kind:'choose', pre:'English', opts:['are spoken','is spoken'], answer:'is spoken', post:'here.  - passive (is/are + V3)' },
       { kind:'choose', pre:'They', opts:["weren't listening","didn't listening"], answer:"weren't listening", post:'to the teacher.  - past progressive, negative' },
       { kind:'choose', pre:'You', opts:['must to','must'], answer:'must', post:'wear a seat belt.  - modal + base verb' },
       { kind:'choose', pre:'a bus for the school =', opts:['a school bus','a schools bus'], answer:'a school bus', post:'  - noun modifier, first noun singular' }
@@ -1996,12 +1994,12 @@
       {type:'mc', text:'run + -ing = ', options:['runing', 'ranning', 'running', 'runs'], correct:2, explain:'a short vowel and one consonant → double the consonant: running.', src:['English · Past Continuous, spelling']}
     ]},
     { title:'Set 2 · The passive (present simple · by + the doer)', qs:[
-      {type:'mc', text:'English ___ in many countries. (speak)', options:['are spoken', 'is speak', 'speaks', 'is spoken'], correct:3, explain:'English (singular) → is + spoken (the passive form).', src:['English · passive']},
+      {type:'mc', text:'English ___ in many countries. (speak)', options:['are spoken', 'is speak', 'speaks', 'is spoken'], correct:3, explain:'English (singular) → is + spoken (V3).', src:['English · passive']},
       {type:'mc', text:'These cars ___ in Japan. (make)', options:['are made', 'is made', 'make', 'are make'], correct:0, explain:'these cars (plural) → are + made.', src:['English · passive']},
       {type:'mc', text:'The room ___ every day. (clean)', options:['are cleaned', 'is cleaned', 'is clean', 'cleans'], correct:1, explain:'the room (singular) → is + cleaned.', src:['English · passive']},
       {type:'mc', text:'Passive of "People grow rice in Asia":', options:['Rice grows in Asia.', 'People are grown rice in Asia.', 'Rice is grown in Asia.', 'Rice is grow in Asia.'], correct:2, explain:'the receiver of the action becomes the subject: Rice is grown in Asia.', src:['English · passive']},
       {type:'mc', text:'This song ___ by everyone. (love)', options:['loves', 'are loved', 'is love', 'is loved'], correct:3, explain:'is + loved, and by everyone names the doer.', src:['English · passive']},
-      {type:'mc', text:'___ the rooms cleaned every morning?', options:['Is', 'Does', 'Are', 'Do'], correct:2, explain:'a passive question: Are + a plural subject + the passive form.', src:['English · passive']}
+      {type:'mc', text:'___ the rooms cleaned every morning?', options:['Is', 'Does', 'Are', 'Do'], correct:2, explain:'a passive question: Are + a plural subject + V3.', src:['English · passive']}
     ]},
     { title:'Set 3 · Modals (can · should · must / have to) & noun modifiers', qs:[
       {type:'mc', text:'He ___ work on Saturday. (outside obligation)', options:['have to', 'has to', 'must to', 'haves to'], correct:1, explain:'he/she/it → has to + base verb.', src:['English · modals']},
@@ -2206,7 +2204,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
@@ -2611,7 +2609,7 @@
       step();
     }
 
-    // ================= מצב 3: שאלות מעורבבות =================
+    // ================= מצב 3: מסלול השליטה =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3182,6 +3180,7 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
   }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
@@ -3208,6 +3207,17 @@
     });
   }
   fit(); window.addEventListener('resize', fit, {passive:true});
+})();
+</script>
+
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <script>
@@ -4908,16 +4918,6 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
-})();
-</script>
-<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
-<script>
-(function(){
-  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
-  keep();
-  var q=document.getElementById('quiz');
-  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){

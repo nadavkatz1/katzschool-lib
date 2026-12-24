@@ -1400,6 +1400,16 @@
     /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
     .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   }
+
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1420,18 +1430,7 @@
   /* english-g8-passive-vs-active lab: entrance handled by the standard reveal system + lab.js init. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/english-g8-passive-vs-active"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/english-g8-passive-vs-active"><!--/katz-export:head--><style id="ksPlain">
-  /* ===== כותרת ופתיח נקיים ===== */
-  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
-  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
-  .badge-group{gap:4px 14px;}
-  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
-  .eyebrow::before{display:none;}
-  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
-  .hook{border-inline-start:1px solid var(--line);}
-  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-</style>
-</head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/english-g8-passive-vs-active"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/english-g8-passive-vs-active"><!--/katz-export:head--></head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1469,7 +1468,7 @@
         <span class="pshook-card pshook-c2"><span class="pshook-tag">passive</span><span class="pshook-en">English <span class="hl">is spoken</span> here</span><span class="pshook-he">מקבל הפעולה ראשון</span></span>
         <span class="pshook-card pshook-c3"><span class="pshook-tag">by</span><span class="pshook-en">… <span class="hl">by</span> the teacher</span><span class="pshook-he">אם המבצע חשוב</span></span>
       </div>
-      <div class="pshook-label">the doer moves out · the receiver becomes the subject · am / is / are + the passive form</div>
+      <div class="pshook-label">the doer moves out · the receiver becomes the subject · am / is / are + V3 (past participle)</div>
     </div>
   </section>
 
@@ -1491,7 +1490,7 @@
       <div class="card glass-hover reveal">
         <span class="step">3</span>
         <h3>The structure</h3>
-        <p class="en-block"><b>am / is / are</b> + the passive form<br>is cleaned · are made</p>
+        <p class="en-block"><b>am / is / are</b> + V3 (past participle)<br>is cleaned · are made</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
@@ -1528,20 +1527,20 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>מי עומד בתחילת המשפט</h2>
-    <p class="body"><span class="he">ההבדל בין פעיל לסביל הוא <b>מי עומד בתחילת המשפט</b>. בפעיל זה המבצע: <span class="en"><b>People</b> speak English here.</span> בסביל זה מקבל הפעולה: <span class="en"><b>English</b> is spoken here.</span> המבנה בהווה פשוט הוא <b class="en">am / is / are</b> ואחריו <b>צורת הסביל</b> של הפועל - <span class="en">spoken, made, cleaned, built, sold</span>. את הפועל <span class="en">be</span> בוחרים לפי הנושא <b>החדש</b>: יחיד ← <span class="en">is</span>, רבים ← <span class="en">are</span>. מתי בוחרים בסביל? כשהמבצע <b>לא ידוע</b> (<span class="en">The office is cleaned every evening</span> - לא משנה מי), או כשהוא <b>לא חשוב</b>. ואם בכל זאת רוצים לציין אותו, מוסיפים בסוף <b class="en">by</b>: <span class="en">The prize <b>is given by</b> the teacher.</span></span></p>
+    <p class="body"><span class="he">ההבדל בין פעיל לסביל הוא <b>מי עומד בתחילת המשפט</b>. בפעיל זה המבצע: <span class="en"><b>People</b> speak English here.</span> בסביל זה מקבל הפעולה: <span class="en"><b>English</b> is spoken here.</span> המבנה בהווה פשוט הוא <b class="en">am / is / are</b> ואחריו <b>הצורה השלישית של הפועל</b>, V3 (<span class="en">past participle</span>): <span class="en">spoken, made, cleaned, built, sold</span>. את הפועל <span class="en">be</span> בוחרים לפי הנושא <b>החדש</b>: יחיד ← <span class="en">is</span>, רבים ← <span class="en">are</span>. מתי בוחרים בסביל? כשהמבצע <b>לא ידוע</b> (<span class="en">The office is cleaned every evening</span> - לא משנה מי), או כשהוא <b>לא חשוב</b>. ואם בכל זאת רוצים לציין אותו, מוסיפים בסוף <b class="en">by</b>: <span class="en">The prize <b>is given by</b> the teacher.</span></span></p>
 
     <div class="diagram-card reveal">
-      <div class="cap">active: the doer first · passive: the receiver first, am / is / are + the passive form</div>
+      <div class="cap">active: the doer first · passive: the receiver first, am / is / are + V3</div>
       <div class="ps-diagram" dir="ltr">
         <div class="ps-verb">Active and passive <span class="ps-verb-he">present simple</span></div>
         <table class="ps-conj ps-conj-3">
           <tbody>
             <tr><td class="ps-formcol">active</td><td class="ps-form"><b class="hl">People</b> speak English here</td><td class="ps-form ps-3rdcell">המבצע הוא הנושא</td></tr>
             <tr><td class="ps-formcol">passive</td><td class="ps-form"><b class="hl">English</b> is spoken here</td><td class="ps-form ps-3rdcell">מקבל הפעולה הוא הנושא</td></tr>
-            <tr><td class="ps-formcol">structure</td><td class="ps-form">am / is / are + <b class="hl">the passive form</b></td><td class="ps-form ps-3rdcell">המבנה</td></tr>
+            <tr><td class="ps-formcol">structure</td><td class="ps-form">am / is / are + <b class="hl">V3</b></td><td class="ps-form ps-3rdcell">המבנה</td></tr>
           </tbody>
         </table>
-        <div class="ps-diagram-note"><span class="he">המשרד אינו משתמש במונחים <b class="en">V3</b> או <b class="en">past participle</b> באף אחד ממסמכי הדקדוק, ולכן הדף קורא לצורה שאחרי <b class="en">be</b> בשמה התפקודי: <b>צורת הסביל</b>.</span></div>
+        <div class="ps-diagram-note"><span class="he"><b class="en">V3</b> היא הצורה השלישית של הפועל (<b class="en">past participle</b>). בפועל רגיל מוסיפים <b class="en">-ed</b>: <b class="en">clean, cleaned, cleaned</b>. פועל חריג לומדים בעל פה: <b class="en">speak, spoke, spoken</b>.</span></div>
       </div>
     </div>
   </section>
@@ -1577,7 +1576,7 @@
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula">People speak English here. → (passive)</span></div>
         <ol class="steps">
           <li><span class="he">מקבל הפעולה הוא <span class="en">English</span> ← הוא הנושא החדש.</span></li>
-          <li><span class="he">יחיד ← <b class="en">is</b>, ואחריו צורת הסביל של <span class="en">speak</span>.</span></li>
+          <li><span class="he">יחיד ← <b class="en">is</b>, ואחריו V3 של <span class="en">speak</span>.</span></li>
           <li class="result"><span class="res-lbl">התשובה</span> <span class="en">English <b>is spoken</b> here.</span> ✓</li>
         </ol>
       </div>
@@ -1670,7 +1669,7 @@
       <h2>Remember</h2>
       <ul>
         <li><span class="tick">1</span><span class="he">בפעיל הנושא הוא <b>המבצע</b>; בסביל הוא <b>מקבל הפעולה</b>.</span></li>
-        <li><span class="tick">2</span><span class="he">המבנה: <b class="en">am / is / are</b> + <b>צורת הסביל</b>.</span></li>
+        <li><span class="tick">2</span><span class="he">המבנה: <b class="en">am / is / are</b> + <b>V3</b>, הצורה השלישית של הפועל.</span></li>
         <li><span class="tick">3</span><span class="he">בוחרים <span class="en">is</span> או <span class="en">are</span> לפי הנושא <b>החדש</b>.</span></li>
         <li><span class="tick">4</span><span class="he">משתמשים בסביל כשהמבצע <b>לא ידוע או לא חשוב</b>.</span></li>
         <li><span class="tick">5</span><span class="he">אם רוצים לציין אותו בכל זאת ← <b class="en">by</b> בסוף.</span></li>
@@ -1875,7 +1874,7 @@
       {type:'mc', text:'"English is spoken here." This sentence is:', options:[ 'active','passive', 'a question', 'a negative'], correct:1, explain:'the receiver is the subject → passive.', src:['English · passive']},
       {type:'mc', text:'Which sentence is passive?', options:['The teacher checks the tests.', 'The tests are checked.', 'The teacher is checking.', 'The teacher checked.'], correct:1, explain:'are checked → passive.', src:['English · passive']},
       {type:'mc', text:'In a passive sentence, the subject is:', options:['always plural', 'the one who does the action', 'the one who receives the action', 'always a person'], correct:2, explain:'the receiver.', src:['English · passive']},
-      {type:'mc', text:'What comes after am / is / are in the passive?', options:['the base verb', 'the verb with -ing', 'to + verb', 'the passive form'], correct:3, explain:'be + the passive form.', src:['English · passive']},
+      {type:'mc', text:'What comes after am / is / are in the passive?', options:['the base verb', 'the verb with -ing', 'to + verb', 'V3 (past participle)'], correct:3, explain:'be + V3 (past participle).', src:['English · passive']},
       {type:'mc', text:'Which sentence is active?', options:['The room is cleaned every day.', 'The cars are made in Japan.', 'Someone cleans the room every day.', 'The prize is given by the teacher.'], correct:2, explain:'the doer is the subject → active.', src:['English · passive']}
     ]},
     { title:'Make it passive · הפיכה', qs:[
@@ -1891,7 +1890,7 @@
       {type:'mc', text:'"My bag is taken every morning." Who takes it?', options:['we are not told', 'my mother', 'the teacher', 'the driver'], correct:0, explain:'the passive can leave the doer out.', src:['English · passive']},
       {type:'mc', text:'Add the doer: "The letters ___ every day ___ the postman."', options:['are sent / by', 'is sent / by', 'are sent / with', 'send / by'], correct:0, explain:'the letters (plural) → are sent by.', src:['English · passive']},
       {type:'mc', text:'Find the mistake: "The rooms is cleaned every day."', options:['cleaned → clean', 'rooms → room', 'no mistake', 'is → are'], correct:3, explain:'the rooms (plural) → are.', src:['English · passive']},
-      {type:'mc', text:'Find the mistake: "English is speak in many countries."', options:[ 'countries → country','no mistake', 'is → are', 'speak → spoken'], correct:3, explain:'be + the passive form.', src:['English · passive']},
+      {type:'mc', text:'Find the mistake: "English is speak in many countries."', options:[ 'countries → country','no mistake', 'is → are', 'speak → spoken'], correct:3, explain:'be + V3.', src:['English · passive']},
       {type:'mc', text:'Which sentence is correct?', options:['The bread is bake here.', 'The bread are baked here.', 'The bread is baked here.', 'The bread bakes here by us.'], correct:2, explain:'the bread (singular) → is baked.', src:['English · passive']}
     ]}
   ];
@@ -1910,7 +1909,7 @@
 
   // ===== רמזים לכל שאלה (מכוונים בלי לגלות את התשובה) =====
   var hints = {
-    1:'active.', 2:'passive.', 3:'are checked.', 4:'the receiver.', 5:'the passive form.', 6:'someone cleans.',
+    1:'active.', 2:'passive.', 3:'are checked.', 4:'the receiver.', 5:'V3.', 6:'someone cleans.',
     7:'is spoken.', 8:'are built.', 9:'is cleaned.', 10:'is sold.', 11:'are checked.', 12:'by the teacher.',
     13:'not known or not important.', 14:'we are not told.', 15:'are sent by.', 16:'is → are.', 17:'speak → spoken.', 18:'is baked.'
   };
@@ -2060,7 +2059,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
@@ -2465,7 +2464,7 @@
       step();
     }
 
-    // ================= מצב 3: שאלות מעורבבות =================
+    // ================= מצב 3: מסלול השליטה =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3036,6 +3035,7 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
   }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
@@ -3062,6 +3062,17 @@
     });
   }
   fit(); window.addEventListener('resize', fit, {passive:true});
+})();
+</script>
+
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <script>
@@ -4762,16 +4773,6 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
-})();
-</script>
-<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
-<script>
-(function(){
-  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
-  keep();
-  var q=document.getElementById('quiz');
-  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){

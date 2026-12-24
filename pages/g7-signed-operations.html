@@ -867,6 +867,7 @@
   .nav-btn:hover:not(:disabled){transform:translateY(-2px); border-color:var(--blue); color:var(--blue);}
   .nav-btn:disabled{opacity:.38; cursor:default;}
   .nav-btn svg{width:18px; height:18px;}
+  html[dir="ltr"] .nav-btn svg{transform:scaleX(-1);}
   .kb-btn svg{width:21px; height:21px;}
 
   /* calculator floating panel */
@@ -1382,6 +1383,16 @@
     /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
     .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   }
+
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1403,18 +1414,7 @@
      No head-level choreography needed for the number-line walker. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g7-signed-operations"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g7-signed-operations"><!--/katz-export:head--><style id="ksPlain">
-  /* ===== כותרת ופתיח נקיים ===== */
-  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
-  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
-  .badge-group{gap:4px 14px;}
-  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
-  .eyebrow::before{display:none;}
-  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
-  .hook{border-inline-start:1px solid var(--line);}
-  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-</style>
-</head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/g7-signed-operations"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/g7-signed-operations"><!--/katz-export:head--></head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1444,7 +1444,7 @@
   <!-- HOOK -->
   <section class="reveal" id="hook">
     <div class="hook">
-      <p><span class="big">למה מספרים שליליים?</span> טמפרטורה מתחת לאפס, קומה במרתף, חוב בכסף - כולם דורשים מספרים מתחת לאפס. חיבור הוא צעד ימינה על הציר, חיסור הוא צעד שמאלה. וכשמכפילים או מחלקים, מספיק לזכור כלל אחד לסימן: שני סימנים <b>שווים</b> נותנים <span class="math">+</span>, שני סימנים <b>שונים</b> נותנים <span class="math">−</span>.</p>
+      <p><span class="big">למה מספרים שליליים?</span> טמפרטורה מתחת לאפס, קומה במרתף, חוב בכסף - כולם דורשים מספרים מתחת לאפס. כשמוסיפים מספר חיובי הולכים ימינה על הציר, וכשמוסיפים מספר שלילי הולכים שמאלה. בחיסור הכיוון מתהפך. וכשמכפילים או מחלקים, מספיק לזכור כלל אחד לסימן: שני סימנים <b>שווים</b> נותנים <span class="math">+</span>, שני סימנים <b>שונים</b> נותנים <span class="math">−</span>.</p>
     </div>
     <div class="lhook-scene" id="lhookScene" aria-hidden="true">
       <svg class="lhook-svg" viewBox="0 0 640 300" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
@@ -1469,7 +1469,7 @@
           <rect class="lhook-walker-body" x="-9" y="-40" width="18" height="30" rx="6"/>
           <circle class="lhook-walker-head" cx="0" cy="-48" r="9"/>
         </g>
-        <text class="lhook-label" x="320" y="286" text-anchor="middle">חיבור = ימינה · חיסור = שמאלה</text>
+        <text class="lhook-label" x="320" y="286" text-anchor="middle">מוסיפים חיובי: ימינה · מוסיפים שלילי: שמאלה</text>
       </svg>
     </div>
   </section>
@@ -1487,12 +1487,12 @@
       <div class="card glass-hover reveal">
         <span class="step">2</span>
         <h3>חיבור על הציר</h3>
-        <p>חיבור הוא צעד ימינה. אם מוסיפים מספר שלילי - פונים שמאלה. למשל <span class="math">-6 + 4 = -2</span>: מ-<span class="math">-6</span> צועדים <span class="math">4</span> ימינה.</p>
+        <p>מוסיפים מספר חיובי: הולכים ימינה. למשל <span class="math">-6 + 4 = -2</span>: מ-<span class="math">-6</span> צועדים <span class="math">4</span> ימינה. מוסיפים מספר שלילי: הולכים שמאלה. למשל <span class="math">5 + (-3) = 2</span>: מ-<span class="math">5</span> צועדים <span class="math">3</span> שמאלה.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">3</span>
         <h3>חיסור על הציר</h3>
-        <p>חיסור הוא צעד שמאלה. חיסור של מספר שלילי הופך לחיבור: <span class="math">-7 - (-3) = -7 + 3 = -4</span>.</p>
+        <p>בחיסור הכיוון מתהפך. מחסרים מספר חיובי: הולכים שמאלה, למשל <span class="math">2 - 5 = -3</span>. מחסרים מספר שלילי: הולכים ימינה, כי החיסור הופך לחיבור: <span class="math">-7 - (-3) = -7 + 3 = -4</span>.</p>
       </div>
       <div class="card glass-hover reveal">
         <span class="step">4</span>
@@ -1522,11 +1522,11 @@
             <marker id="cmpR" markerWidth="8" markerHeight="8" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#1b9e5a"/></marker>
             <marker id="cmpL" markerWidth="8" markerHeight="8" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2B73FF"/></marker>
           </defs>
-          <text x="150" y="112" text-anchor="middle" font-family="Inter" font-size="18" font-weight="700" fill="#1b9e5a">+ ⟵</text>
-          <text x="50" y="112" text-anchor="middle" font-family="Inter" font-size="18" font-weight="700" fill="#2B73FF">⟶ −</text>
+          <text x="150" y="112" text-anchor="middle" font-family="Inter" font-size="18" font-weight="700" fill="#1b9e5a" direction="ltr">+ ⟶</text>
+          <text x="50" y="112" text-anchor="middle" font-family="Inter" font-size="18" font-weight="700" fill="#2B73FF" direction="ltr">⟵ −</text>
         </svg>
         <div class="t">כיוון הפעולה</div>
-        <div class="s">חיבור מזיז ימינה, חיסור מזיז שמאלה</div>
+        <div class="s">מוסיפים מספר חיובי: ימינה · מוסיפים מספר שלילי: שמאלה</div>
       </div>
       <div class="mini">
         <svg viewBox="0 0 200 130">
@@ -1545,7 +1545,7 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>האנטומיה של ציר המספרים</h2>
-    <p class="body">בציר המספרים המכוונים יש אפס במרכז, מספרים חיוביים מימין ומספרים שליליים משמאל. לכל מספר יש <b>סימן</b> (כיוון) ו<b>ערך מוחלט</b> (המרחק מהאפס). חיבור מזיז ימינה, חיסור מזיז שמאלה - וחיסור של מספר שלילי הופך לצעד ימינה.</p>
+    <p class="body">בציר המספרים המכוונים יש אפס במרכז, מספרים חיוביים מימין ומספרים שליליים משמאל. לכל מספר יש <b>סימן</b> (כיוון) ו<b>ערך מוחלט</b> (המרחק מהאפס). כשמוסיפים מספר חיובי זזים ימינה, וכשמוסיפים מספר שלילי זזים שמאלה. בחיסור הכיוון מתהפך: כשמחסרים מספר חיובי זזים שמאלה, וכשמחסרים מספר שלילי זזים ימינה.</p>
 
     <div class="diagram-card reveal">
       <div class="cap">החלקים של ציר המספרים המכוון</div>
@@ -1618,10 +1618,10 @@
             <input type="range" id="wlStep" min="1" max="6" step="1" value="1" aria-label="גודל הצעד">
           </div>
           <div class="step-btns">
-            <button class="reset-btn" id="wlLeft">➖ צעד שמאלה (חיסור)</button>
-            <button class="reset-btn" id="wlRight">➕ צעד ימינה (חיבור)</button>
+            <button class="reset-btn" id="wlLeft">➖ מחסרים: צעד שמאלה</button>
+            <button class="reset-btn" id="wlRight">➕ מוסיפים: צעד ימינה</button>
           </div>
-          <div class="sc-state" id="wlState">חברו צעד ימינה או חסרו צעד שמאלה</div>
+          <div class="sc-state" id="wlState">הצעד הוא מספר חיובי: מוסיפים אותו והולכים ימינה, מחסרים אותו והולכים שמאלה</div>
           <div class="sign-panel" id="wlSigns">
             <div class="sign-cell"><span class="math">+ × +</span> = <span class="res pos">+</span></div>
             <div class="sign-cell"><span class="math">− × −</span> = <span class="res pos">+</span></div>
@@ -1645,7 +1645,7 @@
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula">-6 + 4</span></div>
         <ol class="steps">
           <li><b>מתחילים ב-<span class="math">-6</span>:</b> נעמדים על <span class="math">-6</span> בציר.</li>
-          <li><b>חיבור = ימינה:</b> צועדים <span class="math">4</span> יחידות ימינה: <span class="math">-6 → -5 → -4 → -3 → -2</span>.</li>
+          <li><b>מוסיפים מספר חיובי, אז הולכים ימינה:</b> צועדים <span class="math">4</span> יחידות ימינה: <span class="math">-6 → -5 → -4 → -3 → -2</span>.</li>
           <li><b>קוראים את התוצאה:</b> הגענו ל-<span class="math">-2</span>.</li>
           <li class="result"><span class="res-lbl">התשובה</span> התוצאה היא <span class="math">-6 + 4 = -2</span>.</li>
         </ol>
@@ -1654,7 +1654,7 @@
         <div class="example-head"><span class="tag">דוגמה 2</span><span class="formula">-7 - (-3)</span></div>
         <ol class="steps">
           <li><b>חיסור של שלילי הופך לחיבור:</b> <span class="math">-7 - (-3) = -7 + 3</span>.</li>
-          <li><b>חיבור = ימינה:</b> מ-<span class="math">-7</span> צועדים <span class="math">3</span> ימינה: <span class="math">-7 → -6 → -5 → -4</span>.</li>
+          <li><b>עכשיו מוסיפים מספר חיובי, אז הולכים ימינה:</b> מ-<span class="math">-7</span> צועדים <span class="math">3</span> ימינה: <span class="math">-7 → -6 → -5 → -4</span>.</li>
           <li><b>קוראים את התוצאה:</b> הגענו ל-<span class="math">-4</span>.</li>
           <li class="result"><span class="res-lbl">התשובה</span> התוצאה היא <span class="math">-7 - (-3) = -4</span>.</li>
         </ol>
@@ -1740,8 +1740,8 @@
     <div class="summary">
       <h2>הנקודות שכדאי לזכור</h2>
       <ul>
-        <li><span class="tick">1</span><span><b>חיבור:</b> צעד ימינה על הציר, למשל <span class="math" style="color:#9fd0ff">-6 + 4 = -2</span>.</span></li>
-        <li><span class="tick">2</span><span><b>חיסור:</b> צעד שמאלה, וחיסור של שלילי הופך לחיבור: <span class="math" style="color:#9fd0ff">-7 - (-3) = -4</span>.</span></li>
+        <li><span class="tick">1</span><span><b>חיבור:</b> מוסיפים מספר חיובי והולכים ימינה, מוסיפים מספר שלילי והולכים שמאלה. למשל <span class="math" style="color:#9fd0ff">-6 + 4 = -2</span>.</span></li>
+        <li><span class="tick">2</span><span><b>חיסור:</b> הכיוון מתהפך, ולכן חיסור של שלילי הופך לחיבור: <span class="math" style="color:#9fd0ff">-7 - (-3) = -4</span>.</span></li>
         <li><span class="tick">3</span><span><b>כפל/חילוק - סימנים שווים:</b> תוצאה חיובית, <span class="math" style="color:#9fd0ff">-3 · (-4) = 12</span>.</span></li>
         <li><span class="tick">4</span><span><b>כפל/חילוק - סימנים שונים:</b> תוצאה שלילית, <span class="math" style="color:#9fd0ff">(-2) · 5 = -10</span>.</span></li>
         <li><span class="tick">5</span><span><b>מינוס בריבוע חיובי:</b> <span class="math" style="color:#9fd0ff">(-2)² = 4</span>.</span></li>
@@ -1974,7 +1974,7 @@
       stateEl.classList.toggle('ok', stepped);
       stateEl.textContent = stepped
         ? ('הגעתם ל-' + pos + (pos < 0 ? ' (מתחת לאפס)' : (pos > 0 ? ' (מעל האפס)' : ' (בדיוק על האפס)')))
-        : 'חברו צעד ימינה או חסרו צעד שמאלה';
+        : 'הצעד הוא מספר חיובי: מוסיפים אותו והולכים ימינה, מחסרים אותו והולכים שמאלה';
     }
 
     function move(dir){
@@ -2136,7 +2136,7 @@
     ]},
     { title:'חיבור, חיסור וכפל (שלב ביניים)', qs:[
       {type:'num', text:'חשבו: <span class="math">-8 + 5</span>.', answer:-3, explain:'מ-<span class="math">-8</span> צועדים <span class="math">5</span> ימינה ומגיעים ל-<span class="math">-3</span>.', src:['מאגר, וריאציה']},
-      {type:'num', text:'חשבו: <span class="math">-4 - 6</span>.', answer:-10, explain:'חיסור = צעד שמאלה: מ-<span class="math">-4</span> עוד <span class="math">6</span> שמאלה ⟵ <span class="math">-10</span>.', src:['מאגר, וריאציה']},
+      {type:'num', text:'חשבו: <span class="math">-4 - 6</span>.', answer:-10, explain:'מחסרים מספר חיובי, אז הולכים שמאלה: מ-<span class="math">-4</span> עוד <span class="math">6</span> שמאלה ⟵ <span class="math">-10</span>.', src:['מאגר, וריאציה']},
       {type:'num', text:'חשבו: <span class="math">5 - (-3)</span>.', answer:8, explain:'חיסור של שלילי הופך לחיבור: <span class="math">5 + 3 = 8</span>.', src:['מאגר, וריאציה']},
       {type:'num', text:'חשבו: <span class="math">-6 · (-3)</span>.', answer:18, explain:'סימנים שווים ⟵ חיובי: <span class="math">6 · 3 = 18</span>.', src:['מאגר, וריאציה']},
       {type:'num', text:'חשבו: <span class="math">-20 : (-4)</span>.', answer:5, explain:'סימנים שווים ⟵ חיובי: <span class="math">20 : 4 = 5</span>.', src:['מאגר, וריאציה']},
@@ -2164,14 +2164,14 @@
 
   // ===== רמזים לכל שאלה (מכוונים בלי לגלות את התשובה) =====
   var hints = {
-    1:'חיבור = צעד ימינה על הציר. התחילו מ-<span class="math">-6</span>.',
+    1:'מוסיפים מספר חיובי, ולכן הולכים ימינה. התחילו מ-<span class="math">-6</span>.',
     2:'סימנים שונים בחילוק ⟵ תוצאה שלילית.',
     3:'סימנים שונים בכפל ⟵ תוצאה שלילית.',
     4:'סימנים שווים בכפל ⟵ תוצאה חיובית.',
     5:'הערך המוחלט הוא המרחק מהאפס, תמיד אי-שלילי.',
     6:'חיסור של מספר שלילי הופך לחיבור.',
     7:'התחילו מ-<span class="math">-8</span> וצעדו ימינה.',
-    8:'חיסור = צעד שמאלה; שני המספרים שליליים בכיוון.',
+    8:'מחסרים <span class="math">6</span>, מספר חיובי, ולכן הולכים שמאלה. מאיפה מתחילים?',
     9:'<span class="math">5 - (-3)</span> = <span class="math">5 + 3</span>.',
     10:'שני הסימנים שליליים - שווים.',
     11:'<span class="math">-20</span> חלקי <span class="math">-4</span>: סימנים שווים.',
@@ -2732,7 +2732,7 @@
       step();
     }
 
-    // ================= מצב 3: שאלות מעורבבות =================
+    // ================= מצב 3: מסלול השליטה =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3574,6 +3574,7 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
   }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
@@ -3602,6 +3603,17 @@
   fit(); window.addEventListener('resize', fit, {passive:true});
 })();
 </script>
+
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
+})();
+</script>
 <script>
 (function(){
   var mascot=document.getElementById('mascot');
@@ -3611,7 +3623,7 @@
   var charEl=document.getElementById('mascotChar');
   var closeBtn=document.getElementById('mascotClose');
   var tips={
-    top:'היי! ההליכון ממחיש פעולה: כל צעד ימינה מחבר וכל צעד שמאלה מחסר.',
+    top:'היי! בהליכון הצעד הוא מספר חיובי: מוסיפים אותו והולכים ימינה, מחסרים אותו והולכים שמאלה.',
     hook:'טמפרטורה, קומות במרתף וחוב - כולם מספרים מתחת לאפס.',
     anatomy:'טיפ: לכל מספר יש סימן (כיוון) וערך מוחלט (מרחק מהאפס).',
     concepts:'זכרו: שני סימנים שווים נותנים פלוס, שני סימנים שונים נותנים מינוס.',
@@ -5302,16 +5314,6 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
-})();
-</script>
-<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
-<script>
-(function(){
-  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
-  keep();
-  var q=document.getElementById('quiz');
-  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){

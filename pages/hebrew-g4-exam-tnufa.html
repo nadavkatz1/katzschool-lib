@@ -805,6 +805,7 @@
   .nav-btn:hover:not(:disabled){transform:translateY(-2px); border-color:var(--blue); color:var(--blue);}
   .nav-btn:disabled{opacity:.38; cursor:default;}
   .nav-btn svg{width:18px; height:18px;}
+  html[dir="ltr"] .nav-btn svg{transform:scaleX(-1);}
   .kb-btn svg{width:21px; height:21px;}
 
   /* calculator floating panel */
@@ -1443,6 +1444,16 @@
     /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
     .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   }
+
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1464,18 +1475,7 @@
      מכניסה את החימום, ו-lab.js בונה את השורות בטעינה. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g4-exam-tnufa"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g4-exam-tnufa"><!--/katz-export:head--><style id="ksPlain">
-  /* ===== כותרת ופתיח נקיים ===== */
-  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
-  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
-  .badge-group{gap:4px 14px;}
-  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
-  .eyebrow::before{display:none;}
-  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
-  .hook{border-inline-start:1px solid var(--line);}
-  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-</style>
-</head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/hebrew-g4-exam-tnufa"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/hebrew-g4-exam-tnufa"><!--/katz-export:head--></head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1545,10 +1545,10 @@
   <!-- ANATOMY -->
   <section class="reveal" id="anatomy">
     <h2>מה נבדק בתנופה, ואיך בנוי המבחן שלפניכם</h2>
-    <p class="body">מפרט ראמ"ה קובע שהמבחן בכיתה ד׳ בודק <b>דבר אחד</b>: "בהערכה החיצונית יועבר מבחן ובו טקסטים ושאלות הבודקות את הבנת הנקרא". ובמפורש הוא גם אומר מה <b>אינו</b> נבדק: "המבחן החיצוני לא יכלול שאלות המעריכות הבעה בכתב או ידע לשוני". לכן אין כאן שאלות על בניינים, על זמנים או על מילות יחס, אלא רק שאלות שהתשובה להן נמצאת בטקסט, נובעת ממנו או נבנית עליו. <b>המבחן שלפניכם: 90 דקות · 100 נקודות · פרק א 24 שאלות (2.5 נק׳ לשאלה, 60 נק׳) · פרק ב 5 שאלות פתוחות (8 נק׳ כל אחת, 40 נק׳).</b> בפרק א 15 שאלות רב-ברירה שנבדקות אוטומטית ו-9 שאלות הקלדה שאתם כותבים ואז משווים לתשובה לדוגמה. שני הטקסטים נמצאים בראש פרק ב, ושני הפרקים שואלים עליהם. משהו קטן ששווה לדעת מראש:</p>
+    <p class="body">מפרט ראמ"ה קובע שהמבחן בכיתה ד׳ בודק <b>דבר אחד</b>: "בהערכה החיצונית יועבר מבחן ובו טקסטים ושאלות הבודקות את הבנת הנקרא". ובמפורש הוא גם אומר מה <b>אינו</b> נבדק: "המבחן החיצוני לא יכלול שאלות המעריכות הבעה בכתב או ידע לשוני". לכן אין כאן שאלות על בניינים, על זמנים או על מילות יחס, אלא רק שאלות שהתשובה להן נמצאת בטקסט, נובעת ממנו או נבנית עליו. <b>המבחן שלפניכם: 90 דקות · 100 נקודות · פרק א 24 שאלות (2.5 נק׳ לשאלה, 60 נק׳) · פרק ב 5 שאלות פתוחות (8 נק׳ כל אחת, 40 נק׳).</b> בפרק א 15 שאלות רב-ברירה שנבדקות אוטומטית ו-9 שאלות הקלדה שאתם כותבים ואז משווים לתשובה לדוגמה. שני הטקסטים נמצאים כאן למטה, לפני פרק א, ושני הפרקים שואלים עליהם. לפני שקוראים, משהו קטן ששווה לדעת:</p>
 
     <div class="diagram-card reveal">
-      <div class="cap">שלושת ממדי ההבנה על משפט אחד · ולצדם עובדות יום הבחינה, מלשון המפרט</div>
+      <div class="cap">שלושת ממדי ההבנה על משפט אחד, עובדות יום הבחינה מלשון המפרט, ואחריהם שני הטקסטים</div>
       <div class="lad" dir="rtl">
         <div class="lad-col">
           <div class="lad-cap">משפט אחד, שלוש שאלות, שלושה סוגי תשובה</div>
@@ -1574,6 +1574,31 @@
           </div>
         </div>
       </div>
+      <p class="tx-lead"><b>עכשיו קוראים.</b> לפניכם שני טקסטים קצרים, אחד מידעי ואחד סיפורי, ו<b>שני פרקי המבחן שואלים עליהם</b>. קראו אותם לאט, פעם אחת עד הסוף. מילים מנוקדות תמצאו רק במקומות שקל לקרוא לא נכון, כמו במבחן האמיתי. המספרים שבצד הפסקאות אינם חלק מן הטקסטים. הם כאן כדי שיהיה קל למצוא פסקה.</p>
+      <div class="tx-wrap" dir="rtl">
+        <div class="tx-card is-info">
+          <div class="tx-head"><span class="tx-kicker">טקסט 1 · טקסט מידעי</span><span class="tx-badge">104 מילים</span></div>
+          <div class="tx-body">
+            <h3 class="tx-h1">לאן נעלמים המים מן השלולית?</h3>
+            <p class="tx-h2">מן החצר אל הענן, ובחזרה</p>
+            <p class="tx-p"><span class="tx-num">1</span>אחרי הגשם נשארת בחצר שלולית, ולמחרת בבוקר היא כבר איננה. לאן הלכו המים?</p>
+            <p class="tx-p"><span class="tx-num">2</span>המים לא נשפכו, וגם לא נבלעו כולם באדמה. חלק מהם הפכו לאדים דקיקים שאי אפשר לראות, ועלו אל האוויר. התהליך הזה נקרא <span class="mark">התאדות</span>.</p>
+            <p class="tx-p"><span class="tx-num">3</span>האדים עולים גבוה, ושם קר יותר. לכן הם מתקבצים לטיפות זעירות ובונים ענן. כשהטיפה נעשית כְּבֵדָה מדי, היא נופלת בחזרה כגשם.</p>
+            <p class="tx-p"><span class="tx-num">4</span>אפשר לראות את זה גם בלי גשם. תלו כביסה רטובה בשמש, וכעבור שעות אחדות היא יבשה. המים לא נעלמו מן הבגד, אלא התאדו בדיוק כמו בשלולית. ביום חם ההתאדות מהירה, ואילו ביום קר ומעונן היא איטית.</p>
+            <p class="tx-p"><span class="tx-num">5</span>כך המים אינם אובדים לעולם. הם רק מחליפים מקום, שוב ושוב.</p>
+          </div>
+        </div>
+        <div class="tx-card is-story">
+          <div class="tx-head"><span class="tx-kicker">טקסט 2 · טקסט סיפורי</span><span class="tx-badge">91 מילים</span></div>
+          <div class="tx-body">
+            <h3 class="tx-h1">הַמַּפְתֵּחַ של סבתא</h3>
+            <p class="tx-p"><span class="tx-num">1</span>בשכונה ישנה, בבית עם תריסים ירוקים, גרה נעמה עם סבתה. כל בוקר הן יצאו יחד אל המכולת שבפינת הרחוב.</p>
+            <p class="tx-p"><span class="tx-num">2</span>בוקר אחד, כשחזרו, לא מצאה סבתא את הַמַּפְתֵּחַ. היא חיפשה בכיס, בארנק ובסל, והוא לא היה בהם. השמש עמדה גבוה, השקית נעשתה כְּבֵדָה, וסבתא נשענה על הקיר בלי מילים.</p>
+            <p class="tx-p"><span class="tx-num">3</span>נעמה נזכרה שסבתא התכופפה ליד דוכן העגבניות. הן חזרו כל הדרך, ועברו שוב על כל דוכן, ובסוף מצאו את המפתח מונח על ארגז, ממש במקום שסבתא עמדה בו.</p>
+            <p class="tx-p"><span class="tx-num">4</span>מאז נעמה קושרת לסבתא את המפתח לידית הסל. מפתח קשור, אמרה סבתא, אינו הולך לאיבוד.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1589,36 +1614,10 @@
     <div id="quiz"></div>
   </section>
 
-
   <!-- WORKED EXAMPLES -->
   <section class="reveal" id="examples">
-    <h2>שני הטקסטים, ואחריהם פרק ב (40 נקודות)</h2>
-    <p class="body">במבחן האמיתי "המבחן מחולק לשתי חוברות: חוברת טקסטים וחוברת שאלות", והטקסטים שבחוברת מחזיקים "בסך הכול כ-1,000 מילים". כאן שני טקסטים קצרים, אחד מידעי ואחד סיפורי, ו<b>שני פרקי המבחן שואלים עליהם</b>. קראו אותם עכשיו, לאט, פעם אחת עד הסוף. שימו לב לשתי המילים המנוקדות שבהם: כך בדיוק עושה המבחן האמיתי, שבו "הטקסטים מנוקדים באופן חלקי בניקוד מסייע" על מילים שקל לקרוא לא נכון. בדף הזה ניקדנו מילה כזאת בהופעתה הראשונה בכל טקסט. המספרים שבצד הפסקאות אינם חלק מן הטקסטים; הם נוספו כאן כדי שנוכל להפנות אל פסקה מסוימת.
-    <div class="tx-wrap" dir="rtl">
-      <div class="tx-card is-info">
-        <div class="tx-head"><span class="tx-kicker">טקסט 1 · טקסט מידעי</span><span class="tx-badge">104 מילים</span></div>
-        <div class="tx-body">
-          <h3 class="tx-h1">לאן נעלמים המים מן השלולית?</h3>
-          <p class="tx-h2">מן החצר אל הענן, ובחזרה</p>
-          <p class="tx-p"><span class="tx-num">1</span>אחרי הגשם נשארת בחצר שלולית, ולמחרת בבוקר היא כבר איננה. לאן הלכו המים?</p>
-          <p class="tx-p"><span class="tx-num">2</span>המים לא נשפכו, וגם לא נבלעו כולם באדמה. חלק מהם הפכו לאדים דקיקים שאי אפשר לראות, ועלו אל האוויר. התהליך הזה נקרא <span class="mark">התאדות</span>.</p>
-          <p class="tx-p"><span class="tx-num">3</span>האדים עולים גבוה, ושם קר יותר. לכן הם מתקבצים לטיפות זעירות ובונים ענן. כשהטיפה נעשית כְּבֵדָה מדי, היא נופלת בחזרה כגשם.</p>
-          <p class="tx-p"><span class="tx-num">4</span>אפשר לראות את זה גם בלי גשם. תלו כביסה רטובה בשמש, וכעבור שעות אחדות היא יבשה. המים לא נעלמו מן הבגד, אלא התאדו בדיוק כמו בשלולית. ביום חם ההתאדות מהירה, ואילו ביום קר ומעונן היא איטית.</p>
-          <p class="tx-p"><span class="tx-num">5</span>כך המים אינם אובדים לעולם. הם רק מחליפים מקום, שוב ושוב.</p>
-        </div>
-      </div>
-      <div class="tx-card is-story">
-        <div class="tx-head"><span class="tx-kicker">טקסט 2 · טקסט סיפורי</span><span class="tx-badge">91 מילים</span></div>
-        <div class="tx-body">
-          <h3 class="tx-h1">הַמַּפְתֵּחַ של סבתא</h3>
-          <p class="tx-p"><span class="tx-num">1</span>בשכונה ישנה, בבית עם תריסים ירוקים, גרה נעמה עם סבתה. כל בוקר הן יצאו יחד אל המכולת שבפינת הרחוב.</p>
-          <p class="tx-p"><span class="tx-num">2</span>בוקר אחד, כשחזרו, לא מצאה סבתא את הַמַּפְתֵּחַ. היא חיפשה בכיס, בארנק ובסל, והוא לא היה בהם. השמש עמדה גבוה, השקית נעשתה כְּבֵדָה, וסבתא נשענה על הקיר בלי מילים.</p>
-          <p class="tx-p"><span class="tx-num">3</span>נעמה נזכרה שסבתא התכופפה ליד דוכן העגבניות. הן חזרו כל הדרך, ועברו שוב על כל דוכן, ובסוף מצאו את המפתח מונח על ארגז, ממש במקום שסבתא עמדה בו.</p>
-          <p class="tx-p"><span class="tx-num">4</span>מאז נעמה קושרת לסבתא את המפתח לידית הסל. מפתח קשור, אמרה סבתא, אינו הולך לאיבוד.</p>
-        </div>
-      </div>
-    </div>
-    <p class="tx-lead"><b>עכשיו פרק ב.</b> חמש שאלות, 8 נקודות כל אחת. כל שאלה שייכת לממד הבנה אחר, והממד רשום לידה. כתבו את התשובה בעצמכם על דף, ורק אז לחצו על "לחצו לתשובה לדוגמה" והשוו. הטקסטים למעלה, ומותר לחזור אליהם כמה פעמים שתרצו.</p>
+    <h2>פרק ב: חמש שאלות פתוחות (40 נקודות)</h2>
+    <p class="body"><p class="tx-lead">חמש שאלות, 8 נקודות כל אחת. כל שאלה שייכת לממד הבנה אחר, והממד רשום לידה. כתבו את התשובה בעצמכם על דף, ורק אז לחצו על "לחצו לתשובה לדוגמה" והשוו. הטקסטים למעלה, לפני פרק א, ומותר לחזור אליהם כמה פעמים שתרצו.</p>
     <div class="exam-open" dir="rtl">
       <div class="eo-item">
         <div class="eo-head"><span class="eo-num">שאלה 1 · טקסט 1 · <span class="dim dim-a">גלוי</span></span><span class="eo-pts">8 נקודות</span></div>
@@ -2281,7 +2280,7 @@
       var btn2=mkCheck(); row.appendChild(btn2); card.appendChild(row);
       btn2.addEventListener('click', function(){
         if(done.v)return;
-        var val=readMathField(input);
+        var val=readMathField(input); if(typeof closeKb==='function') closeKb();
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נכון. '+q.explain); if(score%3===0){ launchRocket(); } }
@@ -2686,7 +2685,7 @@
       step();
     }
 
-    // ================= מצב 3: שאלות מעורבבות =================
+    // ================= מצב 3: מסלול השליטה =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3257,6 +3256,7 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
   }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
@@ -3285,6 +3285,17 @@
   fit(); window.addEventListener('resize', fit, {passive:true});
 })();
 </script>
+
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
+})();
+</script>
 <script>
 (function(){
   var mascot=document.getElementById('mascot');
@@ -3296,9 +3307,9 @@
   var tips={
     top:'היי! זהו מבחן תנופה לדוגמה בשפת אם עברית לכיתה ד׳, המבחן שכל בתי הספר ניגשים אליו. בהצלחה!',
     hook:'אותו משפט, שלוש שאלות. ההבדל אינו במשפט אלא במה שמבקשים מכם לעשות אתו.',
-    anatomy:'שימו לב: בתנופה נבדקת הבנת הנקרא בלבד. לא בניינים ולא זמנים, אלא אם הם עושים משהו בטקסט.',
+    anatomy:'קודם קוראים את שני הטקסטים עד הסוף, ורק אז עונים. ושימו לב: בתנופה נבדקת הבנת הנקרא בלבד. לא בניינים ולא זמנים, אלא אם הם עושים משהו בטקסט.',
     concepts:'שלוש כרטיסיות על ממדי ההבנה, ושלוש על מה שאתם כבר יודעים מדף מבנה הטקסט.',
-    examples:'קודם קוראים את שני הטקסטים עד הסוף, ורק אז עונים. אלה הטקסטים של שני הפרקים.',
+    examples:'פרק ב. הטקסטים נמצאים למעלה, לפני פרק א, ומותר לחזור אליהם.',
     practice:'פרק א - 24 שאלות בארבעה סטים. מותר, וכדאי, לחזור לטקסטים בכל שאלה.',
     challenge:'כל שאלה במשחק נשענת על שני הטקסטים שבדף, על המים ועל נעמה וסבתא. אין שם טקסט נוסף.',
     summary:'סיימתם. הבחינה האמיתית נערכת בכיתה ד׳, ובה משתתפים כל בתי הספר בארץ.'
@@ -5006,16 +5017,6 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
-})();
-</script>
-<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
-<script>
-(function(){
-  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
-  keep();
-  var q=document.getElementById('quiz');
-  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){

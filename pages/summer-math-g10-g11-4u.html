@@ -867,6 +867,7 @@
   .nav-btn:hover:not(:disabled){transform:translateY(-2px); border-color:var(--blue); color:var(--blue);}
   .nav-btn:disabled{opacity:.38; cursor:default;}
   .nav-btn svg{width:18px; height:18px;}
+  html[dir="ltr"] .nav-btn svg{transform:scaleX(-1);}
   .kb-btn svg{width:21px; height:21px;}
 
   /* calculator floating panel */
@@ -1416,6 +1417,16 @@
     /* בחירת מצב המשחק: ארבעה כפתורים בשתי עמודות */
     .gm-modes{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   }
+
+  /* ===== כותרת ופתיח נקיים ===== */
+  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
+  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
+  .badge-group{gap:4px 14px;}
+  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
+  .eyebrow::before{display:none;}
+  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
+  .hook{border-inline-start:1px solid var(--line);}
+  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
 </style>
 
 <!-- ===== UPGRADE LAYER: Hero entrance choreography (additive, non destructive) ===== -->
@@ -1436,18 +1447,7 @@
   /* מפת החוברת: הכניסה מטופלת במערכת ה-reveal ובאתחול של lab.js. */
 </script>
 
-<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g10-g11-4u"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g10-g11-4u"><!--/katz-export:head--><style id="ksPlain">
-  /* ===== כותרת ופתיח נקיים ===== */
-  .badge, .level-pill{background:none; border:0; box-shadow:none; border-radius:0; padding:0; color:var(--ink-soft);}
-  .badge .dot, .gm-mode-ico, .gm-done-ico{display:none;}
-  .badge-group{gap:4px 14px;}
-  .eyebrow{color:var(--ink-soft); letter-spacing:0;}
-  .eyebrow::before{display:none;}
-  h1 .accent{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:inherit;}
-  .hook{border-inline-start:1px solid var(--line);}
-  @media (max-width:640px){ .badge, .level-pill{padding:0;} }
-</style>
-</head>
+<!--katz-export:head--><link rel="canonical" href="https://nadav-katz.co.il/learning/page/summer-math-g10-g11-4u"><meta property="og:url" content="https://nadav-katz.co.il/learning/page/summer-math-g10-g11-4u"><!--/katz-export:head--></head>
 <body>
 
 <div id="progress"><span></span></div>
@@ -1655,7 +1655,7 @@
       <div class="example glass-hover reveal">
         <div class="example-head"><span class="tag">דוגמה 1</span><span class="formula" dir="rtl">איך פותרים דף אחד מתחילתו ועד סופו?</span></div>
         <ol class="steps">
-          <li>קוראים את הפתיח ומשחקים דקה במעבדה שבראש הדף. היא אינה קישוט: היא מראה בדיוק את המנגנון שהפרק מלמד.</li>
+          <li>קוראים את הפתיח ומשחקים דקה במעבדה שבדף. היא אינה קישוט: היא מראה בדיוק את המנגנון שהפרק מלמד.</li>
           <li>עוברים על שש הכרטיסיות. הן קצרות בכוונה, והן בדיוק מה שהתרגול יבדוק.</li>
           <li>קוראים את שלוש הדוגמאות הפתורות. הן פתורות צעד אחר צעד כדי שתראו את הדרך ולא רק את התוצאה.</li>
           <li>פותרים את שלושת הסטים לפי הסדר: הראשון קל, השני בינוני, השלישי מאתגר.</li>
@@ -2712,7 +2712,7 @@
       step();
     }
 
-    // ================= מצב 3: שאלות מעורבבות =================
+    // ================= מצב 3: מסלול השליטה =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
@@ -3553,6 +3553,7 @@
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     // מקטע שנכנס למסך נשאר גלוי: קודם הוא נעלם בכל יציאה ונכנס שוב בכל חזרה, ובגלילה מהירה נראה ריק.
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); measure(); } });
+  // סף 0: מקטע שגבוה מ-8 מסכים לא מגיע אף פעם ל-12% על המסך, ונשאר שקוף (22.12.2026, טבלאות ארוכות בטלפון).
   }, {threshold:0}) : null;
   document.querySelectorAll('.reveal').forEach(function(el){ if(io){ io.observe(el); } else { el.classList.add('in'); } });
 
@@ -3579,6 +3580,17 @@
     });
   }
   fit(); window.addEventListener('resize', fit, {passive:true});
+})();
+</script>
+
+<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
+<script>
+(function(){
+  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
+    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
+  keep();
+  var q=document.getElementById('quiz');
+  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <script>
@@ -5279,16 +5291,6 @@
   /* גיליון העבודה וההדפסה הם אותו DOM בדיוק, ולכן הם מקבלים את התיקון בלי
      מערכת כללים שנייה. פתיחת details לפני הדפסה מגלה טקסט שהיה מוסתר. */
   window.addEventListener('beforeprint', function(){ quiet(function(){ sweep(document.body); }); });
-})();
-</script>
-<!-- ביטוי קצר נשאר בשורה אחת; ביטוי ארוך ממשיך להישבר כרגיל. -->
-<script>
-(function(){
-  function keep(){ document.querySelectorAll('p .math:not([data-nb]), li .math:not([data-nb]), td .math:not([data-nb]), #quiz .math:not([data-nb])').forEach(function(m){
-    m.setAttribute('data-nb','1'); if(m.textContent.trim().length <= 24) m.style.whiteSpace='nowrap'; }); }
-  keep();
-  var q=document.getElementById('quiz');
-  if(q && window.MutationObserver) new MutationObserver(keep).observe(q,{childList:true, subtree:true});
 })();
 </script>
 <!--katz-export:body--><style>@media screen{html.katz-embed header.topbar{display:none}}</style><script>(function(){
