@@ -1658,16 +1658,16 @@
             <circle class="gm-ring-fg" id="gmRing" cx="36" cy="36" r="31"></circle>
           </svg>
           <div class="gm-ring-num"><span id="gmPct">0</span><small>%</small></div>
-          <div class="gm-ring-lbl">שְׁלִיטָה</div>
+          <div class="gm-ring-lbl">כְּבָר יוֹדְעִים</div>
         </div>
       </header>
 
       <!-- שלוש דרגות השְׁלִיטָה, כפי שהן מתמלאות -->
       <div class="gm-track" id="gmTrack">
         <div class="gm-tier" data-tier="new"><b id="gmCntNew">0</b><span>חָדָשׁ</span></div>
-        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>בְּלִמּוּד</span></div>
-        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>בַּחֲזָרָה</span></div>
-        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>שׁוֹלֵט</span></div>
+        <div class="gm-tier" data-tier="learn"><b id="gmCntLearn">0</b><span>לוֹמְדִים</span></div>
+        <div class="gm-tier" data-tier="review"><b id="gmCntReview">0</b><span>חוֹזְרִים</span></div>
+        <div class="gm-tier" data-tier="master"><b id="gmCntMaster">0</b><span>יוֹדְעִים</span></div>
       </div>
 
       <!-- בחירת מצב משחק. הכפתורים נבנים בזמן ריצה: דף מציע רק משחקים
@@ -2133,7 +2133,7 @@
         markAnswered(idx);
         var oe=opts.querySelectorAll('.opt');
         if(chosen.v===q.correct){ done.v=true; score++; setScore(); oe[chosen.v].classList.remove('sel'); oe[chosen.v].classList.add('ok'); card.classList.add('correct'); btn.disabled=true; showFb(fb,true,'נָכוֹן. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לֹא מְדֻיָּק, נסו שוב.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
+        else{ oe[chosen.v].classList.add('no'); showFb(fb,false,'לֹא, נַסּוּ עוֹד פַּעַם.'); offerHint(); offerSolution(); (function(el){ setTimeout(function(){ el.classList.remove('no'); },900); })(oe[chosen.v]); }
       });
       card.appendChild(btn);
       reveal = function(){
@@ -2191,7 +2191,7 @@
         if(isNaN(val)){ showFb(fb,false,'הזינו מספר או שבר.'); return; }
         markAnswered(idx);
         if(Math.abs(val-q.answer)<1e-6){ done.v=true; score++; setScore(); card.classList.add('correct'); input.setAttribute('contenteditable','false'); btn2.disabled=true; kbBtn.disabled=true; showFb(fb,true,'נָכוֹן. '+q.explain); if(score%3===0){ launchRocket(); } }
-        else{ showFb(fb,false,'לֹא מְדֻיָּק, נסו שוב.'); offerHint(); offerSolution(); }
+        else{ showFb(fb,false,'לֹא, נַסּוּ עוֹד פַּעַם.'); offerHint(); offerSolution(); }
       });
       reveal = function(){
         if(done.v) return; done.v=true; btn2.disabled=true; kbBtn.disabled=true; input.setAttribute('contenteditable','false');
@@ -2254,18 +2254,18 @@
   nextBtn.addEventListener('click', function(){ goSet(cur+1); });
   render();
   window.__gm = {
-    tierNames:['חָדָשׁ','בְּלִמּוּד','בַּחֲזָרָה','שׁוֹלֵט'],
-    right:'נכון', wrong:'לֹא מְדֻיָּק', combo:'רֶצֶף %d',
+    tierNames:['חָדָשׁ','לוֹמְדִים','חוֹזְרִים','יוֹדְעִים'],
+    right:'נכון', wrong:'לֹא נָכוֹן', combo:'רֶצֶף %d',
     matchPrompt:'בִּחְרוּ שְׁאֵלָה, וְאָז אֶת הַתְּשׁוּבָה שֶׁמַּתְאִימָה לָהּ.', sortPrompt:'לְאֵיזֶה נוֹשֵׂא שַׁיֶּכֶת הַשְּׁאֵלָה הַזֹּאת??',
-    doneAll:'הַסִּבּוּב הֻשְׁלַם', doneRun:'סוֹף הַסִּבּוּב', gained:'הַשְּׁלִיטָה עָלְתָה ב-%d אֲחוּזִים',
-    nothingNew:'הַכֹּל בִּמְנוּחָה כָּרֶגַע. חִזְרוּ מְאֻחָר יוֹתֵר.', tooFew:'אֵין מַסְפִּיק נוֹשְׂאִים בַּדַּף הַזֶּה לְמִיּוּן.',
+    doneAll:'הַסִּבּוּב הֻשְׁלַם', doneRun:'סוֹף הַסִּבּוּב', gained:'עֲלִיתֶם ב-%d אֲחוּזִים',
+    nothingNew:'עֲנִיתֶם עַל הַכֹּל בֵּינְתַיִם. חִזְרוּ מְאֻחָר יוֹתֵר.', tooFew:'אֵין מַסְפִּיק נוֹשְׂאִים בַּדַּף הַזֶּה לְמִיּוּן.',
     numlinePrompt:'גררו את הסמן אל המקום הנכון על הציר.', place:'להציב', answerWas:'התשובה',
     typePrompt:'הקלידו את המילה החסרה.', check:'לבדוק', letters:'%d אותיות',
     mNumline:'ציר המספרים', mNumlineD:'להעריך גודל ולהציב אותו על הציר, בלי אפשרויות לבחור מהן.',
     mType:'השלמה בהקלדה', mTypeD:'לכתוב את המילה החסרה מהזיכרון, בלי רֶמֶז של ארבע אפשרויות.',
     mMatch:'הַתְאָמָה', mMatchD:'לְחַבְּרוּ כָּל שְׁאֵלָה לַתְּשׁוּבָה שֶׁלָּהּ. חֲמִשָּׁה זוּגוֹת בְּסִבּוּב.',
     mSort:'מִיּוּן', mSortD:'לְשַׁיֵּךְ כָּל שְׁאֵלָה לַנּוֹשֵׂא שֶׁאֵלָיו הִיא שַׁיֶּכֶת.',
-    mRun:'מַסְלוּל הַשְּׁלִיטָה', mRunD:'שְׁמוֹנֶה שְׁאֵלוֹת, וּמָה שֶׁפָּחוֹת יוֹשֵׁב מַגִּיעַ קֹדֶם.',
+    mRun:'שְׁאֵלוֹת מְעֹרְבָּבוֹת', mRunD:'שְׁמוֹנֶה שְׁאֵלוֹת, וּמָה שֶׁפָּחוֹת יוֹשֵׁב מַגִּיעַ קֹדֶם.',
     mWord:'משמעות המילה', mWordD:'ארבע אפשרויות, ולשני הכיוונים: מאנגלית לעברית ובַּחֲזָרָה.',
     mFlash:'כרטיסיות', mFlashD:'לנסות להיזכר, ואז להפוך את הכרטיס ולסמן אם ידעתם.',
     mMemory:'זיכרון', mMemoryD:'להפוך שני קלפים ולמצוא מילה מול התרגום שלה.',
@@ -2592,7 +2592,7 @@
       step();
     }
 
-    // ================= מצב 3: מַסְלוּל הַשְּׁלִיטָה =================
+    // ================= מצב 3: שְׁאֵלוֹת מְעֹרְבָּבוֹת =================
     function playRun(){
       var picked = pick(Math.min(8, POOL.length));
       if(!picked.length){ say(T.nothingNew); setTimeout(function(){ show('modes'); }, 1400); return; }
